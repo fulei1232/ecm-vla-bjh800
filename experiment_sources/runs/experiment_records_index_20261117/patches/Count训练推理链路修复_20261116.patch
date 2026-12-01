@@ -1,0 +1,249 @@
+--- a/scripts/finetune_event_keyframes.py
++++ b/scripts/finetune_event_keyframes.py
+@@ -19,6 +19,7 @@
+ 
+ import argparse
+ import dataclasses
++import functools
+ import importlib.util
+ import json
+ from pathlib import Path
+@@ -29,8 +30,34 @@
+ ECM = Path(__file__).resolve().parents[1]
+ sys.path.insert(0, str(ECM / "src"))
+ from memory_management import event_keyframes as ek  # noqa: E402
++from openpi.training.data_loader import _worker_init_fn as _official_worker_init
+ 
+ HISTORY_CONFIG = "perceptual-framesamp-modul.yaml"
++
++
++def _initialize_worker(worker_id, setup):
++    _official_worker_init(worker_id)
++    setup()
++
++
++def install_worker_setup(setup):
++    # spawn reloads dataset classes, so parent-only class patches do not reach workers.
++    from openpi.training import data_loader
++    data_loader._worker_init_fn = functools.partial(_initialize_worker, setup=setup)
++
++
++def save_sampling_config(config, sampler, temporal_index):
++    path = Path(config.checkpoint_dir) / "memory_sampling.json"
++    path.write_text(json.dumps({"frames": sampler.frames, "temporal_index": temporal_index,
++                                "sampler": sampler.to_dict()}, indent=2))
++
++
++def install_sampling_config(train_module, sampler, temporal_index):
++    original_init = train_module.init_history_config
++    def initialize(config):
++        original_init(config)
++        save_sampling_config(config, sampler, temporal_index)
++    train_module.init_history_config = initialize
+ 
+ 
+ def install_sampler(cfg: ek.KeyframeConfig, dataset_path, temporal_index="absolute"):
+@@ -55,6 +82,7 @@
+                                  temporal_index=temporal_index, position_source=prefix)
+ 
+     _dataset.RoboMMEDataset.prepare_frame_sampling = prepare_frame_sampling
++    install_worker_setup(functools.partial(install_sampler, cfg, dataset_path, temporal_index))
+ 
+ 
+ def train_config(spec):
+@@ -97,6 +125,7 @@
+     config = train_config(spec)
+     print(json.dumps({"arm": spec["arm"], "sampler": cfg.to_dict(), "steps": config.num_train_steps,
+                       "checkpoint_dir": str(config.checkpoint_dir)}), flush=True)
++    install_sampling_config(train, cfg, spec.get("temporal_index", "absolute"))
+     train.main(config)
+ 
+ 
+--- a/scripts/harvestmem_v3/s2_train.py
++++ b/scripts/harvestmem_v3/s2_train.py
+@@ -4,6 +4,7 @@
+ 
+ import argparse
+ import dataclasses
++import functools
+ import importlib.util
+ from pathlib import Path
+ import sys
+@@ -103,6 +104,15 @@
+     )
+ 
+ 
++def configure_dataset(arm, dataset_path, temporal_index="order"):
++    install_uniform_memory(dataset_path, temporal_index)
++    if arm == "sg":
++        install_grounded_prompt()
++    elif arm == "nm":
++        install_no_memory(temporal_index)
++    base.install_worker_setup(functools.partial(configure_dataset, arm, dataset_path, temporal_index))
++
++
+ def main() -> None:
+     parser = argparse.ArgumentParser()
+     parser.add_argument("--arm", choices=("sg", "k0", "nm"), required=True)
+@@ -113,12 +123,7 @@
+     if not (DATASET / "meta/build.json").exists():
+         raise FileNotFoundError(DATASET / "meta/build.json")
+ 
+-    temporal_index = "order"
+-    install_uniform_memory(DATASET, temporal_index)
+-    if args.arm == "sg":
+-        install_grounded_prompt()
+-    elif args.arm == "nm":
+-        install_no_memory(temporal_index)
++    configure_dataset(args.arm, DATASET)
+ 
+     entry = importlib.util.spec_from_file_location("official_train", POLICY / "scripts/train.py")
+     train = importlib.util.module_from_spec(entry)
+@@ -127,6 +132,7 @@
+     config = make_config(args.arm, args.run_dir.resolve(), args.steps, args.fsdp_devices)
+     print({"arm": args.arm, "steps": config.num_train_steps,
+            "checkpoint_dir": str(config.checkpoint_dir)}, flush=True)
++    base.install_sampling_config(train, ek.KeyframeConfig(frames=1 if args.arm == "nm" else 16, events=0), "order")
+     train.main(config)
+ 
+ 
+--- a/scripts/overnight_r12/finetune_variant.py
++++ b/scripts/overnight_r12/finetune_variant.py
+@@ -12,6 +12,7 @@
+ from __future__ import annotations
+ 
+ import argparse
++import functools
+ import importlib.util
+ import json
+ from pathlib import Path
+@@ -74,6 +75,19 @@
+     _dataset.RoboMMEDataset.prepare_frame_sampling = prepare_frame_sampling
+ 
+ 
++def configure_dataset(spec):
++    variant = spec["variant"]
++    temporal = spec.get("temporal_index", "absolute")
++    if variant == "oracle_count":
++        base.install_sampler(ek.KeyframeConfig(**spec["sampler"]), spec["dataset"], temporal)
++        install_oracle_prompt(spec["dataset"])
++    elif variant == "no_memory":
++        install_no_memory(temporal)
++    else:
++        raise ValueError(variant)
++    base.install_worker_setup(functools.partial(configure_dataset, spec))
++
++
+ def main():
+     p = argparse.ArgumentParser(description=__doc__)
+     p.add_argument("--spec", type=Path, required=True)
+@@ -83,20 +97,15 @@
+     if a.steps:
+         spec["train"]["steps"] = a.steps
+     variant = spec["variant"]
+-    temporal = spec.get("temporal_index", "absolute")
+-    if variant == "oracle_count":
+-        base.install_sampler(ek.KeyframeConfig(**spec["sampler"]), spec["dataset"], temporal)
+-        install_oracle_prompt(spec["dataset"])
+-    elif variant == "no_memory":
+-        install_no_memory(temporal)
+-    else:
+-        raise ValueError(variant)
++    configure_dataset(spec)
+     entry = importlib.util.spec_from_file_location("official_train", Path.cwd() / "scripts/train.py")
+     train = importlib.util.module_from_spec(entry)
+     entry.loader.exec_module(train)
+     config = base.train_config(spec)
+     print(json.dumps({"arm": spec["arm"], "variant": variant, "steps": config.num_train_steps,
+                       "checkpoint_dir": str(config.checkpoint_dir)}), flush=True)
++    sampler = ek.KeyframeConfig(frames=1, events=0) if variant == "no_memory" else ek.KeyframeConfig(**spec["sampler"])
++    base.install_sampling_config(train, sampler, spec.get("temporal_index", "absolute"))
+     train.main(config)
+ 
+ 
+--- a/scripts/overnight_r12/serve.py
++++ b/scripts/overnight_r12/serve.py
+@@ -2,7 +2,7 @@
+ """Policy server for the overnight R12 diagnosis: the official MME-VLA server with the memory selector
+ chosen per episode from a context file written by the client before reset.
+ 
+-  memory=uniform  official even sampling (16 frames), order temporal index
++  memory=uniform  checkpoint-declared frame count/time index; legacy fallback is 16 frames/order
+   memory=ka       event_keyframes.select(frames=16, events=12, per_event=release) on the any_hanging distance,
+                   read from the client's per-frame trace (simulator geometry, same signal as training)
+   memory=none     only the current frame
+@@ -27,12 +27,24 @@
+ KA = ek.KeyframeConfig(frames=16, events=12, radius=0.03, tol=0.005, per_event='release')
+ 
+ 
++def sampling_settings(checkpoint):
++    path = Path(checkpoint).parent / 'memory_sampling.json'
++    settings = json.loads(path.read_text()) if path.exists() else {'frames': 16, 'temporal_index': 'order'}
++    if type(settings['frames']) is not int or not 1 <= settings['frames'] <= 32:
++        raise ValueError(f'Invalid memory frame budget: {settings}')
++    if settings['temporal_index'] not in ('absolute', 'order'):
++        raise ValueError(f'Invalid temporal index: {settings}')
++    return settings
++
++
+ def main():
+     p = argparse.ArgumentParser()
+     p.add_argument('--checkpoint', required=True)
+     p.add_argument('--port', type=int, required=True)
+     p.add_argument('--context', type=Path, required=True)
+     a = p.parse_args()
++    sampling = sampling_settings(a.checkpoint)
++    print('Checkpoint memory sampling:', sampling, flush=True)
+     spec = importlib.util.spec_from_file_location('official_server_entry', POLICY / 'scripts/serve_policy.py')
+     entry = importlib.util.module_from_spec(spec)
+     sys.modules[spec.name] = entry
+@@ -60,7 +72,7 @@
+                 if state['memory'] == 'ka':
+                     frames, _ = ek.select(read_distances(t + 1), t, KA)
+                     return frames
+-                frames, _ = ek.select(np.full(t + 1, 10.0), t, ek.KeyframeConfig(frames=16, events=0))
++                frames, _ = ek.select(np.full(t + 1, 10.0), t, ek.KeyframeConfig(frames=sampling['frames'], events=0))
+                 return frames
+ 
+             buffer.get_frame_sampling_indices = indices
+@@ -68,12 +80,12 @@
+         def reset():
+             if a.context.exists():
+                 state.update(json.loads(a.context.read_text()))
+-            result = original_reset()  # new buffer; the order wrapper below is re-applied by _prepare_mem_buffer
++            result = original_reset()  # The temporal wrapper is re-applied to the new buffer.
+             install_selector()
+             return result
+ 
+         policy.reset = reset
+-        install_temporal_index(policy, 'order')
++        install_temporal_index(policy, sampling['temporal_index'])
+         install_selector()
+         if os.environ.get('E4B_PROBE_DIR'):
+             from harvestmem_v3.e4b_inference_probe import install_probe
+--- a/scripts/check_fruit_r9_memory_tensors.py
++++ b/scripts/check_fruit_r9_memory_tensors.py
+@@ -27,6 +27,7 @@
+         from mme_vla_suite.policies.policy_config import create_trained_policy
+         from mme_vla_suite.training import config
+         from mme_vla_suite.training import dataset as official_dataset
++        from openpi.training import data_loader
+         from mme_vla_suite.shared.mem_buffer import MemoryBuffer
+         from mme_vla_suite.shared.posemb_3d import PosEmb3D
+         from memory_management import event_keyframes as ek
+@@ -95,6 +96,7 @@
+         fixture = OUT / 'tensor_unit_fixture';(fixture / 'features/episode_0').mkdir(parents=True, exist_ok=True)
+         np.save(fixture / 'features/episode_0/distance.npy', distances)
+         original_sampler = official_dataset.RoboMMEDataset.prepare_frame_sampling
++        original_worker_init = data_loader._worker_init_fn
+         policy.mem_buffer = bank;install_temporal_index(policy, 'order')
+         order_checks = []
+         try:
+@@ -122,6 +124,7 @@
+                         'temporal_rank_equal': True, 'spatial_unchanged': True})
+         finally:
+             official_dataset.RoboMMEDataset.prepare_frame_sampling = original_sampler
++            data_loader._worker_init_fn = original_worker_init
+         result['order_train_inference'] = {'passed': True, 'times': times, 'checks': order_checks}
+         encoder = PosEmb3D(768)
+         boundary = np.asarray(encoder(jnp.array([2047, 2048, 2800, 4095, 4096]), 4))

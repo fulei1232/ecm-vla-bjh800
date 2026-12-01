@@ -1,0 +1,19 @@
+{
+  "phase": "failed",
+  "error": "AssertionError()",
+  "history": [
+    {
+      "name": "prepare",
+      "exit": 0
+    },
+    {
+      "name": "train_control_400",
+      "exit": 0
+    },
+    {
+      "name": "train_edge_400",
+      "exit": 0
+    }
+  ],
+  "time": 1794984438.4603791
+}

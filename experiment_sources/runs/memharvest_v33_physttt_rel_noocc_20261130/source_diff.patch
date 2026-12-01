@@ -1,0 +1,19 @@
+--- /media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/source/train_physttt_rel_pi05.py	2026-11-27 19:26:13.910809000 +0800
++++ /media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_noocc_20261130/source/train_physttt_rel_pi05.py	2026-11-30 00:20:02.832495000 +0800
+@@ -288,6 +288,7 @@
+     parser.add_argument('--steps', type=int, default=20000)
+     parser.add_argument('--micro-batch', type=int, default=32)
+     parser.add_argument('--seed', type=int, default=20261127)
++    parser.add_argument('--arm-occlusion-prob', type=float, default=0.30)
+     parser.add_argument('--first-checkpoint', type=int, default=100)
+     parser.add_argument('--checkpoint-interval', type=int, default=1000)
+     parser.add_argument('--compilation-cache', type=Path, default=None)
+@@ -309,7 +310,7 @@
+ 
+     jax.config.update('jax_compilation_cache_dir', str(args.compilation_cache or args.out.parent / 'jax_cache'))
+     logging.info('JAX devices: %s', jax.devices())
+-    dataset = Batches(args.prepared, records, physttt_anchors, geo_stats)
++    dataset = Batches(args.prepared, records, physttt_anchors, geo_stats, arm_occlusion_prob=args.arm_occlusion_prob)
+     normalize.save(args.out / 'assets', dataset.stats)
+     if args.geo_stats.resolve() != (args.out / 'assets/geo_stats.json').resolve():
+         shutil.copy2(args.geo_stats, args.out / 'assets/geo_stats.json')

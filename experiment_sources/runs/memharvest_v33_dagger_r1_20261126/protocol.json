@@ -1,0 +1,16 @@
+{
+  "round": 1,
+  "method": "intervention DAgger",
+  "accepted_goal": 50,
+  "learner_checkpoint": 20000,
+  "gripper": "cradle",
+  "old_test_exclusion_m": 0.02,
+  "learner": "real SAM dynamic anchors; S policy; 4 actions/chunk; alpha=.5; 10 Hz",
+  "intervention": "stall, closing while off target, or 6/9/12 s budget; no reset at handoff",
+  "expert": "simulation-truth IK plus existing physical pick and low-placement controller",
+  "labels": "expert continuation only; no learner prefix actions; 10 Hz absolute joint targets plus jaw",
+  "acceptance": "only intended fruit detached, floor-supported low placement, open and back at rest, no hard collisions",
+  "training_started": false,
+  "evaluation_points_are_not_training_data": true,
+  "isolation_qa": "target >=40 visible pixels, <=10% erased; reject non-target with >=40 unmasked pixels and >10% unmasked; simulator truth only for QA"
+}

@@ -1,0 +1,588 @@
+{
+  "name": "branch_replay_preflight",
+  "formal": true,
+  "created_utc": "2026-10-23T15:18:38.582304+00:00",
+  "protocol_doc": "/media/fulei/fuleivla/ecm_vla/reports/branch_replay_preflight_protocol_20261023.md",
+  "protocol_doc_sha256": "484cc52f6630fd21ecd53e7569b3ff9415903aa13ff2523b543aeba3752bb0b6",
+  "reference_run": "/media/fulei/fuleivla/ecm_vla/results/V_A_formal_20261023",
+  "split": "val",
+  "params": {
+    "max_points": 8,
+    "smoke_max_points": 3,
+    "max_transition_points": 3,
+    "load_steps": 32,
+    "load_delta": 0.05,
+    "perturb_joint": 0,
+    "perturb_delta": 1e-05,
+    "fork_timeout_s": 120,
+    "job_timeout_s": 3600,
+    "f0_steps": 16
+  },
+  "episodes": {
+    "BinFill_ep05_seed7": {
+      "task": "BinFill",
+      "episode_id": 5,
+      "model_seed": 7,
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/V_A_formal_20261023/episodes/D0a/BinFill/ep05_seed7",
+      "server": 1,
+      "sim_gpu": 3,
+      "environment_seed": 1040500,
+      "outcome": "success",
+      "executed_steps": 701,
+      "exec_start_idx": 0,
+      "decision_points": 44,
+      "subgoal_transitions": [
+        107,
+        170,
+        282,
+        332,
+        550,
+        601,
+        701
+      ],
+      "branch_points": [
+        0,
+        16,
+        112,
+        176,
+        288,
+        368,
+        672,
+        688
+      ],
+      "jobs": {
+        "g0_A": {
+          "kind": "g0",
+          "dump": true
+        },
+        "g0_B": {
+          "kind": "g0",
+          "dump": true
+        },
+        "r": {
+          "kind": "r",
+          "points": [
+            0,
+            16,
+            112,
+            176,
+            288,
+            368,
+            672,
+            688
+          ],
+          "load": "L1",
+          "repeats": 2,
+          "off_by_one": 16
+        },
+        "r_proc_t0000": {
+          "kind": "r_point",
+          "t": 0,
+          "load": "L1"
+        },
+        "r_proc_t0288": {
+          "kind": "r_point",
+          "t": 288,
+          "load": "L1"
+        },
+        "f": {
+          "kind": "f",
+          "double_points": [
+            0,
+            16,
+            112,
+            176,
+            288,
+            368,
+            672,
+            688
+          ],
+          "load": "L1"
+        },
+        "f_l0": {
+          "kind": "f",
+          "double_points": [],
+          "load": "L0"
+        },
+        "f0": {
+          "kind": "f0",
+          "steps": 16
+        },
+        "s_L0": {
+          "kind": "s",
+          "points": [
+            0,
+            16,
+            112,
+            176,
+            288,
+            368,
+            672,
+            688
+          ],
+          "load": "L0",
+          "python": true
+        },
+        "s_L1": {
+          "kind": "s",
+          "points": [
+            0,
+            16,
+            112,
+            176,
+            288,
+            368,
+            672,
+            688
+          ],
+          "load": "L1",
+          "python": true
+        },
+        "s_nopy": {
+          "kind": "s",
+          "points": [
+            16
+          ],
+          "load": "L1",
+          "python": false
+        },
+        "perturb": {
+          "kind": "perturb",
+          "t": 288,
+          "joint": 0,
+          "delta": 1e-05
+        }
+      },
+      "reference_sha256": {
+        "result.json": "4d0333bdb529f2c7912b6e2206ac38f98baee61007166302c3c88262df277694",
+        "control_actions.jsonl": "25a963145f4ae5f9c464fb4c8c719eecd7149f5327a962489c7ab7ae0f9bdfc9",
+        "raw_frames.jsonl": "7e34b95f4647ea8f5d214e5c279bd1feb0a444f24ce1fc66c89b54366c017bb5"
+      }
+    },
+    "BinFill_ep02_seed7": {
+      "task": "BinFill",
+      "episode_id": 2,
+      "model_seed": 7,
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/V_A_formal_20261023/episodes/D0a/BinFill/ep02_seed7",
+      "server": 1,
+      "sim_gpu": 3,
+      "environment_seed": 1040200,
+      "outcome": "fail",
+      "executed_steps": 834,
+      "exec_start_idx": 0,
+      "decision_points": 53,
+      "subgoal_transitions": [
+        114,
+        191,
+        405,
+        462,
+        581,
+        641
+      ],
+      "branch_points": [
+        0,
+        16,
+        128,
+        192,
+        416,
+        448,
+        816,
+        832
+      ],
+      "jobs": {
+        "g0_A": {
+          "kind": "g0",
+          "dump": true
+        },
+        "g0_B": {
+          "kind": "g0",
+          "dump": true
+        },
+        "r": {
+          "kind": "r",
+          "points": [
+            0,
+            16,
+            128,
+            192,
+            416,
+            448,
+            816,
+            832
+          ],
+          "load": "L1",
+          "repeats": 2,
+          "off_by_one": 16
+        },
+        "r_proc_t0000": {
+          "kind": "r_point",
+          "t": 0,
+          "load": "L1"
+        },
+        "r_proc_t0416": {
+          "kind": "r_point",
+          "t": 416,
+          "load": "L1"
+        },
+        "f": {
+          "kind": "f",
+          "double_points": [
+            0,
+            16,
+            128,
+            192,
+            416,
+            448,
+            816,
+            832
+          ],
+          "load": "L1"
+        },
+        "f_l0": {
+          "kind": "f",
+          "double_points": [],
+          "load": "L0"
+        },
+        "f0": {
+          "kind": "f0",
+          "steps": 16
+        },
+        "s_L0": {
+          "kind": "s",
+          "points": [
+            0,
+            16,
+            128,
+            192,
+            416,
+            448,
+            816,
+            832
+          ],
+          "load": "L0",
+          "python": true
+        },
+        "s_L1": {
+          "kind": "s",
+          "points": [
+            0,
+            16,
+            128,
+            192,
+            416,
+            448,
+            816,
+            832
+          ],
+          "load": "L1",
+          "python": true
+        },
+        "s_nopy": {
+          "kind": "s",
+          "points": [
+            16
+          ],
+          "load": "L1",
+          "python": false
+        },
+        "perturb": {
+          "kind": "perturb",
+          "t": 416,
+          "joint": 0,
+          "delta": 1e-05
+        }
+      },
+      "reference_sha256": {
+        "result.json": "644997a909d7416b40accf1c60b02f0183b92ffa46628092f991671996d790d5",
+        "control_actions.jsonl": "7412ea8339884b647f646ac838f8bde3a87ab0af204ae0c3ef7394c159de5f03",
+        "raw_frames.jsonl": "3e691b3c2e0d033aa888f69f878357c6f787211b28aa367f0b50443981919bbc"
+      }
+    },
+    "VideoUnmaskSwap_ep16_seed7": {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 16,
+      "model_seed": 7,
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/V_A_formal_20261023/episodes/D0a/VideoUnmaskSwap/ep16_seed7",
+      "server": 1,
+      "sim_gpu": 3,
+      "environment_seed": 1051600,
+      "outcome": "success",
+      "executed_steps": 253,
+      "exec_start_idx": 114,
+      "decision_points": 16,
+      "subgoal_transitions": [
+        106,
+        138,
+        253
+      ],
+      "branch_points": [
+        0,
+        16,
+        80,
+        112,
+        144,
+        160,
+        224,
+        240
+      ],
+      "jobs": {
+        "g0_A": {
+          "kind": "g0",
+          "dump": true
+        },
+        "g0_B": {
+          "kind": "g0",
+          "dump": true
+        },
+        "r": {
+          "kind": "r",
+          "points": [
+            0,
+            16,
+            80,
+            112,
+            144,
+            160,
+            224,
+            240
+          ],
+          "load": "L1",
+          "repeats": 2,
+          "off_by_one": 16
+        },
+        "r_proc_t0000": {
+          "kind": "r_point",
+          "t": 0,
+          "load": "L1"
+        },
+        "r_proc_t0144": {
+          "kind": "r_point",
+          "t": 144,
+          "load": "L1"
+        },
+        "f": {
+          "kind": "f",
+          "double_points": [
+            0,
+            16,
+            80,
+            112,
+            144,
+            160,
+            224,
+            240
+          ],
+          "load": "L1"
+        },
+        "f_l0": {
+          "kind": "f",
+          "double_points": [],
+          "load": "L0"
+        },
+        "f0": {
+          "kind": "f0",
+          "steps": 16
+        },
+        "s_L0": {
+          "kind": "s",
+          "points": [
+            0,
+            16,
+            80,
+            112,
+            144,
+            160,
+            224,
+            240
+          ],
+          "load": "L0",
+          "python": true
+        },
+        "s_L1": {
+          "kind": "s",
+          "points": [
+            0,
+            16,
+            80,
+            112,
+            144,
+            160,
+            224,
+            240
+          ],
+          "load": "L1",
+          "python": true
+        },
+        "s_nopy": {
+          "kind": "s",
+          "points": [
+            16
+          ],
+          "load": "L1",
+          "python": false
+        },
+        "perturb": {
+          "kind": "perturb",
+          "t": 144,
+          "joint": 0,
+          "delta": 1e-05
+        }
+      },
+      "reference_sha256": {
+        "result.json": "5ee7d06794f3c966420a00f3ba054a4647b0c58cc7dd1688a6c385b0b8e9611b",
+        "control_actions.jsonl": "f2a3de6340c414d0187b89312de2dcf045e8e858c34795c8a151cca77a9fc725",
+        "raw_frames.jsonl": "0654bbc35b1bc83a32fcf6cb860ab28a24eb98ac02d0c05960c60320e4b03f9f"
+      }
+    },
+    "VideoUnmaskSwap_ep03_seed7": {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 3,
+      "model_seed": 7,
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/V_A_formal_20261023/episodes/D0a/VideoUnmaskSwap/ep03_seed7",
+      "server": 0,
+      "sim_gpu": 2,
+      "environment_seed": 1050300,
+      "outcome": "fail",
+      "executed_steps": 276,
+      "exec_start_idx": 216,
+      "decision_points": 18,
+      "subgoal_transitions": [
+        106,
+        139
+      ],
+      "branch_points": [
+        0,
+        16,
+        80,
+        112,
+        144,
+        192,
+        256,
+        272
+      ],
+      "jobs": {
+        "g0_A": {
+          "kind": "g0",
+          "dump": true
+        },
+        "g0_B": {
+          "kind": "g0",
+          "dump": true
+        },
+        "r": {
+          "kind": "r",
+          "points": [
+            0,
+            16,
+            80,
+            112,
+            144,
+            192,
+            256,
+            272
+          ],
+          "load": "L1",
+          "repeats": 2,
+          "off_by_one": 16
+        },
+        "r_proc_t0000": {
+          "kind": "r_point",
+          "t": 0,
+          "load": "L1"
+        },
+        "r_proc_t0144": {
+          "kind": "r_point",
+          "t": 144,
+          "load": "L1"
+        },
+        "f": {
+          "kind": "f",
+          "double_points": [
+            0,
+            16,
+            80,
+            112,
+            144,
+            192,
+            256,
+            272
+          ],
+          "load": "L1"
+        },
+        "f_l0": {
+          "kind": "f",
+          "double_points": [],
+          "load": "L0"
+        },
+        "f0": {
+          "kind": "f0",
+          "steps": 16
+        },
+        "s_L0": {
+          "kind": "s",
+          "points": [
+            0,
+            16,
+            80,
+            112,
+            144,
+            192,
+            256,
+            272
+          ],
+          "load": "L0",
+          "python": true
+        },
+        "s_L1": {
+          "kind": "s",
+          "points": [
+            0,
+            16,
+            80,
+            112,
+            144,
+            192,
+            256,
+            272
+          ],
+          "load": "L1",
+          "python": true
+        },
+        "s_nopy": {
+          "kind": "s",
+          "points": [
+            16
+          ],
+          "load": "L1",
+          "python": false
+        },
+        "perturb": {
+          "kind": "perturb",
+          "t": 144,
+          "joint": 0,
+          "delta": 1e-05
+        }
+      },
+      "reference_sha256": {
+        "result.json": "cefae08f2dc6123656efadd6ed3ec879a5d76af06aa3e85b429b78b501425ff2",
+        "control_actions.jsonl": "3ea525085fc042391e527db7dd6b74a912c83795554ca81e5554993635477dbe",
+        "raw_frames.jsonl": "1af59c6a046806180bbcb205e5ee2ac41face7320cc1e1fbfd672c2a0fa2ec48"
+      }
+    }
+  },
+  "python": "/media/fulei/fuleivla/robomme_benchmark/.venv/bin/python",
+  "fork_thread_env": {
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "code_sha256": {
+    "/media/fulei/fuleivla/ecm_vla/scripts/run_branch_preflight.py": "efb1fe2132fd2f043c2aea9f487b72fd39009de1bff534901b88d2fa84612296",
+    "/media/fulei/fuleivla/ecm_vla/scripts/v_a_common.py": "2639e429f5023c1c892ce38be50b06f698a49b4d045a77f1825bba75723c771b",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/sim_branch.py": "da7399bfcda1ebd4373b7b9c30d3635e810a5aef4167fb5a7a56b38c63a0ee98",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/acm_copy/diagnostic_logging.py": "53ea502a38497f073c9167edb2f427147fc57fd382fdac7240939400ae6b55b4",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/examples/robomme/env_runner.py": "d4ec914d7090cd33a34a861ef3c521ba4f88add7ea020309c7cc989822bfba6b",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_record_wrapper/DemonstrationWrapper.py": "1355727502a56a79d19e5dfd40519bcbbc7ddce48f9a823408db4c6a4760c9d1",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_record_wrapper/episode_config_resolver.py": "f4db3e64bbbd3607eb6c28a9ba9f9fbfe90789cf18c2dcb1c570f8890f08ce33"
+  }
+}

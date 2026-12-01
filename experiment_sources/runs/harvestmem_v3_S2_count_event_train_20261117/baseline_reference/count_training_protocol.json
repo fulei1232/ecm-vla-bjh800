@@ -1,0 +1,35 @@
+{
+  "optimizer_updates": 800,
+  "checkpoint_steps": [
+    100,
+    200,
+    400,
+    800
+  ],
+  "devices": "4 A100",
+  "global_episode_batch": 8,
+  "seed": 42,
+  "head_dtype": "float32",
+  "actor_dtype": "unchanged native bfloat16",
+  "architecture": "Independent visual projection and causal GRU, 128 hidden units. Receives every observed frame; no absolute timestamp. Actor retains its original 32-frame absolute-time memory.",
+  "normal_history_fraction": 0.75,
+  "augmentation": "25% of training sequences repeat only observed stationary frames 2-6 times; count branch only. Existing frames remain ordered and complete.",
+  "loss": "Average count CE per present class within each episode, then equally average episodes; failed action commands are never imitation targets.",
+  "selection": "Use validation episodes only. Prefer passing all count gates, then maximize minimum episode/variant query, class and ready accuracy; tie lower mean error, then earlier checkpoint.",
+  "count_gates": {
+    "each_episode_query_accuracy": 0.95,
+    "each_class_recall": 0.9,
+    "ready_query_accuracy": 0.95,
+    "ungrasped_episode_false_positive_queries": 0,
+    "matched_pair_counts_accuracy": 1.0
+  },
+  "execution_gates": {
+    "frozen_actor_parameter_updates": 0,
+    "recorded_first4_parity": "max joint difference <= 1e-6, identical gripper signs",
+    "native_closed_loop": "6/6 original policy seeds succeed with native end rule; no decrease in grasp completion"
+  },
+  "adapter_prerequisite": "Both count generalization gates and frozen-execution parity/native closed-loop gates must pass before any adapter training.",
+  "fixed_environment": "Original CountShield v2 R12 N=2, no scene/end-rule changes, no planner or count-based forced termination, chunk4 and EMA0.5 unchanged.",
+  "scope": "Existing three training layouts and recorded failure trajectories only; exact action replays are reconstruction, not new policy data collection. Prior project use of dev layouts is disclosed.",
+  "online_count_inference": "Independent CPU process, FP32/TF32 disabled; actor CUDA runtime unchanged. This does not change four-A100 training."
+}

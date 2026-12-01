@@ -1,0 +1,270 @@
+{
+  "adapter": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/checkpoints/control_400.npz",
+  "adapter_sha256": "c6c709b862c959cf5191b3df1d6cad84d1794d258273f1fea5ec60bfb4864a4f",
+  "base_hash": "4ce4e8a80df1897d8257e510a03d3d4b9dad9237e3b5091c46728695d4ccf20c",
+  "pairs": [
+    {
+      "pair_id": 0,
+      "row": {
+        "id": 20000,
+        "episode": 6000,
+        "t": 1275,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "fresh_holdout",
+        "seed": 6100001,
+        "layout_sha256": "da5347d9cd2d762f16a3c8dad6df02eadbe53c99ece666ddce1f9141af63a19d",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_0",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_0/raw_k9.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_0/features",
+        "branch_split": "fresh_holdout"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 1,
+      "row": {
+        "id": 20001,
+        "episode": 6000,
+        "t": 1413,
+        "k": 10,
+        "N": 10,
+        "label": "stop",
+        "split": "fresh_holdout",
+        "seed": 6100001,
+        "layout_sha256": "da5347d9cd2d762f16a3c8dad6df02eadbe53c99ece666ddce1f9141af63a19d",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_0",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_0/raw_k10.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_0/features",
+        "branch_split": "fresh_holdout"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 2,
+      "row": {
+        "id": 20002,
+        "episode": 6001,
+        "t": 1505,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "fresh_holdout",
+        "seed": 6100030,
+        "layout_sha256": "365a42b0fc7196f18ba2634486cef240fa32a4b2a68234d9f6a80cd514840c32",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_1",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_1/raw_k9.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_1/features",
+        "branch_split": "fresh_holdout"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 3,
+      "row": {
+        "id": 20003,
+        "episode": 6001,
+        "t": 1669,
+        "k": 10,
+        "N": 10,
+        "label": "stop",
+        "split": "fresh_holdout",
+        "seed": 6100030,
+        "layout_sha256": "365a42b0fc7196f18ba2634486cef240fa32a4b2a68234d9f6a80cd514840c32",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_1",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_1/raw_k10.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_1/features",
+        "branch_split": "fresh_holdout"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 4,
+      "row": {
+        "id": 20004,
+        "episode": 6002,
+        "t": 1261,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "fresh_holdout",
+        "seed": 6100046,
+        "layout_sha256": "20d0a08cb8f4e72119ba02a47a211fddb298c4058ed85bea110d6ce370233754",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_2",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_2/raw_k9.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_2/features",
+        "branch_split": "fresh_holdout"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 5,
+      "row": {
+        "id": 20005,
+        "episode": 6002,
+        "t": 1397,
+        "k": 10,
+        "N": 10,
+        "label": "stop",
+        "split": "fresh_holdout",
+        "seed": 6100046,
+        "layout_sha256": "20d0a08cb8f4e72119ba02a47a211fddb298c4058ed85bea110d6ce370233754",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_2",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_2/raw_k10.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_2/features",
+        "branch_split": "fresh_holdout"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 6,
+      "row": {
+        "id": 20000,
+        "episode": 6000,
+        "t": 1275,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "fresh_holdout",
+        "seed": 6100001,
+        "layout_sha256": "da5347d9cd2d762f16a3c8dad6df02eadbe53c99ece666ddce1f9141af63a19d",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_0",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_0/raw_k9.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_0/features",
+        "branch_split": "fresh_holdout"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 7,
+      "row": {
+        "id": 20001,
+        "episode": 6000,
+        "t": 1413,
+        "k": 10,
+        "N": 10,
+        "label": "stop",
+        "split": "fresh_holdout",
+        "seed": 6100001,
+        "layout_sha256": "da5347d9cd2d762f16a3c8dad6df02eadbe53c99ece666ddce1f9141af63a19d",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_0",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_0/raw_k10.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_0/features",
+        "branch_split": "fresh_holdout"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 8,
+      "row": {
+        "id": 20002,
+        "episode": 6001,
+        "t": 1505,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "fresh_holdout",
+        "seed": 6100030,
+        "layout_sha256": "365a42b0fc7196f18ba2634486cef240fa32a4b2a68234d9f6a80cd514840c32",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_1",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_1/raw_k9.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_1/features",
+        "branch_split": "fresh_holdout"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 9,
+      "row": {
+        "id": 20003,
+        "episode": 6001,
+        "t": 1669,
+        "k": 10,
+        "N": 10,
+        "label": "stop",
+        "split": "fresh_holdout",
+        "seed": 6100030,
+        "layout_sha256": "365a42b0fc7196f18ba2634486cef240fa32a4b2a68234d9f6a80cd514840c32",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_1",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_1/raw_k10.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_1/features",
+        "branch_split": "fresh_holdout"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 10,
+      "row": {
+        "id": 20004,
+        "episode": 6002,
+        "t": 1261,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "fresh_holdout",
+        "seed": 6100046,
+        "layout_sha256": "20d0a08cb8f4e72119ba02a47a211fddb298c4058ed85bea110d6ce370233754",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_2",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_2/raw_k9.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_2/features",
+        "branch_split": "fresh_holdout"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 11,
+      "row": {
+        "id": 20005,
+        "episode": 6002,
+        "t": 1397,
+        "k": 10,
+        "N": 10,
+        "label": "stop",
+        "split": "fresh_holdout",
+        "seed": 6100046,
+        "layout_sha256": "20d0a08cb8f4e72119ba02a47a211fddb298c4058ed85bea110d6ce370233754",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_2",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_2/raw_k10.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/fresh/layout_2/features",
+        "branch_split": "fresh_holdout"
+      },
+      "noise_seed": 37
+    }
+  ],
+  "seeds": [
+    7,
+    37
+  ],
+  "arm": "control",
+  "rest": [
+    -1.7306,
+    -0.5484,
+    -0.0061,
+    2.0666,
+    -0.181,
+    0.0534,
+    -1.3933
+  ],
+  "decision_spec": {
+    "window": 16,
+    "continue_away_m": 0.02,
+    "stop_toward_m": -0.0005,
+    "rest_joint_tolerance_rad": 0.05
+  },
+  "receipt_steps": 2,
+  "workers": 4,
+  "train_gate_pass_before_holdout": true
+}

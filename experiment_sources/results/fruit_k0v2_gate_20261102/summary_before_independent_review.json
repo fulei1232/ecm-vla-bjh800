@@ -1,0 +1,4089 @@
+{
+  "phase": 3,
+  "revision": 3,
+  "generated_utc": "2026-11-03T02:36:05.578572+00:00",
+  "selected_expert": {
+    "generated_utc": "2026-11-02T15:32:45.043839+00:00",
+    "revision": 3,
+    "ik_mode": "canonical_v31",
+    "solver_version": "canonical_v3.1_20261102",
+    "reason": "All revision3 core gates passed.",
+    "continue_phase3_without_confirmation": true,
+    "core_gates": {
+      "planning_determinism": true,
+      "target_continuity": true,
+      "method_consistency": true,
+      "wrist_consistency": true,
+      "q7_range": true,
+      "attempt_success": true
+    },
+    "success_comparison_rule": "pooled successful attempts/all attempts; per-task values always reported; ties favor v3.1",
+    "baseline_v3_reassessment": {
+      "target_continuity": 100,
+      "method_consistency": 97,
+      "q1_swing_gate": "void by §11.2"
+    },
+    "source_audit": "/media/fulei/fuleivla/ecm_vla/results/fruit_expert_v31_audit_20261102/audit.json"
+  },
+  "training_plan": {
+    "baseline_spec": "/media/fulei/fuleivla/ecm_vla/runs/fruit_dart_kf_20261027/arms/k0.json",
+    "allowed_differences": [
+      "data",
+      "normalization statistics",
+      "GPU layout (FSDP8)"
+    ],
+    "output_only_difference": "checkpoint_base_dir",
+    "selected_expert": {
+      "generated_utc": "2026-11-02T15:32:45.043839+00:00",
+      "revision": 3,
+      "ik_mode": "canonical_v31",
+      "solver_version": "canonical_v3.1_20261102",
+      "reason": "All revision3 core gates passed.",
+      "continue_phase3_without_confirmation": true,
+      "core_gates": {
+        "planning_determinism": true,
+        "target_continuity": true,
+        "method_consistency": true,
+        "wrist_consistency": true,
+        "q7_range": true,
+        "attempt_success": true
+      },
+      "success_comparison_rule": "pooled successful attempts/all attempts; per-task values always reported; ties favor v3.1",
+      "baseline_v3_reassessment": {
+        "target_continuity": 100,
+        "method_consistency": 97,
+        "q1_swing_gate": "void by §11.2"
+      },
+      "source_audit": "/media/fulei/fuleivla/ecm_vla/results/fruit_expert_v31_audit_20261102/audit.json"
+    },
+    "recipe": {
+      "arm": "k0",
+      "sampler": {
+        "frames": 16,
+        "radius": 0.03,
+        "tol": 0.005,
+        "events": 0
+      },
+      "dataset": "/media/fulei/fuleivla/ecm_vla/data/finetune_kf/fruit_dart_v2_rm75b_train",
+      "init_checkpoint": "/media/fulei/fuleivla/adaptive_evidence_acquisition_20261009/models/perceptual-framesamp-modul/79999",
+      "checkpoint_base_dir": "/media/fulei/fuleivla/ecm_vla/runs/fruit_k0v2_lowlevel_rescue_20261102/ckpt",
+      "train": {
+        "steps": 12000,
+        "warmup_steps": 500,
+        "peak_lr": 2.5e-05,
+        "decay_lr": 2.5e-06,
+        "batch_size": 64,
+        "fsdp_devices": 8,
+        "num_workers": 12,
+        "seed": 42,
+        "ema_decay": 0.999,
+        "log_interval": 50
+      },
+      "gpus": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "assets_dir": "/media/fulei/fuleivla/ecm_vla/data/finetune_kf/fruit_dart_v2_rm75b_train/assets"
+    },
+    "norm_stats_recomputed": true,
+    "observe_history_prefix_steps": 30
+  },
+  "T1": {
+    "passed": true,
+    "arms": {
+      "k0": {
+        "complete": true,
+        "log": "/media/fulei/fuleivla/ecm_vla/runs/fruit_k0v2_lowlevel_rescue_20261102/logs/k0_20261102T155740.log",
+        "logged": 240,
+        "expected_logged": 240,
+        "finite": true,
+        "first_loss": 0.1543,
+        "last_loss": 0.0029,
+        "norm_stats_match": true
+      }
+    },
+    "time_utc": "2026-11-02T22:15:49.923788+00:00"
+  },
+  "dev": {
+    "A0": {
+      "schema": "fruit-failure-modes-v2",
+      "generated_utc": "2026-11-03T02:11:11.589748+00:00",
+      "input": {
+        "root": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0",
+        "pattern": "ep{e}",
+        "episodes": "200-219",
+        "seeds": null
+      },
+      "definitions": {
+        "q7_center": -1.5764960646629333,
+        "wrist_limit": 6.28,
+        "wrist_deviation": 3,
+        "motion_threshold": 0.005,
+        "freeze_after_step": 60,
+        "freeze_strictly_over": 200,
+        "start_idle_index": "one-based control_step of first moving action; no motion = null",
+        "context": "post-action snapshot at max(0,onset_control_step-32); gripper from command",
+        "leave_home_step": "first control step with TCP >0.05m from frame0; null and never-left count if absent",
+        "post_release_resume_steps": "per basket-entry transition, first subsequent TCP >0.05m from entry position; simultaneous fruit entries one event, re-entries included, unresumed entries right-censored",
+        "legacy_proposed_action": "falls back to executed action",
+        "physical_observe_prefix": "explicit observe_hold_steps=30 keeps physical frames0..30 and hold actions in the1300-step clock; history-only flags do not remove physical time; legacy pre-execution video frames remain excluded",
+        "open_before_first_detach": "fourth residual class; includes open after detached loss",
+        "missing_metric": "null; excluded only from its own metric denominator"
+      },
+      "script_sha256": "b9e4b5229a189ca344ee3e9f5eb2c4bc150ae6811a4ef1fbb8e1fa902c428025",
+      "missing_expected_episodes": [],
+      "all": {
+        "episodes": 40,
+        "success": {
+          "numerator": 16,
+          "denominator": 40,
+          "fraction": 0.4
+        },
+        "fail": {
+          "numerator": 11,
+          "denominator": 40,
+          "fraction": 0.275
+        },
+        "timeout": {
+          "numerator": 13,
+          "denominator": 40,
+          "fraction": 0.325
+        },
+        "engineering_error": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0
+        },
+        "first_target_in_basket": {
+          "numerator": 29,
+          "denominator": 40,
+          "fraction": 0.725
+        },
+        "never_detached": {
+          "numerator": 2,
+          "denominator": 40,
+          "fraction": 0.05
+        },
+        "near_miss": {
+          "numerator": 2,
+          "denominator": 40,
+          "fraction": 0.05
+        },
+        "wrist_over_limit": {
+          "numerator": 2,
+          "denominator": 40,
+          "fraction": 0.05
+        },
+        "wrist_deviation_executed": {
+          "numerator": 5,
+          "denominator": 40,
+          "fraction": 0.125
+        },
+        "wrist_deviation_proposed": {
+          "numerator": 5,
+          "denominator": 40,
+          "fraction": 0.125
+        },
+        "freeze_200": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0
+        },
+        "count_exact": {
+          "numerator": 14,
+          "denominator": 20,
+          "fraction": 0.7
+        },
+        "correct_in_basket": {
+          "total_fruits": 74,
+          "episodes_with_data": 40
+        },
+        "wrong_in_basket": {
+          "total_fruits": 2,
+          "episodes_with_data": 40
+        },
+        "freeze_200_basket_unsuccessful": {
+          "numerator": 0,
+          "denominator": 19,
+          "fraction": 0.0
+        },
+        "start_idle": {
+          "median": 31.0,
+          "observed": 40,
+          "right_censored": 0
+        },
+        "leave_home_step": {
+          "median": 36.0,
+          "observed": 40,
+          "episodes_with_data": 40,
+          "never_left_home": {
+            "numerator": 0,
+            "denominator": 40,
+            "fraction": 0.0
+          },
+          "median_convention": "observed crossings only; never-left episodes counted separately"
+        },
+        "post_release_resume_steps": {
+          "median": 15.0,
+          "events": 76,
+          "observed_resumptions": 58,
+          "unresumed_at_end": {
+            "numerator": 18,
+            "denominator": 76,
+            "fraction": 0.23684210526315788
+          },
+          "episodes_with_entries": {
+            "numerator": 35,
+            "denominator": 40,
+            "fraction": 0.875
+          },
+          "median_convention": "observed resumptions only; right-censored events counted separately"
+        },
+        "deviation_onset_context": {
+          "carrying_fruit": {
+            "numerator": 0,
+            "denominator": 5,
+            "fraction": 0.0
+          },
+          "closed_empty": {
+            "numerator": 0,
+            "denominator": 5,
+            "fraction": 0.0
+          },
+          "open_after_basket": {
+            "numerator": 3,
+            "denominator": 5,
+            "fraction": 0.6
+          },
+          "open_before_first_detach": {
+            "numerator": 2,
+            "denominator": 5,
+            "fraction": 0.4
+          }
+        },
+        "guard_clip_rate": {
+          "any_joint": {
+            "numerator": 0,
+            "denominator": 30258,
+            "fraction": 0.0
+          },
+          "per_joint": [
+            {
+              "numerator": 0,
+              "denominator": 30258,
+              "fraction": 0.0
+            },
+            {
+              "numerator": 0,
+              "denominator": 30258,
+              "fraction": 0.0
+            },
+            {
+              "numerator": 0,
+              "denominator": 30258,
+              "fraction": 0.0
+            },
+            {
+              "numerator": 0,
+              "denominator": 30258,
+              "fraction": 0.0
+            },
+            {
+              "numerator": 0,
+              "denominator": 30258,
+              "fraction": 0.0
+            },
+            {
+              "numerator": 0,
+              "denominator": 30258,
+              "fraction": 0.0
+            },
+            {
+              "numerator": 0,
+              "denominator": 30258,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "by_task": {
+        "FruitCount": {
+          "episodes": 20,
+          "success": {
+            "numerator": 14,
+            "denominator": 20,
+            "fraction": 0.7
+          },
+          "fail": {
+            "numerator": 4,
+            "denominator": 20,
+            "fraction": 0.2
+          },
+          "timeout": {
+            "numerator": 2,
+            "denominator": 20,
+            "fraction": 0.1
+          },
+          "engineering_error": {
+            "numerator": 0,
+            "denominator": 20,
+            "fraction": 0.0
+          },
+          "first_target_in_basket": {
+            "numerator": 18,
+            "denominator": 20,
+            "fraction": 0.9
+          },
+          "never_detached": {
+            "numerator": 0,
+            "denominator": 20,
+            "fraction": 0.0
+          },
+          "near_miss": {
+            "numerator": 0,
+            "denominator": 20,
+            "fraction": 0.0
+          },
+          "wrist_over_limit": {
+            "numerator": 1,
+            "denominator": 20,
+            "fraction": 0.05
+          },
+          "wrist_deviation_executed": {
+            "numerator": 1,
+            "denominator": 20,
+            "fraction": 0.05
+          },
+          "wrist_deviation_proposed": {
+            "numerator": 1,
+            "denominator": 20,
+            "fraction": 0.05
+          },
+          "freeze_200": {
+            "numerator": 0,
+            "denominator": 20,
+            "fraction": 0.0
+          },
+          "count_exact": {
+            "numerator": 14,
+            "denominator": 20,
+            "fraction": 0.7
+          },
+          "correct_in_basket": {
+            "total_fruits": 51,
+            "episodes_with_data": 20
+          },
+          "wrong_in_basket": {
+            "total_fruits": 0,
+            "episodes_with_data": 20
+          },
+          "freeze_200_basket_unsuccessful": {
+            "numerator": 0,
+            "denominator": 4,
+            "fraction": 0.0
+          },
+          "start_idle": {
+            "median": 31.0,
+            "observed": 20,
+            "right_censored": 0
+          },
+          "leave_home_step": {
+            "median": 36.0,
+            "observed": 20,
+            "episodes_with_data": 20,
+            "never_left_home": {
+              "numerator": 0,
+              "denominator": 20,
+              "fraction": 0.0
+            },
+            "median_convention": "observed crossings only; never-left episodes counted separately"
+          },
+          "post_release_resume_steps": {
+            "median": 15,
+            "events": 51,
+            "observed_resumptions": 37,
+            "unresumed_at_end": {
+              "numerator": 14,
+              "denominator": 51,
+              "fraction": 0.27450980392156865
+            },
+            "episodes_with_entries": {
+              "numerator": 18,
+              "denominator": 20,
+              "fraction": 0.9
+            },
+            "median_convention": "observed resumptions only; right-censored events counted separately"
+          },
+          "deviation_onset_context": {
+            "carrying_fruit": {
+              "numerator": 0,
+              "denominator": 1,
+              "fraction": 0.0
+            },
+            "closed_empty": {
+              "numerator": 0,
+              "denominator": 1,
+              "fraction": 0.0
+            },
+            "open_after_basket": {
+              "numerator": 1,
+              "denominator": 1,
+              "fraction": 1.0
+            },
+            "open_before_first_detach": {
+              "numerator": 0,
+              "denominator": 1,
+              "fraction": 0.0
+            }
+          },
+          "guard_clip_rate": {
+            "any_joint": {
+              "numerator": 0,
+              "denominator": 11324,
+              "fraction": 0.0
+            },
+            "per_joint": [
+              {
+                "numerator": 0,
+                "denominator": 11324,
+                "fraction": 0.0
+              },
+              {
+                "numerator": 0,
+                "denominator": 11324,
+                "fraction": 0.0
+              },
+              {
+                "numerator": 0,
+                "denominator": 11324,
+                "fraction": 0.0
+              },
+              {
+                "numerator": 0,
+                "denominator": 11324,
+                "fraction": 0.0
+              },
+              {
+                "numerator": 0,
+                "denominator": 11324,
+                "fraction": 0.0
+              },
+              {
+                "numerator": 0,
+                "denominator": 11324,
+                "fraction": 0.0
+              },
+              {
+                "numerator": 0,
+                "denominator": 11324,
+                "fraction": 0.0
+              }
+            ]
+          }
+        },
+        "FruitOccludedRipe": {
+          "episodes": 20,
+          "success": {
+            "numerator": 2,
+            "denominator": 20,
+            "fraction": 0.1
+          },
+          "fail": {
+            "numerator": 7,
+            "denominator": 20,
+            "fraction": 0.35
+          },
+          "timeout": {
+            "numerator": 11,
+            "denominator": 20,
+            "fraction": 0.55
+          },
+          "engineering_error": {
+            "numerator": 0,
+            "denominator": 20,
+            "fraction": 0.0
+          },
+          "first_target_in_basket": {
+            "numerator": 11,
+            "denominator": 20,
+            "fraction": 0.55
+          },
+          "never_detached": {
+            "numerator": 2,
+            "denominator": 20,
+            "fraction": 0.1
+          },
+          "near_miss": {
+            "numerator": 2,
+            "denominator": 20,
+            "fraction": 0.1
+          },
+          "wrist_over_limit": {
+            "numerator": 1,
+            "denominator": 20,
+            "fraction": 0.05
+          },
+          "wrist_deviation_executed": {
+            "numerator": 4,
+            "denominator": 20,
+            "fraction": 0.2
+          },
+          "wrist_deviation_proposed": {
+            "numerator": 4,
+            "denominator": 20,
+            "fraction": 0.2
+          },
+          "freeze_200": {
+            "numerator": 0,
+            "denominator": 20,
+            "fraction": 0.0
+          },
+          "count_exact": {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          },
+          "correct_in_basket": {
+            "total_fruits": 23,
+            "episodes_with_data": 20
+          },
+          "wrong_in_basket": {
+            "total_fruits": 2,
+            "episodes_with_data": 20
+          },
+          "freeze_200_basket_unsuccessful": {
+            "numerator": 0,
+            "denominator": 15,
+            "fraction": 0.0
+          },
+          "start_idle": {
+            "median": 31.0,
+            "observed": 20,
+            "right_censored": 0
+          },
+          "leave_home_step": {
+            "median": 36.0,
+            "observed": 20,
+            "episodes_with_data": 20,
+            "never_left_home": {
+              "numerator": 0,
+              "denominator": 20,
+              "fraction": 0.0
+            },
+            "median_convention": "observed crossings only; never-left episodes counted separately"
+          },
+          "post_release_resume_steps": {
+            "median": 41,
+            "events": 25,
+            "observed_resumptions": 21,
+            "unresumed_at_end": {
+              "numerator": 4,
+              "denominator": 25,
+              "fraction": 0.16
+            },
+            "episodes_with_entries": {
+              "numerator": 17,
+              "denominator": 20,
+              "fraction": 0.85
+            },
+            "median_convention": "observed resumptions only; right-censored events counted separately"
+          },
+          "deviation_onset_context": {
+            "carrying_fruit": {
+              "numerator": 0,
+              "denominator": 4,
+              "fraction": 0.0
+            },
+            "closed_empty": {
+              "numerator": 0,
+              "denominator": 4,
+              "fraction": 0.0
+            },
+            "open_after_basket": {
+              "numerator": 2,
+              "denominator": 4,
+              "fraction": 0.5
+            },
+            "open_before_first_detach": {
+              "numerator": 2,
+              "denominator": 4,
+              "fraction": 0.5
+            }
+          },
+          "guard_clip_rate": {
+            "any_joint": {
+              "numerator": 0,
+              "denominator": 18934,
+              "fraction": 0.0
+            },
+            "per_joint": [
+              {
+                "numerator": 0,
+                "denominator": 18934,
+                "fraction": 0.0
+              },
+              {
+                "numerator": 0,
+                "denominator": 18934,
+                "fraction": 0.0
+              },
+              {
+                "numerator": 0,
+                "denominator": 18934,
+                "fraction": 0.0
+              },
+              {
+                "numerator": 0,
+                "denominator": 18934,
+                "fraction": 0.0
+              },
+              {
+                "numerator": 0,
+                "denominator": 18934,
+                "fraction": 0.0
+              },
+              {
+                "numerator": 0,
+                "denominator": 18934,
+                "fraction": 0.0
+              },
+              {
+                "numerator": 0,
+                "denominator": 18934,
+                "fraction": 0.0
+              }
+            ]
+          }
+        }
+      },
+      "failed_runs": []
+    },
+    "v2": {
+      "schema": "fruit-failure-modes-v2",
+      "generated_utc": "2026-11-03T02:11:11.670259+00:00",
+      "input": {
+        "root": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/v2",
+        "pattern": "ep{e}",
+        "episodes": "200-219",
+        "seeds": null
+      },
+      "definitions": {
+        "q7_center": -1.5764960646629333,
+        "wrist_limit": 6.28,
+        "wrist_deviation": 3,
+        "motion_threshold": 0.005,
+        "freeze_after_step": 60,
+        "freeze_strictly_over": 200,
+        "start_idle_index": "one-based control_step of first moving action; no motion = null",
+        "context": "post-action snapshot at max(0,onset_control_step-32); gripper from command",
+        "leave_home_step": "first control step with TCP >0.05m from frame0; null and never-left count if absent",
+        "post_release_resume_steps": "per basket-entry transition, first subsequent TCP >0.05m from entry position; simultaneous fruit entries one event, re-entries included, unresumed entries right-censored",
+        "legacy_proposed_action": "falls back to executed action",
+        "physical_observe_prefix": "explicit observe_hold_steps=30 keeps physical frames0..30 and hold actions in the1300-step clock; history-only flags do not remove physical time; legacy pre-execution video frames remain excluded",
+        "open_before_first_detach": "fourth residual class; includes open after detached loss",
+        "missing_metric": "null; excluded only from its own metric denominator"
+      },
+      "script_sha256": "b9e4b5229a189ca344ee3e9f5eb2c4bc150ae6811a4ef1fbb8e1fa902c428025",
+      "missing_expected_episodes": [],
+      "all": {
+        "episodes": 40,
+        "success": {
+          "numerator": 15,
+          "denominator": 40,
+          "fraction": 0.375
+        },
+        "fail": {
+          "numerator": 12,
+          "denominator": 40,
+          "fraction": 0.3
+        },
+        "timeout": {
+          "numerator": 13,
+          "denominator": 40,
+          "fraction": 0.325
+        },
+        "engineering_error": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0
+        },
+        "first_target_in_basket": {
+          "numerator": 29,
+          "denominator": 40,
+          "fraction": 0.725
+        },
+        "never_detached": {
+          "numerator": 1,
+          "denominator": 40,
+          "fraction": 0.025
+        },
+        "near_miss": {
+          "numerator": 1,
+          "denominator": 40,
+          "fraction": 0.025
+        },
+        "wrist_over_limit": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0
+        },
+        "wrist_deviation_executed": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0
+        },
+        "wrist_deviation_proposed": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0
+        },
+        "freeze_200": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0
+        },
+        "count_exact": {
+          "numerator": 13,
+          "denominator": 20,
+          "fraction": 0.65
+        },
+        "correct_in_basket": {
+          "total_fruits": 72,
+          "episodes_with_data": 40
+        },
+        "wrong_in_basket": {
+          "total_fruits": 2,
+          "episodes_with_data": 40
+        },
+        "freeze_200_basket_unsuccessful": {
+          "numerator": 0,
+          "denominator": 19,
+          "fraction": 0.0
+        },
+        "start_idle": {
+          "median": 31.0,
+          "observed": 40,
+          "right_censored": 0
+        },
+        "leave_home_step": {
+          "median": 36.0,
+          "observed": 40,
+          "episodes_with_data": 40,
+          "never_left_home": {
+            "numerator": 0,
+            "denominator": 40,
+            "fraction": 0.0
+          },
+          "median_convention": "observed crossings only; never-left episodes counted separately"
+        },
+        "post_release_resume_steps": {
+          "median": 15,
+          "events": 74,
+          "observed_resumptions": 57,
+          "unresumed_at_end": {
+            "numerator": 17,
+            "denominator": 74,
+            "fraction": 0.22972972972972974
+          },
+          "episodes_with_entries": {
+            "numerator": 34,
+            "denominator": 40,
+            "fraction": 0.85
+          },
+          "median_convention": "observed resumptions only; right-censored events counted separately"
+        },
+        "deviation_onset_context": {
+          "carrying_fruit": {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          },
+          "closed_empty": {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          },
+          "open_after_basket": {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          },
+          "open_before_first_detach": {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          }
+        },
+        "guard_clip_rate": {
+          "any_joint": {
+            "numerator": 9108,
+            "denominator": 29657,
+            "fraction": 0.3071113059311461
+          },
+          "per_joint": [
+            {
+              "numerator": 5944,
+              "denominator": 29657,
+              "fraction": 0.20042485753784942
+            },
+            {
+              "numerator": 4535,
+              "denominator": 29657,
+              "fraction": 0.1529149947735779
+            },
+            {
+              "numerator": 3268,
+              "denominator": 29657,
+              "fraction": 0.11019320902316485
+            },
+            {
+              "numerator": 3609,
+              "denominator": 29657,
+              "fraction": 0.12169133762686718
+            },
+            {
+              "numerator": 5607,
+              "denominator": 29657,
+              "fraction": 0.18906160434298816
+            },
+            {
+              "numerator": 4101,
+              "denominator": 29657,
+              "fraction": 0.1382810129143204
+            },
+            {
+              "numerator": 3860,
+              "denominator": 29657,
+              "fraction": 0.13015476953164515
+            }
+          ]
+        }
+      },
+      "by_task": {
+        "FruitCount": {
+          "episodes": 20,
+          "success": {
+            "numerator": 13,
+            "denominator": 20,
+            "fraction": 0.65
+          },
+          "fail": {
+            "numerator": 4,
+            "denominator": 20,
+            "fraction": 0.2
+          },
+          "timeout": {
+            "numerator": 3,
+            "denominator": 20,
+            "fraction": 0.15
+          },
+          "engineering_error": {
+            "numerator": 0,
+            "denominator": 20,
+            "fraction": 0.0
+          },
+          "first_target_in_basket": {
+            "numerator": 18,
+            "denominator": 20,
+            "fraction": 0.9
+          },
+          "never_detached": {
+            "numerator": 0,
+            "denominator": 20,
+            "fraction": 0.0
+          },
+          "near_miss": {
+            "numerator": 0,
+            "denominator": 20,
+            "fraction": 0.0
+          },
+          "wrist_over_limit": {
+            "numerator": 0,
+            "denominator": 20,
+            "fraction": 0.0
+          },
+          "wrist_deviation_executed": {
+            "numerator": 0,
+            "denominator": 20,
+            "fraction": 0.0
+          },
+          "wrist_deviation_proposed": {
+            "numerator": 0,
+            "denominator": 20,
+            "fraction": 0.0
+          },
+          "freeze_200": {
+            "numerator": 0,
+            "denominator": 20,
+            "fraction": 0.0
+          },
+          "count_exact": {
+            "numerator": 13,
+            "denominator": 20,
+            "fraction": 0.65
+          },
+          "correct_in_basket": {
+            "total_fruits": 48,
+            "episodes_with_data": 20
+          },
+          "wrong_in_basket": {
+            "total_fruits": 0,
+            "episodes_with_data": 20
+          },
+          "freeze_200_basket_unsuccessful": {
+            "numerator": 0,
+            "denominator": 5,
+            "fraction": 0.0
+          },
+          "start_idle": {
+            "median": 31.0,
+            "observed": 20,
+            "right_censored": 0
+          },
+          "leave_home_step": {
+            "median": 36.0,
+            "observed": 20,
+            "episodes_with_data": 20,
+            "never_left_home": {
+              "numerator": 0,
+              "denominator": 20,
+              "fraction": 0.0
+            },
+            "median_convention": "observed crossings only; never-left episodes counted separately"
+          },
+          "post_release_resume_steps": {
+            "median": 15,
+            "events": 48,
+            "observed_resumptions": 35,
+            "unresumed_at_end": {
+              "numerator": 13,
+              "denominator": 48,
+              "fraction": 0.2708333333333333
+            },
+            "episodes_with_entries": {
+              "numerator": 18,
+              "denominator": 20,
+              "fraction": 0.9
+            },
+            "median_convention": "observed resumptions only; right-censored events counted separately"
+          },
+          "deviation_onset_context": {
+            "carrying_fruit": {
+              "numerator": 0,
+              "denominator": 0,
+              "fraction": null
+            },
+            "closed_empty": {
+              "numerator": 0,
+              "denominator": 0,
+              "fraction": null
+            },
+            "open_after_basket": {
+              "numerator": 0,
+              "denominator": 0,
+              "fraction": null
+            },
+            "open_before_first_detach": {
+              "numerator": 0,
+              "denominator": 0,
+              "fraction": null
+            }
+          },
+          "guard_clip_rate": {
+            "any_joint": {
+              "numerator": 1930,
+              "denominator": 11379,
+              "fraction": 0.16961068635205204
+            },
+            "per_joint": [
+              {
+                "numerator": 1084,
+                "denominator": 11379,
+                "fraction": 0.09526320414799191
+              },
+              {
+                "numerator": 1102,
+                "denominator": 11379,
+                "fraction": 0.09684506547148256
+              },
+              {
+                "numerator": 945,
+                "denominator": 11379,
+                "fraction": 0.08304771948325863
+              },
+              {
+                "numerator": 1097,
+                "denominator": 11379,
+                "fraction": 0.09640565954829071
+              },
+              {
+                "numerator": 1412,
+                "denominator": 11379,
+                "fraction": 0.12408823270937692
+              },
+              {
+                "numerator": 1085,
+                "denominator": 11379,
+                "fraction": 0.09535108533263029
+              },
+              {
+                "numerator": 1221,
+                "denominator": 11379,
+                "fraction": 0.10730292644344845
+              }
+            ]
+          }
+        },
+        "FruitOccludedRipe": {
+          "episodes": 20,
+          "success": {
+            "numerator": 2,
+            "denominator": 20,
+            "fraction": 0.1
+          },
+          "fail": {
+            "numerator": 8,
+            "denominator": 20,
+            "fraction": 0.4
+          },
+          "timeout": {
+            "numerator": 10,
+            "denominator": 20,
+            "fraction": 0.5
+          },
+          "engineering_error": {
+            "numerator": 0,
+            "denominator": 20,
+            "fraction": 0.0
+          },
+          "first_target_in_basket": {
+            "numerator": 11,
+            "denominator": 20,
+            "fraction": 0.55
+          },
+          "never_detached": {
+            "numerator": 1,
+            "denominator": 20,
+            "fraction": 0.05
+          },
+          "near_miss": {
+            "numerator": 1,
+            "denominator": 20,
+            "fraction": 0.05
+          },
+          "wrist_over_limit": {
+            "numerator": 0,
+            "denominator": 20,
+            "fraction": 0.0
+          },
+          "wrist_deviation_executed": {
+            "numerator": 0,
+            "denominator": 20,
+            "fraction": 0.0
+          },
+          "wrist_deviation_proposed": {
+            "numerator": 0,
+            "denominator": 20,
+            "fraction": 0.0
+          },
+          "freeze_200": {
+            "numerator": 0,
+            "denominator": 20,
+            "fraction": 0.0
+          },
+          "count_exact": {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          },
+          "correct_in_basket": {
+            "total_fruits": 24,
+            "episodes_with_data": 20
+          },
+          "wrong_in_basket": {
+            "total_fruits": 2,
+            "episodes_with_data": 20
+          },
+          "freeze_200_basket_unsuccessful": {
+            "numerator": 0,
+            "denominator": 14,
+            "fraction": 0.0
+          },
+          "start_idle": {
+            "median": 31.0,
+            "observed": 20,
+            "right_censored": 0
+          },
+          "leave_home_step": {
+            "median": 36.0,
+            "observed": 20,
+            "episodes_with_data": 20,
+            "never_left_home": {
+              "numerator": 0,
+              "denominator": 20,
+              "fraction": 0.0
+            },
+            "median_convention": "observed crossings only; never-left episodes counted separately"
+          },
+          "post_release_resume_steps": {
+            "median": 36.0,
+            "events": 26,
+            "observed_resumptions": 22,
+            "unresumed_at_end": {
+              "numerator": 4,
+              "denominator": 26,
+              "fraction": 0.15384615384615385
+            },
+            "episodes_with_entries": {
+              "numerator": 16,
+              "denominator": 20,
+              "fraction": 0.8
+            },
+            "median_convention": "observed resumptions only; right-censored events counted separately"
+          },
+          "deviation_onset_context": {
+            "carrying_fruit": {
+              "numerator": 0,
+              "denominator": 0,
+              "fraction": null
+            },
+            "closed_empty": {
+              "numerator": 0,
+              "denominator": 0,
+              "fraction": null
+            },
+            "open_after_basket": {
+              "numerator": 0,
+              "denominator": 0,
+              "fraction": null
+            },
+            "open_before_first_detach": {
+              "numerator": 0,
+              "denominator": 0,
+              "fraction": null
+            }
+          },
+          "guard_clip_rate": {
+            "any_joint": {
+              "numerator": 7178,
+              "denominator": 18278,
+              "fraction": 0.39271255060728744
+            },
+            "per_joint": [
+              {
+                "numerator": 4860,
+                "denominator": 18278,
+                "fraction": 0.2658934237881606
+              },
+              {
+                "numerator": 3433,
+                "denominator": 18278,
+                "fraction": 0.18782142466352994
+              },
+              {
+                "numerator": 2323,
+                "denominator": 18278,
+                "fraction": 0.12709267972425867
+              },
+              {
+                "numerator": 2512,
+                "denominator": 18278,
+                "fraction": 0.13743297953824268
+              },
+              {
+                "numerator": 4195,
+                "denominator": 18278,
+                "fraction": 0.22951088740562425
+              },
+              {
+                "numerator": 3016,
+                "denominator": 18278,
+                "fraction": 0.16500711237553342
+              },
+              {
+                "numerator": 2639,
+                "denominator": 18278,
+                "fraction": 0.14438122332859174
+              }
+            ]
+          }
+        }
+      },
+      "failed_runs": []
+    }
+  },
+  "guard_decision": {
+    "guard": "v2",
+    "expert_clip_validation": {
+      "clipped_steps": 626,
+      "all_steps": 164639,
+      "fraction": 0.003802258274163473,
+      "projection_steps": 55,
+      "passed": true
+    },
+    "guard_memory_audits_passed": true,
+    "fixed_before_G1_utc": "2026-11-03T02:15:35.220200+00:00",
+    "rule": "expert clip<.5%, first basket no lower, wrist deviation strictly lower; no engineering/memory errors",
+    "dev_comparison": {
+      "A0": {
+        "success": {
+          "numerator": 16,
+          "denominator": 40,
+          "fraction": 0.4
+        },
+        "first_target_in_basket": {
+          "numerator": 29,
+          "denominator": 40,
+          "fraction": 0.725
+        },
+        "wrist_deviation_executed": {
+          "numerator": 5,
+          "denominator": 40,
+          "fraction": 0.125
+        },
+        "engineering_error": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0
+        }
+      },
+      "v2": {
+        "success": {
+          "numerator": 15,
+          "denominator": 40,
+          "fraction": 0.375
+        },
+        "first_target_in_basket": {
+          "numerator": 29,
+          "denominator": 40,
+          "fraction": 0.725
+        },
+        "wrist_deviation_executed": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0
+        },
+        "engineering_error": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0
+        }
+      }
+    },
+    "dev_summary_sha256": {
+      "A0": "22dd655af8b135aa05e58e03c5c798ebd2eef27b86bd0e053872c3f6d34ad63d",
+      "v2": "7c3f817148bbd5a17ace0c28352154997c1b09d1a4733b9c84587001623a7920"
+    },
+    "note": "Total-task success is reported but is not an additional guard-adoption criterion."
+  },
+  "G1": {
+    "schema": "fruit-failure-modes-v2",
+    "generated_utc": "2026-11-03T02:36:05.570515+00:00",
+    "input": {
+      "root": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/G1",
+      "pattern": "ep{e}",
+      "episodes": "220-259",
+      "seeds": null
+    },
+    "definitions": {
+      "q7_center": -1.5764960646629333,
+      "wrist_limit": 6.28,
+      "wrist_deviation": 3,
+      "motion_threshold": 0.005,
+      "freeze_after_step": 60,
+      "freeze_strictly_over": 200,
+      "start_idle_index": "one-based control_step of first moving action; no motion = null",
+      "context": "post-action snapshot at max(0,onset_control_step-32); gripper from command",
+      "leave_home_step": "first control step with TCP >0.05m from frame0; null and never-left count if absent",
+      "post_release_resume_steps": "per basket-entry transition, first subsequent TCP >0.05m from entry position; simultaneous fruit entries one event, re-entries included, unresumed entries right-censored",
+      "legacy_proposed_action": "falls back to executed action",
+      "physical_observe_prefix": "explicit observe_hold_steps=30 keeps physical frames0..30 and hold actions in the1300-step clock; history-only flags do not remove physical time; legacy pre-execution video frames remain excluded",
+      "open_before_first_detach": "fourth residual class; includes open after detached loss",
+      "missing_metric": "null; excluded only from its own metric denominator"
+    },
+    "script_sha256": "b9e4b5229a189ca344ee3e9f5eb2c4bc150ae6811a4ef1fbb8e1fa902c428025",
+    "missing_expected_episodes": [],
+    "all": {
+      "episodes": 80,
+      "success": {
+        "numerator": 41,
+        "denominator": 80,
+        "fraction": 0.5125
+      },
+      "fail": {
+        "numerator": 24,
+        "denominator": 80,
+        "fraction": 0.3
+      },
+      "timeout": {
+        "numerator": 15,
+        "denominator": 80,
+        "fraction": 0.1875
+      },
+      "engineering_error": {
+        "numerator": 0,
+        "denominator": 80,
+        "fraction": 0.0
+      },
+      "first_target_in_basket": {
+        "numerator": 61,
+        "denominator": 80,
+        "fraction": 0.7625
+      },
+      "never_detached": {
+        "numerator": 3,
+        "denominator": 80,
+        "fraction": 0.0375
+      },
+      "near_miss": {
+        "numerator": 2,
+        "denominator": 80,
+        "fraction": 0.025
+      },
+      "wrist_over_limit": {
+        "numerator": 0,
+        "denominator": 80,
+        "fraction": 0.0
+      },
+      "wrist_deviation_executed": {
+        "numerator": 0,
+        "denominator": 80,
+        "fraction": 0.0
+      },
+      "wrist_deviation_proposed": {
+        "numerator": 0,
+        "denominator": 80,
+        "fraction": 0.0
+      },
+      "freeze_200": {
+        "numerator": 0,
+        "denominator": 80,
+        "fraction": 0.0
+      },
+      "count_exact": {
+        "numerator": 29,
+        "denominator": 40,
+        "fraction": 0.725
+      },
+      "correct_in_basket": {
+        "total_fruits": 139,
+        "episodes_with_data": 80
+      },
+      "wrong_in_basket": {
+        "total_fruits": 4,
+        "episodes_with_data": 80
+      },
+      "freeze_200_basket_unsuccessful": {
+        "numerator": 0,
+        "denominator": 27,
+        "fraction": 0.0
+      },
+      "start_idle": {
+        "median": 31.0,
+        "observed": 80,
+        "right_censored": 0
+      },
+      "leave_home_step": {
+        "median": 36.0,
+        "observed": 80,
+        "episodes_with_data": 80,
+        "never_left_home": {
+          "numerator": 0,
+          "denominator": 80,
+          "fraction": 0.0
+        },
+        "median_convention": "observed crossings only; never-left episodes counted separately"
+      },
+      "post_release_resume_steps": {
+        "median": 16.0,
+        "events": 143,
+        "observed_resumptions": 98,
+        "unresumed_at_end": {
+          "numerator": 45,
+          "denominator": 143,
+          "fraction": 0.3146853146853147
+        },
+        "episodes_with_entries": {
+          "numerator": 68,
+          "denominator": 80,
+          "fraction": 0.85
+        },
+        "median_convention": "observed resumptions only; right-censored events counted separately"
+      },
+      "deviation_onset_context": {
+        "carrying_fruit": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "closed_empty": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "open_after_basket": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "open_before_first_detach": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        }
+      },
+      "guard_clip_rate": {
+        "any_joint": {
+          "numerator": 11185,
+          "denominator": 49470,
+          "fraction": 0.226096624216697
+        },
+        "per_joint": [
+          {
+            "numerator": 6658,
+            "denominator": 49470,
+            "fraction": 0.1345866181524156
+          },
+          {
+            "numerator": 4894,
+            "denominator": 49470,
+            "fraction": 0.09892864362239741
+          },
+          {
+            "numerator": 2574,
+            "denominator": 49470,
+            "fraction": 0.052031534263189815
+          },
+          {
+            "numerator": 5702,
+            "denominator": 49470,
+            "fraction": 0.115261774813018
+          },
+          {
+            "numerator": 6854,
+            "denominator": 49470,
+            "fraction": 0.13854861532241763
+          },
+          {
+            "numerator": 6617,
+            "denominator": 49470,
+            "fraction": 0.13375783303011926
+          },
+          {
+            "numerator": 4926,
+            "denominator": 49470,
+            "fraction": 0.09957550030321406
+          }
+        ]
+      }
+    },
+    "by_task": {
+      "FruitCount": {
+        "episodes": 40,
+        "success": {
+          "numerator": 29,
+          "denominator": 40,
+          "fraction": 0.725
+        },
+        "fail": {
+          "numerator": 10,
+          "denominator": 40,
+          "fraction": 0.25
+        },
+        "timeout": {
+          "numerator": 1,
+          "denominator": 40,
+          "fraction": 0.025
+        },
+        "engineering_error": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0
+        },
+        "first_target_in_basket": {
+          "numerator": 37,
+          "denominator": 40,
+          "fraction": 0.925
+        },
+        "never_detached": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0
+        },
+        "near_miss": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0
+        },
+        "wrist_over_limit": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0
+        },
+        "wrist_deviation_executed": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0
+        },
+        "wrist_deviation_proposed": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0
+        },
+        "freeze_200": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0
+        },
+        "count_exact": {
+          "numerator": 29,
+          "denominator": 40,
+          "fraction": 0.725
+        },
+        "correct_in_basket": {
+          "total_fruits": 86,
+          "episodes_with_data": 40
+        },
+        "wrong_in_basket": {
+          "total_fruits": 0,
+          "episodes_with_data": 40
+        },
+        "freeze_200_basket_unsuccessful": {
+          "numerator": 0,
+          "denominator": 8,
+          "fraction": 0.0
+        },
+        "start_idle": {
+          "median": 31.0,
+          "observed": 40,
+          "right_censored": 0
+        },
+        "leave_home_step": {
+          "median": 36.0,
+          "observed": 40,
+          "episodes_with_data": 40,
+          "never_left_home": {
+            "numerator": 0,
+            "denominator": 40,
+            "fraction": 0.0
+          },
+          "median_convention": "observed crossings only; never-left episodes counted separately"
+        },
+        "post_release_resume_steps": {
+          "median": 15,
+          "events": 86,
+          "observed_resumptions": 57,
+          "unresumed_at_end": {
+            "numerator": 29,
+            "denominator": 86,
+            "fraction": 0.3372093023255814
+          },
+          "episodes_with_entries": {
+            "numerator": 37,
+            "denominator": 40,
+            "fraction": 0.925
+          },
+          "median_convention": "observed resumptions only; right-censored events counted separately"
+        },
+        "deviation_onset_context": {
+          "carrying_fruit": {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          },
+          "closed_empty": {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          },
+          "open_after_basket": {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          },
+          "open_before_first_detach": {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          }
+        },
+        "guard_clip_rate": {
+          "any_joint": {
+            "numerator": 1534,
+            "denominator": 19189,
+            "fraction": 0.07994163322736984
+          },
+          "per_joint": [
+            {
+              "numerator": 483,
+              "denominator": 19189,
+              "fraction": 0.02517067069675335
+            },
+            {
+              "numerator": 603,
+              "denominator": 19189,
+              "fraction": 0.031424253478555424
+            },
+            {
+              "numerator": 514,
+              "denominator": 19189,
+              "fraction": 0.026786179582052216
+            },
+            {
+              "numerator": 757,
+              "denominator": 19189,
+              "fraction": 0.03944968471520142
+            },
+            {
+              "numerator": 766,
+              "denominator": 19189,
+              "fraction": 0.03991870342383657
+            },
+            {
+              "numerator": 814,
+              "denominator": 19189,
+              "fraction": 0.0424201365365574
+            },
+            {
+              "numerator": 922,
+              "denominator": 19189,
+              "fraction": 0.04804836104017927
+            }
+          ]
+        }
+      },
+      "FruitOccludedRipe": {
+        "episodes": 40,
+        "success": {
+          "numerator": 12,
+          "denominator": 40,
+          "fraction": 0.3
+        },
+        "fail": {
+          "numerator": 14,
+          "denominator": 40,
+          "fraction": 0.35
+        },
+        "timeout": {
+          "numerator": 14,
+          "denominator": 40,
+          "fraction": 0.35
+        },
+        "engineering_error": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0
+        },
+        "first_target_in_basket": {
+          "numerator": 24,
+          "denominator": 40,
+          "fraction": 0.6
+        },
+        "never_detached": {
+          "numerator": 3,
+          "denominator": 40,
+          "fraction": 0.075
+        },
+        "near_miss": {
+          "numerator": 2,
+          "denominator": 40,
+          "fraction": 0.05
+        },
+        "wrist_over_limit": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0
+        },
+        "wrist_deviation_executed": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0
+        },
+        "wrist_deviation_proposed": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0
+        },
+        "freeze_200": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0
+        },
+        "count_exact": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "correct_in_basket": {
+          "total_fruits": 53,
+          "episodes_with_data": 40
+        },
+        "wrong_in_basket": {
+          "total_fruits": 4,
+          "episodes_with_data": 40
+        },
+        "freeze_200_basket_unsuccessful": {
+          "numerator": 0,
+          "denominator": 19,
+          "fraction": 0.0
+        },
+        "start_idle": {
+          "median": 31.0,
+          "observed": 40,
+          "right_censored": 0
+        },
+        "leave_home_step": {
+          "median": 36.0,
+          "observed": 40,
+          "episodes_with_data": 40,
+          "never_left_home": {
+            "numerator": 0,
+            "denominator": 40,
+            "fraction": 0.0
+          },
+          "median_convention": "observed crossings only; never-left episodes counted separately"
+        },
+        "post_release_resume_steps": {
+          "median": 19,
+          "events": 57,
+          "observed_resumptions": 41,
+          "unresumed_at_end": {
+            "numerator": 16,
+            "denominator": 57,
+            "fraction": 0.2807017543859649
+          },
+          "episodes_with_entries": {
+            "numerator": 31,
+            "denominator": 40,
+            "fraction": 0.775
+          },
+          "median_convention": "observed resumptions only; right-censored events counted separately"
+        },
+        "deviation_onset_context": {
+          "carrying_fruit": {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          },
+          "closed_empty": {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          },
+          "open_after_basket": {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          },
+          "open_before_first_detach": {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          }
+        },
+        "guard_clip_rate": {
+          "any_joint": {
+            "numerator": 9651,
+            "denominator": 30281,
+            "fraction": 0.31871470559096465
+          },
+          "per_joint": [
+            {
+              "numerator": 6175,
+              "denominator": 30281,
+              "fraction": 0.20392325220435256
+            },
+            {
+              "numerator": 4291,
+              "denominator": 30281,
+              "fraction": 0.1417060202767412
+            },
+            {
+              "numerator": 2060,
+              "denominator": 30281,
+              "fraction": 0.0680294574155411
+            },
+            {
+              "numerator": 4945,
+              "denominator": 30281,
+              "fraction": 0.16330372180575278
+            },
+            {
+              "numerator": 6088,
+              "denominator": 30281,
+              "fraction": 0.20105016346884186
+            },
+            {
+              "numerator": 5803,
+              "denominator": 30281,
+              "fraction": 0.1916383210594102
+            },
+            {
+              "numerator": 4004,
+              "denominator": 30281,
+              "fraction": 0.13222812985040125
+            }
+          ]
+        }
+      }
+    },
+    "failed_runs": []
+  },
+  "G1_gates": {
+    "overall_success": true,
+    "each_task_success": true,
+    "first_target_in_basket": true,
+    "wrist_deviation": true,
+    "engineering_errors": true
+  },
+  "G1_passed": true,
+  "training_data_failure_coverage": {
+    "clean": {
+      "by_task": {
+        "count": {
+          "left/upper": {
+            "target_attempts": 75,
+            "failed_attempts": 1
+          },
+          "left/lower": {
+            "target_attempts": 77,
+            "failed_attempts": 0
+          },
+          "middle/upper": {
+            "target_attempts": 62,
+            "failed_attempts": 0
+          },
+          "middle/lower": {
+            "target_attempts": 53,
+            "failed_attempts": 1
+          },
+          "right/upper": {
+            "target_attempts": 11,
+            "failed_attempts": 0
+          },
+          "right/lower": {
+            "target_attempts": 16,
+            "failed_attempts": 0
+          }
+        },
+        "occluded_ripe": {
+          "left/upper": {
+            "target_attempts": 41,
+            "failed_attempts": 0
+          },
+          "left/lower": {
+            "target_attempts": 41,
+            "failed_attempts": 0
+          },
+          "middle/upper": {
+            "target_attempts": 43,
+            "failed_attempts": 0
+          },
+          "middle/lower": {
+            "target_attempts": 53,
+            "failed_attempts": 0
+          },
+          "right/upper": {
+            "target_attempts": 38,
+            "failed_attempts": 0
+          },
+          "right/lower": {
+            "target_attempts": 38,
+            "failed_attempts": 0
+          }
+        }
+      },
+      "failures": [
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_v2/rm75b_eg2/train/count/attempts/ep21_seed100336.json",
+          "task": "count",
+          "seed": 100336,
+          "phase": "carry",
+          "target": 0,
+          "initial_position": [
+            0.46731689688664263,
+            -0.0608507424217425,
+            0.4602625610865629
+          ],
+          "cell": "middle/lower",
+          "reason": "put the fruit into the basket: no plan to [-0.05999999865889549, -0.3400000035762787, 0.4699999988079071]"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_v2/rm75b_eg2/train/count/attempts/ep28_seed100448.json",
+          "task": "count",
+          "seed": 100448,
+          "phase": "reach",
+          "target": 0,
+          "initial_position": [
+            0.44374873283990035,
+            0.22794128668238173,
+            0.5986456162320036
+          ],
+          "cell": "left/upper",
+          "reason": "pick up the fruit on the upper left: no plan to [0.3370000123977661, 0.17299999296665192, 0.5989999771118164]"
+        }
+      ],
+      "methods": {
+        "segments": 1095,
+        "rrt_used": 2,
+        "method_detour": 122,
+        "method_straight": 971,
+        "method_rrt": 2
+      },
+      "definition": "Target attempt = one reach planning call, including rejected attempts; failure belongs to the target causing episode failure. left:y>.08, right:y<-.08, middle:closed interval; upper:z>=.54, lower:z<.54. Not all unvisited fruits in the layout."
+    },
+    "DART": {
+      "by_task": {
+        "count": {
+          "left/upper": {
+            "target_attempts": 130,
+            "failed_attempts": 26
+          },
+          "left/lower": {
+            "target_attempts": 124,
+            "failed_attempts": 17
+          },
+          "middle/upper": {
+            "target_attempts": 96,
+            "failed_attempts": 14
+          },
+          "middle/lower": {
+            "target_attempts": 74,
+            "failed_attempts": 11
+          },
+          "right/upper": {
+            "target_attempts": 10,
+            "failed_attempts": 2
+          },
+          "right/lower": {
+            "target_attempts": 16,
+            "failed_attempts": 3
+          }
+        },
+        "occluded_ripe": {
+          "left/upper": {
+            "target_attempts": 38,
+            "failed_attempts": 4
+          },
+          "left/lower": {
+            "target_attempts": 68,
+            "failed_attempts": 15
+          },
+          "middle/upper": {
+            "target_attempts": 69,
+            "failed_attempts": 8
+          },
+          "middle/lower": {
+            "target_attempts": 60,
+            "failed_attempts": 7
+          },
+          "right/upper": {
+            "target_attempts": 39,
+            "failed_attempts": 4
+          },
+          "right/lower": {
+            "target_attempts": 54,
+            "failed_attempts": 3
+          }
+        }
+      },
+      "failures": [
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep100_seed101600.json",
+          "task": "count",
+          "seed": 101600,
+          "phase": "approach",
+          "target": 0,
+          "initial_position": [
+            0.3956715238041839,
+            0.04420307358489007,
+            0.601661112245061
+          ],
+          "cell": "middle/upper",
+          "reason": "fruit 0 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep100_seed101601.json",
+          "task": "count",
+          "seed": 101601,
+          "phase": "reach",
+          "target": 4,
+          "initial_position": [
+            0.42198412222741194,
+            0.22131275171064146,
+            0.559838260469183
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 4 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep100_seed101602.json",
+          "task": "count",
+          "seed": 101602,
+          "phase": "carry",
+          "target": 4,
+          "initial_position": [
+            0.47049415567593045,
+            0.07415079739977527,
+            0.46033615039970427
+          ],
+          "cell": "middle/lower",
+          "reason": "fruit 4 missed the basket (deferred before_episode_end)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep101_seed101616.json",
+          "task": "count",
+          "seed": 101616,
+          "phase": "approach",
+          "target": 2,
+          "initial_position": [
+            0.397992415998973,
+            0.1355779627330665,
+            0.6353385652078772
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 2 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep101_seed101617.json",
+          "task": "count",
+          "seed": 101617,
+          "phase": "approach",
+          "target": 1,
+          "initial_position": [
+            0.4359829806581515,
+            0.034065955735225244,
+            0.5299549011527485
+          ],
+          "cell": "middle/lower",
+          "reason": "fruit 1 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep101_seed101618.json",
+          "task": "count",
+          "seed": 101618,
+          "phase": "approach",
+          "target": 2,
+          "initial_position": [
+            0.3773448877773384,
+            0.11076302326552252,
+            0.5191889289815371
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 2 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep101_seed101619.json",
+          "task": "count",
+          "seed": 101619,
+          "phase": "carry",
+          "target": 4,
+          "initial_position": [
+            0.44053745129825284,
+            0.08292934915067562,
+            0.6299255030882732
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 4 missed the basket (deferred before_episode_end)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep102_seed101632.json",
+          "task": "count",
+          "seed": 101632,
+          "phase": "carry",
+          "target": 4,
+          "initial_position": [
+            0.42964278922246285,
+            0.18971906675756584,
+            0.629962619197987
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 4 missed the basket (deferred before_episode_end)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep110_seed101760.json",
+          "task": "count",
+          "seed": 101760,
+          "phase": "reach",
+          "target": 3,
+          "initial_position": [
+            0.4306423588245265,
+            0.16855708282819964,
+            0.45454526211141894
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 3 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep111_seed101776.json",
+          "task": "count",
+          "seed": 101776,
+          "phase": "approach",
+          "target": 0,
+          "initial_position": [
+            0.3651089433692486,
+            0.1625308477652909,
+            0.5864632290346136
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 0 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep111_seed101777.json",
+          "task": "count",
+          "seed": 101777,
+          "phase": "carry",
+          "target": 3,
+          "initial_position": [
+            0.44910569522027494,
+            0.01131706638261882,
+            0.5909197025406265
+          ],
+          "cell": "middle/upper",
+          "reason": "fruit 3 missed the basket (deferred before_episode_end)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep120_seed101920.json",
+          "task": "count",
+          "seed": 101920,
+          "phase": "carry",
+          "target": 2,
+          "initial_position": [
+            0.4423378693241555,
+            0.23142329934814568,
+            0.4727224915002615
+          ],
+          "cell": "left/lower",
+          "reason": "put the fruit into the basket: no plan to [-0.05999999865889549, -0.3400000035762787, 0.4699999988079071]"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep125_seed102000.json",
+          "task": "count",
+          "seed": 102000,
+          "phase": "carry",
+          "target": 0,
+          "initial_position": [
+            0.4722842055704395,
+            -0.014978857599615033,
+            0.5605924628667981
+          ],
+          "cell": "middle/upper",
+          "reason": "fruit 0 missed the basket (deferred before_episode_end)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep125_seed102001.json",
+          "task": "count",
+          "seed": 102001,
+          "phase": "approach",
+          "target": 1,
+          "initial_position": [
+            0.4398125651573507,
+            0.22958332767002337,
+            0.553072149798746
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 1 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep128_seed102048.json",
+          "task": "count",
+          "seed": 102048,
+          "phase": "reach",
+          "target": 3,
+          "initial_position": [
+            0.4414415986189349,
+            0.22043746657381352,
+            0.588824944941997
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 3 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep128_seed102049.json",
+          "task": "count",
+          "seed": 102049,
+          "phase": "carry",
+          "target": 4,
+          "initial_position": [
+            0.4950077975169307,
+            0.03885802645802905,
+            0.5828223912099212
+          ],
+          "cell": "middle/upper",
+          "reason": "fruit 4 missed the basket (deferred before_episode_end)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep131_seed102096.json",
+          "task": "count",
+          "seed": 102096,
+          "phase": "carry",
+          "target": 4,
+          "initial_position": [
+            0.4383348610557989,
+            0.0076900772646997,
+            0.4434217041328666
+          ],
+          "cell": "middle/lower",
+          "reason": "fruit 4 missed the basket (deferred before_episode_end)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep131_seed102097.json",
+          "task": "count",
+          "seed": 102097,
+          "phase": "approach",
+          "target": 1,
+          "initial_position": [
+            0.4591580575878392,
+            0.17903974920615937,
+            0.48033090821791746
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 1 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep132_seed102112.json",
+          "task": "count",
+          "seed": 102112,
+          "phase": "carry",
+          "target": 2,
+          "initial_position": [
+            0.4793625567865022,
+            -0.049687582458461624,
+            0.5694031460590963
+          ],
+          "cell": "middle/upper",
+          "reason": "fruit 2 missed the basket (deferred before_episode_end)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep134_seed102144.json",
+          "task": "count",
+          "seed": 102144,
+          "phase": "reach",
+          "target": 5,
+          "initial_position": [
+            0.41151629669223194,
+            0.18858217528407284,
+            0.5616371501767585
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 5 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep138_seed102208.json",
+          "task": "count",
+          "seed": 102208,
+          "phase": "reach",
+          "target": 0,
+          "initial_position": [
+            0.41918177626384406,
+            0.1879134268708104,
+            0.6181321101336368
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 0 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep139_seed102224.json",
+          "task": "count",
+          "seed": 102224,
+          "phase": "approach",
+          "target": 1,
+          "initial_position": [
+            0.4280502373706123,
+            0.22514024200732077,
+            0.44662582568205006
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 1 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep139_seed102225.json",
+          "task": "count",
+          "seed": 102225,
+          "phase": "approach",
+          "target": 2,
+          "initial_position": [
+            0.3722723087029964,
+            0.17374878374109476,
+            0.5264754159809025
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 2 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep144_seed102304.json",
+          "task": "count",
+          "seed": 102304,
+          "phase": "reach",
+          "target": 5,
+          "initial_position": [
+            0.47835444802032445,
+            -0.05942808598561477,
+            0.5256465236319634
+          ],
+          "cell": "middle/lower",
+          "reason": "fruit 5 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep144_seed102305.json",
+          "task": "count",
+          "seed": 102305,
+          "phase": "approach",
+          "target": 1,
+          "initial_position": [
+            0.4726838536440699,
+            -0.017048131090040688,
+            0.6311812084609105
+          ],
+          "cell": "middle/upper",
+          "reason": "fruit 1 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep145_seed102320.json",
+          "task": "count",
+          "seed": 102320,
+          "phase": "carry",
+          "target": 2,
+          "initial_position": [
+            0.423337607811753,
+            0.0848596855624668,
+            0.45644740490105085
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 2 missed the basket (deferred before_episode_end)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep147_seed102352.json",
+          "task": "count",
+          "seed": 102352,
+          "phase": "carry",
+          "target": 3,
+          "initial_position": [
+            0.4353870136409248,
+            0.10055854102213217,
+            0.4550201014408206
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 3 missed the basket (deferred before_episode_end)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep147_seed102353.json",
+          "task": "count",
+          "seed": 102353,
+          "phase": "reach",
+          "target": 0,
+          "initial_position": [
+            0.4599882326847065,
+            0.007481729645081029,
+            0.5288492769993967
+          ],
+          "cell": "middle/lower",
+          "reason": "fruit 0 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep147_seed102354.json",
+          "task": "count",
+          "seed": 102354,
+          "phase": "approach",
+          "target": 1,
+          "initial_position": [
+            0.3823993758646473,
+            0.08837501453438149,
+            0.6385584477316238
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 1 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep149_seed102384.json",
+          "task": "count",
+          "seed": 102384,
+          "phase": "reach",
+          "target": 4,
+          "initial_position": [
+            0.4020487352331171,
+            0.1740844464364872,
+            0.45719009571821484
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 4 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep149_seed102385.json",
+          "task": "count",
+          "seed": 102385,
+          "phase": "pull",
+          "target": 5,
+          "initial_position": [
+            0.4485420362406615,
+            0.14253444091964673,
+            0.5892339402539709
+          ],
+          "cell": "left/upper",
+          "reason": "pick up the fruit on the upper left: no plan to [0.33399999141693115, 0.10599999874830246, 0.6190000176429749]"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep149_seed102386.json",
+          "task": "count",
+          "seed": 102386,
+          "phase": "reach",
+          "target": 2,
+          "initial_position": [
+            0.3649956128727345,
+            0.12047401632273269,
+            0.6392055279850696
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 2 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep150_seed102400.json",
+          "task": "count",
+          "seed": 102400,
+          "phase": "approach",
+          "target": 1,
+          "initial_position": [
+            0.47359709210103207,
+            0.06571850443603125,
+            0.5343398189324361
+          ],
+          "cell": "middle/lower",
+          "reason": "pick up the fruit on the middle: no plan to [0.4740000069141388, 0.06599999964237213, 0.5339999794960022]"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep151_seed102416.json",
+          "task": "count",
+          "seed": 102416,
+          "phase": "carry",
+          "target": 1,
+          "initial_position": [
+            0.48457493607982377,
+            -0.11704891679558624,
+            0.5314645588490684
+          ],
+          "cell": "right/lower",
+          "reason": "fruit 1 missed the basket (deferred before_episode_end)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep153_seed102448.json",
+          "task": "count",
+          "seed": 102448,
+          "phase": "approach",
+          "target": 1,
+          "initial_position": [
+            0.37290930736807526,
+            0.1318632376482836,
+            0.5747489929390116
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 1 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep154_seed102464.json",
+          "task": "count",
+          "seed": 102464,
+          "phase": "approach",
+          "target": 0,
+          "initial_position": [
+            0.42923664573773174,
+            0.1359425730749612,
+            0.6112227854980955
+          ],
+          "cell": "left/upper",
+          "reason": "pick up the fruit on the upper left: no plan to [0.42899999022483826, 0.13600000739097595, 0.6110000014305115]"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep158_seed102528.json",
+          "task": "count",
+          "seed": 102528,
+          "phase": "approach",
+          "target": 3,
+          "initial_position": [
+            0.49105389901840624,
+            0.036735115745034894,
+            0.6002860354941519
+          ],
+          "cell": "middle/upper",
+          "reason": "pick up the fruit on the upper middle: no plan to [0.4909999966621399, 0.03700000047683716, 0.6000000238418579]"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep158_seed102529.json",
+          "task": "count",
+          "seed": 102529,
+          "phase": "approach",
+          "target": 3,
+          "initial_position": [
+            0.39912545442357367,
+            0.19800073340995228,
+            0.6371017841349829
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 3 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep162_seed102592.json",
+          "task": "count",
+          "seed": 102592,
+          "phase": "approach",
+          "target": 3,
+          "initial_position": [
+            0.4325425526600237,
+            0.024883059912085514,
+            0.6219903985762087
+          ],
+          "cell": "middle/upper",
+          "reason": "fruit 3 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep162_seed102593.json",
+          "task": "count",
+          "seed": 102593,
+          "phase": "reach",
+          "target": 1,
+          "initial_position": [
+            0.3983238734336789,
+            0.18720130119247447,
+            0.5584569507455922
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 1 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep166_seed102656.json",
+          "task": "count",
+          "seed": 102656,
+          "phase": "reach",
+          "target": 2,
+          "initial_position": [
+            0.4680255695989761,
+            0.13621044003815874,
+            0.5341485704859957
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 2 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep167_seed102672.json",
+          "task": "count",
+          "seed": 102672,
+          "phase": "approach",
+          "target": 5,
+          "initial_position": [
+            0.473166597697037,
+            0.016089589499052134,
+            0.4418663928146781
+          ],
+          "cell": "middle/lower",
+          "reason": "fruit 5 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep167_seed102673.json",
+          "task": "count",
+          "seed": 102673,
+          "phase": "approach",
+          "target": 0,
+          "initial_position": [
+            0.42398413225075643,
+            0.16108052225362796,
+            0.630127615576926
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 0 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep168_seed102688.json",
+          "task": "count",
+          "seed": 102688,
+          "phase": "reach",
+          "target": 2,
+          "initial_position": [
+            0.47276382735027345,
+            0.15002180153691516,
+            0.4519738783532829
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 2 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep169_seed102704.json",
+          "task": "count",
+          "seed": 102704,
+          "phase": "reach",
+          "target": 3,
+          "initial_position": [
+            0.3540912260675858,
+            0.1503871814754607,
+            0.4564916243338699
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 3 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep171_seed102736.json",
+          "task": "count",
+          "seed": 102736,
+          "phase": "reach",
+          "target": 5,
+          "initial_position": [
+            0.3772559994418784,
+            0.19230538104766326,
+            0.5984866462067933
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 5 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep171_seed102737.json",
+          "task": "count",
+          "seed": 102737,
+          "phase": "approach",
+          "target": 4,
+          "initial_position": [
+            0.41661555486459717,
+            0.19049322313990355,
+            0.47467167338553584
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 4 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep172_seed102752.json",
+          "task": "count",
+          "seed": 102752,
+          "phase": "reach",
+          "target": 3,
+          "initial_position": [
+            0.41592220960869475,
+            0.18773629445640747,
+            0.4542119750858743
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 3 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep175_seed102800.json",
+          "task": "count",
+          "seed": 102800,
+          "phase": "reach",
+          "target": 3,
+          "initial_position": [
+            0.434864870202506,
+            0.03731856323863947,
+            0.6096210923685611
+          ],
+          "cell": "middle/upper",
+          "reason": "fruit 3 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep175_seed102801.json",
+          "task": "count",
+          "seed": 102801,
+          "phase": "approach",
+          "target": 4,
+          "initial_position": [
+            0.4271336232631069,
+            0.17420231877596587,
+            0.6237994901643549
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 4 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep176_seed102816.json",
+          "task": "count",
+          "seed": 102816,
+          "phase": "carry",
+          "target": 1,
+          "initial_position": [
+            0.38934732167022584,
+            -0.07712502734938916,
+            0.5745714348270792
+          ],
+          "cell": "middle/upper",
+          "reason": "fruit 1 missed the basket (deferred before_episode_end)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep176_seed102817.json",
+          "task": "count",
+          "seed": 102817,
+          "phase": "approach",
+          "target": 2,
+          "initial_position": [
+            0.4815973918922837,
+            -0.016699568544871646,
+            0.5631672006224224
+          ],
+          "cell": "middle/upper",
+          "reason": "fruit 2 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep178_seed102848.json",
+          "task": "count",
+          "seed": 102848,
+          "phase": "reach",
+          "target": 2,
+          "initial_position": [
+            0.38874896069596887,
+            0.0749228270639769,
+            0.4719678889992604
+          ],
+          "cell": "middle/lower",
+          "reason": "fruit 2 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep178_seed102849.json",
+          "task": "count",
+          "seed": 102849,
+          "phase": "reach",
+          "target": 0,
+          "initial_position": [
+            0.44435025323896665,
+            0.08004470948662042,
+            0.46182197754470505
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 0 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep179_seed102864.json",
+          "task": "count",
+          "seed": 102864,
+          "phase": "approach",
+          "target": 4,
+          "initial_position": [
+            0.4192708555540783,
+            0.11682952522228891,
+            0.6297417472542008
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 4 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep179_seed102865.json",
+          "task": "count",
+          "seed": 102865,
+          "phase": "reach",
+          "target": 0,
+          "initial_position": [
+            0.38472167679383584,
+            0.021427716478775706,
+            0.44242004363426296
+          ],
+          "cell": "middle/lower",
+          "reason": "fruit 0 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep184_seed102944.json",
+          "task": "count",
+          "seed": 102944,
+          "phase": "carry",
+          "target": 0,
+          "initial_position": [
+            0.41996552064229636,
+            -0.048367106703126855,
+            0.4748879646091499
+          ],
+          "cell": "middle/lower",
+          "reason": "fruit 0 missed the basket (deferred before_episode_end)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep185_seed102960.json",
+          "task": "count",
+          "seed": 102960,
+          "phase": "carry",
+          "target": 3,
+          "initial_position": [
+            0.3852679933075252,
+            0.020760708664435114,
+            0.543021799300526
+          ],
+          "cell": "middle/upper",
+          "reason": "fruit 3 missed the basket (deferred before_episode_end)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep187_seed102992.json",
+          "task": "count",
+          "seed": 102992,
+          "phase": "reach",
+          "target": 3,
+          "initial_position": [
+            0.47884557467000216,
+            0.0874879031605233,
+            0.5693572400567313
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 3 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep187_seed102993.json",
+          "task": "count",
+          "seed": 102993,
+          "phase": "reach",
+          "target": 1,
+          "initial_position": [
+            0.44597846073732467,
+            0.07512909932365149,
+            0.4937702175605369
+          ],
+          "cell": "middle/lower",
+          "reason": "fruit 1 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep187_seed102994.json",
+          "task": "count",
+          "seed": 102994,
+          "phase": "carry",
+          "target": 3,
+          "initial_position": [
+            0.3792424067079381,
+            -0.18344526707262196,
+            0.44893236337476333
+          ],
+          "cell": "right/lower",
+          "reason": "fruit 3 missed the basket (deferred before_episode_end)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep187_seed102995.json",
+          "task": "count",
+          "seed": 102995,
+          "phase": "reach",
+          "target": 0,
+          "initial_position": [
+            0.42722282857207494,
+            0.21666827263679309,
+            0.49167707667924343
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 0 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep187_seed102996.json",
+          "task": "count",
+          "seed": 102996,
+          "phase": "carry",
+          "target": 2,
+          "initial_position": [
+            0.46197365910964205,
+            -0.08622671832617253,
+            0.450359005504065
+          ],
+          "cell": "right/lower",
+          "reason": "fruit 2 missed the basket (deferred before_episode_end)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep188_seed103008.json",
+          "task": "count",
+          "seed": 103008,
+          "phase": "reach",
+          "target": 3,
+          "initial_position": [
+            0.44285491645443575,
+            0.22400484004446083,
+            0.5817174764827064
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 3 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep189_seed103024.json",
+          "task": "count",
+          "seed": 103024,
+          "phase": "reach",
+          "target": 0,
+          "initial_position": [
+            0.4112015706125266,
+            0.12105679946000843,
+            0.44101421053569145
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 0 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep190_seed103040.json",
+          "task": "count",
+          "seed": 103040,
+          "phase": "carry",
+          "target": 0,
+          "initial_position": [
+            0.4805353303691263,
+            0.0741184762175609,
+            0.5578068474438418
+          ],
+          "cell": "middle/upper",
+          "reason": "fruit 0 missed the basket (deferred before_episode_end)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep192_seed103072.json",
+          "task": "count",
+          "seed": 103072,
+          "phase": "reach",
+          "target": 2,
+          "initial_position": [
+            0.42828684563656194,
+            0.06249089351424978,
+            0.5933500480808049
+          ],
+          "cell": "middle/upper",
+          "reason": "fruit 2 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep193_seed103088.json",
+          "task": "count",
+          "seed": 103088,
+          "phase": "reach",
+          "target": 1,
+          "initial_position": [
+            0.4218474616573552,
+            0.16902895959328268,
+            0.6210343113195058
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 1 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep193_seed103089.json",
+          "task": "count",
+          "seed": 103089,
+          "phase": "reach",
+          "target": 4,
+          "initial_position": [
+            0.46830552308189966,
+            0.1157658883554849,
+            0.5985029566974952
+          ],
+          "cell": "left/upper",
+          "reason": "pick up the fruit on the upper left: no plan to [0.35199999809265137, 0.08699999749660492, 0.5989999771118164]"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep196_seed103136.json",
+          "task": "count",
+          "seed": 103136,
+          "phase": "reach",
+          "target": 0,
+          "initial_position": [
+            0.4365642551403847,
+            0.21788006781330277,
+            0.5890676766997537
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 0 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep196_seed103137.json",
+          "task": "count",
+          "seed": 103137,
+          "phase": "carry",
+          "target": 2,
+          "initial_position": [
+            0.4378899964531245,
+            -0.10655268484545441,
+            0.5837156350339152
+          ],
+          "cell": "right/upper",
+          "reason": "fruit 2 missed the basket (deferred before_episode_end)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep197_seed103152.json",
+          "task": "count",
+          "seed": 103152,
+          "phase": "reach",
+          "target": 1,
+          "initial_position": [
+            0.4228270163333367,
+            0.15774345333434325,
+            0.5790593029200364
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 1 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/count/attempts/ep198_seed103168.json",
+          "task": "count",
+          "seed": 103168,
+          "phase": "approach",
+          "target": 5,
+          "initial_position": [
+            0.4003051106470415,
+            -0.10661510412142865,
+            0.5968403933669555
+          ],
+          "cell": "right/upper",
+          "reason": "fruit 5 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep101_seed101616.json",
+          "task": "occluded_ripe",
+          "seed": 101616,
+          "phase": "approach",
+          "target": 2,
+          "initial_position": [
+            0.4041165665775535,
+            0.18080845396479328,
+            0.6043911000516307
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 2 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep109_seed101744.json",
+          "task": "occluded_ripe",
+          "seed": 101744,
+          "phase": "carry",
+          "target": 2,
+          "initial_position": [
+            0.4002522319185213,
+            -0.11606759084011273,
+            0.6208703626585601
+          ],
+          "cell": "right/upper",
+          "reason": "fruit 2 missed the basket (deferred before_episode_end)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep110_seed101760.json",
+          "task": "occluded_ripe",
+          "seed": 101760,
+          "phase": "reach",
+          "target": 3,
+          "initial_position": [
+            0.38171992610292793,
+            0.1764060567428954,
+            0.4946878828819517
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 3 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep111_seed101776.json",
+          "task": "occluded_ripe",
+          "seed": 101776,
+          "phase": "approach",
+          "target": 0,
+          "initial_position": [
+            0.39952478299428085,
+            0.16448670735269078,
+            0.5669167371321981
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 0 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep115_seed101840.json",
+          "task": "occluded_ripe",
+          "seed": 101840,
+          "phase": "reach",
+          "target": 4,
+          "initial_position": [
+            0.4263761480969147,
+            0.2184840270607012,
+            0.445585090617848
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 4 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep118_seed101888.json",
+          "task": "occluded_ripe",
+          "seed": 101888,
+          "phase": "reach",
+          "target": 3,
+          "initial_position": [
+            0.4304145548992724,
+            0.20872416093868762,
+            0.4435430529371342
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 3 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep123_seed101968.json",
+          "task": "occluded_ripe",
+          "seed": 101968,
+          "phase": "approach",
+          "target": 3,
+          "initial_position": [
+            0.4889733981264061,
+            0.05281380979374575,
+            0.6246274235477887
+          ],
+          "cell": "middle/upper",
+          "reason": "fruit 3 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep123_seed101969.json",
+          "task": "occluded_ripe",
+          "seed": 101969,
+          "phase": "reach",
+          "target": 2,
+          "initial_position": [
+            0.4169327977923437,
+            0.07595658556725106,
+            0.4419119378432116
+          ],
+          "cell": "middle/lower",
+          "reason": "fruit 2 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep125_seed102000.json",
+          "task": "occluded_ripe",
+          "seed": 102000,
+          "phase": "reach",
+          "target": 0,
+          "initial_position": [
+            0.4028662988821976,
+            -0.0023621511007636173,
+            0.4689419810885594
+          ],
+          "cell": "middle/lower",
+          "reason": "fruit 0 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep125_seed102001.json",
+          "task": "occluded_ripe",
+          "seed": 102001,
+          "phase": "reach",
+          "target": 1,
+          "initial_position": [
+            0.42372980591632026,
+            0.19099410903479175,
+            0.46767225629997505
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 1 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep133_seed102128.json",
+          "task": "occluded_ripe",
+          "seed": 102128,
+          "phase": "carry",
+          "target": 1,
+          "initial_position": [
+            0.45816091812523607,
+            0.14177471212395693,
+            0.49138090952730684
+          ],
+          "cell": "left/lower",
+          "reason": "put the fruit into the basket: no plan to [-0.05999999865889549, -0.3400000035762787, 0.4699999988079071]"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep133_seed102129.json",
+          "task": "occluded_ripe",
+          "seed": 102129,
+          "phase": "approach",
+          "target": 0,
+          "initial_position": [
+            0.396451088655691,
+            0.019427521152779445,
+            0.5076750218293402
+          ],
+          "cell": "middle/lower",
+          "reason": "fruit 0 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep135_seed102160.json",
+          "task": "occluded_ripe",
+          "seed": 102160,
+          "phase": "approach",
+          "target": 3,
+          "initial_position": [
+            0.41149677840112053,
+            -0.028028399614713824,
+            0.6102598516497582
+          ],
+          "cell": "middle/upper",
+          "reason": "fruit 3 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep138_seed102208.json",
+          "task": "occluded_ripe",
+          "seed": 102208,
+          "phase": "reach",
+          "target": 2,
+          "initial_position": [
+            0.4203115132158858,
+            0.025961834811589937,
+            0.6344223565091899
+          ],
+          "cell": "middle/upper",
+          "reason": "fruit 2 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep139_seed102224.json",
+          "task": "occluded_ripe",
+          "seed": 102224,
+          "phase": "approach",
+          "target": 3,
+          "initial_position": [
+            0.4335436910351396,
+            -0.070402572174563,
+            0.442333927780383
+          ],
+          "cell": "middle/lower",
+          "reason": "fruit 3 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep139_seed102225.json",
+          "task": "occluded_ripe",
+          "seed": 102225,
+          "phase": "approach",
+          "target": 3,
+          "initial_position": [
+            0.44830067415797026,
+            0.0223981750353633,
+            0.44481541967130594
+          ],
+          "cell": "middle/lower",
+          "reason": "fruit 3 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep149_seed102384.json",
+          "task": "occluded_ripe",
+          "seed": 102384,
+          "phase": "approach",
+          "target": 1,
+          "initial_position": [
+            0.35684846120760283,
+            0.15774343618340853,
+            0.4765557700786591
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 1 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep149_seed102385.json",
+          "task": "occluded_ripe",
+          "seed": 102385,
+          "phase": "approach",
+          "target": 0,
+          "initial_position": [
+            0.41381638691541417,
+            -0.06628036664298949,
+            0.5950475073582961
+          ],
+          "cell": "middle/upper",
+          "reason": "fruit 0 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep149_seed102386.json",
+          "task": "occluded_ripe",
+          "seed": 102386,
+          "phase": "reach",
+          "target": 0,
+          "initial_position": [
+            0.40707562937691927,
+            -0.024697129886637536,
+            0.5286707120188453
+          ],
+          "cell": "middle/lower",
+          "reason": "fruit 0 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep152_seed102432.json",
+          "task": "occluded_ripe",
+          "seed": 102432,
+          "phase": "approach",
+          "target": 3,
+          "initial_position": [
+            0.4485409234718843,
+            0.2023094090725546,
+            0.5309033786718105
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 3 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep155_seed102480.json",
+          "task": "occluded_ripe",
+          "seed": 102480,
+          "phase": "carry",
+          "target": 3,
+          "initial_position": [
+            0.38031847566624266,
+            -0.1654598291885069,
+            0.48096119857743475
+          ],
+          "cell": "right/lower",
+          "reason": "fruit 3 missed the basket (deferred before_episode_end)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep155_seed102481.json",
+          "task": "occluded_ripe",
+          "seed": 102481,
+          "phase": "carry",
+          "target": 5,
+          "initial_position": [
+            0.43458637723766064,
+            -0.22249457114311133,
+            0.55448656452767
+          ],
+          "cell": "right/upper",
+          "reason": "fruit 5 missed the basket (deferred before_episode_end)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep163_seed102608.json",
+          "task": "occluded_ripe",
+          "seed": 102608,
+          "phase": "carry",
+          "target": 4,
+          "initial_position": [
+            0.44167339048116083,
+            -0.012140722048526332,
+            0.6329558098207707
+          ],
+          "cell": "middle/upper",
+          "reason": "fruit 4 missed the basket (deferred before_episode_end)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep165_seed102640.json",
+          "task": "occluded_ripe",
+          "seed": 102640,
+          "phase": "reach",
+          "target": 0,
+          "initial_position": [
+            0.434359225043371,
+            0.18124101859476224,
+            0.6073030519923862
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 0 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep168_seed102688.json",
+          "task": "occluded_ripe",
+          "seed": 102688,
+          "phase": "approach",
+          "target": 1,
+          "initial_position": [
+            0.3855232903544653,
+            -0.20205965337917658,
+            0.5600201147576004
+          ],
+          "cell": "right/upper",
+          "reason": "fruit 1 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep169_seed102704.json",
+          "task": "occluded_ripe",
+          "seed": 102704,
+          "phase": "approach",
+          "target": 0,
+          "initial_position": [
+            0.36810829468547973,
+            0.14105850878908255,
+            0.4477307359493643
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 0 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep170_seed102720.json",
+          "task": "occluded_ripe",
+          "seed": 102720,
+          "phase": "approach",
+          "target": 0,
+          "initial_position": [
+            0.4200557211888895,
+            0.19698190995112813,
+            0.5047344056187456
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 0 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep172_seed102752.json",
+          "task": "occluded_ripe",
+          "seed": 102752,
+          "phase": "reach",
+          "target": 2,
+          "initial_position": [
+            0.4212074126099761,
+            0.12185745890718677,
+            0.45016748886629315
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 2 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep172_seed102753.json",
+          "task": "occluded_ripe",
+          "seed": 102753,
+          "phase": "approach",
+          "target": 0,
+          "initial_position": [
+            0.4706177097343097,
+            0.15755017400067328,
+            0.5134256000593691
+          ],
+          "cell": "left/lower",
+          "reason": "pick up the red fruit on the left: no plan to [0.47099998593330383, 0.15800000727176666, 0.5130000114440918]"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep174_seed102784.json",
+          "task": "occluded_ripe",
+          "seed": 102784,
+          "phase": "approach",
+          "target": 4,
+          "initial_position": [
+            0.3937264236850828,
+            -0.1955228878514633,
+            0.4753410720527838
+          ],
+          "cell": "right/lower",
+          "reason": "fruit 4 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep174_seed102785.json",
+          "task": "occluded_ripe",
+          "seed": 102785,
+          "phase": "reach",
+          "target": 2,
+          "initial_position": [
+            0.4348146120569227,
+            0.04241974113105083,
+            0.6122907378929523
+          ],
+          "cell": "middle/upper",
+          "reason": "fruit 2 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep181_seed102896.json",
+          "task": "occluded_ripe",
+          "seed": 102896,
+          "phase": "approach",
+          "target": 3,
+          "initial_position": [
+            0.49516298909057904,
+            -0.03713528577942328,
+            0.5492960903651517
+          ],
+          "cell": "middle/upper",
+          "reason": "fruit 3 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep185_seed102960.json",
+          "task": "occluded_ripe",
+          "seed": 102960,
+          "phase": "carry",
+          "target": 4,
+          "initial_position": [
+            0.46381943198689257,
+            -0.12956051630516893,
+            0.595537119100775
+          ],
+          "cell": "right/upper",
+          "reason": "fruit 4 missed the basket (deferred before_episode_end)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep186_seed102976.json",
+          "task": "occluded_ripe",
+          "seed": 102976,
+          "phase": "reach",
+          "target": 2,
+          "initial_position": [
+            0.4603304662139915,
+            0.13738085118628302,
+            0.6315918821695239
+          ],
+          "cell": "left/upper",
+          "reason": "fruit 2 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep188_seed103008.json",
+          "task": "occluded_ripe",
+          "seed": 103008,
+          "phase": "approach",
+          "target": 0,
+          "initial_position": [
+            0.3919193446712861,
+            0.10297517175308712,
+            0.4629137926600914
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 0 did not detach"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep192_seed103072.json",
+          "task": "occluded_ripe",
+          "seed": 103072,
+          "phase": "reach",
+          "target": 0,
+          "initial_position": [
+            0.47169806333161557,
+            0.005525362043257455,
+            0.5479224527730748
+          ],
+          "cell": "middle/upper",
+          "reason": "fruit 0 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep194_seed103104.json",
+          "task": "occluded_ripe",
+          "seed": 103104,
+          "phase": "reach",
+          "target": 3,
+          "initial_position": [
+            0.3878306906189504,
+            0.15749196191806858,
+            0.46758349523828274
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 3 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep196_seed103136.json",
+          "task": "occluded_ripe",
+          "seed": 103136,
+          "phase": "reach",
+          "target": 3,
+          "initial_position": [
+            0.37715052761469425,
+            0.13312097057605027,
+            0.49988460410662394
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 3 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep196_seed103137.json",
+          "task": "occluded_ripe",
+          "seed": 103137,
+          "phase": "reach",
+          "target": 3,
+          "initial_position": [
+            0.3817067048380244,
+            0.061678535170434284,
+            0.4500523940952453
+          ],
+          "cell": "middle/lower",
+          "reason": "fruit 3 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep197_seed103152.json",
+          "task": "occluded_ripe",
+          "seed": 103152,
+          "phase": "reach",
+          "target": 1,
+          "initial_position": [
+            0.46297154512046657,
+            0.11894011629518136,
+            0.4502397223871597
+          ],
+          "cell": "left/lower",
+          "reason": "fruit 1 missed the basket (deferred after_next_reach_planning)"
+        },
+        {
+          "attempt": "/media/fulei/fuleivla/ecm_vla/data/fruit_picking_dart_v2/rm75b_eg2/train/occluded_ripe/attempts/ep197_seed103153.json",
+          "task": "occluded_ripe",
+          "seed": 103153,
+          "phase": "carry",
+          "target": 3,
+          "initial_position": [
+            0.4498089859904556,
+            -0.11124965354733682,
+            0.5136157175621869
+          ],
+          "cell": "right/lower",
+          "reason": "fruit 3 missed the basket (deferred before_episode_end)"
+        }
+      ],
+      "methods": {
+        "segments": 1468,
+        "rrt_used": 3,
+        "method_straight": 1258,
+        "method_detour": 207,
+        "method_rrt": 3
+      },
+      "definition": "Target attempt = one reach planning call, including rejected attempts; failure belongs to the target causing episode failure. left:y>.08, right:y<-.08, middle:closed interval; upper:z>=.54, lower:z<.54. Not all unvisited fruits in the layout."
+    }
+  },
+  "D1_A0_comparison": {
+    "schema": "fruit-failure-modes-v1",
+    "generated_utc": "2026-11-02T09:21:24.712179+00:00",
+    "input": {
+      "root": "/media/fulei/fuleivla/ecm_vla/results/fruit_exec_guard_dev_20261102_v2/A0",
+      "pattern": "ep{e}",
+      "episodes": "200-219",
+      "seeds": null
+    },
+    "definitions": {
+      "q7_center": -1.56,
+      "wrist_limit": 6.28,
+      "wrist_deviation": 3,
+      "motion_threshold": 0.005,
+      "freeze_after_step": 60,
+      "freeze_strictly_over": 200,
+      "start_idle_index": "one-based control_step of first moving action; no motion = null",
+      "context": "post-action snapshot at max(0,onset_control_step-32); gripper from command",
+      "legacy_proposed_action": "falls back to executed action",
+      "open_before_first_detach": "fourth residual class; includes open after detached loss",
+      "missing_metric": "null; excluded only from its own metric denominator"
+    },
+    "script_sha256": "9f1263a98d6e86355a3a36e01449d8d7de78bdb9ee07f5e9c96c9b91561386bd",
+    "missing_expected_episodes": [],
+    "all": {
+      "episodes": 40,
+      "success": {
+        "numerator": 2,
+        "denominator": 40,
+        "fraction": 0.05
+      },
+      "fail": {
+        "numerator": 14,
+        "denominator": 40,
+        "fraction": 0.35
+      },
+      "timeout": {
+        "numerator": 24,
+        "denominator": 40,
+        "fraction": 0.6
+      },
+      "engineering_error": {
+        "numerator": 0,
+        "denominator": 40,
+        "fraction": 0.0
+      },
+      "first_target_in_basket": {
+        "numerator": 10,
+        "denominator": 40,
+        "fraction": 0.25
+      },
+      "never_detached": {
+        "numerator": 14,
+        "denominator": 40,
+        "fraction": 0.35
+      },
+      "near_miss": {
+        "numerator": 9,
+        "denominator": 40,
+        "fraction": 0.225
+      },
+      "wrist_over_limit": {
+        "numerator": 18,
+        "denominator": 40,
+        "fraction": 0.45
+      },
+      "wrist_deviation_executed": {
+        "numerator": 24,
+        "denominator": 40,
+        "fraction": 0.6
+      },
+      "wrist_deviation_proposed": {
+        "numerator": 24,
+        "denominator": 40,
+        "fraction": 0.6
+      },
+      "freeze_200": {
+        "numerator": 4,
+        "denominator": 40,
+        "fraction": 0.1
+      },
+      "count_exact": {
+        "numerator": 1,
+        "denominator": 20,
+        "fraction": 0.05
+      },
+      "correct_in_basket": {
+        "total_fruits": 15,
+        "episodes_with_data": 40
+      },
+      "wrong_in_basket": {
+        "total_fruits": 0,
+        "episodes_with_data": 40
+      },
+      "freeze_200_basket_unsuccessful": {
+        "numerator": 3,
+        "denominator": 11,
+        "fraction": 0.2727272727272727
+      },
+      "start_idle": {
+        "median": 78.5,
+        "observed": 40,
+        "right_censored": 0
+      },
+      "deviation_onset_context": {
+        "carrying_fruit": {
+          "numerator": 2,
+          "denominator": 24,
+          "fraction": 0.08333333333333333
+        },
+        "closed_empty": {
+          "numerator": 2,
+          "denominator": 24,
+          "fraction": 0.08333333333333333
+        },
+        "open_after_basket": {
+          "numerator": 7,
+          "denominator": 24,
+          "fraction": 0.2916666666666667
+        },
+        "open_before_first_detach": {
+          "numerator": 13,
+          "denominator": 24,
+          "fraction": 0.5416666666666666
+        }
+      },
+      "guard_clip_rate": {
+        "any_joint": {
+          "numerator": 0,
+          "denominator": 37477,
+          "fraction": 0.0
+        },
+        "per_joint": [
+          {
+            "numerator": 0,
+            "denominator": 37477,
+            "fraction": 0.0
+          },
+          {
+            "numerator": 0,
+            "denominator": 37477,
+            "fraction": 0.0
+          },
+          {
+            "numerator": 0,
+            "denominator": 37477,
+            "fraction": 0.0
+          },
+          {
+            "numerator": 0,
+            "denominator": 37477,
+            "fraction": 0.0
+          },
+          {
+            "numerator": 0,
+            "denominator": 37477,
+            "fraction": 0.0
+          },
+          {
+            "numerator": 0,
+            "denominator": 37477,
+            "fraction": 0.0
+          },
+          {
+            "numerator": 0,
+            "denominator": 37477,
+            "fraction": 0.0
+          }
+        ]
+      }
+    },
+    "by_task": {
+      "FruitCount": {
+        "episodes": 20,
+        "success": {
+          "numerator": 1,
+          "denominator": 20,
+          "fraction": 0.05
+        },
+        "fail": {
+          "numerator": 7,
+          "denominator": 20,
+          "fraction": 0.35
+        },
+        "timeout": {
+          "numerator": 12,
+          "denominator": 20,
+          "fraction": 0.6
+        },
+        "engineering_error": {
+          "numerator": 0,
+          "denominator": 20,
+          "fraction": 0.0
+        },
+        "first_target_in_basket": {
+          "numerator": 6,
+          "denominator": 20,
+          "fraction": 0.3
+        },
+        "never_detached": {
+          "numerator": 9,
+          "denominator": 20,
+          "fraction": 0.45
+        },
+        "near_miss": {
+          "numerator": 7,
+          "denominator": 20,
+          "fraction": 0.35
+        },
+        "wrist_over_limit": {
+          "numerator": 8,
+          "denominator": 20,
+          "fraction": 0.4
+        },
+        "wrist_deviation_executed": {
+          "numerator": 11,
+          "denominator": 20,
+          "fraction": 0.55
+        },
+        "wrist_deviation_proposed": {
+          "numerator": 11,
+          "denominator": 20,
+          "fraction": 0.55
+        },
+        "freeze_200": {
+          "numerator": 1,
+          "denominator": 20,
+          "fraction": 0.05
+        },
+        "count_exact": {
+          "numerator": 1,
+          "denominator": 20,
+          "fraction": 0.05
+        },
+        "correct_in_basket": {
+          "total_fruits": 7,
+          "episodes_with_data": 20
+        },
+        "wrong_in_basket": {
+          "total_fruits": 0,
+          "episodes_with_data": 20
+        },
+        "freeze_200_basket_unsuccessful": {
+          "numerator": 0,
+          "denominator": 5,
+          "fraction": 0.0
+        },
+        "start_idle": {
+          "median": 73.0,
+          "observed": 20,
+          "right_censored": 0
+        },
+        "deviation_onset_context": {
+          "carrying_fruit": {
+            "numerator": 0,
+            "denominator": 11,
+            "fraction": 0.0
+          },
+          "closed_empty": {
+            "numerator": 1,
+            "denominator": 11,
+            "fraction": 0.09090909090909091
+          },
+          "open_after_basket": {
+            "numerator": 2,
+            "denominator": 11,
+            "fraction": 0.18181818181818182
+          },
+          "open_before_first_detach": {
+            "numerator": 8,
+            "denominator": 11,
+            "fraction": 0.7272727272727273
+          }
+        },
+        "guard_clip_rate": {
+          "any_joint": {
+            "numerator": 0,
+            "denominator": 18861,
+            "fraction": 0.0
+          },
+          "per_joint": [
+            {
+              "numerator": 0,
+              "denominator": 18861,
+              "fraction": 0.0
+            },
+            {
+              "numerator": 0,
+              "denominator": 18861,
+              "fraction": 0.0
+            },
+            {
+              "numerator": 0,
+              "denominator": 18861,
+              "fraction": 0.0
+            },
+            {
+              "numerator": 0,
+              "denominator": 18861,
+              "fraction": 0.0
+            },
+            {
+              "numerator": 0,
+              "denominator": 18861,
+              "fraction": 0.0
+            },
+            {
+              "numerator": 0,
+              "denominator": 18861,
+              "fraction": 0.0
+            },
+            {
+              "numerator": 0,
+              "denominator": 18861,
+              "fraction": 0.0
+            }
+          ]
+        }
+      },
+      "FruitOccludedRipe": {
+        "episodes": 20,
+        "success": {
+          "numerator": 1,
+          "denominator": 20,
+          "fraction": 0.05
+        },
+        "fail": {
+          "numerator": 7,
+          "denominator": 20,
+          "fraction": 0.35
+        },
+        "timeout": {
+          "numerator": 12,
+          "denominator": 20,
+          "fraction": 0.6
+        },
+        "engineering_error": {
+          "numerator": 0,
+          "denominator": 20,
+          "fraction": 0.0
+        },
+        "first_target_in_basket": {
+          "numerator": 4,
+          "denominator": 20,
+          "fraction": 0.2
+        },
+        "never_detached": {
+          "numerator": 5,
+          "denominator": 20,
+          "fraction": 0.25
+        },
+        "near_miss": {
+          "numerator": 2,
+          "denominator": 20,
+          "fraction": 0.1
+        },
+        "wrist_over_limit": {
+          "numerator": 10,
+          "denominator": 20,
+          "fraction": 0.5
+        },
+        "wrist_deviation_executed": {
+          "numerator": 13,
+          "denominator": 20,
+          "fraction": 0.65
+        },
+        "wrist_deviation_proposed": {
+          "numerator": 13,
+          "denominator": 20,
+          "fraction": 0.65
+        },
+        "freeze_200": {
+          "numerator": 3,
+          "denominator": 20,
+          "fraction": 0.15
+        },
+        "count_exact": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "correct_in_basket": {
+          "total_fruits": 8,
+          "episodes_with_data": 20
+        },
+        "wrong_in_basket": {
+          "total_fruits": 0,
+          "episodes_with_data": 20
+        },
+        "freeze_200_basket_unsuccessful": {
+          "numerator": 3,
+          "denominator": 6,
+          "fraction": 0.5
+        },
+        "start_idle": {
+          "median": 80.0,
+          "observed": 20,
+          "right_censored": 0
+        },
+        "deviation_onset_context": {
+          "carrying_fruit": {
+            "numerator": 2,
+            "denominator": 13,
+            "fraction": 0.15384615384615385
+          },
+          "closed_empty": {
+            "numerator": 1,
+            "denominator": 13,
+            "fraction": 0.07692307692307693
+          },
+          "open_after_basket": {
+            "numerator": 5,
+            "denominator": 13,
+            "fraction": 0.38461538461538464
+          },
+          "open_before_first_detach": {
+            "numerator": 5,
+            "denominator": 13,
+            "fraction": 0.38461538461538464
+          }
+        },
+        "guard_clip_rate": {
+          "any_joint": {
+            "numerator": 0,
+            "denominator": 18616,
+            "fraction": 0.0
+          },
+          "per_joint": [
+            {
+              "numerator": 0,
+              "denominator": 18616,
+              "fraction": 0.0
+            },
+            {
+              "numerator": 0,
+              "denominator": 18616,
+              "fraction": 0.0
+            },
+            {
+              "numerator": 0,
+              "denominator": 18616,
+              "fraction": 0.0
+            },
+            {
+              "numerator": 0,
+              "denominator": 18616,
+              "fraction": 0.0
+            },
+            {
+              "numerator": 0,
+              "denominator": 18616,
+              "fraction": 0.0
+            },
+            {
+              "numerator": 0,
+              "denominator": 18616,
+              "fraction": 0.0
+            },
+            {
+              "numerator": 0,
+              "denominator": 18616,
+              "fraction": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "failed_runs": []
+  },
+  "requires_confirmation_after_G1": true,
+  "next_if_confirmed": "phase5",
+  "postprocessing_fix": {
+    "generated_utc": "2026-11-03T02:26:03.357212+00:00",
+    "cause": "Analyzer excluded physical hold frames because they were history-only, while the controls correctly included them.",
+    "fix": "Keep explicitly declared30-step physical prefix in physical time; validate all clocks, flags and fixed holds. Legacy video-demo exclusion is unchanged.",
+    "old_analyzer_sha256": "db1c7d1d376f1b5d8a70c76508ad11fdea5db5a6300f9bfd5a6aba7a65c05351",
+    "new_analyzer_sha256": "b9e4b5229a189ca344ee3e9f5eb2c4bc150ae6811a4ef1fbb8e1fa902c428025",
+    "original_rollout_files_verified_unchanged": 400,
+    "dev_memory_audits_passed": 80,
+    "dev_audited_policy_decisions": 3638,
+    "training_protocol_verified_unchanged": true,
+    "original_failed_analyses": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/analysis_before_physical_prefix_fix_20261103",
+    "no_policy_or_simulator_reruns_for_dev": true,
+    "no_retraining": true
+  }
+}

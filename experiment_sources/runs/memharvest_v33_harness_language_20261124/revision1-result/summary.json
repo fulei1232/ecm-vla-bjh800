@@ -1,0 +1,128 @@
+{
+  "total": 348,
+  "passed": 335,
+  "distinct_sentences": 174,
+  "failure_checks": {
+    "selection": 12,
+    "settlement": 2,
+    "count": 1
+  },
+  "coverage": {
+    "one_green": {
+      "total": 12,
+      "passed": 12
+    },
+    "two_exact": {
+      "total": 12,
+      "passed": 12
+    },
+    "stop": {
+      "total": 12,
+      "passed": 12
+    },
+    "ripe_limit": {
+      "total": 12,
+      "passed": 12
+    },
+    "two_half": {
+      "total": 12,
+      "passed": 12
+    },
+    "ripe_all": {
+      "total": 12,
+      "passed": 11
+    },
+    "not_ripe": {
+      "total": 12,
+      "passed": 12
+    },
+    "top_two": {
+      "total": 12,
+      "passed": 11
+    },
+    "smallest": {
+      "total": 12,
+      "passed": 12
+    },
+    "height_up": {
+      "total": 12,
+      "passed": 8
+    },
+    "height_down": {
+      "total": 12,
+      "passed": 11
+    },
+    "keep_top": {
+      "total": 12,
+      "passed": 12
+    },
+    "keep_bottom": {
+      "total": 12,
+      "passed": 12
+    },
+    "min_diameter": {
+      "total": 12,
+      "passed": 10
+    },
+    "exclusive_diameter": {
+      "total": 12,
+      "passed": 10
+    },
+    "diameter_range": {
+      "total": 12,
+      "passed": 12
+    },
+    "fallback_two": {
+      "total": 12,
+      "passed": 12
+    },
+    "no_fallback": {
+      "total": 12,
+      "passed": 11
+    },
+    "green_big": {
+      "total": 12,
+      "passed": 12
+    },
+    "mix_colors": {
+      "total": 12,
+      "passed": 12
+    },
+    "explicit_order": {
+      "total": 12,
+      "passed": 12
+    },
+    "reverse_mention": {
+      "total": 12,
+      "passed": 12
+    },
+    "keep_ids": {
+      "total": 12,
+      "passed": 12
+    },
+    "named_after_free": {
+      "total": 12,
+      "passed": 11
+    },
+    "unknown": {
+      "total": 12,
+      "passed": 12
+    },
+    "scar_exclusion": {
+      "total": 12,
+      "passed": 12
+    },
+    "min_two": {
+      "total": 12,
+      "passed": 12
+    },
+    "update_stop": {
+      "total": 12,
+      "passed": 12
+    },
+    "update_largest": {
+      "total": 12,
+      "passed": 12
+    }
+  }
+}

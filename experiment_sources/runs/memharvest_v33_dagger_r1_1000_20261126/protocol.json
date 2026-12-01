@@ -1,0 +1,53 @@
+{
+  "round": 1,
+  "method": "intervention DAgger",
+  "accepted_goal": 1000,
+  "learner_checkpoint": 20000,
+  "gripper": "cradle",
+  "old_test_exclusion_m": 0.02,
+  "learner": "real SAM dynamic anchors; S policy; 4 actions/chunk; alpha=.5; 10 Hz",
+  "intervention": "stall, off-target closing, or 5/8/12/18 s budget; live continuous handoff",
+  "expert": "simulation-truth IK plus existing physical pick and low-placement controller",
+  "labels": "expert continuation only; no learner prefix actions; 10 Hz absolute joint targets plus jaw",
+  "acceptance": "only intended fruit detached, floor-supported low placement, open and back at rest, no hard collisions",
+  "training_started": false,
+  "evaluation_points_are_not_training_data": true,
+  "isolation_qa": "target >=40 visible pixels, <=10% erased; reject non-target with >=40 unmasked pixels and >10% unmasked; simulator truth only for QA",
+  "pilot_preserved": 50,
+  "distance_bin_quotas": {
+    "20-50": 350,
+    "50-100": 450,
+    "100-150": 200
+  },
+  "max_per_scene": 120,
+  "max_per_target": 150,
+  "candidate_count": 12650,
+  "target_diameter_mm": [
+    50,
+    54,
+    58,
+    62
+  ],
+  "target_colors": [
+    "青",
+    "半熟",
+    "熟红"
+  ],
+  "initial_arm_jitter_rad": 0.025,
+  "min_new_candidate_position_separation_m": 0.006,
+  "directions": "full 3D with frontal preference; physics/perception QA before acceptance",
+  "workers": 24,
+  "policy_gpus": [
+    0,
+    6
+  ],
+  "render_gpu": 5,
+  "large_max_per_scene": 150,
+  "large_scene_cap_reason": "Preserve the 200 large-displacement examples while allowing new large poses in otherwise full scene templates; target-category cap remains 150.",
+  "candidate_extension": {
+    "count": 600,
+    "seed": 202611261001,
+    "reason": "Fill remaining large-displacement quota with new positions",
+    "accepted_before": 991
+  }
+}

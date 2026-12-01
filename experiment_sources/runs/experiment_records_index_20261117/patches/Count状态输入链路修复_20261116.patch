@@ -1,0 +1,87 @@
+--- a/scripts/finetune_event_keyframes.py
++++ b/scripts/finetune_event_keyframes.py
+@@ -50,6 +50,9 @@
+     path = Path(config.checkpoint_dir) / "memory_sampling.json"
+     path.write_text(json.dumps({"frames": sampler.frames, "temporal_index": temporal_index,
+                                 "sampler": sampler.to_dict()}, indent=2))
++    (path.parent / "model_input_config.json").write_text(json.dumps({
++        "discrete_state_input": config.model.discrete_state_input,
++        "max_token_len": config.model.max_token_len}, indent=2))
+ 
+ 
+ def install_sampling_config(train_module, sampler, temporal_index):
+@@ -93,10 +96,17 @@
+     base = _config.get_config("mme_vla_suite")
+     checkpoint = Path(spec["init_checkpoint"])
+     assets = spec.get("assets_dir") or str(checkpoint / "assets")
++    model_input = spec.get("model_input", {})
++    if set(model_input) - {"discrete_state_input", "max_token_len"}:
++        raise ValueError(f"Unknown model input settings: {model_input}")
++    if "discrete_state_input" in model_input and type(model_input["discrete_state_input"]) is not bool:
++        raise ValueError("discrete_state_input must be a boolean")
++    if "max_token_len" in model_input and (type(model_input["max_token_len"]) is not int or model_input["max_token_len"] <= 0):
++        raise ValueError("max_token_len must be a positive integer")
+     return dataclasses.replace(
+         base,
+         exp_name=spec["arm"],
+-        model=dataclasses.replace(base.model, use_history=True, history_config=HISTORY_CONFIG),
++        model=dataclasses.replace(base.model, use_history=True, history_config=HISTORY_CONFIG, **model_input),
+         data=dataclasses.replace(base.data, assets=_config.AssetsConfig(assets_dir=assets, asset_id="robomme")),
+         weight_loader=weight_loaders.CheckpointWeightLoader(str(checkpoint / "params")),
+         lr_schedule=_optimizer.CosineDecaySchedule(warmup_steps=t["warmup_steps"], peak_lr=t["peak_lr"],
+--- a/scripts/overnight_r12/serve.py
++++ b/scripts/overnight_r12/serve.py
+@@ -10,6 +10,7 @@
+ Usage: serve.py --checkpoint <dir> --port <p> --context <file>
+ """
+ import argparse
++import dataclasses
+ import json
+ import os
+ from pathlib import Path
+@@ -37,6 +38,20 @@
+     return settings
+ 
+ 
++def model_input_settings(checkpoint):
++    path = Path(checkpoint).parent / 'model_input_config.json'
++    if not path.exists():
++        return None  # Legacy checkpoints retain their original state-blind input contract.
++    settings = json.loads(path.read_text())
++    if set(settings) != {'discrete_state_input', 'max_token_len'}:
++        raise ValueError(f'Invalid model input settings: {settings}')
++    if type(settings['discrete_state_input']) is not bool:
++        raise ValueError('discrete_state_input must be a boolean')
++    if type(settings['max_token_len']) is not int or settings['max_token_len'] <= 0:
++        raise ValueError('max_token_len must be a positive integer')
++    return settings
++
++
+ def main():
+     p = argparse.ArgumentParser()
+     p.add_argument('--checkpoint', required=True)
+@@ -44,7 +59,9 @@
+     p.add_argument('--context', type=Path, required=True)
+     a = p.parse_args()
+     sampling = sampling_settings(a.checkpoint)
++    model_input = model_input_settings(a.checkpoint)
+     print('Checkpoint memory sampling:', sampling, flush=True)
++    print('Checkpoint model input:', model_input, flush=True)
+     spec = importlib.util.spec_from_file_location('official_server_entry', POLICY / 'scripts/serve_policy.py')
+     entry = importlib.util.module_from_spec(spec)
+     sys.modules[spec.name] = entry
+@@ -52,7 +69,13 @@
+     factory = entry.create_policy
+ 
+     def instrument(args):
+-        policy = factory(args)
++        if model_input is None:
++            policy = factory(args)
++        else:
++            config = entry._config.get_config(args.policy.config)
++            config = dataclasses.replace(config, model=dataclasses.replace(config.model, **model_input))
++            policy = entry._policy_config.create_trained_policy(
++                config, args.policy.dir, default_prompt=args.default_prompt, seed=args.seed)
+         state = {'memory': 'uniform', 'trace': None}
+         original_reset = policy.reset
+ 

@@ -1,0 +1,86 @@
+{
+  "phase": "finished",
+  "job": "232205-a9c2f67b",
+  "events": [
+    "解析指令",
+    "规约已通过校验",
+    "执行采摘 · Apple_005",
+    "核验 · Apple_005 · 离开果位，交付未确认",
+    "完成结算"
+  ],
+  "revision": 112,
+  "report": {
+    "version": 1,
+    "state": "finished",
+    "constraints": [
+      {
+        "group": 0,
+        "required": 1,
+        "delivered": [],
+        "deficit": 1,
+        "status": "violated"
+      }
+    ],
+    "unverified": [],
+    "wrong_fruit": [],
+    "success": false,
+    "delivered": [],
+    "attempts": 1,
+    "retries": 0,
+    "previous_instructions": []
+  },
+  "basket": [],
+  "fruit": [
+    {
+      "id": "Apple_001",
+      "diameter_mm": 50,
+      "color": "半熟"
+    },
+    {
+      "id": "Apple_002",
+      "diameter_mm": 58,
+      "color": "半熟"
+    },
+    {
+      "id": "Apple_003",
+      "diameter_mm": 62,
+      "color": "半熟"
+    },
+    {
+      "id": "Apple_004",
+      "diameter_mm": 50,
+      "color": "熟红"
+    },
+    {
+      "id": "Apple_005",
+      "diameter_mm": 58,
+      "color": "熟红"
+    },
+    {
+      "id": "Apple_007",
+      "diameter_mm": 62,
+      "color": "熟红"
+    }
+  ],
+  "film": true,
+  "error": null,
+  "scenes": [
+    "L1-A",
+    "L1-B",
+    "L1-C",
+    "L2-A",
+    "L2-B",
+    "L2-C",
+    "L3-A",
+    "L3-B",
+    "L3-C",
+    "L4-A",
+    "L4-B",
+    "L4-C",
+    "L5-A",
+    "L5-B",
+    "L5-C"
+  ],
+  "pending": null,
+  "execution_mode": "vla"
+}

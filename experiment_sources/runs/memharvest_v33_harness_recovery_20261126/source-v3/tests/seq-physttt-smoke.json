@@ -1,0 +1,89 @@
+{
+  "health": {
+    "status": "ok",
+    "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_seq_physttt_selfcheck_20261128/train/checkpoints/20000",
+    "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_seq_physttt_selfcheck_20261128/train/assets",
+    "action_horizon": 20,
+    "num_steps": 10,
+    "arch": "SeqPhysTTT-SelfCheck-pi0.5",
+    "use_physttt": true,
+    "use_rel_prefix": true,
+    "use_ph_fm": true,
+    "use_seq_physttt": true,
+    "use_self_check": true
+  },
+  "gpu": 5,
+  "port": 23859,
+  "inputs": "synthetic RGB, encoder state, observed-anchor fields; no GT",
+  "action_shape": [
+    20,
+    8
+  ],
+  "all_finite": true,
+  "self_check": [
+    {
+      "gamma_vis": 0.999996542930603,
+      "p_safe_close": 0.12996172904968262,
+      "p_phase": 0.0003722944820765406,
+      "d_pred": 0.6379778981208801
+    },
+    {
+      "gamma_vis": 0.999996542930603,
+      "p_safe_close": 0.13186296820640564,
+      "p_phase": 0.00034675851929932833,
+      "d_pred": 0.6360545754432678
+    },
+    {
+      "gamma_vis": 7.610358210285995e-08,
+      "p_safe_close": 0.0022777998819947243,
+      "p_phase": 2.0776512883458054e-06,
+      "d_pred": 0.24287177622318268
+    }
+  ],
+  "latency_ms": [
+    233.16,
+    174.73,
+    174.4,
+    174.37
+  ],
+  "roundtrip_ms": [
+    319.882,
+    352.117,
+    347.374,
+    348.216
+  ],
+  "memory": {
+    "shape": [
+      1,
+      64,
+      64
+    ],
+    "w0_sha256": "a2abadb7ad2bc8a6bf1b23345add5a430fc818853e6d52b41449e729a9ed1c50",
+    "step_sha256": [
+      "2eba7a13d8ce099bb33174bf1925ece685a665240ab39c07ee1d8678caad2de5",
+      "34d294cb8844ab291b23e259fe76afb092b56cb0c47e4bef20c9a10cded8b3d5",
+      "f92ac1365f7193e93486fb4c64f8a9b7a5de3a207ba6f8fa13ea601e0a0d332e",
+      "2eba7a13d8ce099bb33174bf1925ece685a665240ab39c07ee1d8678caad2de5"
+    ],
+    "delta_l2": [
+      0.46738151957173446,
+      0.42064353733575655,
+      1.117773236232931e-08,
+      0.42064353737763255
+    ],
+    "carried_previous_exact": true,
+    "reset_input_w0_exact": true,
+    "model_reset_exact": true,
+    "replay_memory_actions_self_check_exact": true,
+    "independent_session_exact": true
+  },
+  "cleanup": {
+    "base": "ok",
+    "interactive_http": 200,
+    "interactive_pid_alive": true,
+    "gpu5_memory_mib": 1,
+    "temporary_exited": true,
+    "reference_files_unchanged": true,
+    "port_23859_closed": true
+  }
+}

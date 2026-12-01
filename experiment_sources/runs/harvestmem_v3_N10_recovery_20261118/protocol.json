@@ -1,0 +1,302 @@
+{
+  "train": [
+    {
+      "id": 387,
+      "episode": 73,
+      "t": 1270,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "train",
+      "sample_index": 75039,
+      "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+      "seed": 4101168
+    },
+    {
+      "id": 388,
+      "episode": 73,
+      "t": 1407,
+      "k": 10,
+      "N": 10,
+      "label": "stop",
+      "split": "train",
+      "sample_index": 75176,
+      "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+      "seed": 4101168
+    },
+    {
+      "id": 397,
+      "episode": 75,
+      "t": 1286,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "train",
+      "sample_index": 76794,
+      "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+      "seed": 4101200
+    },
+    {
+      "id": 398,
+      "episode": 75,
+      "t": 1424,
+      "k": 10,
+      "N": 10,
+      "label": "stop",
+      "split": "train",
+      "sample_index": 76932,
+      "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+      "seed": 4101200
+    },
+    {
+      "id": 907,
+      "episode": 173,
+      "t": 1266,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "train",
+      "sample_index": 173992,
+      "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+      "seed": 4101168
+    },
+    {
+      "id": 908,
+      "episode": 173,
+      "t": 1404,
+      "k": 10,
+      "N": 10,
+      "label": "stop",
+      "split": "train",
+      "sample_index": 174130,
+      "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+      "seed": 4101168
+    },
+    {
+      "id": 917,
+      "episode": 175,
+      "t": 1286,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "train",
+      "sample_index": 175750,
+      "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+      "seed": 4101200
+    },
+    {
+      "id": 918,
+      "episode": 175,
+      "t": 1425,
+      "k": 10,
+      "N": 10,
+      "label": "stop",
+      "split": "train",
+      "sample_index": 175889,
+      "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+      "seed": 4101200
+    }
+  ],
+  "holdout": [
+    {
+      "id": 1078,
+      "episode": 26,
+      "t": 1505,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "holdout",
+      "sample_index": 25745,
+      "layout_sha256": "e6f8aa9cea0dc84239a8dcae54b3b2d15e164b299cacbe5a2bbab9c8407aa472",
+      "seed": 4100416
+    },
+    {
+      "id": 1079,
+      "episode": 26,
+      "t": 1669,
+      "k": 10,
+      "N": 10,
+      "label": "stop",
+      "split": "holdout",
+      "sample_index": 25909,
+      "layout_sha256": "e6f8aa9cea0dc84239a8dcae54b3b2d15e164b299cacbe5a2bbab9c8407aa472",
+      "seed": 4100416
+    },
+    {
+      "id": 1111,
+      "episode": 46,
+      "t": 1259,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "holdout",
+      "sample_index": 45946,
+      "layout_sha256": "5008f3cd409e1862500cd41d761b9515610bfe5e91a0b32822f3163854b62429",
+      "seed": 4100736
+    },
+    {
+      "id": 1112,
+      "episode": 46,
+      "t": 1396,
+      "k": 10,
+      "N": 10,
+      "label": "stop",
+      "split": "holdout",
+      "sample_index": 46083,
+      "layout_sha256": "5008f3cd409e1862500cd41d761b9515610bfe5e91a0b32822f3163854b62429",
+      "seed": 4100736
+    },
+    {
+      "id": 1135,
+      "episode": 61,
+      "t": 1266,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "holdout",
+      "sample_index": 62545,
+      "layout_sha256": "3e887e986a5d68950970d737553c107933096a50733d4e3bdff80444d5cb08d6",
+      "seed": 4100976
+    },
+    {
+      "id": 1136,
+      "episode": 61,
+      "t": 1403,
+      "k": 10,
+      "N": 10,
+      "label": "stop",
+      "split": "holdout",
+      "sample_index": 62682,
+      "layout_sha256": "3e887e986a5d68950970d737553c107933096a50733d4e3bdff80444d5cb08d6",
+      "seed": 4100976
+    },
+    {
+      "id": 1205,
+      "episode": 126,
+      "t": 1505,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "holdout",
+      "sample_index": 124497,
+      "layout_sha256": "e6f8aa9cea0dc84239a8dcae54b3b2d15e164b299cacbe5a2bbab9c8407aa472",
+      "seed": 4100416
+    },
+    {
+      "id": 1206,
+      "episode": 126,
+      "t": 1688,
+      "k": 10,
+      "N": 10,
+      "label": "stop",
+      "split": "holdout",
+      "sample_index": 124680,
+      "layout_sha256": "e6f8aa9cea0dc84239a8dcae54b3b2d15e164b299cacbe5a2bbab9c8407aa472",
+      "seed": 4100416
+    },
+    {
+      "id": 1238,
+      "episode": 146,
+      "t": 1259,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "holdout",
+      "sample_index": 144837,
+      "layout_sha256": "5008f3cd409e1862500cd41d761b9515610bfe5e91a0b32822f3163854b62429",
+      "seed": 4100736
+    },
+    {
+      "id": 1239,
+      "episode": 146,
+      "t": 1395,
+      "k": 10,
+      "N": 10,
+      "label": "stop",
+      "split": "holdout",
+      "sample_index": 144973,
+      "layout_sha256": "5008f3cd409e1862500cd41d761b9515610bfe5e91a0b32822f3163854b62429",
+      "seed": 4100736
+    },
+    {
+      "id": 1262,
+      "episode": 161,
+      "t": 1266,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "holdout",
+      "sample_index": 161479,
+      "layout_sha256": "3e887e986a5d68950970d737553c107933096a50733d4e3bdff80444d5cb08d6",
+      "seed": 4100976
+    },
+    {
+      "id": 1263,
+      "episode": 161,
+      "t": 1403,
+      "k": 10,
+      "N": 10,
+      "label": "stop",
+      "split": "holdout",
+      "sample_index": 161616,
+      "layout_sha256": "3e887e986a5d68950970d737553c107933096a50733d4e3bdff80444d5cb08d6",
+      "seed": 4100976
+    }
+  ],
+  "base_hash": "4ce4e8a80df1897d8257e510a03d3d4b9dad9237e3b5091c46728695d4ccf20c",
+  "decision_spec": {
+    "window": 16,
+    "continue_away_m": 0.02,
+    "stop_toward_m": -0.0005,
+    "rest_joint_tolerance_rad": 0.05
+  },
+  "initial_checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_fullstop_20261117/checkpoints/full_coverage_1600.npz",
+  "initial_sha256": "ddaf4d0498c09f1de6c0d240d2cacdad01a5cc0291ebe0934a0cd29053e6e2d3",
+  "arms": [
+    "control",
+    "initial",
+    "recovery"
+  ],
+  "stages": [
+    {
+      "total": 400,
+      "updates": 400
+    }
+  ],
+  "seeds": [
+    7,
+    37
+  ],
+  "peak_lr": 0.0001,
+  "batch": 16,
+  "seed": 42,
+  "cases": [
+    {
+      "pair": 6,
+      "event": 917,
+      "seed": 7
+    },
+    {
+      "pair": 12,
+      "event": 907,
+      "seed": 37
+    },
+    {
+      "pair": 14,
+      "event": 917,
+      "seed": 37
+    },
+    {
+      "pair": 15,
+      "event": 918,
+      "seed": 37
+    }
+  ],
+  "source_offsets": [
+    16,
+    32,
+    64
+  ],
+  "treatment": "Each anchor contributes one continue and one stop per update. Each target anchor uses 200 ordinary expert windows plus 200 arm-specific windows; control cycles full trajectory, initial repeats offset0, recovery cycles observed policy deviations with expert supervision. Other anchors identical.",
+  "gate": "Each arm independently qualifies at both seeds8/8 strict pairs, then same frozen arm evaluated on all12 branch holdout anchors at both seeds. No tuning on holdout."
+}

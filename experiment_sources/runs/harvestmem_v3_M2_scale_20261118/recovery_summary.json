@@ -1,0 +1,16 @@
+{
+  "total": 32,
+  "native40": 32,
+  "Ns": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "selection": "query16/32,actual position error>.04 or speed>.05,noheldout",
+  "rate": "initial return .01rad/step;positivehold recovery .001rad/step"
+}

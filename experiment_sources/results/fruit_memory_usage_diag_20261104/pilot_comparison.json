@@ -1,0 +1,56 @@
+{
+  "all_five_bitwise_equal": false,
+  "reuse_G1_seed7": false,
+  "comparisons": [
+    {
+      "bitwise_equal": true,
+      "first_differences": [],
+      "old": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/G1/FruitCount/ep248",
+      "new": "/media/fulei/fuleivla/ecm_vla/results/fruit_memory_usage_diag_20261104/pilot/FruitCount/ep248_seed7",
+      "label": "探索性、非预登记，不改变D5结论，不写入论文"
+    },
+    {
+      "bitwise_equal": false,
+      "first_differences": [
+        "result/outcome",
+        "result/executed_steps",
+        "result/final_in_basket",
+        "result/final_detached",
+        "raw_frames.jsonl/length:479!=1301",
+        "raw_frames.jsonl/31/wrist_sha256",
+        "control_actions.jsonl/length:478!=1300",
+        "control_actions.jsonl/30/action",
+        "policy_actions.jsonl/length:28!=80",
+        "policy_actions.jsonl/0/actions_sha256",
+        "policy_decisions.jsonl/length:28!=80",
+        "policy_decisions.jsonl/1/tensor_sha256"
+      ],
+      "old": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/G1/FruitCount/ep249",
+      "new": "/media/fulei/fuleivla/ecm_vla/results/fruit_memory_usage_diag_20261104/pilot/FruitCount/ep249_seed7",
+      "label": "探索性、非预登记，不改变D5结论，不写入论文"
+    },
+    {
+      "bitwise_equal": true,
+      "first_differences": [],
+      "old": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/G1/FruitOccludedRipe/ep242",
+      "new": "/media/fulei/fuleivla/ecm_vla/results/fruit_memory_usage_diag_20261104/pilot/FruitOccludedRipe/ep242_seed7",
+      "label": "探索性、非预登记，不改变D5结论，不写入论文"
+    },
+    {
+      "bitwise_equal": true,
+      "first_differences": [],
+      "old": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/G1/FruitOccludedRipe/ep254",
+      "new": "/media/fulei/fuleivla/ecm_vla/results/fruit_memory_usage_diag_20261104/pilot/FruitOccludedRipe/ep254_seed7",
+      "label": "探索性、非预登记，不改变D5结论，不写入论文"
+    },
+    {
+      "bitwise_equal": true,
+      "first_differences": [],
+      "old": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/G1/FruitOccludedRipe/ep256",
+      "new": "/media/fulei/fuleivla/ecm_vla/results/fruit_memory_usage_diag_20261104/pilot/FruitOccludedRipe/ep256_seed7",
+      "label": "探索性、非预登记，不改变D5结论，不写入论文"
+    }
+  ],
+  "label": "探索性、非预登记，不改变D5结论，不写入论文",
+  "plan_sha256": "4d3b70073acdf1fd687547d95a3d06a6f5d22276c5d751704054b97bc79317b2"
+}

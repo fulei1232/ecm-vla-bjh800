@@ -1,0 +1,4195 @@
+{
+  "schema": "v-b-protocol-v1",
+  "created": "2026-10-22T10:26:16.700795+00:00",
+  "smoke": false,
+  "config": {
+    "demo_source": "val_planner",
+    "tasks": [
+      "BinFill",
+      "VideoUnmaskSwap",
+      "PatternLock",
+      "PickHighlight"
+    ],
+    "episodes_per_task": 10,
+    "episode_ids": {
+      "start": 20,
+      "stop": 30
+    },
+    "boundaries_per_episode": 3,
+    "min_cutoff_frame": 64,
+    "decision_stride_frames": 16,
+    "partition": {
+      "anchor_slots": 1,
+      "recent_d0_slots": 4
+    },
+    "candidates": {
+      "kemo_peaks": 2,
+      "planner_keyframe": 1,
+      "random": 3,
+      "kemo": {
+        "joint_dims": 7,
+        "window": 16,
+        "peak_left": 8,
+        "peak_right": 4,
+        "min_event_gap_frames": 8
+      }
+    },
+    "interventions": {
+      "k1": "exhaustive",
+      "k2": {
+        "random_sets": 12,
+        "greedy_sets": 2
+      },
+      "k4": {
+        "random_sets": 12,
+        "greedy_sets": 2
+      }
+    },
+    "future": {
+      "offsets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "memory": "freeze_history_refresh_recent",
+      "discount_primary": 0.7,
+      "discount_sensitivity": [
+        0.5,
+        0.85,
+        1.0
+      ]
+    },
+    "loss": {
+      "target": "expert_demo",
+      "action_dims": 8,
+      "store_padded_dims": true,
+      "mc_samples": 16,
+      "tau": "beta_1.5_1_stratified_quantiles",
+      "split_halves": "even_odd",
+      "prefix_kv_cache": true,
+      "compute_dtype": "float32",
+      "checkpoint_restore_dtype": "bfloat16",
+      "matmul_precision": "highest"
+    },
+    "runtime": {
+      "batch_size": 4,
+      "encode_batch_size": 8,
+      "g0b_report": "results/V_B_cached_loss_g0b_fp32.json",
+      "feature_cache": "cache/v_b_features",
+      "model_seed": 7
+    },
+    "references": [
+      "D0_u",
+      "base_u",
+      "hist_off_u"
+    ],
+    "gates": {
+      "identity_gain_abs_max": 0.0,
+      "cached_vs_full_rel_err_max": 0.001
+    },
+    "reliability_thresholds": {
+      "min_tasks": 2,
+      "spearman_brown_median": 0.5,
+      "snr": 1.0,
+      "top1_agreement": {
+        "k1": 0.111,
+        "k2": 0.214,
+        "k4": 0.214
+      },
+      "memory_sensitive_fraction": 0.3,
+      "additivity_slope": [
+        0.5,
+        1.5
+      ]
+    },
+    "positive_gain_thresholds": {
+      "min_tasks": 2,
+      "xfit_rel_mean_ci95_lower": 0.0,
+      "frac_boundaries_xfit_gt_2se": 0.2,
+      "xfit_o0_mean_ci95_lower": 0.0,
+      "bootstrap_cluster": "episode",
+      "bh_q": 0.1
+    },
+    "rerun_on_fail": {
+      "boundaries": 20,
+      "mc_samples": 64
+    }
+  },
+  "checkpoint_path": "/media/fulei/fuleivla/adaptive_evidence_acquisition_20261009/models/perceptual-framesamp-modul/79999",
+  "policy_config": "mme_vla_suite",
+  "openpi_data_home": "/media/fulei/fuleivla/acm_vla/cache/openpi",
+  "g0b_report": "/media/fulei/fuleivla/ecm_vla/results/V_B_cached_loss_g0b_fp32.json",
+  "g0b_sha256": "50795b12f29c54bb9f974fe0868b7aebe649a95afe43f1cadea0cb2fcfff6407",
+  "analysis_python": "/usr/bin/python3.12",
+  "code_sha256": {
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/acm_copy/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/acm_copy/diagnostic_annotations.py": "a24adf25c84bfb3db0479a2c90e8608b4f0b15c9aba6ec938c1b734a83f33cc4",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/acm_copy/diagnostic_logging.py": "53ea502a38497f073c9167edb2f427147fc57fd382fdac7240939400ae6b55b4",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/acm_selection.py": "503e1538554f8d19e9bfdd2687b72d63e8088435ed63afa5cca008b101e917a7",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/cached_flow_loss.py": "93ce9cf15d15ee66cb11a3c30a85b3f9b777451b3cca97ca271bfc0e2aac6847",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/demo_source.py": "434f53af81c71436b000aa8231e43004eb9a515b034682ab37636f86c36d948c",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/matched_controls.py": "44f3e744083c51fe9a8f9c220ede208d0de491184b2c4d9606850907fee0ab51",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/online_variants.py": "54f37cc2ad43339a90fb7f729eda24cbc953561bdc3b4ef0bbb610bc5643bc3c",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/partition.py": "e1d7efe16f713506add09e0f2a6b0f2f63ca7f6a20a221503e69067fecab2e7a",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/phase_balanced_fill.py": "f3a215654466e3657d679fcaf1db80d14233e40f7e5e4f9af7fd3473b32b895e",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/probe_analysis.py": "b066fbee65ce9b3a22b3c717969755ba01be6fe7030f26563334d34f6af185b5",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/probe_design.py": "13d362509b828b67548f00a50279348119f118287cfb58606592519a1a059e2f",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/teacher_probe.py": "46dccffb026cbcb98fe0f706d5f6624205f36f2e07c31153387fc72501bb426b",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/v_a_logger.py": "d8e0eb42546409ed96657b45e19c3be2f99e992a93472366ce0c55b1084c203d",
+    "/media/fulei/fuleivla/ecm_vla/scripts/run_v_b_teacher_probe.py": "737e7d51b5e0a983fc13237b589c3e0c6289c8e12e57a158da6f97ab4397422a",
+    "/media/fulei/fuleivla/ecm_vla/scripts/v_b_table_io.py": "2841f56552c61eda5f466a8ecd6a1e515f67fd982b55ca45999c29c7b34516e2",
+    "/media/fulei/fuleivla/ecm_vla/scripts/analyze_v_b.py": "cdc62cd84f23f89f495c3e26e31dc20b025dc678b639b130971220fc07565ef4",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/shared/mem_buffer.py": "ed37406c663cc9be9035cbadb2b961ad2babcc26d7fb8883535aaff1698efef7",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/models/integration/history_pi0.py": "a48dbfd412268a4ee689e10e6a6fd26c044eaa2b03cea8c075e2a34de49c4e57",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/models/integration/history_gemma.py": "a4882087a74b52b08a7a002a2a8bf7d64324af3ff05daf99c15a17f30bab60d1"
+  },
+  "manifest_provenance": {
+    "BinFill/20": {
+      "manifest_sha256": "a66cfa40d55e0c5b7603bcf35e406fcb9b00f68a4a83c764f8859c26d31cb500",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/BinFill/hdf5_files/BinFill_ep20_seed1042000.h5",
+      "h5_sha256": "2c24481f1e8e72ef11cc2cb1eac66c1fe4e1f459e87d76a9d31a150332029892"
+    },
+    "BinFill/21": {
+      "manifest_sha256": "e8876339b432780f800c4f3b08851daa28985343210e585ddfb1c3bf7ba8bca7",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/BinFill/hdf5_files/BinFill_ep21_seed1042100.h5",
+      "h5_sha256": "69bc4a7702b909bec97b9bef18cbea192449288171758262bb4959786e927bc1"
+    },
+    "BinFill/22": {
+      "manifest_sha256": "8c006f1d3b8a0bbc1015fe5441d6cdeba5d662da922d83c719224f83113a3ca9",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/BinFill/hdf5_files/BinFill_ep22_seed1042200.h5",
+      "h5_sha256": "086c5e56472177228b485ac47118ab9bdba89841999529edbe0f35003e8796ad"
+    },
+    "BinFill/23": {
+      "manifest_sha256": "ddb4b513e219ab8eac6e2ba8ced7539089fcc1b0c36bff775201d99080796108",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/BinFill/hdf5_files/BinFill_ep23_seed1042300.h5",
+      "h5_sha256": "f54073dda67db7f5521c49b45da1c8ba0f9a1ed78c33e411cae67d3dc99d0e00"
+    },
+    "BinFill/24": {
+      "manifest_sha256": "ee45add8edef047f3adfcca10079fdad362b15e59c02337284d12ca537a3a179",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/BinFill/hdf5_files/BinFill_ep24_seed1042400.h5",
+      "h5_sha256": "217a9d66b2d6e34fce0f85a3fe724fc08d38458240833eaefff42c7841f26b3d"
+    },
+    "BinFill/25": {
+      "manifest_sha256": "8a4642571421b8608a192b137417421f72dc00abcf1601dcdcfe4b44b3057abf",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/BinFill/hdf5_files/BinFill_ep25_seed1042500.h5",
+      "h5_sha256": "13fa3d3a8e4dd93112a8157dd8c8c10a27a2b86e2ccf9a8c35eabc138863cfb4"
+    },
+    "BinFill/26": {
+      "manifest_sha256": "616518b5aeb989efe0da55d8833b834caee126f69bd3838bad7782c83102df06",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/BinFill/hdf5_files/BinFill_ep26_seed1042600.h5",
+      "h5_sha256": "69bacb0f2a1c15b23170b5c3922eaa395b9d9d1914998366e7c037c068f1b9fd"
+    },
+    "BinFill/27": {
+      "manifest_sha256": "604bfec0b80861b0deb18fbd54f6783186e0a344f75ad2e339878d38779d0332",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/BinFill/hdf5_files/BinFill_ep27_seed1042700.h5",
+      "h5_sha256": "afd3f730261072fb44e1506efd810b45494af047fbd6637dbac8a3d017003a73"
+    },
+    "BinFill/28": {
+      "manifest_sha256": "1cd07f1591ee931c4ab65562a58391b4ecee296f78f12152ddcac6a43a38e632",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/BinFill/hdf5_files/BinFill_ep28_seed1042800.h5",
+      "h5_sha256": "16a1208989e2e24049dae9794d8f90c7b43ea1ef79650a0ef13d1eebe6233885"
+    },
+    "BinFill/29": {
+      "manifest_sha256": "acbdff9ffec4eed3df3132cbfbfc19b75b420ac47ddca2617181f5da0ebc1397",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/BinFill/hdf5_files/BinFill_ep29_seed1042900.h5",
+      "h5_sha256": "75fbadaa0fc9f6e300c27f81f3c0728561f265ded4808273844ac80fab41c3d3"
+    },
+    "VideoUnmaskSwap/20": {
+      "manifest_sha256": "feb04f76ca51a45ca60f99e83a0343c438afdb304fe1b39f5fd05adcf022ef7a",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/VideoUnmaskSwap/hdf5_files/VideoUnmaskSwap_ep20_seed1052000.h5",
+      "h5_sha256": "c3e2c78782407895c4744b98b8d9508f23d2e8585d30e37d1cd471cb05661953"
+    },
+    "VideoUnmaskSwap/21": {
+      "manifest_sha256": "275b41844dd06be711d4aa17a2a7a9c273a6ec4c007a6fc2a674446867fb3dc4",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/VideoUnmaskSwap/hdf5_files/VideoUnmaskSwap_ep21_seed1052100.h5",
+      "h5_sha256": "85f06a8154b564de63978f668a457be294d81ffaf6fc4f5fe57514ec8447b55d"
+    },
+    "VideoUnmaskSwap/22": {
+      "manifest_sha256": "8fb4013842e9d340d130e545292a97da709b90ae8df25188a429c5961c81cea9",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/VideoUnmaskSwap/hdf5_files/VideoUnmaskSwap_ep22_seed1052200.h5",
+      "h5_sha256": "501357aa30bb2d2d61e820d70d7f308d43637c49ebb555ed8767a40702d3af73"
+    },
+    "VideoUnmaskSwap/23": {
+      "manifest_sha256": "269d87bd0c3968968fb687d9cf4e44441a93d00a7db577affdd080c396ad1135",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/VideoUnmaskSwap/hdf5_files/VideoUnmaskSwap_ep23_seed1052300.h5",
+      "h5_sha256": "b7868c3a801dd0d4e45f7dda61dd8c1c0a8d45269d732ab89f787a3bc99464d3"
+    },
+    "VideoUnmaskSwap/24": {
+      "manifest_sha256": "44870694f055d6a58a36380db711b941a77bd2678b005946e9428eaa90643cf3",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/VideoUnmaskSwap/hdf5_files/VideoUnmaskSwap_ep24_seed1052400.h5",
+      "h5_sha256": "d0790665b37dcef89085b4f8cd27f972b4f82d3a89452ecd37598f7aed878f2c"
+    },
+    "VideoUnmaskSwap/25": {
+      "manifest_sha256": "85205835946078c03d99bad14959d6578949e1c32af902ef4a46d9a06f64f824",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/VideoUnmaskSwap/hdf5_files/VideoUnmaskSwap_ep25_seed1052500.h5",
+      "h5_sha256": "18c4ba50ed9b767c78f72b6f72009eb2a6f228bc2f27ca30c609ae9bad587dfa"
+    },
+    "VideoUnmaskSwap/26": {
+      "manifest_sha256": "c526e72959c7cfeaaef61345b2c9cd8a088b498a23070e57dba24b091da230ae",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/VideoUnmaskSwap/hdf5_files/VideoUnmaskSwap_ep26_seed1052600.h5",
+      "h5_sha256": "acbf578eb32fe7cf1334f877383631feb528f8fa0e22e10f1152208d9a1952e9"
+    },
+    "VideoUnmaskSwap/27": {
+      "manifest_sha256": "675276d2b59127037ce4e2b903c8695bafaa5005d73b6f49aceb8d5daf1b64d6",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/VideoUnmaskSwap/hdf5_files/VideoUnmaskSwap_ep27_seed1052700.h5",
+      "h5_sha256": "5f1e799d63eb4ef32c01a18a70e207641ba76756aa7483d49eb8914db3ae77b7"
+    },
+    "VideoUnmaskSwap/28": {
+      "manifest_sha256": "b233eba6265ca6a30540d0de3a6a83cd857076e17eead9642da386a91b525ce9",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/VideoUnmaskSwap/hdf5_files/VideoUnmaskSwap_ep28_seed1052800.h5",
+      "h5_sha256": "93e5435b5610a9153bd86ee46335869dec119ec434b5feba391bed1e103f4243"
+    },
+    "VideoUnmaskSwap/29": {
+      "manifest_sha256": "9309dc1b54cc4247d50e3ef7cf968632a9f860580d442daa649dea5531e5d5bd",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/VideoUnmaskSwap/hdf5_files/VideoUnmaskSwap_ep29_seed1052900.h5",
+      "h5_sha256": "e75c6aaa6e3d242132f36dab0bd409f90e8e59413b580aa350762eb4689117d8"
+    },
+    "PatternLock/20": {
+      "manifest_sha256": "e98cc10c0d489a1d5819a842fcf560e960dece5224257165ce5139d2d948c8db",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/PatternLock/hdf5_files/PatternLock_ep20_seed1152000.h5",
+      "h5_sha256": "0571d65363c0c68cc460cea3e0a516a4630aadcd92a153f0e5bcbcf5cea75055"
+    },
+    "PatternLock/21": {
+      "manifest_sha256": "412e29f9a687cec87808a963d4850fcb9a3a65128b9f6059dc4af99b7dc36b6c",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/PatternLock/hdf5_files/PatternLock_ep21_seed1152100.h5",
+      "h5_sha256": "4ae801c1aba89c9dee48e23d7179f80d5a74254959b91345372474d6a981dcb6"
+    },
+    "PatternLock/22": {
+      "manifest_sha256": "1bed18d66bb340bcb2ce65408f12eca994b7756c9b62082ce1d496ff9f3edf48",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/PatternLock/hdf5_files/PatternLock_ep22_seed1152200.h5",
+      "h5_sha256": "3859ed026f6119578ac79ca2a7a2e321e1cb18969ddc1acde4c9fbbbb9483800"
+    },
+    "PatternLock/23": {
+      "manifest_sha256": "ca18781d4c493014e0fb40f67928d91584ffc2a3fa790b878d7c8ba0b3a5d351",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/PatternLock/hdf5_files/PatternLock_ep23_seed1152300.h5",
+      "h5_sha256": "ceef250f8f794b6762d80758ec1b329e8daa1334fc3d42559bdba3673ff6bc16"
+    },
+    "PatternLock/24": {
+      "manifest_sha256": "38360e97f629587e67b506dbecfdf1112afe8f95c5570707469f17e08256069b",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/PatternLock/hdf5_files/PatternLock_ep24_seed1152400.h5",
+      "h5_sha256": "d56acf0501a8aef5730ec5e7d4d9d10b7a54c03f2c5f3f932ace727dd9a1996b"
+    },
+    "PatternLock/25": {
+      "manifest_sha256": "cc2bf007ef59b828ceb597f825d5be779d5cce1c128f3d73438a2450cbc98974",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/PatternLock/hdf5_files/PatternLock_ep25_seed1152500.h5",
+      "h5_sha256": "2b2b2f7524baa3447620fd152f1d0bdd3d7787629247e9fc484fbdc3e1418cda"
+    },
+    "PatternLock/26": {
+      "manifest_sha256": "d4e45fb6b71babda3a375ccda2f895f928a33f5cbc4b484917e462e4ead27d5e",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/PatternLock/hdf5_files/PatternLock_ep26_seed1152600.h5",
+      "h5_sha256": "159fb37a841077baf99243f659a1a79550f5fed2c27f829c1b3113dee40eaeeb"
+    },
+    "PatternLock/27": {
+      "manifest_sha256": "a3aabe9ac96ed7f4261e410584c58f98005b4ca263ea4d872a5ab6b1879ca65d",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/PatternLock/hdf5_files/PatternLock_ep27_seed1152700.h5",
+      "h5_sha256": "f9e77e94fbefa3b2ba3baff68e787ece9f34dbf98334807a0ad3bc815fb53880"
+    },
+    "PatternLock/28": {
+      "manifest_sha256": "da77c2bad7ffa5040db7f4800367005e04507ffb6649940cdc6ae11f69a044fd",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/PatternLock/hdf5_files/PatternLock_ep28_seed1152800.h5",
+      "h5_sha256": "5bbb9472ccab4cdec17f91ad8274b97e225b85968680eb11620f0435bf14799a"
+    },
+    "PatternLock/29": {
+      "manifest_sha256": "00a12f45846debb1c1eb6ce8acbb7f27d6fdf77e357bf1cce5908c131f3ca75b",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/PatternLock/hdf5_files/PatternLock_ep29_seed1152900.h5",
+      "h5_sha256": "83c940a99f14ef98370bf48548a9f2be51d58854123bedaa66d5d2ac2489f664"
+    },
+    "PickHighlight/20": {
+      "manifest_sha256": "663e2bb6623cf3f573524ed7e1da9e66bb286560d835a1eea2932bc1fcaf7ff2",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/PickHighlight/hdf5_files/PickHighlight_ep20_seed1122000.h5",
+      "h5_sha256": "22b8c9883dd01c93d841ce86ece91700fb6bcc2168639b07de0ad699a6eb79f6"
+    },
+    "PickHighlight/21": {
+      "manifest_sha256": "904415bf107154416d23b6e402e8bc1122b2b5a4843c284b1b9b42ff85e7a6cf",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/PickHighlight/hdf5_files/PickHighlight_ep21_seed1122100.h5",
+      "h5_sha256": "182e8039ebd46029b6968e7cdb442ea55364bedac7e3c69cd1e92b253f0270cd"
+    },
+    "PickHighlight/22": {
+      "manifest_sha256": "4d0cd4e2c294fc69d37e2814a5314c9b35e1c9a4fdf87230d305943772407c95",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/PickHighlight/hdf5_files/PickHighlight_ep22_seed1122200.h5",
+      "h5_sha256": "f7d2cf8db406d14ebd27c13f63513bc2cad47d28bee662403bc9b36be95763d9"
+    },
+    "PickHighlight/23": {
+      "manifest_sha256": "395a7f60375fae038883dbb7a4f10ecf0fc19def4fc52f3c1e94a6f1c8415332",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/PickHighlight/hdf5_files/PickHighlight_ep23_seed1122300.h5",
+      "h5_sha256": "98ab93b2d01c98a5088706ed96ef6489418805b40aa39a1803767110d06939f6"
+    },
+    "PickHighlight/24": {
+      "manifest_sha256": "445fdd114d73da16391e87cf52bdc95b27848b296615bc4446686a37c3eead25",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/PickHighlight/hdf5_files/PickHighlight_ep24_seed1122400.h5",
+      "h5_sha256": "449df8129ace5366cbc49e77310adceb30009a980a25e401c2ff97df93d79691"
+    },
+    "PickHighlight/25": {
+      "manifest_sha256": "82d7184e1ddb54a98c3df00216aa05ddba1c0ed703cff8ba72fd902416e0ad24",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/PickHighlight/hdf5_files/PickHighlight_ep25_seed1122500.h5",
+      "h5_sha256": "807df59d59e9e61fb8828e9dd4c74a440c294f940c34d8e4ec151f562f0d6d26"
+    },
+    "PickHighlight/26": {
+      "manifest_sha256": "d04db42b909d520b8e0aa10b9a607adbee8dcb601f82bd4e7f1c1f729bdbacfb",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/PickHighlight/hdf5_files/PickHighlight_ep26_seed1122601.h5",
+      "h5_sha256": "a989d61da775e958032a3fa4fb0a7701184b20a747c45bc92d45eb39b7b1f565"
+    },
+    "PickHighlight/27": {
+      "manifest_sha256": "111581233e93cec99898307d7d244abd564a50dfb829a073124ec70fc2d487f1",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/PickHighlight/hdf5_files/PickHighlight_ep27_seed1122700.h5",
+      "h5_sha256": "d27e6511fad552205ec941d096ef413324ecab02a995b7a554a8b2dc96510b51"
+    },
+    "PickHighlight/28": {
+      "manifest_sha256": "ce5e80c5bc847f6598ea02b383a702f052186f58d48e1dc7b7f578c4e69ed29f",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/PickHighlight/hdf5_files/PickHighlight_ep28_seed1122800.h5",
+      "h5_sha256": "9a0dc0c18e4a194461d2b0e062f5f78213a2a16beef7545bba9c205a89d2829e"
+    },
+    "PickHighlight/29": {
+      "manifest_sha256": "cda1e86f03b7bd5be85918c31c0baabdb38260373187fb72cd803fc2f1272403",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/PickHighlight/hdf5_files/PickHighlight_ep29_seed1122900.h5",
+      "h5_sha256": "ea37b9f43b1cc942f4499d204f5c72a5e76a1a80571a29cb2c3e9d3bcaac4710"
+    }
+  },
+  "plan": [
+    {
+      "task": "BinFill",
+      "episode_id": 20,
+      "cutoff": 64,
+      "candidates": [
+        {
+          "frame_id": 5,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 27,
+          "kind": "random",
+          "saliency": 0.9631958533409382
+        },
+        {
+          "frame_id": 42,
+          "kind": "random",
+          "saliency": 0.955799013467624
+        }
+      ],
+      "candidate_shortfall": 3
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 20,
+      "cutoff": 128,
+      "candidates": [
+        {
+          "frame_id": 9,
+          "kind": "random",
+          "saliency": 0.9991917410101696
+        },
+        {
+          "frame_id": 62,
+          "kind": "kemo_peak",
+          "saliency": 0.9960802216105582,
+          "prominence": 0.003814075873434297
+        },
+        {
+          "frame_id": 88,
+          "kind": "random",
+          "saliency": 0.993889375172578
+        },
+        {
+          "frame_id": 92,
+          "kind": "kemo_peak",
+          "saliency": 0.9976279682856841,
+          "prominence": 0.004565636340883139
+        },
+        {
+          "frame_id": 93,
+          "kind": "random",
+          "saliency": 0.9976211518780391
+        }
+      ],
+      "candidate_shortfall": 1
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 20,
+      "cutoff": 224,
+      "candidates": [
+        {
+          "frame_id": 38,
+          "kind": "random",
+          "saliency": 0.9519936619791863
+        },
+        {
+          "frame_id": 62,
+          "kind": "kemo_peak",
+          "saliency": 0.9960802216105582,
+          "prominence": 0.003814075873434297
+        },
+        {
+          "frame_id": 90,
+          "kind": "random",
+          "saliency": 0.9964504549225981
+        },
+        {
+          "frame_id": 92,
+          "kind": "kemo_peak",
+          "saliency": 0.9976279682856841,
+          "prominence": 0.004565636340883139
+        },
+        {
+          "frame_id": 133,
+          "kind": "random",
+          "saliency": 0.9763857404098029
+        },
+        {
+          "frame_id": 181,
+          "kind": "planner_keyframe",
+          "saliency": 0.9857253149742438
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 21,
+      "cutoff": 96,
+      "candidates": [
+        {
+          "frame_id": 48,
+          "kind": "random",
+          "saliency": 0.961972593043077
+        },
+        {
+          "frame_id": 56,
+          "kind": "random",
+          "saliency": 0.9826115491228542
+        },
+        {
+          "frame_id": 57,
+          "kind": "random",
+          "saliency": 0.985053388617294
+        }
+      ],
+      "candidate_shortfall": 3
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 21,
+      "cutoff": 304,
+      "candidates": [
+        {
+          "frame_id": 44,
+          "kind": "random",
+          "saliency": 0.9536112586903378
+        },
+        {
+          "frame_id": 99,
+          "kind": "kemo_peak",
+          "saliency": 0.996228751540099,
+          "prominence": 0.005227186793355321
+        },
+        {
+          "frame_id": 174,
+          "kind": "random",
+          "saliency": 0.9978763859933858
+        },
+        {
+          "frame_id": 185,
+          "kind": "random",
+          "saliency": 0.9884355327359166
+        },
+        {
+          "frame_id": 199,
+          "kind": "planner_keyframe",
+          "saliency": 0.9785252020270452
+        },
+        {
+          "frame_id": 247,
+          "kind": "kemo_peak",
+          "saliency": 0.9963530446225941,
+          "prominence": 0.004803122448984731
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 21,
+      "cutoff": 512,
+      "candidates": [
+        {
+          "frame_id": 136,
+          "kind": "random",
+          "saliency": 0.9896016021298438
+        },
+        {
+          "frame_id": 250,
+          "kind": "random",
+          "saliency": 0.9949175232099785
+        },
+        {
+          "frame_id": 303,
+          "kind": "kemo_peak",
+          "saliency": 0.9915642887787419,
+          "prominence": 0.0046053075019596434
+        },
+        {
+          "frame_id": 407,
+          "kind": "kemo_peak",
+          "saliency": 0.9978197920206403,
+          "prominence": 0.004291380834224978
+        },
+        {
+          "frame_id": 435,
+          "kind": "random",
+          "saliency": 0.9971887115672153
+        },
+        {
+          "frame_id": 460,
+          "kind": "planner_keyframe",
+          "saliency": 0.9860225219594287
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 22,
+      "cutoff": 80,
+      "candidates": [
+        {
+          "frame_id": 27,
+          "kind": "random",
+          "saliency": 0.9649402839723457
+        },
+        {
+          "frame_id": 50,
+          "kind": "random",
+          "saliency": 0.9577641144035233
+        },
+        {
+          "frame_id": 53,
+          "kind": "random",
+          "saliency": 0.9644825273919541
+        },
+        {
+          "frame_id": 70,
+          "kind": "kemo_peak",
+          "saliency": 0.9981621778481502,
+          "prominence": 0.0037085626286617046
+        }
+      ],
+      "candidate_shortfall": 2
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 22,
+      "cutoff": 224,
+      "candidates": [
+        {
+          "frame_id": 70,
+          "kind": "kemo_peak_fallback",
+          "saliency": 0.9981621778481502,
+          "prominence": 0.0037085626286617046
+        },
+        {
+          "frame_id": 85,
+          "kind": "random",
+          "saliency": 0.9686615447611095
+        },
+        {
+          "frame_id": 107,
+          "kind": "random",
+          "saliency": 0.9945006512400307
+        },
+        {
+          "frame_id": 109,
+          "kind": "kemo_peak",
+          "saliency": 0.9958721761873073,
+          "prominence": 0.005784688613668765
+        },
+        {
+          "frame_id": 155,
+          "kind": "random",
+          "saliency": 0.9687162625225698
+        },
+        {
+          "frame_id": 185,
+          "kind": "kemo_peak",
+          "saliency": 0.9965251691944463,
+          "prominence": 0.004519878213817163
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 22,
+      "cutoff": 384,
+      "candidates": [
+        {
+          "frame_id": 22,
+          "kind": "random",
+          "saliency": 0.9790359578638722
+        },
+        {
+          "frame_id": 107,
+          "kind": "random",
+          "saliency": 0.9945006512400307
+        },
+        {
+          "frame_id": 109,
+          "kind": "kemo_peak",
+          "saliency": 0.9958721761873073,
+          "prominence": 0.005784688613668765
+        },
+        {
+          "frame_id": 176,
+          "kind": "random",
+          "saliency": 0.9819799425276501
+        },
+        {
+          "frame_id": 305,
+          "kind": "planner_keyframe",
+          "saliency": 0.9832409778599625
+        },
+        {
+          "frame_id": 339,
+          "kind": "kemo_peak",
+          "saliency": 0.9956232724022338,
+          "prominence": 0.005512363062135317
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 23,
+      "cutoff": 160,
+      "candidates": [
+        {
+          "frame_id": 11,
+          "kind": "random",
+          "saliency": 0.9978216149127225
+        },
+        {
+          "frame_id": 18,
+          "kind": "random",
+          "saliency": 0.9881777609150072
+        },
+        {
+          "frame_id": 106,
+          "kind": "kemo_peak",
+          "saliency": 0.9983870608572563,
+          "prominence": 0.004134994730883301
+        },
+        {
+          "frame_id": 128,
+          "kind": "planner_keyframe",
+          "saliency": 0.972431567281843
+        },
+        {
+          "frame_id": 131,
+          "kind": "random",
+          "saliency": 0.9795954034888257
+        },
+        {
+          "frame_id": 137,
+          "kind": "kemo_peak",
+          "saliency": 0.9878248851600413,
+          "prominence": 0.004888655350399285
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 23,
+      "cutoff": 464,
+      "candidates": [
+        {
+          "frame_id": 7,
+          "kind": "random",
+          "saliency": 0.9999135122456568
+        },
+        {
+          "frame_id": 172,
+          "kind": "kemo_peak",
+          "saliency": 0.9962538690291461,
+          "prominence": 0.0051522141406550315
+        },
+        {
+          "frame_id": 202,
+          "kind": "kemo_peak",
+          "saliency": 0.9962902538065997,
+          "prominence": 0.005423060802084323
+        },
+        {
+          "frame_id": 315,
+          "kind": "random",
+          "saliency": 0.9714186281879378
+        },
+        {
+          "frame_id": 349,
+          "kind": "planner_keyframe",
+          "saliency": 0.9785833312406728
+        },
+        {
+          "frame_id": 395,
+          "kind": "random",
+          "saliency": 0.9766698744826255
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 23,
+      "cutoff": 768,
+      "candidates": [
+        {
+          "frame_id": 172,
+          "kind": "kemo_peak",
+          "saliency": 0.9962538690291461,
+          "prominence": 0.0051522141406550315
+        },
+        {
+          "frame_id": 202,
+          "kind": "kemo_peak",
+          "saliency": 0.9962902538065997,
+          "prominence": 0.005423060802084323
+        },
+        {
+          "frame_id": 208,
+          "kind": "random",
+          "saliency": 0.9889909259249469
+        },
+        {
+          "frame_id": 283,
+          "kind": "random",
+          "saliency": 0.9760135194363748
+        },
+        {
+          "frame_id": 488,
+          "kind": "random",
+          "saliency": 0.9750297017278683
+        },
+        {
+          "frame_id": 651,
+          "kind": "planner_keyframe",
+          "saliency": 0.9783123654696748
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 24,
+      "cutoff": 64,
+      "candidates": [
+        {
+          "frame_id": 1,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 23,
+          "kind": "random",
+          "saliency": 0.9764104507514091
+        },
+        {
+          "frame_id": 40,
+          "kind": "random",
+          "saliency": 0.9653677862327787
+        }
+      ],
+      "candidate_shortfall": 3
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 24,
+      "cutoff": 128,
+      "candidates": [
+        {
+          "frame_id": 15,
+          "kind": "random",
+          "saliency": 0.9937880750947584
+        },
+        {
+          "frame_id": 96,
+          "kind": "random",
+          "saliency": 0.9834976209518161
+        },
+        {
+          "frame_id": 101,
+          "kind": "random",
+          "saliency": 0.980613246877191
+        },
+        {
+          "frame_id": 105,
+          "kind": "planner_keyframe",
+          "saliency": 0.9847723097400776
+        },
+        {
+          "frame_id": 112,
+          "kind": "kemo_peak",
+          "saliency": 0.9924037820350707,
+          "prominence": 0.0036200379901317747
+        }
+      ],
+      "candidate_shortfall": 1
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 24,
+      "cutoff": 224,
+      "candidates": [
+        {
+          "frame_id": 5,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 19,
+          "kind": "random",
+          "saliency": 0.9862027212359412
+        },
+        {
+          "frame_id": 112,
+          "kind": "kemo_peak",
+          "saliency": 0.9924037820350707,
+          "prominence": 0.0036200379901317747
+        },
+        {
+          "frame_id": 126,
+          "kind": "random",
+          "saliency": 0.9657056046220313
+        },
+        {
+          "frame_id": 145,
+          "kind": "kemo_peak",
+          "saliency": 0.9961970898085821,
+          "prominence": 0.00413152230376701
+        },
+        {
+          "frame_id": 167,
+          "kind": "planner_keyframe",
+          "saliency": 0.9856281888080821
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 25,
+      "cutoff": 64,
+      "candidates": [
+        {
+          "frame_id": 17,
+          "kind": "random",
+          "saliency": 0.989631335196368
+        },
+        {
+          "frame_id": 21,
+          "kind": "random",
+          "saliency": 0.9801639372503232
+        },
+        {
+          "frame_id": 42,
+          "kind": "random",
+          "saliency": 0.9686568257885929
+        },
+        {
+          "frame_id": 56,
+          "kind": "kemo_peak",
+          "saliency": 0.9962944536674075,
+          "prominence": 0.004789290548602998
+        }
+      ],
+      "candidate_shortfall": 2
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 25,
+      "cutoff": 128,
+      "candidates": [
+        {
+          "frame_id": 22,
+          "kind": "random",
+          "saliency": 0.9774556610239039
+        },
+        {
+          "frame_id": 32,
+          "kind": "random",
+          "saliency": 0.9589703598495077
+        },
+        {
+          "frame_id": 56,
+          "kind": "kemo_peak",
+          "saliency": 0.9962944536674075,
+          "prominence": 0.004789290548602998
+        },
+        {
+          "frame_id": 85,
+          "kind": "kemo_peak",
+          "saliency": 0.9966011168690246,
+          "prominence": 0.004366555803678396
+        },
+        {
+          "frame_id": 102,
+          "kind": "planner_keyframe",
+          "saliency": 0.9812024075033766
+        },
+        {
+          "frame_id": 112,
+          "kind": "random",
+          "saliency": 0.9874522894872099
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 25,
+      "cutoff": 224,
+      "candidates": [
+        {
+          "frame_id": 47,
+          "kind": "random",
+          "saliency": 0.9814999856552687
+        },
+        {
+          "frame_id": 56,
+          "kind": "kemo_peak",
+          "saliency": 0.9962944536674075,
+          "prominence": 0.004789290548602998
+        },
+        {
+          "frame_id": 85,
+          "kind": "kemo_peak",
+          "saliency": 0.9966011168690246,
+          "prominence": 0.004366555803678396
+        },
+        {
+          "frame_id": 90,
+          "kind": "random",
+          "saliency": 0.9921135258495516
+        },
+        {
+          "frame_id": 170,
+          "kind": "planner_keyframe",
+          "saliency": 0.9876143912356584
+        },
+        {
+          "frame_id": 176,
+          "kind": "random",
+          "saliency": 0.9938985219510047
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 26,
+      "cutoff": 64,
+      "candidates": [
+        {
+          "frame_id": 9,
+          "kind": "random",
+          "saliency": 0.9991528495472133
+        },
+        {
+          "frame_id": 25,
+          "kind": "random",
+          "saliency": 0.9692456564892865
+        },
+        {
+          "frame_id": 40,
+          "kind": "random",
+          "saliency": 0.9631603868762623
+        }
+      ],
+      "candidate_shortfall": 3
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 26,
+      "cutoff": 192,
+      "candidates": [
+        {
+          "frame_id": 4,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 53,
+          "kind": "random",
+          "saliency": 0.993074028573369
+        },
+        {
+          "frame_id": 58,
+          "kind": "kemo_peak",
+          "saliency": 0.9980330683756595,
+          "prominence": 0.004153231428972282
+        },
+        {
+          "frame_id": 88,
+          "kind": "kemo_peak",
+          "saliency": 0.9967465775214864,
+          "prominence": 0.00428534944615222
+        },
+        {
+          "frame_id": 103,
+          "kind": "random",
+          "saliency": 0.9798655945527364
+        },
+        {
+          "frame_id": 157,
+          "kind": "planner_keyframe",
+          "saliency": 0.9778869242290674
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 26,
+      "cutoff": 336,
+      "candidates": [
+        {
+          "frame_id": 110,
+          "kind": "random",
+          "saliency": 0.9872989269238291
+        },
+        {
+          "frame_id": 196,
+          "kind": "kemo_peak",
+          "saliency": 0.9950988424710078,
+          "prominence": 0.0059208076545815835
+        },
+        {
+          "frame_id": 222,
+          "kind": "kemo_peak",
+          "saliency": 0.9963954175559443,
+          "prominence": 0.005115200893978433
+        },
+        {
+          "frame_id": 255,
+          "kind": "random",
+          "saliency": 0.9780141678539559
+        },
+        {
+          "frame_id": 295,
+          "kind": "random",
+          "saliency": 0.974168960102484
+        },
+        {
+          "frame_id": 300,
+          "kind": "planner_keyframe",
+          "saliency": 0.9783249118886326
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 27,
+      "cutoff": 160,
+      "candidates": [
+        {
+          "frame_id": 7,
+          "kind": "random",
+          "saliency": 0.9999145394687807
+        },
+        {
+          "frame_id": 42,
+          "kind": "random",
+          "saliency": 0.9506542119836482
+        },
+        {
+          "frame_id": 65,
+          "kind": "kemo_peak",
+          "saliency": 0.9968666785773169,
+          "prominence": 0.004546721643485241
+        },
+        {
+          "frame_id": 119,
+          "kind": "planner_keyframe",
+          "saliency": 0.9755426926954895
+        },
+        {
+          "frame_id": 128,
+          "kind": "kemo_peak",
+          "saliency": 0.9890269808820068,
+          "prominence": 0.004689855725468317
+        },
+        {
+          "frame_id": 130,
+          "kind": "random",
+          "saliency": 0.9883559688872737
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 27,
+      "cutoff": 496,
+      "candidates": [
+        {
+          "frame_id": 155,
+          "kind": "random",
+          "saliency": 0.9656520054153994
+        },
+        {
+          "frame_id": 197,
+          "kind": "random",
+          "saliency": 0.9873746429424641
+        },
+        {
+          "frame_id": 235,
+          "kind": "kemo_peak",
+          "saliency": 0.9955520942951172,
+          "prominence": 0.005204798968786228
+        },
+        {
+          "frame_id": 340,
+          "kind": "planner_keyframe",
+          "saliency": 0.9788298276212223
+        },
+        {
+          "frame_id": 389,
+          "kind": "kemo_peak",
+          "saliency": 0.9952028244082062,
+          "prominence": 0.005858225611109491
+        },
+        {
+          "frame_id": 431,
+          "kind": "random",
+          "saliency": 0.9902463003753919
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 27,
+      "cutoff": 816,
+      "candidates": [
+        {
+          "frame_id": 197,
+          "kind": "random",
+          "saliency": 0.9873746429424641
+        },
+        {
+          "frame_id": 231,
+          "kind": "random",
+          "saliency": 0.9914333878883287
+        },
+        {
+          "frame_id": 389,
+          "kind": "kemo_peak",
+          "saliency": 0.9952028244082062,
+          "prominence": 0.005858225611109491
+        },
+        {
+          "frame_id": 464,
+          "kind": "kemo_peak",
+          "saliency": 0.9898719026782116,
+          "prominence": 0.006026480441997717
+        },
+        {
+          "frame_id": 620,
+          "kind": "random",
+          "saliency": 0.9869869983507834
+        },
+        {
+          "frame_id": 673,
+          "kind": "planner_keyframe",
+          "saliency": 0.9863928615059007
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 28,
+      "cutoff": 80,
+      "candidates": [
+        {
+          "frame_id": 29,
+          "kind": "random",
+          "saliency": 0.9589357128799035
+        },
+        {
+          "frame_id": 55,
+          "kind": "random",
+          "saliency": 0.9796057830497285
+        },
+        {
+          "frame_id": 58,
+          "kind": "random",
+          "saliency": 0.9871194264386158
+        },
+        {
+          "frame_id": 66,
+          "kind": "kemo_peak",
+          "saliency": 0.9977369472963717,
+          "prominence": 0.00398293163104213
+        }
+      ],
+      "candidate_shortfall": 2
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 28,
+      "cutoff": 240,
+      "candidates": [
+        {
+          "frame_id": 17,
+          "kind": "random",
+          "saliency": 0.990628317669791
+        },
+        {
+          "frame_id": 33,
+          "kind": "random",
+          "saliency": 0.9503509186569031
+        },
+        {
+          "frame_id": 43,
+          "kind": "random",
+          "saliency": 0.9504460288240353
+        },
+        {
+          "frame_id": 103,
+          "kind": "kemo_peak",
+          "saliency": 0.997552430493619,
+          "prominence": 0.005273381036063118
+        },
+        {
+          "frame_id": 138,
+          "kind": "kemo_peak",
+          "saliency": 0.9930899837631467,
+          "prominence": 0.0047080357485198565
+        },
+        {
+          "frame_id": 211,
+          "kind": "planner_keyframe",
+          "saliency": 0.9840092291900207
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 28,
+      "cutoff": 400,
+      "candidates": [
+        {
+          "frame_id": 138,
+          "kind": "kemo_peak",
+          "saliency": 0.9930899837631467,
+          "prominence": 0.0047080357485198565
+        },
+        {
+          "frame_id": 186,
+          "kind": "kemo_peak",
+          "saliency": 0.996648311476032,
+          "prominence": 0.004322209973731006
+        },
+        {
+          "frame_id": 203,
+          "kind": "random",
+          "saliency": 0.9725723060219047
+        },
+        {
+          "frame_id": 228,
+          "kind": "random",
+          "saliency": 0.9903348607438269
+        },
+        {
+          "frame_id": 235,
+          "kind": "random",
+          "saliency": 0.9750586850519375
+        },
+        {
+          "frame_id": 308,
+          "kind": "planner_keyframe",
+          "saliency": 0.9800763440704916
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 29,
+      "cutoff": 112,
+      "candidates": [
+        {
+          "frame_id": 82,
+          "kind": "random",
+          "saliency": 0.9693512186046342
+        },
+        {
+          "frame_id": 89,
+          "kind": "random",
+          "saliency": 0.9601203550797796
+        },
+        {
+          "frame_id": 94,
+          "kind": "random",
+          "saliency": 0.9667642484941905
+        }
+      ],
+      "candidate_shortfall": 3
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 29,
+      "cutoff": 320,
+      "candidates": [
+        {
+          "frame_id": 21,
+          "kind": "random",
+          "saliency": 0.9819047646522245
+        },
+        {
+          "frame_id": 107,
+          "kind": "kemo_peak",
+          "saliency": 0.995170942374767,
+          "prominence": 0.0046192142031031835
+        },
+        {
+          "frame_id": 166,
+          "kind": "random",
+          "saliency": 0.9514055341111574
+        },
+        {
+          "frame_id": 181,
+          "kind": "random",
+          "saliency": 0.9874811997487782
+        },
+        {
+          "frame_id": 214,
+          "kind": "planner_keyframe",
+          "saliency": 0.9857574190797236
+        },
+        {
+          "frame_id": 281,
+          "kind": "kemo_peak",
+          "saliency": 0.9963674050275756,
+          "prominence": 0.004921447258499079
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 29,
+      "cutoff": 528,
+      "candidates": [
+        {
+          "frame_id": 107,
+          "kind": "kemo_peak",
+          "saliency": 0.995170942374767,
+          "prominence": 0.0046192142031031835
+        },
+        {
+          "frame_id": 109,
+          "kind": "random",
+          "saliency": 0.9934436062877064
+        },
+        {
+          "frame_id": 281,
+          "kind": "kemo_peak",
+          "saliency": 0.9963674050275756,
+          "prominence": 0.004921447258499079
+        },
+        {
+          "frame_id": 314,
+          "kind": "random",
+          "saliency": 0.9760402442185565
+        },
+        {
+          "frame_id": 456,
+          "kind": "random",
+          "saliency": 0.9766526577591977
+        },
+        {
+          "frame_id": 465,
+          "kind": "planner_keyframe",
+          "saliency": 0.9861926680356058
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 20,
+      "cutoff": 184,
+      "candidates": [
+        {
+          "frame_id": 9,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 34,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 107,
+          "kind": "random",
+          "saliency": 1.0
+        }
+      ],
+      "candidate_shortfall": 3
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 20,
+      "cutoff": 216,
+      "candidates": [
+        {
+          "frame_id": 124,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 144,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 168,
+          "kind": "planner_keyframe",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 189,
+          "kind": "random",
+          "saliency": 0.9821374489303605
+        }
+      ],
+      "candidate_shortfall": 2
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 20,
+      "cutoff": 248,
+      "candidates": [
+        {
+          "frame_id": 55,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 59,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 76,
+          "kind": "random",
+          "saliency": 1.0
+        }
+      ],
+      "candidate_shortfall": 3
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 21,
+      "cutoff": 184,
+      "candidates": [
+        {
+          "frame_id": 8,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 128,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 161,
+          "kind": "random",
+          "saliency": 1.0
+        }
+      ],
+      "candidate_shortfall": 3
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 21,
+      "cutoff": 216,
+      "candidates": [
+        {
+          "frame_id": 93,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 115,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 133,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 168,
+          "kind": "planner_keyframe",
+          "saliency": 1.0
+        }
+      ],
+      "candidate_shortfall": 2
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 21,
+      "cutoff": 248,
+      "candidates": [
+        {
+          "frame_id": 102,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 157,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 193,
+          "kind": "random",
+          "saliency": 0.97235742595546
+        },
+        {
+          "frame_id": 223,
+          "kind": "kemo_peak",
+          "saliency": 0.996458431501933,
+          "prominence": 0.004291723919950141
+        }
+      ],
+      "candidate_shortfall": 2
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 22,
+      "cutoff": 130,
+      "candidates": [
+        {
+          "frame_id": 47,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 78,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 105,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 114,
+          "kind": "planner_keyframe",
+          "saliency": 1.0
+        }
+      ],
+      "candidate_shortfall": 2
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 22,
+      "cutoff": 178,
+      "candidates": [
+        {
+          "frame_id": 49,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 90,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 136,
+          "kind": "random",
+          "saliency": 0.977125554996957
+        }
+      ],
+      "candidate_shortfall": 3
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 22,
+      "cutoff": 210,
+      "candidates": [
+        {
+          "frame_id": 10,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 45,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 46,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 114,
+          "kind": "planner_keyframe",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 171,
+          "kind": "kemo_peak",
+          "saliency": 0.9977412530406258,
+          "prominence": 0.004400799727129812
+        }
+      ],
+      "candidate_shortfall": 1
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 23,
+      "cutoff": 264,
+      "candidates": [
+        {
+          "frame_id": 49,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 125,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 130,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 216,
+          "kind": "planner_keyframe",
+          "saliency": 1.0
+        }
+      ],
+      "candidate_shortfall": 2
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 23,
+      "cutoff": 344,
+      "candidates": [
+        {
+          "frame_id": 41,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 168,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 175,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 216,
+          "kind": "planner_keyframe",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 271,
+          "kind": "kemo_peak",
+          "saliency": 0.9964939909241806,
+          "prominence": 0.004323079857126322
+        },
+        {
+          "frame_id": 300,
+          "kind": "kemo_peak",
+          "saliency": 0.9980905157666469,
+          "prominence": 0.004033548303970624
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 23,
+      "cutoff": 424,
+      "candidates": [
+        {
+          "frame_id": 85,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 260,
+          "kind": "random",
+          "saliency": 0.9775268026660934
+        },
+        {
+          "frame_id": 271,
+          "kind": "kemo_peak",
+          "saliency": 0.9964939909241806,
+          "prominence": 0.004323079857126322
+        },
+        {
+          "frame_id": 293,
+          "kind": "random",
+          "saliency": 0.9900840455151941
+        },
+        {
+          "frame_id": 357,
+          "kind": "kemo_peak",
+          "saliency": 0.9985920087620902,
+          "prominence": 0.0034295698586968015
+        },
+        {
+          "frame_id": 370,
+          "kind": "planner_keyframe",
+          "saliency": 0.9880932604586009
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 24,
+      "cutoff": 162,
+      "candidates": [
+        {
+          "frame_id": 42,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 63,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 91,
+          "kind": "random",
+          "saliency": 1.0
+        }
+      ],
+      "candidate_shortfall": 3
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 24,
+      "cutoff": 242,
+      "candidates": [
+        {
+          "frame_id": 87,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 100,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 114,
+          "kind": "planner_keyframe",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 169,
+          "kind": "kemo_peak",
+          "saliency": 0.9963668314529623,
+          "prominence": 0.004683930241623946
+        },
+        {
+          "frame_id": 173,
+          "kind": "random",
+          "saliency": 0.9935232079288393
+        },
+        {
+          "frame_id": 201,
+          "kind": "kemo_peak",
+          "saliency": 0.9981631646291238,
+          "prominence": 0.00360293626919328
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 24,
+      "cutoff": 322,
+      "candidates": [
+        {
+          "frame_id": 144,
+          "kind": "random",
+          "saliency": 0.9581587327206305
+        },
+        {
+          "frame_id": 169,
+          "kind": "kemo_peak",
+          "saliency": 0.9963668314529623,
+          "prominence": 0.004683930241623946
+        },
+        {
+          "frame_id": 180,
+          "kind": "random",
+          "saliency": 0.97987065431035
+        },
+        {
+          "frame_id": 181,
+          "kind": "random",
+          "saliency": 0.9783784736702099
+        },
+        {
+          "frame_id": 231,
+          "kind": "kemo_peak",
+          "saliency": 0.9941046867259725,
+          "prominence": 0.004538629689738838
+        },
+        {
+          "frame_id": 272,
+          "kind": "planner_keyframe",
+          "saliency": 0.9859350057392446
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 25,
+      "cutoff": 162,
+      "candidates": [
+        {
+          "frame_id": 6,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 45,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 51,
+          "kind": "random",
+          "saliency": 1.0
+        }
+      ],
+      "candidate_shortfall": 3
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 25,
+      "cutoff": 242,
+      "candidates": [
+        {
+          "frame_id": 64,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 67,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 90,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 114,
+          "kind": "planner_keyframe",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 172,
+          "kind": "kemo_peak",
+          "saliency": 0.9977863360894809,
+          "prominence": 0.004040847787923574
+        },
+        {
+          "frame_id": 203,
+          "kind": "kemo_peak",
+          "saliency": 0.9963556633758516,
+          "prominence": 0.004925524256490843
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 25,
+      "cutoff": 322,
+      "candidates": [
+        {
+          "frame_id": 17,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 46,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 203,
+          "kind": "kemo_peak",
+          "saliency": 0.9963556633758516,
+          "prominence": 0.004925524256490843
+        },
+        {
+          "frame_id": 231,
+          "kind": "kemo_peak",
+          "saliency": 0.9924916691793406,
+          "prominence": 0.00489902512389373
+        },
+        {
+          "frame_id": 242,
+          "kind": "random",
+          "saliency": 0.9775804871191264
+        },
+        {
+          "frame_id": 276,
+          "kind": "planner_keyframe",
+          "saliency": 0.983913467353934
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 26,
+      "cutoff": 130,
+      "candidates": [
+        {
+          "frame_id": 13,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 36,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 68,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 114,
+          "kind": "planner_keyframe",
+          "saliency": 1.0
+        }
+      ],
+      "candidate_shortfall": 2
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 26,
+      "cutoff": 162,
+      "candidates": [
+        {
+          "frame_id": 11,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 113,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 143,
+          "kind": "random",
+          "saliency": 0.9592357525396733
+        }
+      ],
+      "candidate_shortfall": 3
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 26,
+      "cutoff": 210,
+      "candidates": [
+        {
+          "frame_id": 114,
+          "kind": "planner_keyframe",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 150,
+          "kind": "random",
+          "saliency": 0.9554561838490048
+        },
+        {
+          "frame_id": 154,
+          "kind": "random",
+          "saliency": 0.9602554833862226
+        },
+        {
+          "frame_id": 171,
+          "kind": "random",
+          "saliency": 0.9973823255750655
+        },
+        {
+          "frame_id": 173,
+          "kind": "kemo_peak",
+          "saliency": 0.9985155958601565,
+          "prominence": 0.004282030800770831
+        }
+      ],
+      "candidate_shortfall": 1
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 27,
+      "cutoff": 264,
+      "candidates": [
+        {
+          "frame_id": 36,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 98,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 185,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 216,
+          "kind": "planner_keyframe",
+          "saliency": 1.0
+        }
+      ],
+      "candidate_shortfall": 2
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 27,
+      "cutoff": 360,
+      "candidates": [
+        {
+          "frame_id": 126,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 193,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 201,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 216,
+          "kind": "planner_keyframe",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 277,
+          "kind": "kemo_peak",
+          "saliency": 0.997244506776603,
+          "prominence": 0.003488745058458753
+        },
+        {
+          "frame_id": 312,
+          "kind": "kemo_peak",
+          "saliency": 0.9982396186203437,
+          "prominence": 0.003112015677078639
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 27,
+      "cutoff": 456,
+      "candidates": [
+        {
+          "frame_id": 11,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 321,
+          "kind": "random",
+          "saliency": 0.9859404408331626
+        },
+        {
+          "frame_id": 341,
+          "kind": "random",
+          "saliency": 0.9903755379028023
+        },
+        {
+          "frame_id": 376,
+          "kind": "kemo_peak",
+          "saliency": 0.9961957128390658,
+          "prominence": 0.004949990550416561
+        },
+        {
+          "frame_id": 390,
+          "kind": "planner_keyframe",
+          "saliency": 0.9827674696990514
+        },
+        {
+          "frame_id": 402,
+          "kind": "kemo_peak",
+          "saliency": 0.9963762255550921,
+          "prominence": 0.0036870439598002402
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 28,
+      "cutoff": 130,
+      "candidates": [
+        {
+          "frame_id": 26,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 35,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 98,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 114,
+          "kind": "planner_keyframe",
+          "saliency": 1.0
+        }
+      ],
+      "candidate_shortfall": 2
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 28,
+      "cutoff": 178,
+      "candidates": [
+        {
+          "frame_id": 79,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 135,
+          "kind": "random",
+          "saliency": 0.9813981719049784
+        },
+        {
+          "frame_id": 147,
+          "kind": "random",
+          "saliency": 0.9574176973621619
+        }
+      ],
+      "candidate_shortfall": 3
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 28,
+      "cutoff": 210,
+      "candidates": [
+        {
+          "frame_id": 15,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 114,
+          "kind": "planner_keyframe",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 143,
+          "kind": "random",
+          "saliency": 0.9616556137845962
+        },
+        {
+          "frame_id": 163,
+          "kind": "random",
+          "saliency": 0.9840855215557021
+        },
+        {
+          "frame_id": 174,
+          "kind": "kemo_peak",
+          "saliency": 0.9986305053948142,
+          "prominence": 0.003146707421146089
+        }
+      ],
+      "candidate_shortfall": 1
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 29,
+      "cutoff": 216,
+      "candidates": [
+        {
+          "frame_id": 68,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 88,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 168,
+          "kind": "planner_keyframe",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 185,
+          "kind": "random",
+          "saliency": 0.9903208589566389
+        }
+      ],
+      "candidate_shortfall": 2
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 29,
+      "cutoff": 296,
+      "candidates": [
+        {
+          "frame_id": 15,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 49,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 158,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 168,
+          "kind": "planner_keyframe",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 262,
+          "kind": "kemo_peak",
+          "saliency": 0.9962894935465901,
+          "prominence": 0.0050533643418956276
+        }
+      ],
+      "candidate_shortfall": 1
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 29,
+      "cutoff": 376,
+      "candidates": [
+        {
+          "frame_id": 15,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 21,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 172,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 262,
+          "kind": "kemo_peak",
+          "saliency": 0.9962894935465901,
+          "prominence": 0.0050533643418956276
+        },
+        {
+          "frame_id": 290,
+          "kind": "kemo_peak",
+          "saliency": 0.9894486919387506,
+          "prominence": 0.004490694561818165
+        },
+        {
+          "frame_id": 332,
+          "kind": "planner_keyframe",
+          "saliency": 0.983218200170074
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PatternLock",
+      "episode_id": 21,
+      "cutoff": 79,
+      "candidates": [
+        {
+          "frame_id": 26,
+          "kind": "random",
+          "saliency": 0.979382463603675
+        },
+        {
+          "frame_id": 36,
+          "kind": "random",
+          "saliency": 0.9856384598576688
+        },
+        {
+          "frame_id": 62,
+          "kind": "kemo_peak",
+          "saliency": 0.9878724574116785,
+          "prominence": 0.002641120910290673
+        },
+        {
+          "frame_id": 70,
+          "kind": "random",
+          "saliency": 0.9517586931188401
+        }
+      ],
+      "candidate_shortfall": 2
+    },
+    {
+      "task": "PatternLock",
+      "episode_id": 21,
+      "cutoff": 95,
+      "candidates": [
+        {
+          "frame_id": 47,
+          "kind": "random",
+          "saliency": 0.9933932814635401
+        },
+        {
+          "frame_id": 54,
+          "kind": "random",
+          "saliency": 0.9859383118588757
+        },
+        {
+          "frame_id": 62,
+          "kind": "kemo_peak",
+          "saliency": 0.9878724574116785,
+          "prominence": 0.002641120910290673
+        },
+        {
+          "frame_id": 63,
+          "kind": "planner_keyframe",
+          "saliency": 0.9473044230363402
+        },
+        {
+          "frame_id": 71,
+          "kind": "random",
+          "saliency": 0.951406892862529
+        },
+        {
+          "frame_id": 78,
+          "kind": "kemo_peak",
+          "saliency": 0.98617192286027,
+          "prominence": 0.03673093139393446
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PatternLock",
+      "episode_id": 21,
+      "cutoff": 111,
+      "candidates": [
+        {
+          "frame_id": 24,
+          "kind": "random",
+          "saliency": 0.9796391473325893
+        },
+        {
+          "frame_id": 45,
+          "kind": "kemo_peak",
+          "saliency": 0.9942024340973329,
+          "prominence": 0.002813506204544125
+        },
+        {
+          "frame_id": 47,
+          "kind": "random",
+          "saliency": 0.9933932814635401
+        },
+        {
+          "frame_id": 52,
+          "kind": "random",
+          "saliency": 0.9881277845239061
+        },
+        {
+          "frame_id": 62,
+          "kind": "kemo_peak",
+          "saliency": 0.9878724574116785,
+          "prominence": 0.002641120910290673
+        },
+        {
+          "frame_id": 63,
+          "kind": "planner_keyframe",
+          "saliency": 0.9473044230363402
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PatternLock",
+      "episode_id": 22,
+      "cutoff": 78,
+      "candidates": [
+        {
+          "frame_id": 13,
+          "kind": "random",
+          "saliency": 0.9832886077629885
+        },
+        {
+          "frame_id": 36,
+          "kind": "random",
+          "saliency": 0.9919424543567077
+        },
+        {
+          "frame_id": 39,
+          "kind": "random",
+          "saliency": 0.9956732853425696
+        },
+        {
+          "frame_id": 41,
+          "kind": "kemo_peak",
+          "saliency": 0.9967195265078737,
+          "prominence": 0.004093563194586647
+        },
+        {
+          "frame_id": 61,
+          "kind": "kemo_peak",
+          "saliency": 0.987237291192621,
+          "prominence": 0.002781506659102817
+        }
+      ],
+      "candidate_shortfall": 1
+    },
+    {
+      "task": "PatternLock",
+      "episode_id": 22,
+      "cutoff": 94,
+      "candidates": [
+        {
+          "frame_id": 41,
+          "kind": "kemo_peak",
+          "saliency": 0.9967195265078737,
+          "prominence": 0.004093563194586647
+        },
+        {
+          "frame_id": 46,
+          "kind": "random",
+          "saliency": 0.9931583209410227
+        },
+        {
+          "frame_id": 62,
+          "kind": "planner_keyframe",
+          "saliency": 0.9424200147500302
+        },
+        {
+          "frame_id": 65,
+          "kind": "random",
+          "saliency": 0.9453865613936269
+        },
+        {
+          "frame_id": 68,
+          "kind": "random",
+          "saliency": 0.9463838039885545
+        },
+        {
+          "frame_id": 77,
+          "kind": "kemo_peak",
+          "saliency": 0.982294932078192,
+          "prominence": 0.03957475458813575
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PatternLock",
+      "episode_id": 22,
+      "cutoff": 110,
+      "candidates": [
+        {
+          "frame_id": 41,
+          "kind": "kemo_peak",
+          "saliency": 0.9967195265078737,
+          "prominence": 0.004093563194586647
+        },
+        {
+          "frame_id": 54,
+          "kind": "random",
+          "saliency": 0.9843541042454881
+        },
+        {
+          "frame_id": 62,
+          "kind": "planner_keyframe",
+          "saliency": 0.9424200147500302
+        },
+        {
+          "frame_id": 64,
+          "kind": "random",
+          "saliency": 0.9445517265911937
+        },
+        {
+          "frame_id": 77,
+          "kind": "kemo_peak",
+          "saliency": 0.982294932078192,
+          "prominence": 0.03957475458813575
+        },
+        {
+          "frame_id": 79,
+          "kind": "random",
+          "saliency": 0.9794470697169563
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PatternLock",
+      "episode_id": 23,
+      "cutoff": 160,
+      "candidates": [
+        {
+          "frame_id": 2,
+          "kind": "random",
+          "saliency": 0.99872722296491
+        },
+        {
+          "frame_id": 52,
+          "kind": "kemo_peak",
+          "saliency": 0.9970033733589628,
+          "prominence": 0.0038193442426085467
+        },
+        {
+          "frame_id": 86,
+          "kind": "random",
+          "saliency": 0.9859104674229929
+        },
+        {
+          "frame_id": 120,
+          "kind": "planner_keyframe",
+          "saliency": 0.9957459749369352
+        },
+        {
+          "frame_id": 140,
+          "kind": "random",
+          "saliency": 0.9865999034821537
+        },
+        {
+          "frame_id": 143,
+          "kind": "kemo_peak",
+          "saliency": 0.9891971150053405,
+          "prominence": 0.0030636521641238534
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PatternLock",
+      "episode_id": 23,
+      "cutoff": 208,
+      "candidates": [
+        {
+          "frame_id": 34,
+          "kind": "random",
+          "saliency": 0.9812474250886272
+        },
+        {
+          "frame_id": 77,
+          "kind": "kemo_peak",
+          "saliency": 0.993551983660359,
+          "prominence": 0.004137101555093392
+        },
+        {
+          "frame_id": 108,
+          "kind": "random",
+          "saliency": 0.9830463514355581
+        },
+        {
+          "frame_id": 144,
+          "kind": "planner_keyframe",
+          "saliency": 0.9611056240976984
+        },
+        {
+          "frame_id": 159,
+          "kind": "kemo_peak",
+          "saliency": 0.9869950111893442,
+          "prominence": 0.0245627771643796
+        },
+        {
+          "frame_id": 168,
+          "kind": "random",
+          "saliency": 0.9812789246825231
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PatternLock",
+      "episode_id": 23,
+      "cutoff": 256,
+      "candidates": [
+        {
+          "frame_id": 42,
+          "kind": "random",
+          "saliency": 0.9872605415454097
+        },
+        {
+          "frame_id": 89,
+          "kind": "random",
+          "saliency": 0.9830428469168415
+        },
+        {
+          "frame_id": 159,
+          "kind": "kemo_peak",
+          "saliency": 0.9869950111893442,
+          "prominence": 0.0245627771643796
+        },
+        {
+          "frame_id": 193,
+          "kind": "planner_keyframe",
+          "saliency": 0.9948302908855104
+        },
+        {
+          "frame_id": 209,
+          "kind": "random",
+          "saliency": 0.9838440054990494
+        },
+        {
+          "frame_id": 221,
+          "kind": "kemo_peak",
+          "saliency": 0.9935520426462037,
+          "prominence": 0.004137155285456107
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PatternLock",
+      "episode_id": 24,
+      "cutoff": 81,
+      "candidates": [
+        {
+          "frame_id": 1,
+          "kind": "random",
+          "saliency": 0.9993109004191438
+        },
+        {
+          "frame_id": 27,
+          "kind": "random",
+          "saliency": 0.9813538610988317
+        },
+        {
+          "frame_id": 32,
+          "kind": "planner_keyframe",
+          "saliency": 0.986029956752277
+        },
+        {
+          "frame_id": 38,
+          "kind": "kemo_peak",
+          "saliency": 0.9906347590398518,
+          "prominence": 0.002823837731587009
+        },
+        {
+          "frame_id": 61,
+          "kind": "random",
+          "saliency": 0.9838275949836648
+        },
+        {
+          "frame_id": 64,
+          "kind": "kemo_peak",
+          "saliency": 0.9872896469402598,
+          "prominence": 0.005634593576022473
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PatternLock",
+      "episode_id": 24,
+      "cutoff": 97,
+      "candidates": [
+        {
+          "frame_id": 14,
+          "kind": "random",
+          "saliency": 0.9870208419548023
+        },
+        {
+          "frame_id": 32,
+          "kind": "planner_keyframe",
+          "saliency": 0.986029956752277
+        },
+        {
+          "frame_id": 47,
+          "kind": "random",
+          "saliency": 0.9833585098215104
+        },
+        {
+          "frame_id": 64,
+          "kind": "kemo_peak",
+          "saliency": 0.9872896469402598,
+          "prominence": 0.005634593576022473
+        },
+        {
+          "frame_id": 72,
+          "kind": "random",
+          "saliency": 0.9794906353622042
+        },
+        {
+          "frame_id": 80,
+          "kind": "kemo_peak",
+          "saliency": 0.9866139565725414,
+          "prominence": 0.010045976385776645
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PatternLock",
+      "episode_id": 24,
+      "cutoff": 113,
+      "candidates": [
+        {
+          "frame_id": 38,
+          "kind": "kemo_peak",
+          "saliency": 0.9906347590398518,
+          "prominence": 0.002823837731587009
+        },
+        {
+          "frame_id": 56,
+          "kind": "random",
+          "saliency": 0.9782837507233504
+        },
+        {
+          "frame_id": 64,
+          "kind": "kemo_peak",
+          "saliency": 0.9872896469402598,
+          "prominence": 0.005634593576022473
+        },
+        {
+          "frame_id": 74,
+          "kind": "random",
+          "saliency": 0.9782944331423854
+        },
+        {
+          "frame_id": 78,
+          "kind": "random",
+          "saliency": 0.9741950552354596
+        },
+        {
+          "frame_id": 97,
+          "kind": "planner_keyframe",
+          "saliency": 0.9860300338504926
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PatternLock",
+      "episode_id": 26,
+      "cutoff": 183,
+      "candidates": [
+        {
+          "frame_id": 37,
+          "kind": "random",
+          "saliency": 0.9826420882471626
+        },
+        {
+          "frame_id": 93,
+          "kind": "kemo_peak",
+          "saliency": 0.9962922342881829,
+          "prominence": 0.003970538967115078
+        },
+        {
+          "frame_id": 133,
+          "kind": "random",
+          "saliency": 0.9924677635369279
+        },
+        {
+          "frame_id": 150,
+          "kind": "kemo_peak",
+          "saliency": 0.993040488718033,
+          "prominence": 0.004774280842249401
+        },
+        {
+          "frame_id": 151,
+          "kind": "planner_keyframe",
+          "saliency": 0.9587820758414448
+        },
+        {
+          "frame_id": 158,
+          "kind": "random",
+          "saliency": 0.9595290762420453
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PatternLock",
+      "episode_id": 26,
+      "cutoff": 231,
+      "candidates": [
+        {
+          "frame_id": 51,
+          "kind": "random",
+          "saliency": 0.9970557851062678
+        },
+        {
+          "frame_id": 58,
+          "kind": "random",
+          "saliency": 0.9912058726411775
+        },
+        {
+          "frame_id": 97,
+          "kind": "random",
+          "saliency": 0.9937928608117014
+        },
+        {
+          "frame_id": 150,
+          "kind": "kemo_peak",
+          "saliency": 0.993040488718033,
+          "prominence": 0.004774280842249401
+        },
+        {
+          "frame_id": 166,
+          "kind": "kemo_peak",
+          "saliency": 0.9861442450917253,
+          "prominence": 0.030261178123902166
+        },
+        {
+          "frame_id": 198,
+          "kind": "planner_keyframe",
+          "saliency": 0.9940299684531543
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PatternLock",
+      "episode_id": 26,
+      "cutoff": 279,
+      "candidates": [
+        {
+          "frame_id": 37,
+          "kind": "random",
+          "saliency": 0.9826420882471626
+        },
+        {
+          "frame_id": 92,
+          "kind": "random",
+          "saliency": 0.9959215740594635
+        },
+        {
+          "frame_id": 127,
+          "kind": "random",
+          "saliency": 0.9939448722231735
+        },
+        {
+          "frame_id": 150,
+          "kind": "kemo_peak",
+          "saliency": 0.993040488718033,
+          "prominence": 0.004774280842249401
+        },
+        {
+          "frame_id": 166,
+          "kind": "kemo_peak",
+          "saliency": 0.9861442450917253,
+          "prominence": 0.030261178123902166
+        },
+        {
+          "frame_id": 240,
+          "kind": "planner_keyframe",
+          "saliency": 0.9929457113794657
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PatternLock",
+      "episode_id": 27,
+      "cutoff": 109,
+      "candidates": [
+        {
+          "frame_id": 2,
+          "kind": "random",
+          "saliency": 0.9985016322534143
+        },
+        {
+          "frame_id": 62,
+          "kind": "kemo_peak",
+          "saliency": 0.9938273569129946,
+          "prominence": 0.004320699372256209
+        },
+        {
+          "frame_id": 75,
+          "kind": "random",
+          "saliency": 0.9798126490829895
+        },
+        {
+          "frame_id": 81,
+          "kind": "random",
+          "saliency": 0.9772470494819725
+        },
+        {
+          "frame_id": 92,
+          "kind": "kemo_peak",
+          "saliency": 0.9884438399387612,
+          "prominence": 0.005717407243727823
+        },
+        {
+          "frame_id": 93,
+          "kind": "planner_keyframe",
+          "saliency": 0.934155763667414
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PatternLock",
+      "episode_id": 27,
+      "cutoff": 141,
+      "candidates": [
+        {
+          "frame_id": 34,
+          "kind": "random",
+          "saliency": 0.9910363543744387
+        },
+        {
+          "frame_id": 42,
+          "kind": "random",
+          "saliency": 0.9796814998918663
+        },
+        {
+          "frame_id": 92,
+          "kind": "kemo_peak",
+          "saliency": 0.9884438399387612,
+          "prominence": 0.005717407243727823
+        },
+        {
+          "frame_id": 108,
+          "kind": "kemo_peak",
+          "saliency": 0.98594249443536,
+          "prominence": 0.05135560447393972
+        },
+        {
+          "frame_id": 117,
+          "kind": "planner_keyframe",
+          "saliency": 0.9884520244843606
+        },
+        {
+          "frame_id": 121,
+          "kind": "random",
+          "saliency": 0.9927426409861353
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PatternLock",
+      "episode_id": 27,
+      "cutoff": 173,
+      "candidates": [
+        {
+          "frame_id": 76,
+          "kind": "random",
+          "saliency": 0.9789715044960872
+        },
+        {
+          "frame_id": 92,
+          "kind": "kemo_peak",
+          "saliency": 0.9884438399387612,
+          "prominence": 0.005717407243727823
+        },
+        {
+          "frame_id": 108,
+          "kind": "kemo_peak",
+          "saliency": 0.98594249443536,
+          "prominence": 0.05135560447393972
+        },
+        {
+          "frame_id": 143,
+          "kind": "random",
+          "saliency": 0.9787900673503203
+        },
+        {
+          "frame_id": 148,
+          "kind": "random",
+          "saliency": 0.9855475961510143
+        },
+        {
+          "frame_id": 149,
+          "kind": "planner_keyframe",
+          "saliency": 0.9871005014329014
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PatternLock",
+      "episode_id": 29,
+      "cutoff": 115,
+      "candidates": [
+        {
+          "frame_id": 21,
+          "kind": "random",
+          "saliency": 0.9818506659741164
+        },
+        {
+          "frame_id": 42,
+          "kind": "kemo_peak",
+          "saliency": 0.9943481434987714,
+          "prominence": 0.0029711557100874364
+        },
+        {
+          "frame_id": 97,
+          "kind": "random",
+          "saliency": 0.9869918320133312
+        },
+        {
+          "frame_id": 98,
+          "kind": "kemo_peak",
+          "saliency": 0.9878697932998114,
+          "prominence": 0.002650000081249382
+        },
+        {
+          "frame_id": 99,
+          "kind": "planner_keyframe",
+          "saliency": 0.9567631376640671
+        },
+        {
+          "frame_id": 102,
+          "kind": "random",
+          "saliency": 0.9598826405824924
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PatternLock",
+      "episode_id": 29,
+      "cutoff": 147,
+      "candidates": [
+        {
+          "frame_id": 12,
+          "kind": "random",
+          "saliency": 0.9884998078406216
+        },
+        {
+          "frame_id": 15,
+          "kind": "random",
+          "saliency": 0.9870458258162467
+        },
+        {
+          "frame_id": 74,
+          "kind": "planner_keyframe",
+          "saliency": 0.9881083950254587
+        },
+        {
+          "frame_id": 81,
+          "kind": "kemo_peak",
+          "saliency": 0.994199365896256,
+          "prominence": 0.002827874616586401
+        },
+        {
+          "frame_id": 114,
+          "kind": "kemo_peak",
+          "saliency": 0.9870258866371088,
+          "prominence": 0.027660873468352776
+        },
+        {
+          "frame_id": 119,
+          "kind": "random",
+          "saliency": 0.9823027501502953
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PatternLock",
+      "episode_id": 29,
+      "cutoff": 179,
+      "candidates": [
+        {
+          "frame_id": 32,
+          "kind": "random",
+          "saliency": 0.9852938021876289
+        },
+        {
+          "frame_id": 42,
+          "kind": "kemo_peak",
+          "saliency": 0.9943481434987714,
+          "prominence": 0.0029711557100874364
+        },
+        {
+          "frame_id": 74,
+          "kind": "random",
+          "saliency": 0.9881083950254587
+        },
+        {
+          "frame_id": 114,
+          "kind": "kemo_peak",
+          "saliency": 0.9870258866371088,
+          "prominence": 0.027660873468352776
+        },
+        {
+          "frame_id": 131,
+          "kind": "random",
+          "saliency": 0.9852943166838662
+        },
+        {
+          "frame_id": 135,
+          "kind": "planner_keyframe",
+          "saliency": 0.9896135707053804
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 20,
+      "cutoff": 64,
+      "candidates": [
+        {
+          "frame_id": 1,
+          "kind": "random",
+          "saliency": 0.9994306102328133
+        },
+        {
+          "frame_id": 7,
+          "kind": "random",
+          "saliency": 0.9929739503102223
+        },
+        {
+          "frame_id": 36,
+          "kind": "random",
+          "saliency": 0.9505508642202906
+        }
+      ],
+      "candidate_shortfall": 3
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 20,
+      "cutoff": 112,
+      "candidates": [
+        {
+          "frame_id": 23,
+          "kind": "random",
+          "saliency": 0.9600555525615584
+        },
+        {
+          "frame_id": 52,
+          "kind": "random",
+          "saliency": 0.9869754764264382
+        },
+        {
+          "frame_id": 59,
+          "kind": "kemo_peak",
+          "saliency": 0.9962762352271721,
+          "prominence": 0.00432616138618469
+        },
+        {
+          "frame_id": 84,
+          "kind": "random",
+          "saliency": 0.9796214658889817
+        },
+        {
+          "frame_id": 91,
+          "kind": "kemo_peak",
+          "saliency": 0.9911490043834508,
+          "prominence": 0.005310640997618465
+        }
+      ],
+      "candidate_shortfall": 1
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 20,
+      "cutoff": 176,
+      "candidates": [
+        {
+          "frame_id": 6,
+          "kind": "random",
+          "saliency": 0.9942578715928697
+        },
+        {
+          "frame_id": 91,
+          "kind": "kemo_peak",
+          "saliency": 0.9911490043834508,
+          "prominence": 0.005310640997618465
+        },
+        {
+          "frame_id": 97,
+          "kind": "random",
+          "saliency": 0.9816680932103191
+        },
+        {
+          "frame_id": 110,
+          "kind": "planner_keyframe",
+          "saliency": 0.975536191843032
+        },
+        {
+          "frame_id": 116,
+          "kind": "random",
+          "saliency": 0.9902134741258437
+        },
+        {
+          "frame_id": 121,
+          "kind": "kemo_peak",
+          "saliency": 0.9961390145969888,
+          "prominence": 0.004952099571155166
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 21,
+      "cutoff": 64,
+      "candidates": [
+        {
+          "frame_id": 1,
+          "kind": "random",
+          "saliency": 0.9994385713482185
+        },
+        {
+          "frame_id": 29,
+          "kind": "random",
+          "saliency": 0.949231497049079
+        },
+        {
+          "frame_id": 54,
+          "kind": "random",
+          "saliency": 0.9855260313555756
+        }
+      ],
+      "candidate_shortfall": 3
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 21,
+      "cutoff": 112,
+      "candidates": [
+        {
+          "frame_id": 63,
+          "kind": "kemo_peak",
+          "saliency": 0.9979512742352235,
+          "prominence": 0.0037994158129193156
+        },
+        {
+          "frame_id": 66,
+          "kind": "random",
+          "saliency": 0.9959665620858534
+        },
+        {
+          "frame_id": 81,
+          "kind": "random",
+          "saliency": 0.9628620896584521
+        },
+        {
+          "frame_id": 96,
+          "kind": "random",
+          "saliency": 0.9888256994031611
+        },
+        {
+          "frame_id": 99,
+          "kind": "kemo_peak",
+          "saliency": 0.9920429391207218,
+          "prominence": 0.006598176110363063
+        }
+      ],
+      "candidate_shortfall": 1
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 21,
+      "cutoff": 192,
+      "candidates": [
+        {
+          "frame_id": 38,
+          "kind": "random",
+          "saliency": 0.9501123913883669
+        },
+        {
+          "frame_id": 63,
+          "kind": "kemo_peak",
+          "saliency": 0.9979512742352235,
+          "prominence": 0.0037994158129193156
+        },
+        {
+          "frame_id": 98,
+          "kind": "random",
+          "saliency": 0.9916926730531069
+        },
+        {
+          "frame_id": 122,
+          "kind": "planner_keyframe",
+          "saliency": 0.9726681230965247
+        },
+        {
+          "frame_id": 133,
+          "kind": "kemo_peak",
+          "saliency": 0.995859316406494,
+          "prominence": 0.005469799346566773
+        },
+        {
+          "frame_id": 141,
+          "kind": "random",
+          "saliency": 0.9833037713252768
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 22,
+      "cutoff": 64,
+      "candidates": [
+        {
+          "frame_id": 17,
+          "kind": "random",
+          "saliency": 0.9767281774496357
+        },
+        {
+          "frame_id": 29,
+          "kind": "random",
+          "saliency": 0.9498467990281377
+        },
+        {
+          "frame_id": 42,
+          "kind": "random",
+          "saliency": 0.9623283543940186
+        }
+      ],
+      "candidate_shortfall": 3
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 22,
+      "cutoff": 176,
+      "candidates": [
+        {
+          "frame_id": 15,
+          "kind": "random",
+          "saliency": 0.9820926200973547
+        },
+        {
+          "frame_id": 25,
+          "kind": "random",
+          "saliency": 0.9556902217092815
+        },
+        {
+          "frame_id": 59,
+          "kind": "kemo_peak",
+          "saliency": 0.996343971854525,
+          "prominence": 0.004223862043609805
+        },
+        {
+          "frame_id": 91,
+          "kind": "kemo_peak",
+          "saliency": 0.9909109208571275,
+          "prominence": 0.004771889122279438
+        },
+        {
+          "frame_id": 109,
+          "kind": "planner_keyframe",
+          "saliency": 0.974768825045097
+        },
+        {
+          "frame_id": 135,
+          "kind": "random",
+          "saliency": 0.9722359276058793
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 22,
+      "cutoff": 288,
+      "candidates": [
+        {
+          "frame_id": 169,
+          "kind": "kemo_peak",
+          "saliency": 0.9960672431736276,
+          "prominence": 0.005290797902631317
+        },
+        {
+          "frame_id": 173,
+          "kind": "random",
+          "saliency": 0.9929377584079789
+        },
+        {
+          "frame_id": 197,
+          "kind": "kemo_peak",
+          "saliency": 0.9963678059463991,
+          "prominence": 0.004843962869646945
+        },
+        {
+          "frame_id": 201,
+          "kind": "random",
+          "saliency": 0.9935317949840844
+        },
+        {
+          "frame_id": 214,
+          "kind": "planner_keyframe",
+          "saliency": 0.9800415494997889
+        },
+        {
+          "frame_id": 245,
+          "kind": "random",
+          "saliency": 0.9945299628368818
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 23,
+      "cutoff": 96,
+      "candidates": [
+        {
+          "frame_id": 28,
+          "kind": "random",
+          "saliency": 0.9499318475199742
+        },
+        {
+          "frame_id": 56,
+          "kind": "random",
+          "saliency": 0.992564179829394
+        },
+        {
+          "frame_id": 60,
+          "kind": "kemo_peak",
+          "saliency": 0.996192367651236,
+          "prominence": 0.004524811753822799
+        },
+        {
+          "frame_id": 81,
+          "kind": "random",
+          "saliency": 0.9660420077753038
+        }
+      ],
+      "candidate_shortfall": 2
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 23,
+      "cutoff": 272,
+      "candidates": [
+        {
+          "frame_id": 93,
+          "kind": "kemo_peak",
+          "saliency": 0.989364342658248,
+          "prominence": 0.005130656586891935
+        },
+        {
+          "frame_id": 109,
+          "kind": "random",
+          "saliency": 0.9663375418947345
+        },
+        {
+          "frame_id": 160,
+          "kind": "random",
+          "saliency": 0.9804654558554041
+        },
+        {
+          "frame_id": 172,
+          "kind": "random",
+          "saliency": 0.9985704857161392
+        },
+        {
+          "frame_id": 209,
+          "kind": "kemo_peak",
+          "saliency": 0.9960842217152431,
+          "prominence": 0.005284723137089942
+        },
+        {
+          "frame_id": 232,
+          "kind": "planner_keyframe",
+          "saliency": 0.9730245897462251
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 23,
+      "cutoff": 464,
+      "candidates": [
+        {
+          "frame_id": 45,
+          "kind": "random",
+          "saliency": 0.9656304577565687
+        },
+        {
+          "frame_id": 93,
+          "kind": "kemo_peak",
+          "saliency": 0.989364342658248,
+          "prominence": 0.005130656586891935
+        },
+        {
+          "frame_id": 176,
+          "kind": "random",
+          "saliency": 0.9959985741337473
+        },
+        {
+          "frame_id": 310,
+          "kind": "kemo_peak",
+          "saliency": 0.9958033918068958,
+          "prominence": 0.0051893423323672305
+        },
+        {
+          "frame_id": 401,
+          "kind": "random",
+          "saliency": 0.9810368212225852
+        },
+        {
+          "frame_id": 407,
+          "kind": "planner_keyframe",
+          "saliency": 0.9828743275512711
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 24,
+      "cutoff": 64,
+      "candidates": [
+        {
+          "frame_id": 5,
+          "kind": "random",
+          "saliency": 0.995488093930662
+        },
+        {
+          "frame_id": 15,
+          "kind": "random",
+          "saliency": 0.9818953929419597
+        },
+        {
+          "frame_id": 29,
+          "kind": "random",
+          "saliency": 0.9495823088636075
+        }
+      ],
+      "candidate_shortfall": 3
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 24,
+      "cutoff": 112,
+      "candidates": [
+        {
+          "frame_id": 58,
+          "kind": "random",
+          "saliency": 0.9957619011046639
+        },
+        {
+          "frame_id": 59,
+          "kind": "random",
+          "saliency": 0.9968978723715601
+        },
+        {
+          "frame_id": 62,
+          "kind": "kemo_peak",
+          "saliency": 0.9984594964826929,
+          "prominence": 0.0033670888265777688
+        },
+        {
+          "frame_id": 77,
+          "kind": "random",
+          "saliency": 0.9709237151520991
+        },
+        {
+          "frame_id": 95,
+          "kind": "kemo_peak",
+          "saliency": 0.9902077219918232,
+          "prominence": 0.005275641133281828
+        }
+      ],
+      "candidate_shortfall": 1
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 24,
+      "cutoff": 176,
+      "candidates": [
+        {
+          "frame_id": 89,
+          "kind": "random",
+          "saliency": 0.9813329878080375
+        },
+        {
+          "frame_id": 95,
+          "kind": "kemo_peak",
+          "saliency": 0.9902077219918232,
+          "prominence": 0.005275641133281828
+        },
+        {
+          "frame_id": 103,
+          "kind": "random",
+          "saliency": 0.976027981705992
+        },
+        {
+          "frame_id": 135,
+          "kind": "random",
+          "saliency": 0.9762010870806923
+        }
+      ],
+      "candidate_shortfall": 2
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 25,
+      "cutoff": 64,
+      "candidates": [
+        {
+          "frame_id": 25,
+          "kind": "random",
+          "saliency": 0.9555575421882575
+        },
+        {
+          "frame_id": 36,
+          "kind": "random",
+          "saliency": 0.9520902150788292
+        },
+        {
+          "frame_id": 46,
+          "kind": "random",
+          "saliency": 0.9739789768650501
+        }
+      ],
+      "candidate_shortfall": 3
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 25,
+      "cutoff": 112,
+      "candidates": [
+        {
+          "frame_id": 34,
+          "kind": "random",
+          "saliency": 0.9498522686342132
+        },
+        {
+          "frame_id": 59,
+          "kind": "kemo_peak",
+          "saliency": 0.9975136804264727,
+          "prominence": 0.004236510675601712
+        },
+        {
+          "frame_id": 74,
+          "kind": "random",
+          "saliency": 0.971584749329926
+        },
+        {
+          "frame_id": 88,
+          "kind": "random",
+          "saliency": 0.9897022037075706
+        }
+      ],
+      "candidate_shortfall": 2
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 25,
+      "cutoff": 192,
+      "candidates": [
+        {
+          "frame_id": 59,
+          "kind": "kemo_peak_fallback",
+          "saliency": 0.9975136804264727,
+          "prominence": 0.004236510675601712
+        },
+        {
+          "frame_id": 81,
+          "kind": "random",
+          "saliency": 0.9738142625511657
+        },
+        {
+          "frame_id": 93,
+          "kind": "kemo_peak",
+          "saliency": 0.9964158855417864,
+          "prominence": 0.005647364397615817
+        },
+        {
+          "frame_id": 124,
+          "kind": "random",
+          "saliency": 0.9957244095881904
+        },
+        {
+          "frame_id": 127,
+          "kind": "kemo_peak",
+          "saliency": 0.9979334861602951,
+          "prominence": 0.00443487707941137
+        },
+        {
+          "frame_id": 165,
+          "kind": "random",
+          "saliency": 0.9642882721830766
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 26,
+      "cutoff": 64,
+      "candidates": [
+        {
+          "frame_id": 3,
+          "kind": "random",
+          "saliency": 0.9976746150867857
+        },
+        {
+          "frame_id": 7,
+          "kind": "random",
+          "saliency": 0.9927605326083203
+        },
+        {
+          "frame_id": 15,
+          "kind": "random",
+          "saliency": 0.9813292098741522
+        }
+      ],
+      "candidate_shortfall": 3
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 26,
+      "cutoff": 192,
+      "candidates": [
+        {
+          "frame_id": 60,
+          "kind": "kemo_peak",
+          "saliency": 0.9984545418500181,
+          "prominence": 0.003325207969117616
+        },
+        {
+          "frame_id": 113,
+          "kind": "planner_keyframe",
+          "saliency": 0.9842983907148573
+        },
+        {
+          "frame_id": 115,
+          "kind": "random",
+          "saliency": 0.9889443595735721
+        },
+        {
+          "frame_id": 127,
+          "kind": "random",
+          "saliency": 0.9954933500373182
+        },
+        {
+          "frame_id": 140,
+          "kind": "random",
+          "saliency": 0.9681164327950689
+        }
+      ],
+      "candidate_shortfall": 1
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 26,
+      "cutoff": 320,
+      "candidates": [
+        {
+          "frame_id": 5,
+          "kind": "random",
+          "saliency": 0.9953612341894897
+        },
+        {
+          "frame_id": 45,
+          "kind": "random",
+          "saliency": 0.9724171113600647
+        },
+        {
+          "frame_id": 120,
+          "kind": "random",
+          "saliency": 0.9971762283251706
+        },
+        {
+          "frame_id": 173,
+          "kind": "kemo_peak",
+          "saliency": 0.996507372028634,
+          "prominence": 0.003777819690775286
+        },
+        {
+          "frame_id": 234,
+          "kind": "planner_keyframe",
+          "saliency": 0.9849555071468225
+        },
+        {
+          "frame_id": 272,
+          "kind": "kemo_peak",
+          "saliency": 0.9968729354919635,
+          "prominence": 0.00466155139265001
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 27,
+      "cutoff": 96,
+      "candidates": [
+        {
+          "frame_id": 60,
+          "kind": "random",
+          "saliency": 0.9976930144687379
+        },
+        {
+          "frame_id": 62,
+          "kind": "kemo_peak",
+          "saliency": 0.9986158096949532,
+          "prominence": 0.003699785700305047
+        },
+        {
+          "frame_id": 67,
+          "kind": "random",
+          "saliency": 0.9948783503778664
+        },
+        {
+          "frame_id": 72,
+          "kind": "random",
+          "saliency": 0.9852285113676322
+        }
+      ],
+      "candidate_shortfall": 2
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 27,
+      "cutoff": 272,
+      "candidates": [
+        {
+          "frame_id": 94,
+          "kind": "random",
+          "saliency": 0.9900894210449066
+        },
+        {
+          "frame_id": 97,
+          "kind": "kemo_peak",
+          "saliency": 0.992023663892174,
+          "prominence": 0.004452317481050794
+        },
+        {
+          "frame_id": 127,
+          "kind": "kemo_peak",
+          "saliency": 0.9960435334592198,
+          "prominence": 0.0049792894586138114
+        },
+        {
+          "frame_id": 134,
+          "kind": "random",
+          "saliency": 0.9865759416409196
+        },
+        {
+          "frame_id": 139,
+          "kind": "random",
+          "saliency": 0.9725829156091059
+        },
+        {
+          "frame_id": 223,
+          "kind": "planner_keyframe",
+          "saliency": 0.9832736628707991
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 27,
+      "cutoff": 448,
+      "candidates": [
+        {
+          "frame_id": 114,
+          "kind": "random",
+          "saliency": 0.9718861852965822
+        },
+        {
+          "frame_id": 127,
+          "kind": "kemo_peak",
+          "saliency": 0.9960435334592198,
+          "prominence": 0.0049792894586138114
+        },
+        {
+          "frame_id": 182,
+          "kind": "random",
+          "saliency": 0.9874823249516071
+        },
+        {
+          "frame_id": 284,
+          "kind": "kemo_peak",
+          "saliency": 0.9965591526700642,
+          "prominence": 0.004633221834639101
+        },
+        {
+          "frame_id": 366,
+          "kind": "planner_keyframe",
+          "saliency": 0.9789644022363996
+        },
+        {
+          "frame_id": 368,
+          "kind": "random",
+          "saliency": 0.9816185388390278
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 28,
+      "cutoff": 64,
+      "candidates": [
+        {
+          "frame_id": 27,
+          "kind": "random",
+          "saliency": 0.9521961708486267
+        },
+        {
+          "frame_id": 40,
+          "kind": "random",
+          "saliency": 0.9584789795265575
+        },
+        {
+          "frame_id": 56,
+          "kind": "random",
+          "saliency": 0.9946417983084731
+        }
+      ],
+      "candidate_shortfall": 3
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 28,
+      "cutoff": 112,
+      "candidates": [
+        {
+          "frame_id": 22,
+          "kind": "random",
+          "saliency": 0.9628466284633407
+        },
+        {
+          "frame_id": 59,
+          "kind": "kemo_peak",
+          "saliency": 0.9964612125000943,
+          "prominence": 0.003991092622168346
+        },
+        {
+          "frame_id": 85,
+          "kind": "random",
+          "saliency": 0.9843915076899966
+        },
+        {
+          "frame_id": 91,
+          "kind": "kemo_peak",
+          "saliency": 0.9937296192597312,
+          "prominence": 0.00579528922881245
+        },
+        {
+          "frame_id": 99,
+          "kind": "random",
+          "saliency": 0.9809147981193416
+        }
+      ],
+      "candidate_shortfall": 1
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 28,
+      "cutoff": 192,
+      "candidates": [
+        {
+          "frame_id": 11,
+          "kind": "random",
+          "saliency": 0.9876296055054798
+        },
+        {
+          "frame_id": 40,
+          "kind": "random",
+          "saliency": 0.9584789795265575
+        },
+        {
+          "frame_id": 47,
+          "kind": "random",
+          "saliency": 0.9751504602748601
+        },
+        {
+          "frame_id": 91,
+          "kind": "kemo_peak",
+          "saliency": 0.9937296192597312,
+          "prominence": 0.00579528922881245
+        },
+        {
+          "frame_id": 122,
+          "kind": "kemo_peak",
+          "saliency": 0.9965532979219746,
+          "prominence": 0.004711244140104598
+        },
+        {
+          "frame_id": 171,
+          "kind": "kemo_peak_fallback",
+          "saliency": 0.9985310909716455,
+          "prominence": 0.00405627847774559
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 29,
+      "cutoff": 64,
+      "candidates": [
+        {
+          "frame_id": 5,
+          "kind": "random",
+          "saliency": 0.99554016971821
+        },
+        {
+          "frame_id": 25,
+          "kind": "random",
+          "saliency": 0.9560678146934799
+        },
+        {
+          "frame_id": 48,
+          "kind": "random",
+          "saliency": 0.9747483333399898
+        }
+      ],
+      "candidate_shortfall": 3
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 29,
+      "cutoff": 112,
+      "candidates": [
+        {
+          "frame_id": 12,
+          "kind": "random",
+          "saliency": 0.9863431674928832
+        },
+        {
+          "frame_id": 15,
+          "kind": "random",
+          "saliency": 0.9821920770104866
+        },
+        {
+          "frame_id": 60,
+          "kind": "random",
+          "saliency": 0.9976544655118426
+        },
+        {
+          "frame_id": 62,
+          "kind": "kemo_peak",
+          "saliency": 0.9985982310205698,
+          "prominence": 0.0037450094065247796
+        }
+      ],
+      "candidate_shortfall": 2
+    },
+    {
+      "task": "PickHighlight",
+      "episode_id": 29,
+      "cutoff": 176,
+      "candidates": [
+        {
+          "frame_id": 55,
+          "kind": "random",
+          "saliency": 0.9909338387355304
+        },
+        {
+          "frame_id": 93,
+          "kind": "random",
+          "saliency": 0.9884800151858291
+        },
+        {
+          "frame_id": 97,
+          "kind": "kemo_peak",
+          "saliency": 0.9919441976125991,
+          "prominence": 0.004426134926788894
+        },
+        {
+          "frame_id": 112,
+          "kind": "random",
+          "saliency": 0.9698878665846448
+        },
+        {
+          "frame_id": 116,
+          "kind": "planner_keyframe",
+          "saliency": 0.9753820327719808
+        },
+        {
+          "frame_id": 128,
+          "kind": "kemo_peak",
+          "saliency": 0.9966538541168947,
+          "prominence": 0.0038124326312563017
+        }
+      ],
+      "candidate_shortfall": 0
+    }
+  ],
+  "excluded_episodes": [
+    {
+      "task": "PatternLock",
+      "episode_id": 20,
+      "reason": "fewer than three legal execution decisions",
+      "n_frames": 70
+    },
+    {
+      "task": "PatternLock",
+      "episode_id": 25,
+      "reason": "fewer than three legal execution decisions",
+      "n_frames": 64
+    },
+    {
+      "task": "PatternLock",
+      "episode_id": 28,
+      "reason": "fewer than three legal execution decisions",
+      "n_frames": 64
+    }
+  ],
+  "greedy_analysis": "selected on even seeds, evaluated on odd only; excluded from fixed-pool reliability and symmetric xfit",
+  "candidate_shortfalls": "use available confirmed events; report shortages; never invent event peaks",
+  "primary_dtype": "float32",
+  "checkpoint_restore_dtype": "bfloat16",
+  "matmul_precision": "highest"
+}

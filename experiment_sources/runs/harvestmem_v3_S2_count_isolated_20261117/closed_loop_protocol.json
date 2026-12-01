@@ -1,0 +1,18 @@
+{
+  "actor": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_absolute_20261116/ckpt/mme_vla_suite/k0_count_absolute/399",
+  "policy_seeds": [
+    7,
+    37,
+    87,
+    207,
+    1007,
+    1197
+  ],
+  "layout_seed": 4100000,
+  "N": 2,
+  "chunk": 4,
+  "joint_alpha": 0.5,
+  "count_changes_actions": false,
+  "offline_count_passed": false,
+  "purpose": "Restore and verify original execution; observational count diagnostics only, no decision adapter or oracle stop."
+}

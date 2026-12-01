@@ -1,0 +1,68 @@
+{
+  "total": 180,
+  "passed": 180,
+  "distinct_sentences": 90,
+  "failure_checks": {},
+  "coverage": {
+    "one_green": {
+      "total": 12,
+      "passed": 12
+    },
+    "two_exact": {
+      "total": 12,
+      "passed": 12
+    },
+    "stop": {
+      "total": 12,
+      "passed": 12
+    },
+    "ripe_limit": {
+      "total": 12,
+      "passed": 12
+    },
+    "two_half": {
+      "total": 12,
+      "passed": 12
+    },
+    "ripe_all": {
+      "total": 12,
+      "passed": 12
+    },
+    "not_ripe": {
+      "total": 12,
+      "passed": 12
+    },
+    "top_two": {
+      "total": 12,
+      "passed": 12
+    },
+    "smallest": {
+      "total": 12,
+      "passed": 12
+    },
+    "height_up": {
+      "total": 12,
+      "passed": 12
+    },
+    "height_down": {
+      "total": 12,
+      "passed": 12
+    },
+    "keep_top": {
+      "total": 12,
+      "passed": 12
+    },
+    "keep_bottom": {
+      "total": 12,
+      "passed": 12
+    },
+    "min_diameter": {
+      "total": 12,
+      "passed": 12
+    },
+    "exclusive_diameter": {
+      "total": 12,
+      "passed": 12
+    }
+  }
+}

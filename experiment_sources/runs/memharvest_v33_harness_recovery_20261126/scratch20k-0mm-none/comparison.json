@@ -1,0 +1,5192 @@
+{
+  "status": "COMPLETED",
+  "checkpoint": 20000,
+  "baseline": null,
+  "candidate": {
+    "n": 9,
+    "strict_success": 0,
+    "first_attempt_success": 0,
+    "saved_by_retry": 0,
+    "target_detached": 0,
+    "target_in_basket": 0,
+    "wrong_pick": 0,
+    "collateral_detachment": 0,
+    "returned_open": 8,
+    "false_success_reports": 0,
+    "attempts": 13,
+    "S_steps": 3170,
+    "R_steps": 1043,
+    "vlm_diagnoses": 13,
+    "refreshes": 7,
+    "detach_confirmations": 0,
+    "stagnation_events": 13,
+    "by_shift": {
+      "0": {
+        "n": 9,
+        "success": 0
+      }
+    }
+  },
+  "paired": [],
+  "cases": [
+    {
+      "id": "Apple_001-000mm",
+      "target": "Apple_001",
+      "scene": "L1-A",
+      "seed": 6200000,
+      "shift_mm": 0,
+      "gripper": "cradle",
+      "center_m": [
+        0.06700000166893005,
+        -0.1770000010728836,
+        0.6830000281333923
+      ],
+      "delta_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nearest_training_mm": 0.0,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {},
+      "reference_dynamic_id": "6",
+      "instruction": "请只摘画面中的 6 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous observed number",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_dagger_scratch20k_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_dagger_scratch20k_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10
+      },
+      "elapsed_s": 123.66,
+      "initial_anchors": {
+        "1": [
+          [
+            -0.22584339124666178,
+            -0.033768646633784,
+            0.7403703359514816
+          ],
+          0.031209240322173273
+        ],
+        "2": [
+          [
+            -0.11280305661930884,
+            -0.12746697128674836,
+            0.9041681439298178
+          ],
+          0.024876780180600605
+        ],
+        "3": [
+          [
+            -0.16430264968837752,
+            -0.1288148982884122,
+            0.5609168521186151
+          ],
+          0.028174260185887014
+        ],
+        "4": [
+          [
+            -0.04356921847835965,
+            -0.1609774644006859,
+            0.456517336378203
+          ],
+          0.02840511118936203
+        ],
+        "5": [
+          [
+            0.1577418860522809,
+            -0.13404173952884674,
+            0.8285510402433311
+          ],
+          0.029796269660105856
+        ],
+        "6": [
+          [
+            0.06640047486382131,
+            -0.17717736002496537,
+            0.6842222114545018
+          ],
+          0.025489249563076747
+        ]
+      },
+      "initial_target_matched": true,
+      "initial_anchor_error_mm": 1.3728148667338915,
+      "selection_correct": true,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [],
+            "deficit": 1,
+            "status": "violated"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 2,
+        "retries": 1,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_001",
+          "Apple_002",
+          "Apple_003",
+          "Apple_004",
+          "Apple_005",
+          "Apple_007"
+        ],
+        "detached": [],
+        "basket": [],
+        "dropped_or_lost": [],
+        "rest_error_rad": 0.008742906728305577
+      },
+      "traces": [
+        {
+          "target": "6",
+          "cycle": 1,
+          "steps": 154,
+          "home_steps": 44,
+          "vetoed": false,
+          "timed_out": false,
+          "hold_confirmed": false,
+          "hold_lost": false,
+          "released": false,
+          "released_in_basket": false,
+          "events": [
+            {
+              "type": "RECOVERY_DIAGNOSIS",
+              "cycle": 1,
+              "event_id": "1/1",
+              "diagnosis": {
+                "kind": "diagnosis",
+                "target": "6",
+                "cycle": 1,
+                "telemetry": {
+                  "phase": "approach",
+                  "trigger": "stagnation",
+                  "step": 154,
+                  "contact": false,
+                  "target_pixel": [
+                    246.76644025141587,
+                    188.19217543284446,
+                    13.374810321257426,
+                    13.374810321257426
+                  ],
+                  "tcp_to_target_m": 0.3316597383569212,
+                  "retry_available": true,
+                  "available_skills": [
+                    "S",
+                    "R"
+                  ],
+                  "best_remaining": 0.29592796639594154,
+                  "best_step": 33,
+                  "drift_from_best_m": 0.0357,
+                  "drift_streak": 0,
+                  "steps_since_progress": 121,
+                  "meaningful_progress_threshold": 0.004,
+                  "telemetry_hint": {
+                    "cause": "stalled",
+                    "action": "reobserve_retry",
+                    "note": "No observable progress in approach (stagnation); reobserve and retry."
+                  }
+                },
+                "answer": {
+                  "cause": "stalled",
+                  "action": "reobserve_retry",
+                  "note": "No observable progress in approach (stagnation); reobserve and retry."
+                },
+                "effective_action": "reobserve_retry"
+              }
+            },
+            {
+              "type": "PROGRESS_STALLED",
+              "cycle": 1,
+              "event_id": "1/2",
+              "phase": "approach",
+              "trigger": "stagnation",
+              "remaining": 0.33169749210924154,
+              "best_remaining": 0.29592796639594154,
+              "action": "reobserve_retry"
+            }
+          ]
+        },
+        {
+          "target": "6",
+          "cycle": 2,
+          "steps": 383,
+          "home_steps": 109,
+          "vetoed": false,
+          "timed_out": false,
+          "hold_confirmed": false,
+          "hold_lost": false,
+          "released": false,
+          "released_in_basket": false,
+          "events": [
+            {
+              "type": "RECOVERY_DIAGNOSIS",
+              "cycle": 2,
+              "event_id": "2/1",
+              "diagnosis": {
+                "kind": "diagnosis",
+                "target": "6",
+                "cycle": 2,
+                "telemetry": {
+                  "phase": "approach",
+                  "trigger": "stagnation",
+                  "step": 383,
+                  "contact": false,
+                  "target_pixel": [
+                    244.14461152658316,
+                    189.00556260430636,
+                    13.399809494494495,
+                    13.399809494494495
+                  ],
+                  "tcp_to_target_m": 0.2511241089366538,
+                  "retry_available": false,
+                  "available_skills": [
+                    "S",
+                    "R"
+                  ],
+                  "best_remaining": 0.2513938096786853,
+                  "best_step": 262,
+                  "drift_from_best_m": -0.0003,
+                  "drift_streak": 0,
+                  "steps_since_progress": 121,
+                  "meaningful_progress_threshold": 0.004,
+                  "telemetry_hint": {
+                    "cause": "stalled",
+                    "action": "stop",
+                    "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+                  }
+                },
+                "answer": {
+                  "cause": "stalled",
+                  "action": "stop",
+                  "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+                },
+                "effective_action": "stop"
+              }
+            },
+            {
+              "type": "PROGRESS_STALLED",
+              "cycle": 2,
+              "event_id": "2/2",
+              "phase": "approach",
+              "trigger": "stagnation",
+              "remaining": 0.2511495916606889,
+              "best_remaining": 0.2513938096786853,
+              "action": "stop"
+            }
+          ]
+        }
+      ],
+      "cycle_scores": [
+        {
+          "cycle": 1,
+          "start_time": 0.0,
+          "end_time": 19.799999999999905,
+          "trace": {
+            "target": "6",
+            "cycle": 1,
+            "steps": 154,
+            "home_steps": 44,
+            "vetoed": false,
+            "timed_out": false,
+            "hold_confirmed": false,
+            "hold_lost": false,
+            "released": false,
+            "released_in_basket": false,
+            "events": [
+              {
+                "type": "RECOVERY_DIAGNOSIS",
+                "cycle": 1,
+                "event_id": "1/1",
+                "diagnosis": {
+                  "kind": "diagnosis",
+                  "target": "6",
+                  "cycle": 1,
+                  "telemetry": {
+                    "phase": "approach",
+                    "trigger": "stagnation",
+                    "step": 154,
+                    "contact": false,
+                    "target_pixel": [
+                      246.76644025141587,
+                      188.19217543284446,
+                      13.374810321257426,
+                      13.374810321257426
+                    ],
+                    "tcp_to_target_m": 0.3316597383569212,
+                    "retry_available": true,
+                    "available_skills": [
+                      "S",
+                      "R"
+                    ],
+                    "best_remaining": 0.29592796639594154,
+                    "best_step": 33,
+                    "drift_from_best_m": 0.0357,
+                    "drift_streak": 0,
+                    "steps_since_progress": 121,
+                    "meaningful_progress_threshold": 0.004,
+                    "telemetry_hint": {
+                      "cause": "stalled",
+                      "action": "reobserve_retry",
+                      "note": "No observable progress in approach (stagnation); reobserve and retry."
+                    }
+                  },
+                  "answer": {
+                    "cause": "stalled",
+                    "action": "reobserve_retry",
+                    "note": "No observable progress in approach (stagnation); reobserve and retry."
+                  },
+                  "effective_action": "reobserve_retry"
+                }
+              },
+              {
+                "type": "PROGRESS_STALLED",
+                "cycle": 1,
+                "event_id": "1/2",
+                "phase": "approach",
+                "trigger": "stagnation",
+                "remaining": 0.33169749210924154,
+                "best_remaining": 0.29592796639594154,
+                "action": "reobserve_retry"
+              }
+            ]
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_003",
+              "Apple_004",
+              "Apple_005",
+              "Apple_007"
+            ],
+            "detached": [],
+            "basket": [],
+            "dropped_or_lost": [],
+            "rest_error_rad": 0.008372614560424818
+          },
+          "returned_open": true,
+          "still_held": false,
+          "strict_success": false
+        },
+        {
+          "cycle": 2,
+          "start_time": 19.999999999999794,
+          "end_time": 69.20000000002013,
+          "trace": {
+            "target": "6",
+            "cycle": 2,
+            "steps": 383,
+            "home_steps": 109,
+            "vetoed": false,
+            "timed_out": false,
+            "hold_confirmed": false,
+            "hold_lost": false,
+            "released": false,
+            "released_in_basket": false,
+            "events": [
+              {
+                "type": "RECOVERY_DIAGNOSIS",
+                "cycle": 2,
+                "event_id": "2/1",
+                "diagnosis": {
+                  "kind": "diagnosis",
+                  "target": "6",
+                  "cycle": 2,
+                  "telemetry": {
+                    "phase": "approach",
+                    "trigger": "stagnation",
+                    "step": 383,
+                    "contact": false,
+                    "target_pixel": [
+                      244.14461152658316,
+                      189.00556260430636,
+                      13.399809494494495,
+                      13.399809494494495
+                    ],
+                    "tcp_to_target_m": 0.2511241089366538,
+                    "retry_available": false,
+                    "available_skills": [
+                      "S",
+                      "R"
+                    ],
+                    "best_remaining": 0.2513938096786853,
+                    "best_step": 262,
+                    "drift_from_best_m": -0.0003,
+                    "drift_streak": 0,
+                    "steps_since_progress": 121,
+                    "meaningful_progress_threshold": 0.004,
+                    "telemetry_hint": {
+                      "cause": "stalled",
+                      "action": "stop",
+                      "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+                    }
+                  },
+                  "answer": {
+                    "cause": "stalled",
+                    "action": "stop",
+                    "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+                  },
+                  "effective_action": "stop"
+                }
+              },
+              {
+                "type": "PROGRESS_STALLED",
+                "cycle": 2,
+                "event_id": "2/2",
+                "phase": "approach",
+                "trigger": "stagnation",
+                "remaining": 0.2511495916606889,
+                "best_remaining": 0.2513938096786853,
+                "action": "stop"
+              }
+            ]
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_003",
+              "Apple_004",
+              "Apple_005",
+              "Apple_007"
+            ],
+            "detached": [],
+            "basket": [],
+            "dropped_or_lost": [],
+            "rest_error_rad": 0.008748269876884596
+          },
+          "returned_open": true,
+          "still_held": false,
+          "strict_success": false
+        }
+      ],
+      "vlm_calls": [
+        {
+          "kind": "compile",
+          "instruction": "请只摘画面中的 6 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "raw": "{\n  \"groups\": [\n    {\n      \"count\": 1,\n      \"mode\": \"exact\",\n      \"where\": [],\n      \"rank\": [],\n      \"ids\": [\"6\"],\n      \"relax_where\": []\n    }\n  ],\n  \"exclude_ids\": []\n}",
+          "attempt": 0,
+          "seconds": 1.951,
+          "valid": true
+        },
+        {
+          "kind": "diagnose_failure",
+          "target": "6",
+          "images": 5,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 154,
+            "contact": false,
+            "target_pixel": [
+              246.76644025141587,
+              188.19217543284446,
+              13.374810321257426,
+              13.374810321257426
+            ],
+            "tcp_to_target_m": 0.3316597383569212,
+            "retry_available": true,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.29592796639594154,
+            "best_step": 33,
+            "drift_from_best_m": 0.0357,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "reobserve_retry",
+              "note": "No observable progress in approach (stagnation); reobserve and retry."
+            }
+          },
+          "raw": "{\"cause\": \"stalled\", \"action\": \"reobserve_retry\", \"note\": \"No observable progress in approach (stagnation); reobserve and retry.\"}",
+          "valid": true,
+          "seconds": 3.48
+        },
+        {
+          "kind": "diagnose_failure",
+          "target": "6",
+          "images": 5,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 383,
+            "contact": false,
+            "target_pixel": [
+              244.14461152658316,
+              189.00556260430636,
+              13.399809494494495,
+              13.399809494494495
+            ],
+            "tcp_to_target_m": 0.2511241089366538,
+            "retry_available": false,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.2513938096786853,
+            "best_step": 262,
+            "drift_from_best_m": -0.0003,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "stop",
+              "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+            }
+          },
+          "raw": "{\"cause\": \"stalled\", \"action\": \"stop\", \"note\": \"No observable progress in approach (stagnation); stop (no retry budget).\"}",
+          "valid": true,
+          "seconds": 1.039
+        }
+      ],
+      "dispatch_inputs": [
+        {
+          "cycle": 1,
+          "target": "6",
+          "isolated_sha256": "0f1a9791dd12e12b8bac68d627ced0aafc364dc6ceb674bac181ad8160ee5bcd",
+          "wrist_sha256": "556f07882b9f080c8e08ce8f932e92571aee6fe24b8cce07ac6e8ff1f710332c"
+        },
+        {
+          "cycle": 2,
+          "target": "6",
+          "isolated_sha256": "c54a3648069f07dcf77928e6af7e0cbec973f299cce33b18cfca9976ede47dd4",
+          "wrist_sha256": "c65aff39d7af79b1d074fb1a9705b66c407c9b38deed1e53d528f6c730fab94f"
+        }
+      ],
+      "first_attempt_success": false,
+      "physical_success": false,
+      "strict_success": false,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": false,
+      "target_in_basket": false,
+      "returned_open": true,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 2,
+      "recovery_config": {
+        "progress": true,
+        "drift_back": true,
+        "refresh": true,
+        "detach": true,
+        "adaptive_chunks": false,
+        "diagnosis": true,
+        "telemetry_diagnosis": true,
+        "cautious_memory": true,
+        "preclose_guard": true,
+        "retry_diversification": true,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "none"
+      },
+      "recovery_log": [
+        {
+          "kind": "diagnosis",
+          "target": "6",
+          "cycle": 1,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 154,
+            "contact": false,
+            "target_pixel": [
+              246.76644025141587,
+              188.19217543284446,
+              13.374810321257426,
+              13.374810321257426
+            ],
+            "tcp_to_target_m": 0.3316597383569212,
+            "retry_available": true,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.29592796639594154,
+            "best_step": 33,
+            "drift_from_best_m": 0.0357,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "reobserve_retry",
+              "note": "No observable progress in approach (stagnation); reobserve and retry."
+            }
+          },
+          "answer": {
+            "cause": "stalled",
+            "action": "reobserve_retry",
+            "note": "No observable progress in approach (stagnation); reobserve and retry."
+          },
+          "effective_action": "reobserve_retry"
+        },
+        {
+          "kind": "refresh",
+          "target": "6",
+          "cycle": 1,
+          "ok": true,
+          "updates": {
+            "1": {
+              "anchor_std_m": [
+                -0.22584339124666178,
+                -0.033768646633784,
+                0.7403703359514816
+              ],
+              "visible_ratio": 1.0,
+              "checkable_now": true
+            },
+            "2": {
+              "anchor_std_m": [
+                -0.11280305661930884,
+                -0.12746697128674836,
+                0.9041681439298178
+              ],
+              "visible_ratio": 0.982,
+              "checkable_now": true
+            },
+            "3": {
+              "anchor_std_m": [
+                -0.16430264968837752,
+                -0.1288148982884122,
+                0.5609168521186151
+              ],
+              "visible_ratio": 0.876,
+              "checkable_now": true
+            },
+            "4": {
+              "anchor_std_m": [
+                -0.04356921847835965,
+                -0.1609774644006859,
+                0.456517336378203
+              ],
+              "visible_ratio": 0.94,
+              "checkable_now": true
+            },
+            "5": {
+              "anchor_std_m": [
+                0.16275799247730818,
+                -0.13553808035339662,
+                0.8278589568905574
+              ],
+              "visible_ratio": 1.0,
+              "checkable_now": true
+            },
+            "6": {
+              "anchor_std_m": [
+                0.061986663601041055,
+                -0.1737777468585919,
+                0.6838647172978574
+              ],
+              "visible_ratio": 0.886,
+              "checkable_now": true
+            }
+          },
+          "matched_ids": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "reason": "reacquired"
+        },
+        {
+          "kind": "diagnosis",
+          "target": "6",
+          "cycle": 2,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 383,
+            "contact": false,
+            "target_pixel": [
+              244.14461152658316,
+              189.00556260430636,
+              13.399809494494495,
+              13.399809494494495
+            ],
+            "tcp_to_target_m": 0.2511241089366538,
+            "retry_available": false,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.2513938096786853,
+            "best_step": 262,
+            "drift_from_best_m": -0.0003,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "stop",
+              "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+            }
+          },
+          "answer": {
+            "cause": "stalled",
+            "action": "stop",
+            "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+          },
+          "effective_action": "stop"
+        }
+      ],
+      "peak_pad_force_n": 0.0,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 69.680000000019,
+      "policy_calls": 174,
+      "policy_calls_are_S_or_R": true
+    },
+    {
+      "id": "Apple_002-000mm",
+      "target": "Apple_002",
+      "scene": "L1-A",
+      "seed": 6200001,
+      "shift_mm": 0,
+      "gripper": "cradle",
+      "center_m": [
+        -0.16300000250339508,
+        -0.12700000405311584,
+        0.5602986216545105
+      ],
+      "delta_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nearest_training_mm": 0.0,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {},
+      "reference_dynamic_id": "3",
+      "instruction": "请只摘画面中的 3 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous observed number",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_dagger_scratch20k_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_dagger_scratch20k_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10
+      },
+      "elapsed_s": 93.51,
+      "initial_anchors": {
+        "1": [
+          [
+            -0.22584339124666178,
+            -0.033768646633784,
+            0.7403703359514816
+          ],
+          0.031209240322173273
+        ],
+        "2": [
+          [
+            -0.11280305661930884,
+            -0.12746697128674836,
+            0.9041681439298178
+          ],
+          0.024876780180600605
+        ],
+        "3": [
+          [
+            -0.16430264968837752,
+            -0.1288148982884122,
+            0.5609168521186151
+          ],
+          0.028174260185887014
+        ],
+        "4": [
+          [
+            -0.04356921847835965,
+            -0.1609774644006859,
+            0.456517336378203
+          ],
+          0.02840511118936203
+        ],
+        "5": [
+          [
+            0.1577418860522809,
+            -0.13404173952884674,
+            0.8285510402433311
+          ],
+          0.029796269660105856
+        ],
+        "6": [
+          [
+            0.06640047486382131,
+            -0.17717736002496537,
+            0.6842222114545018
+          ],
+          0.025489249563076747
+        ]
+      },
+      "initial_target_matched": true,
+      "initial_anchor_error_mm": 2.3179602413763614,
+      "selection_correct": true,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [],
+            "deficit": 1,
+            "status": "violated"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 2,
+        "retries": 1,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_001",
+          "Apple_002",
+          "Apple_003",
+          "Apple_004",
+          "Apple_005",
+          "Apple_007"
+        ],
+        "detached": [],
+        "basket": [],
+        "dropped_or_lost": [],
+        "rest_error_rad": 0.0018956273921517663
+      },
+      "traces": [
+        {
+          "target": "3",
+          "cycle": 1,
+          "steps": 232,
+          "home_steps": 45,
+          "vetoed": false,
+          "timed_out": false,
+          "hold_confirmed": false,
+          "hold_lost": false,
+          "released": false,
+          "released_in_basket": false,
+          "events": [
+            {
+              "type": "RECOVERY_DIAGNOSIS",
+              "cycle": 1,
+              "event_id": "1/1",
+              "diagnosis": {
+                "kind": "diagnosis",
+                "target": "3",
+                "cycle": 1,
+                "telemetry": {
+                  "phase": "approach",
+                  "trigger": "stagnation",
+                  "step": 232,
+                  "contact": false,
+                  "target_pixel": [
+                    167.0213187073012,
+                    300.6277596798632,
+                    16.233757145177652,
+                    16.233757145177652
+                  ],
+                  "tcp_to_target_m": 0.24151144854089898,
+                  "retry_available": true,
+                  "available_skills": [
+                    "S",
+                    "R"
+                  ],
+                  "best_remaining": 0.20877429426349664,
+                  "best_step": 111,
+                  "drift_from_best_m": 0.0327,
+                  "drift_streak": 0,
+                  "steps_since_progress": 121,
+                  "meaningful_progress_threshold": 0.004,
+                  "telemetry_hint": {
+                    "cause": "stalled",
+                    "action": "reobserve_retry",
+                    "note": "No observable progress in approach (stagnation); reobserve and retry."
+                  }
+                },
+                "answer": {
+                  "cause": "stalled",
+                  "action": "reobserve_retry",
+                  "note": "No observable progress in approach (stagnation); reobserve and retry."
+                },
+                "effective_action": "reobserve_retry"
+              }
+            },
+            {
+              "type": "PROGRESS_STALLED",
+              "cycle": 1,
+              "event_id": "1/2",
+              "phase": "approach",
+              "trigger": "stagnation",
+              "remaining": 0.24142572152938166,
+              "best_remaining": 0.20877429426349664,
+              "action": "reobserve_retry"
+            }
+          ]
+        },
+        {
+          "target": "3",
+          "cycle": 2,
+          "steps": 159,
+          "home_steps": 45,
+          "vetoed": false,
+          "timed_out": false,
+          "hold_confirmed": false,
+          "hold_lost": false,
+          "released": false,
+          "released_in_basket": false,
+          "events": [
+            {
+              "type": "RECOVERY_DIAGNOSIS",
+              "cycle": 2,
+              "event_id": "2/1",
+              "diagnosis": {
+                "kind": "diagnosis",
+                "target": "3",
+                "cycle": 2,
+                "telemetry": {
+                  "phase": "approach",
+                  "trigger": "stagnation",
+                  "step": 159,
+                  "contact": false,
+                  "target_pixel": [
+                    167.0213187073012,
+                    300.6277596798632,
+                    16.233757145177652,
+                    16.233757145177652
+                  ],
+                  "tcp_to_target_m": 0.21506757665936355,
+                  "retry_available": false,
+                  "available_skills": [
+                    "S",
+                    "R"
+                  ],
+                  "best_remaining": 0.19625871471979342,
+                  "best_step": 38,
+                  "drift_from_best_m": 0.0188,
+                  "drift_streak": 0,
+                  "steps_since_progress": 121,
+                  "meaningful_progress_threshold": 0.004,
+                  "telemetry_hint": {
+                    "cause": "stalled",
+                    "action": "stop",
+                    "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+                  }
+                },
+                "answer": {
+                  "cause": "stalled",
+                  "action": "stop",
+                  "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+                },
+                "effective_action": "stop"
+              }
+            },
+            {
+              "type": "PROGRESS_STALLED",
+              "cycle": 2,
+              "event_id": "2/2",
+              "phase": "approach",
+              "trigger": "stagnation",
+              "remaining": 0.2150432013181315,
+              "best_remaining": 0.19625871471979342,
+              "action": "stop"
+            }
+          ]
+        }
+      ],
+      "cycle_scores": [
+        {
+          "cycle": 1,
+          "start_time": 0.0,
+          "end_time": 27.699999999995526,
+          "trace": {
+            "target": "3",
+            "cycle": 1,
+            "steps": 232,
+            "home_steps": 45,
+            "vetoed": false,
+            "timed_out": false,
+            "hold_confirmed": false,
+            "hold_lost": false,
+            "released": false,
+            "released_in_basket": false,
+            "events": [
+              {
+                "type": "RECOVERY_DIAGNOSIS",
+                "cycle": 1,
+                "event_id": "1/1",
+                "diagnosis": {
+                  "kind": "diagnosis",
+                  "target": "3",
+                  "cycle": 1,
+                  "telemetry": {
+                    "phase": "approach",
+                    "trigger": "stagnation",
+                    "step": 232,
+                    "contact": false,
+                    "target_pixel": [
+                      167.0213187073012,
+                      300.6277596798632,
+                      16.233757145177652,
+                      16.233757145177652
+                    ],
+                    "tcp_to_target_m": 0.24151144854089898,
+                    "retry_available": true,
+                    "available_skills": [
+                      "S",
+                      "R"
+                    ],
+                    "best_remaining": 0.20877429426349664,
+                    "best_step": 111,
+                    "drift_from_best_m": 0.0327,
+                    "drift_streak": 0,
+                    "steps_since_progress": 121,
+                    "meaningful_progress_threshold": 0.004,
+                    "telemetry_hint": {
+                      "cause": "stalled",
+                      "action": "reobserve_retry",
+                      "note": "No observable progress in approach (stagnation); reobserve and retry."
+                    }
+                  },
+                  "answer": {
+                    "cause": "stalled",
+                    "action": "reobserve_retry",
+                    "note": "No observable progress in approach (stagnation); reobserve and retry."
+                  },
+                  "effective_action": "reobserve_retry"
+                }
+              },
+              {
+                "type": "PROGRESS_STALLED",
+                "cycle": 1,
+                "event_id": "1/2",
+                "phase": "approach",
+                "trigger": "stagnation",
+                "remaining": 0.24142572152938166,
+                "best_remaining": 0.20877429426349664,
+                "action": "reobserve_retry"
+              }
+            ]
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_003",
+              "Apple_004",
+              "Apple_005",
+              "Apple_007"
+            ],
+            "detached": [],
+            "basket": [],
+            "dropped_or_lost": [],
+            "rest_error_rad": 0.005476974091306541
+          },
+          "returned_open": true,
+          "still_held": false,
+          "strict_success": false
+        },
+        {
+          "cycle": 2,
+          "start_time": 27.899999999995416,
+          "end_time": 48.300000000013064,
+          "trace": {
+            "target": "3",
+            "cycle": 2,
+            "steps": 159,
+            "home_steps": 45,
+            "vetoed": false,
+            "timed_out": false,
+            "hold_confirmed": false,
+            "hold_lost": false,
+            "released": false,
+            "released_in_basket": false,
+            "events": [
+              {
+                "type": "RECOVERY_DIAGNOSIS",
+                "cycle": 2,
+                "event_id": "2/1",
+                "diagnosis": {
+                  "kind": "diagnosis",
+                  "target": "3",
+                  "cycle": 2,
+                  "telemetry": {
+                    "phase": "approach",
+                    "trigger": "stagnation",
+                    "step": 159,
+                    "contact": false,
+                    "target_pixel": [
+                      167.0213187073012,
+                      300.6277596798632,
+                      16.233757145177652,
+                      16.233757145177652
+                    ],
+                    "tcp_to_target_m": 0.21506757665936355,
+                    "retry_available": false,
+                    "available_skills": [
+                      "S",
+                      "R"
+                    ],
+                    "best_remaining": 0.19625871471979342,
+                    "best_step": 38,
+                    "drift_from_best_m": 0.0188,
+                    "drift_streak": 0,
+                    "steps_since_progress": 121,
+                    "meaningful_progress_threshold": 0.004,
+                    "telemetry_hint": {
+                      "cause": "stalled",
+                      "action": "stop",
+                      "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+                    }
+                  },
+                  "answer": {
+                    "cause": "stalled",
+                    "action": "stop",
+                    "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+                  },
+                  "effective_action": "stop"
+                }
+              },
+              {
+                "type": "PROGRESS_STALLED",
+                "cycle": 2,
+                "event_id": "2/2",
+                "phase": "approach",
+                "trigger": "stagnation",
+                "remaining": 0.2150432013181315,
+                "best_remaining": 0.19625871471979342,
+                "action": "stop"
+              }
+            ]
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_003",
+              "Apple_004",
+              "Apple_005",
+              "Apple_007"
+            ],
+            "detached": [],
+            "basket": [],
+            "dropped_or_lost": [],
+            "rest_error_rad": 0.0017166723802823913
+          },
+          "returned_open": true,
+          "still_held": false,
+          "strict_success": false
+        }
+      ],
+      "vlm_calls": [
+        {
+          "kind": "compile",
+          "instruction": "请只摘画面中的 3 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "raw": "{\n  \"groups\": [\n    {\n      \"count\": 1,\n      \"mode\": \"exact\",\n      \"where\": [],\n      \"rank\": [],\n      \"ids\": [\"3\"],\n      \"relax_where\": []\n    }\n  ],\n  \"exclude_ids\": []\n}",
+          "attempt": 0,
+          "seconds": 4.291,
+          "valid": true
+        },
+        {
+          "kind": "diagnose_failure",
+          "target": "3",
+          "images": 5,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 232,
+            "contact": false,
+            "target_pixel": [
+              167.0213187073012,
+              300.6277596798632,
+              16.233757145177652,
+              16.233757145177652
+            ],
+            "tcp_to_target_m": 0.24151144854089898,
+            "retry_available": true,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.20877429426349664,
+            "best_step": 111,
+            "drift_from_best_m": 0.0327,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "reobserve_retry",
+              "note": "No observable progress in approach (stagnation); reobserve and retry."
+            }
+          },
+          "raw": "{\"cause\": \"stalled\", \"action\": \"reobserve_retry\", \"note\": \"No observable progress in approach (stagnation); reobserve and retry.\"}",
+          "valid": true,
+          "seconds": 1.01
+        },
+        {
+          "kind": "diagnose_failure",
+          "target": "3",
+          "images": 5,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 159,
+            "contact": false,
+            "target_pixel": [
+              167.0213187073012,
+              300.6277596798632,
+              16.233757145177652,
+              16.233757145177652
+            ],
+            "tcp_to_target_m": 0.21506757665936355,
+            "retry_available": false,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.19625871471979342,
+            "best_step": 38,
+            "drift_from_best_m": 0.0188,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "stop",
+              "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+            }
+          },
+          "raw": "{\"cause\": \"stalled\", \"action\": \"stop\", \"note\": \"No observable progress in approach (stagnation); stop (no retry budget).\"}",
+          "valid": true,
+          "seconds": 1.06
+        }
+      ],
+      "dispatch_inputs": [
+        {
+          "cycle": 1,
+          "target": "3",
+          "isolated_sha256": "0f1a9791dd12e12b8bac68d627ced0aafc364dc6ceb674bac181ad8160ee5bcd",
+          "wrist_sha256": "556f07882b9f080c8e08ce8f932e92571aee6fe24b8cce07ac6e8ff1f710332c"
+        },
+        {
+          "cycle": 2,
+          "target": "3",
+          "isolated_sha256": "3801ec43f99e23f56376caa64414471351ef4110d3ecde33024f489d3d564554",
+          "wrist_sha256": "a3493016181c8f64ff96a4dbc866968837b9c91cf574b3681edb74b521cbe04d"
+        }
+      ],
+      "first_attempt_success": false,
+      "physical_success": false,
+      "strict_success": false,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": false,
+      "target_in_basket": false,
+      "returned_open": true,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 2,
+      "recovery_config": {
+        "progress": true,
+        "drift_back": true,
+        "refresh": true,
+        "detach": true,
+        "adaptive_chunks": false,
+        "diagnosis": true,
+        "telemetry_diagnosis": true,
+        "cautious_memory": true,
+        "preclose_guard": true,
+        "retry_diversification": true,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "none"
+      },
+      "recovery_log": [
+        {
+          "kind": "diagnosis",
+          "target": "3",
+          "cycle": 1,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 232,
+            "contact": false,
+            "target_pixel": [
+              167.0213187073012,
+              300.6277596798632,
+              16.233757145177652,
+              16.233757145177652
+            ],
+            "tcp_to_target_m": 0.24151144854089898,
+            "retry_available": true,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.20877429426349664,
+            "best_step": 111,
+            "drift_from_best_m": 0.0327,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "reobserve_retry",
+              "note": "No observable progress in approach (stagnation); reobserve and retry."
+            }
+          },
+          "answer": {
+            "cause": "stalled",
+            "action": "reobserve_retry",
+            "note": "No observable progress in approach (stagnation); reobserve and retry."
+          },
+          "effective_action": "reobserve_retry"
+        },
+        {
+          "kind": "refresh",
+          "target": "3",
+          "cycle": 1,
+          "ok": true,
+          "updates": {
+            "1": {
+              "anchor_std_m": [
+                -0.22584339124666178,
+                -0.033768646633784,
+                0.7403703359514816
+              ],
+              "visible_ratio": 1.0,
+              "checkable_now": true
+            },
+            "2": {
+              "anchor_std_m": [
+                -0.11280305661930884,
+                -0.12746697128674836,
+                0.9041681439298178
+              ],
+              "visible_ratio": 0.98,
+              "checkable_now": true
+            },
+            "3": {
+              "anchor_std_m": [
+                -0.16430264968837752,
+                -0.1288148982884122,
+                0.5609168521186151
+              ],
+              "visible_ratio": 0.878,
+              "checkable_now": true
+            },
+            "4": {
+              "anchor_std_m": [
+                -0.04356921847835965,
+                -0.1609774644006859,
+                0.456517336378203
+              ],
+              "visible_ratio": 0.938,
+              "checkable_now": true
+            },
+            "5": {
+              "anchor_std_m": [
+                0.1627574575241986,
+                -0.13553794702619693,
+                0.8278590555971832
+              ],
+              "visible_ratio": 1.0,
+              "checkable_now": true
+            },
+            "6": {
+              "anchor_std_m": [
+                0.062130146732309974,
+                -0.1738234731196972,
+                0.6838524433379002
+              ],
+              "visible_ratio": 0.885,
+              "checkable_now": true
+            }
+          },
+          "matched_ids": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "reason": "reacquired"
+        },
+        {
+          "kind": "diagnosis",
+          "target": "3",
+          "cycle": 2,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 159,
+            "contact": false,
+            "target_pixel": [
+              167.0213187073012,
+              300.6277596798632,
+              16.233757145177652,
+              16.233757145177652
+            ],
+            "tcp_to_target_m": 0.21506757665936355,
+            "retry_available": false,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.19625871471979342,
+            "best_step": 38,
+            "drift_from_best_m": 0.0188,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "stop",
+              "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+            }
+          },
+          "answer": {
+            "cause": "stalled",
+            "action": "stop",
+            "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+          },
+          "effective_action": "stop"
+        }
+      ],
+      "peak_pad_force_n": 0.0,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 48.78000000001365,
+      "policy_calls": 122,
+      "policy_calls_are_S_or_R": true
+    },
+    {
+      "id": "Apple_003-000mm",
+      "target": "Apple_003",
+      "scene": "L1-A",
+      "seed": 6200002,
+      "shift_mm": 0,
+      "gripper": "cradle",
+      "center_m": [
+        0.1599999964237213,
+        -0.13300000131130219,
+        0.827495276927948
+      ],
+      "delta_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nearest_training_mm": 0.0,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {},
+      "reference_dynamic_id": "6",
+      "instruction": "请只摘画面中的 6 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous observed number",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_dagger_scratch20k_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_dagger_scratch20k_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10
+      },
+      "elapsed_s": 141.65,
+      "initial_anchors": {
+        "1": [
+          [
+            -0.22584339124666178,
+            -0.033768646633784,
+            0.7403703359514816
+          ],
+          0.031209240322173273
+        ],
+        "2": [
+          [
+            -0.11280305661930884,
+            -0.12746697128674836,
+            0.9041681439298178
+          ],
+          0.024876780180600605
+        ],
+        "3": [
+          [
+            -0.16430264968837752,
+            -0.1288148982884122,
+            0.5609168521186151
+          ],
+          0.028174260185887014
+        ],
+        "4": [
+          [
+            -0.04356921847835965,
+            -0.1609774644006859,
+            0.456517336378203
+          ],
+          0.02840511118936203
+        ],
+        "5": [
+          [
+            0.1577418860522809,
+            -0.13404173952884674,
+            0.8285510402433311
+          ],
+          0.029796269660105856
+        ],
+        "6": [
+          [
+            0.06640047486382131,
+            -0.17717736002496537,
+            0.6842222114545018
+          ],
+          0.025489249563076747
+        ]
+      },
+      "initial_target_matched": false,
+      "initial_anchor_error_mm": 176.74750563817375,
+      "selection_correct": false,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [],
+            "deficit": 1,
+            "status": "violated"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 2,
+        "retries": 1,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_001",
+          "Apple_002",
+          "Apple_003",
+          "Apple_004",
+          "Apple_005",
+          "Apple_007"
+        ],
+        "detached": [],
+        "basket": [],
+        "dropped_or_lost": [],
+        "rest_error_rad": 0.004420054890271974
+      },
+      "traces": [
+        {
+          "target": "6",
+          "cycle": 1,
+          "steps": 516,
+          "home_steps": 129,
+          "vetoed": false,
+          "timed_out": false,
+          "hold_confirmed": false,
+          "hold_lost": false,
+          "released": false,
+          "released_in_basket": false,
+          "events": [
+            {
+              "type": "RECOVERY_DIAGNOSIS",
+              "cycle": 1,
+              "event_id": "1/1",
+              "diagnosis": {
+                "kind": "diagnosis",
+                "target": "6",
+                "cycle": 1,
+                "telemetry": {
+                  "phase": "approach",
+                  "trigger": "stagnation",
+                  "step": 516,
+                  "contact": false,
+                  "target_pixel": [
+                    246.76644025141587,
+                    188.19217543284446,
+                    13.374810321257426,
+                    13.374810321257426
+                  ],
+                  "tcp_to_target_m": 0.25330241697333894,
+                  "retry_available": true,
+                  "available_skills": [
+                    "S",
+                    "R"
+                  ],
+                  "best_remaining": 0.24770274062459516,
+                  "best_step": 395,
+                  "drift_from_best_m": 0.0056,
+                  "drift_streak": 0,
+                  "steps_since_progress": 121,
+                  "meaningful_progress_threshold": 0.004,
+                  "telemetry_hint": {
+                    "cause": "stalled",
+                    "action": "reobserve_retry",
+                    "note": "No observable progress in approach (stagnation); reobserve and retry."
+                  }
+                },
+                "answer": {
+                  "cause": "stalled",
+                  "action": "reobserve_retry",
+                  "note": "No observable progress in approach (stagnation); reobserve and retry."
+                },
+                "effective_action": "reobserve_retry"
+              }
+            },
+            {
+              "type": "PROGRESS_STALLED",
+              "cycle": 1,
+              "event_id": "1/2",
+              "phase": "approach",
+              "trigger": "stagnation",
+              "remaining": 0.2533296113371749,
+              "best_remaining": 0.24770274062459516,
+              "action": "reobserve_retry"
+            }
+          ]
+        },
+        {
+          "target": "6",
+          "cycle": 2,
+          "steps": 151,
+          "home_steps": 45,
+          "vetoed": false,
+          "timed_out": false,
+          "hold_confirmed": false,
+          "hold_lost": false,
+          "released": false,
+          "released_in_basket": false,
+          "events": [
+            {
+              "type": "RECOVERY_DIAGNOSIS",
+              "cycle": 2,
+              "event_id": "2/1",
+              "diagnosis": {
+                "kind": "diagnosis",
+                "target": "6",
+                "cycle": 2,
+                "telemetry": {
+                  "phase": "approach",
+                  "trigger": "stagnation",
+                  "step": 151,
+                  "contact": false,
+                  "target_pixel": [
+                    244.18748486861384,
+                    188.9908315575829,
+                    13.398937226802007,
+                    13.398937226802007
+                  ],
+                  "tcp_to_target_m": 0.3352839910713927,
+                  "retry_available": false,
+                  "available_skills": [
+                    "S",
+                    "R"
+                  ],
+                  "best_remaining": 0.28912125755398477,
+                  "best_step": 30,
+                  "drift_from_best_m": 0.0462,
+                  "drift_streak": 0,
+                  "steps_since_progress": 121,
+                  "meaningful_progress_threshold": 0.004,
+                  "telemetry_hint": {
+                    "cause": "stalled",
+                    "action": "stop",
+                    "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+                  }
+                },
+                "answer": {
+                  "cause": "stalled",
+                  "action": "stop",
+                  "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+                },
+                "effective_action": "stop"
+              }
+            },
+            {
+              "type": "PROGRESS_STALLED",
+              "cycle": 2,
+              "event_id": "2/2",
+              "phase": "approach",
+              "trigger": "stagnation",
+              "remaining": 0.3352265280506709,
+              "best_remaining": 0.28912125755398477,
+              "action": "stop"
+            }
+          ]
+        }
+      ],
+      "cycle_scores": [
+        {
+          "cycle": 1,
+          "start_time": 0.0,
+          "end_time": 64.50000000003108,
+          "trace": {
+            "target": "6",
+            "cycle": 1,
+            "steps": 516,
+            "home_steps": 129,
+            "vetoed": false,
+            "timed_out": false,
+            "hold_confirmed": false,
+            "hold_lost": false,
+            "released": false,
+            "released_in_basket": false,
+            "events": [
+              {
+                "type": "RECOVERY_DIAGNOSIS",
+                "cycle": 1,
+                "event_id": "1/1",
+                "diagnosis": {
+                  "kind": "diagnosis",
+                  "target": "6",
+                  "cycle": 1,
+                  "telemetry": {
+                    "phase": "approach",
+                    "trigger": "stagnation",
+                    "step": 516,
+                    "contact": false,
+                    "target_pixel": [
+                      246.76644025141587,
+                      188.19217543284446,
+                      13.374810321257426,
+                      13.374810321257426
+                    ],
+                    "tcp_to_target_m": 0.25330241697333894,
+                    "retry_available": true,
+                    "available_skills": [
+                      "S",
+                      "R"
+                    ],
+                    "best_remaining": 0.24770274062459516,
+                    "best_step": 395,
+                    "drift_from_best_m": 0.0056,
+                    "drift_streak": 0,
+                    "steps_since_progress": 121,
+                    "meaningful_progress_threshold": 0.004,
+                    "telemetry_hint": {
+                      "cause": "stalled",
+                      "action": "reobserve_retry",
+                      "note": "No observable progress in approach (stagnation); reobserve and retry."
+                    }
+                  },
+                  "answer": {
+                    "cause": "stalled",
+                    "action": "reobserve_retry",
+                    "note": "No observable progress in approach (stagnation); reobserve and retry."
+                  },
+                  "effective_action": "reobserve_retry"
+                }
+              },
+              {
+                "type": "PROGRESS_STALLED",
+                "cycle": 1,
+                "event_id": "1/2",
+                "phase": "approach",
+                "trigger": "stagnation",
+                "remaining": 0.2533296113371749,
+                "best_remaining": 0.24770274062459516,
+                "action": "reobserve_retry"
+              }
+            ]
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_003",
+              "Apple_004",
+              "Apple_005",
+              "Apple_007"
+            ],
+            "detached": [],
+            "basket": [],
+            "dropped_or_lost": [],
+            "rest_error_rad": 0.0049001820353105074
+          },
+          "returned_open": true,
+          "still_held": false,
+          "strict_success": false
+        },
+        {
+          "cycle": 2,
+          "start_time": 64.70000000003061,
+          "end_time": 84.29999999998493,
+          "trace": {
+            "target": "6",
+            "cycle": 2,
+            "steps": 151,
+            "home_steps": 45,
+            "vetoed": false,
+            "timed_out": false,
+            "hold_confirmed": false,
+            "hold_lost": false,
+            "released": false,
+            "released_in_basket": false,
+            "events": [
+              {
+                "type": "RECOVERY_DIAGNOSIS",
+                "cycle": 2,
+                "event_id": "2/1",
+                "diagnosis": {
+                  "kind": "diagnosis",
+                  "target": "6",
+                  "cycle": 2,
+                  "telemetry": {
+                    "phase": "approach",
+                    "trigger": "stagnation",
+                    "step": 151,
+                    "contact": false,
+                    "target_pixel": [
+                      244.18748486861384,
+                      188.9908315575829,
+                      13.398937226802007,
+                      13.398937226802007
+                    ],
+                    "tcp_to_target_m": 0.3352839910713927,
+                    "retry_available": false,
+                    "available_skills": [
+                      "S",
+                      "R"
+                    ],
+                    "best_remaining": 0.28912125755398477,
+                    "best_step": 30,
+                    "drift_from_best_m": 0.0462,
+                    "drift_streak": 0,
+                    "steps_since_progress": 121,
+                    "meaningful_progress_threshold": 0.004,
+                    "telemetry_hint": {
+                      "cause": "stalled",
+                      "action": "stop",
+                      "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+                    }
+                  },
+                  "answer": {
+                    "cause": "stalled",
+                    "action": "stop",
+                    "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+                  },
+                  "effective_action": "stop"
+                }
+              },
+              {
+                "type": "PROGRESS_STALLED",
+                "cycle": 2,
+                "event_id": "2/2",
+                "phase": "approach",
+                "trigger": "stagnation",
+                "remaining": 0.3352265280506709,
+                "best_remaining": 0.28912125755398477,
+                "action": "stop"
+              }
+            ]
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_003",
+              "Apple_004",
+              "Apple_005",
+              "Apple_007"
+            ],
+            "detached": [],
+            "basket": [],
+            "dropped_or_lost": [],
+            "rest_error_rad": 0.004721002755855075
+          },
+          "returned_open": true,
+          "still_held": false,
+          "strict_success": false
+        }
+      ],
+      "vlm_calls": [
+        {
+          "kind": "compile",
+          "instruction": "请只摘画面中的 6 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "raw": "{\n  \"groups\": [\n    {\n      \"count\": 1,\n      \"mode\": \"exact\",\n      \"where\": [],\n      \"rank\": [],\n      \"ids\": [\"6\"],\n      \"relax_where\": []\n    }\n  ],\n  \"exclude_ids\": []\n}",
+          "attempt": 0,
+          "seconds": 3.509,
+          "valid": true
+        },
+        {
+          "kind": "diagnose_failure",
+          "target": "6",
+          "images": 5,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 516,
+            "contact": false,
+            "target_pixel": [
+              246.76644025141587,
+              188.19217543284446,
+              13.374810321257426,
+              13.374810321257426
+            ],
+            "tcp_to_target_m": 0.25330241697333894,
+            "retry_available": true,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.24770274062459516,
+            "best_step": 395,
+            "drift_from_best_m": 0.0056,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "reobserve_retry",
+              "note": "No observable progress in approach (stagnation); reobserve and retry."
+            }
+          },
+          "raw": "{\"cause\": \"stalled\", \"action\": \"reobserve_retry\", \"note\": \"No observable progress in approach (stagnation); reobserve and retry.\"}",
+          "valid": true,
+          "seconds": 1.0
+        },
+        {
+          "kind": "diagnose_failure",
+          "target": "6",
+          "images": 5,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 151,
+            "contact": false,
+            "target_pixel": [
+              244.18748486861384,
+              188.9908315575829,
+              13.398937226802007,
+              13.398937226802007
+            ],
+            "tcp_to_target_m": 0.3352839910713927,
+            "retry_available": false,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.28912125755398477,
+            "best_step": 30,
+            "drift_from_best_m": 0.0462,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "stop",
+              "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+            }
+          },
+          "raw": "{\"cause\": \"stalled\", \"action\": \"stop\", \"note\": \"No observable progress in approach (stagnation); stop (no retry budget).\"}",
+          "valid": true,
+          "seconds": 1.035
+        }
+      ],
+      "dispatch_inputs": [
+        {
+          "cycle": 1,
+          "target": "6",
+          "isolated_sha256": "0f1a9791dd12e12b8bac68d627ced0aafc364dc6ceb674bac181ad8160ee5bcd",
+          "wrist_sha256": "556f07882b9f080c8e08ce8f932e92571aee6fe24b8cce07ac6e8ff1f710332c"
+        },
+        {
+          "cycle": 2,
+          "target": "6",
+          "isolated_sha256": "46414a4804573e74cfe789a09e5a2dfd9858cdcce951da06bf96106aa69f5e64",
+          "wrist_sha256": "80a682d85607fbaf50392879ea5967989dd44baf7a9424b3eb2b43e47e6f4c63"
+        }
+      ],
+      "first_attempt_success": false,
+      "physical_success": false,
+      "strict_success": false,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": false,
+      "target_in_basket": false,
+      "returned_open": true,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 2,
+      "recovery_config": {
+        "progress": true,
+        "drift_back": true,
+        "refresh": true,
+        "detach": true,
+        "adaptive_chunks": false,
+        "diagnosis": true,
+        "telemetry_diagnosis": true,
+        "cautious_memory": true,
+        "preclose_guard": true,
+        "retry_diversification": true,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "none"
+      },
+      "recovery_log": [
+        {
+          "kind": "diagnosis",
+          "target": "6",
+          "cycle": 1,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 516,
+            "contact": false,
+            "target_pixel": [
+              246.76644025141587,
+              188.19217543284446,
+              13.374810321257426,
+              13.374810321257426
+            ],
+            "tcp_to_target_m": 0.25330241697333894,
+            "retry_available": true,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.24770274062459516,
+            "best_step": 395,
+            "drift_from_best_m": 0.0056,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "reobserve_retry",
+              "note": "No observable progress in approach (stagnation); reobserve and retry."
+            }
+          },
+          "answer": {
+            "cause": "stalled",
+            "action": "reobserve_retry",
+            "note": "No observable progress in approach (stagnation); reobserve and retry."
+          },
+          "effective_action": "reobserve_retry"
+        },
+        {
+          "kind": "refresh",
+          "target": "6",
+          "cycle": 1,
+          "ok": true,
+          "updates": {
+            "1": {
+              "anchor_std_m": [
+                -0.22584339124666178,
+                -0.033768646633784,
+                0.7403703359514816
+              ],
+              "visible_ratio": 1.0,
+              "checkable_now": true
+            },
+            "2": {
+              "anchor_std_m": [
+                -0.11280305661930884,
+                -0.12746697128674836,
+                0.9041681439298178
+              ],
+              "visible_ratio": 0.98,
+              "checkable_now": true
+            },
+            "3": {
+              "anchor_std_m": [
+                -0.16430264968837752,
+                -0.1288148982884122,
+                0.5609168521186151
+              ],
+              "visible_ratio": 0.874,
+              "checkable_now": true
+            },
+            "4": {
+              "anchor_std_m": [
+                -0.04356921847835965,
+                -0.1609774644006859,
+                0.456517336378203
+              ],
+              "visible_ratio": 0.939,
+              "checkable_now": true
+            },
+            "5": {
+              "anchor_std_m": [
+                0.16275745823182777,
+                -0.13553794608200279,
+                0.8278590532676147
+              ],
+              "visible_ratio": 1.0,
+              "checkable_now": true
+            },
+            "6": {
+              "anchor_std_m": [
+                0.06209631067164385,
+                -0.1738138940541521,
+                0.683854400577888
+              ],
+              "visible_ratio": 0.885,
+              "checkable_now": true
+            }
+          },
+          "matched_ids": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "reason": "reacquired"
+        },
+        {
+          "kind": "diagnosis",
+          "target": "6",
+          "cycle": 2,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 151,
+            "contact": false,
+            "target_pixel": [
+              244.18748486861384,
+              188.9908315575829,
+              13.398937226802007,
+              13.398937226802007
+            ],
+            "tcp_to_target_m": 0.3352839910713927,
+            "retry_available": false,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.28912125755398477,
+            "best_step": 30,
+            "drift_from_best_m": 0.0462,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "stop",
+              "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+            }
+          },
+          "answer": {
+            "cause": "stalled",
+            "action": "stop",
+            "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+          },
+          "effective_action": "stop"
+        }
+      ],
+      "peak_pad_force_n": 0.0,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 84.77999999998381,
+      "policy_calls": 212,
+      "policy_calls_are_S_or_R": true
+    },
+    {
+      "id": "Apple_004-000mm",
+      "target": "Apple_004",
+      "scene": "L1-A",
+      "seed": 6200003,
+      "shift_mm": 0,
+      "gripper": "cradle",
+      "center_m": [
+        -0.1120000034570694,
+        -0.12700000405311584,
+        0.9032957553863525
+      ],
+      "delta_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nearest_training_mm": 0.0,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {},
+      "reference_dynamic_id": "2",
+      "instruction": "请只摘画面中的 2 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous observed number",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_dagger_scratch20k_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_dagger_scratch20k_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10
+      },
+      "elapsed_s": 111.3,
+      "initial_anchors": {
+        "1": [
+          [
+            -0.22584339124666178,
+            -0.033768646633784,
+            0.7403703359514816
+          ],
+          0.031209240322173273
+        ],
+        "2": [
+          [
+            -0.11280305661930884,
+            -0.12746697128674836,
+            0.9041681439298178
+          ],
+          0.024876780180600605
+        ],
+        "3": [
+          [
+            -0.16430264968837752,
+            -0.1288148982884122,
+            0.5609168521186151
+          ],
+          0.028174260185887014
+        ],
+        "4": [
+          [
+            -0.04356921847835965,
+            -0.1609774644006859,
+            0.456517336378203
+          ],
+          0.02840511118936203
+        ],
+        "5": [
+          [
+            0.1577418860522809,
+            -0.13404173952884674,
+            0.8285510402433311
+          ],
+          0.029796269660105856
+        ],
+        "6": [
+          [
+            0.06640047486382131,
+            -0.17717736002496537,
+            0.6842222114545018
+          ],
+          0.025489249563076747
+        ]
+      },
+      "initial_target_matched": true,
+      "initial_anchor_error_mm": 1.2743682942692174,
+      "selection_correct": true,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [],
+            "deficit": 1,
+            "status": "violated"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 2,
+        "retries": 1,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_001",
+          "Apple_002",
+          "Apple_003",
+          "Apple_004",
+          "Apple_005",
+          "Apple_007"
+        ],
+        "detached": [],
+        "basket": [],
+        "dropped_or_lost": [],
+        "rest_error_rad": 0.006044372760329431
+      },
+      "traces": [
+        {
+          "target": "2",
+          "cycle": 1,
+          "steps": 157,
+          "home_steps": 110,
+          "vetoed": false,
+          "timed_out": false,
+          "hold_confirmed": false,
+          "hold_lost": false,
+          "released": false,
+          "released_in_basket": false,
+          "events": [
+            {
+              "type": "RECOVERY_DIAGNOSIS",
+              "cycle": 1,
+              "event_id": "1/1",
+              "diagnosis": {
+                "kind": "diagnosis",
+                "target": "2",
+                "cycle": 1,
+                "telemetry": {
+                  "phase": "approach",
+                  "trigger": "stagnation",
+                  "step": 157,
+                  "contact": false,
+                  "target_pixel": [
+                    160.09143557288803,
+                    99.19219706491299,
+                    15.99844517356057,
+                    15.99844517356057
+                  ],
+                  "tcp_to_target_m": 0.4469270569749999,
+                  "retry_available": true,
+                  "available_skills": [
+                    "S",
+                    "R"
+                  ],
+                  "best_remaining": 0.3118821831460286,
+                  "best_step": 36,
+                  "drift_from_best_m": 0.135,
+                  "drift_streak": 0,
+                  "steps_since_progress": 121,
+                  "meaningful_progress_threshold": 0.004,
+                  "telemetry_hint": {
+                    "cause": "stalled",
+                    "action": "reobserve_retry",
+                    "note": "No observable progress in approach (stagnation); reobserve and retry."
+                  }
+                },
+                "answer": {
+                  "cause": "stalled",
+                  "action": "reobserve_retry",
+                  "note": "No observable progress in approach (stagnation); reobserve and retry."
+                },
+                "effective_action": "reobserve_retry"
+              }
+            },
+            {
+              "type": "PROGRESS_STALLED",
+              "cycle": 1,
+              "event_id": "1/2",
+              "phase": "approach",
+              "trigger": "stagnation",
+              "remaining": 0.44689358618532454,
+              "best_remaining": 0.3118821831460286,
+              "action": "reobserve_retry"
+            }
+          ]
+        },
+        {
+          "target": "2",
+          "cycle": 2,
+          "steps": 280,
+          "home_steps": 45,
+          "vetoed": false,
+          "timed_out": false,
+          "hold_confirmed": false,
+          "hold_lost": false,
+          "released": false,
+          "released_in_basket": false,
+          "events": [
+            {
+              "type": "RECOVERY_DIAGNOSIS",
+              "cycle": 2,
+              "event_id": "2/1",
+              "diagnosis": {
+                "kind": "diagnosis",
+                "target": "2",
+                "cycle": 2,
+                "telemetry": {
+                  "phase": "approach",
+                  "trigger": "stagnation",
+                  "step": 280,
+                  "contact": false,
+                  "target_pixel": [
+                    160.09143557288803,
+                    99.19219706491299,
+                    15.99844517356057,
+                    15.99844517356057
+                  ],
+                  "tcp_to_target_m": 0.29693035718839383,
+                  "retry_available": false,
+                  "available_skills": [
+                    "S",
+                    "R"
+                  ],
+                  "best_remaining": 0.28274667322892566,
+                  "best_step": 159,
+                  "drift_from_best_m": 0.0142,
+                  "drift_streak": 0,
+                  "steps_since_progress": 121,
+                  "meaningful_progress_threshold": 0.004,
+                  "telemetry_hint": {
+                    "cause": "stalled",
+                    "action": "stop",
+                    "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+                  }
+                },
+                "answer": {
+                  "cause": "stalled",
+                  "action": "stop",
+                  "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+                },
+                "effective_action": "stop"
+              }
+            },
+            {
+              "type": "PROGRESS_STALLED",
+              "cycle": 2,
+              "event_id": "2/2",
+              "phase": "approach",
+              "trigger": "stagnation",
+              "remaining": 0.2969865075019055,
+              "best_remaining": 0.28274667322892566,
+              "action": "stop"
+            }
+          ]
+        }
+      ],
+      "cycle_scores": [
+        {
+          "cycle": 1,
+          "start_time": 0.0,
+          "end_time": 26.69999999999608,
+          "trace": {
+            "target": "2",
+            "cycle": 1,
+            "steps": 157,
+            "home_steps": 110,
+            "vetoed": false,
+            "timed_out": false,
+            "hold_confirmed": false,
+            "hold_lost": false,
+            "released": false,
+            "released_in_basket": false,
+            "events": [
+              {
+                "type": "RECOVERY_DIAGNOSIS",
+                "cycle": 1,
+                "event_id": "1/1",
+                "diagnosis": {
+                  "kind": "diagnosis",
+                  "target": "2",
+                  "cycle": 1,
+                  "telemetry": {
+                    "phase": "approach",
+                    "trigger": "stagnation",
+                    "step": 157,
+                    "contact": false,
+                    "target_pixel": [
+                      160.09143557288803,
+                      99.19219706491299,
+                      15.99844517356057,
+                      15.99844517356057
+                    ],
+                    "tcp_to_target_m": 0.4469270569749999,
+                    "retry_available": true,
+                    "available_skills": [
+                      "S",
+                      "R"
+                    ],
+                    "best_remaining": 0.3118821831460286,
+                    "best_step": 36,
+                    "drift_from_best_m": 0.135,
+                    "drift_streak": 0,
+                    "steps_since_progress": 121,
+                    "meaningful_progress_threshold": 0.004,
+                    "telemetry_hint": {
+                      "cause": "stalled",
+                      "action": "reobserve_retry",
+                      "note": "No observable progress in approach (stagnation); reobserve and retry."
+                    }
+                  },
+                  "answer": {
+                    "cause": "stalled",
+                    "action": "reobserve_retry",
+                    "note": "No observable progress in approach (stagnation); reobserve and retry."
+                  },
+                  "effective_action": "reobserve_retry"
+                }
+              },
+              {
+                "type": "PROGRESS_STALLED",
+                "cycle": 1,
+                "event_id": "1/2",
+                "phase": "approach",
+                "trigger": "stagnation",
+                "remaining": 0.44689358618532454,
+                "best_remaining": 0.3118821831460286,
+                "action": "reobserve_retry"
+              }
+            ]
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_003",
+              "Apple_004",
+              "Apple_005",
+              "Apple_007"
+            ],
+            "detached": [],
+            "basket": [],
+            "dropped_or_lost": [],
+            "rest_error_rad": 0.007616761535154115
+          },
+          "returned_open": true,
+          "still_held": false,
+          "strict_success": false
+        },
+        {
+          "cycle": 2,
+          "start_time": 26.89999999999597,
+          "end_time": 59.40000000002663,
+          "trace": {
+            "target": "2",
+            "cycle": 2,
+            "steps": 280,
+            "home_steps": 45,
+            "vetoed": false,
+            "timed_out": false,
+            "hold_confirmed": false,
+            "hold_lost": false,
+            "released": false,
+            "released_in_basket": false,
+            "events": [
+              {
+                "type": "RECOVERY_DIAGNOSIS",
+                "cycle": 2,
+                "event_id": "2/1",
+                "diagnosis": {
+                  "kind": "diagnosis",
+                  "target": "2",
+                  "cycle": 2,
+                  "telemetry": {
+                    "phase": "approach",
+                    "trigger": "stagnation",
+                    "step": 280,
+                    "contact": false,
+                    "target_pixel": [
+                      160.09143557288803,
+                      99.19219706491299,
+                      15.99844517356057,
+                      15.99844517356057
+                    ],
+                    "tcp_to_target_m": 0.29693035718839383,
+                    "retry_available": false,
+                    "available_skills": [
+                      "S",
+                      "R"
+                    ],
+                    "best_remaining": 0.28274667322892566,
+                    "best_step": 159,
+                    "drift_from_best_m": 0.0142,
+                    "drift_streak": 0,
+                    "steps_since_progress": 121,
+                    "meaningful_progress_threshold": 0.004,
+                    "telemetry_hint": {
+                      "cause": "stalled",
+                      "action": "stop",
+                      "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+                    }
+                  },
+                  "answer": {
+                    "cause": "stalled",
+                    "action": "stop",
+                    "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+                  },
+                  "effective_action": "stop"
+                }
+              },
+              {
+                "type": "PROGRESS_STALLED",
+                "cycle": 2,
+                "event_id": "2/2",
+                "phase": "approach",
+                "trigger": "stagnation",
+                "remaining": 0.2969865075019055,
+                "best_remaining": 0.28274667322892566,
+                "action": "stop"
+              }
+            ]
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_003",
+              "Apple_004",
+              "Apple_005",
+              "Apple_007"
+            ],
+            "detached": [],
+            "basket": [],
+            "dropped_or_lost": [],
+            "rest_error_rad": 0.006091161058725092
+          },
+          "returned_open": true,
+          "still_held": false,
+          "strict_success": false
+        }
+      ],
+      "vlm_calls": [
+        {
+          "kind": "compile",
+          "instruction": "请只摘画面中的 2 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "raw": "{\n  \"groups\": [\n    {\n      \"count\": 1,\n      \"mode\": \"exact\",\n      \"where\": [],\n      \"rank\": [],\n      \"ids\": [\"2\"],\n      \"relax_where\": []\n    }\n  ],\n  \"exclude_ids\": []\n}",
+          "attempt": 0,
+          "seconds": 2.722,
+          "valid": true
+        },
+        {
+          "kind": "diagnose_failure",
+          "target": "2",
+          "images": 5,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 157,
+            "contact": false,
+            "target_pixel": [
+              160.09143557288803,
+              99.19219706491299,
+              15.99844517356057,
+              15.99844517356057
+            ],
+            "tcp_to_target_m": 0.4469270569749999,
+            "retry_available": true,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.3118821831460286,
+            "best_step": 36,
+            "drift_from_best_m": 0.135,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "reobserve_retry",
+              "note": "No observable progress in approach (stagnation); reobserve and retry."
+            }
+          },
+          "raw": "{\"cause\": \"stalled\", \"action\": \"reobserve_retry\", \"note\": \"No observable progress in approach (stagnation); reobserve and retry.\"}",
+          "valid": true,
+          "seconds": 3.211
+        },
+        {
+          "kind": "diagnose_failure",
+          "target": "2",
+          "images": 5,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 280,
+            "contact": false,
+            "target_pixel": [
+              160.09143557288803,
+              99.19219706491299,
+              15.99844517356057,
+              15.99844517356057
+            ],
+            "tcp_to_target_m": 0.29693035718839383,
+            "retry_available": false,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.28274667322892566,
+            "best_step": 159,
+            "drift_from_best_m": 0.0142,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "stop",
+              "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+            }
+          },
+          "raw": "{\"cause\": \"stalled\", \"action\": \"stop\", \"note\": \"No observable progress in approach (stagnation); stop (no retry budget).\"}",
+          "valid": true,
+          "seconds": 1.043
+        }
+      ],
+      "dispatch_inputs": [
+        {
+          "cycle": 1,
+          "target": "2",
+          "isolated_sha256": "0f1a9791dd12e12b8bac68d627ced0aafc364dc6ceb674bac181ad8160ee5bcd",
+          "wrist_sha256": "556f07882b9f080c8e08ce8f932e92571aee6fe24b8cce07ac6e8ff1f710332c"
+        },
+        {
+          "cycle": 2,
+          "target": "2",
+          "isolated_sha256": "0138a7e1d5dc2adf34cd3201a6a2b362149cbfd4dd44a9697af398d443c30bd7",
+          "wrist_sha256": "5d524bee2399f280115e034519306dec12ab0cb00b1f64053d347c81092a7389"
+        }
+      ],
+      "first_attempt_success": false,
+      "physical_success": false,
+      "strict_success": false,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": false,
+      "target_in_basket": false,
+      "returned_open": true,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 2,
+      "recovery_config": {
+        "progress": true,
+        "drift_back": true,
+        "refresh": true,
+        "detach": true,
+        "adaptive_chunks": false,
+        "diagnosis": true,
+        "telemetry_diagnosis": true,
+        "cautious_memory": true,
+        "preclose_guard": true,
+        "retry_diversification": true,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "none"
+      },
+      "recovery_log": [
+        {
+          "kind": "diagnosis",
+          "target": "2",
+          "cycle": 1,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 157,
+            "contact": false,
+            "target_pixel": [
+              160.09143557288803,
+              99.19219706491299,
+              15.99844517356057,
+              15.99844517356057
+            ],
+            "tcp_to_target_m": 0.4469270569749999,
+            "retry_available": true,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.3118821831460286,
+            "best_step": 36,
+            "drift_from_best_m": 0.135,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "reobserve_retry",
+              "note": "No observable progress in approach (stagnation); reobserve and retry."
+            }
+          },
+          "answer": {
+            "cause": "stalled",
+            "action": "reobserve_retry",
+            "note": "No observable progress in approach (stagnation); reobserve and retry."
+          },
+          "effective_action": "reobserve_retry"
+        },
+        {
+          "kind": "refresh",
+          "target": "2",
+          "cycle": 1,
+          "ok": true,
+          "updates": {
+            "1": {
+              "anchor_std_m": [
+                -0.22584339124666178,
+                -0.033768646633784,
+                0.7403703359514816
+              ],
+              "visible_ratio": 1.0,
+              "checkable_now": true
+            },
+            "2": {
+              "anchor_std_m": [
+                -0.11280305661930884,
+                -0.12746697128674836,
+                0.9041681439298178
+              ],
+              "visible_ratio": 0.982,
+              "checkable_now": true
+            },
+            "3": {
+              "anchor_std_m": [
+                -0.16430264968837752,
+                -0.1288148982884122,
+                0.5609168521186151
+              ],
+              "visible_ratio": 0.881,
+              "checkable_now": true
+            },
+            "4": {
+              "anchor_std_m": [
+                -0.04356921847835965,
+                -0.1609774644006859,
+                0.456517336378203
+              ],
+              "visible_ratio": 0.938,
+              "checkable_now": true
+            },
+            "5": {
+              "anchor_std_m": [
+                0.16275749448666693,
+                -0.13553798769357017,
+                0.8278591033594143
+              ],
+              "visible_ratio": 1.0,
+              "checkable_now": true
+            },
+            "6": {
+              "anchor_std_m": [
+                0.06213014620290598,
+                -0.17382346930979206,
+                0.6838524410729805
+              ],
+              "visible_ratio": 0.885,
+              "checkable_now": true
+            }
+          },
+          "matched_ids": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "reason": "reacquired"
+        },
+        {
+          "kind": "diagnosis",
+          "target": "2",
+          "cycle": 2,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 280,
+            "contact": false,
+            "target_pixel": [
+              160.09143557288803,
+              99.19219706491299,
+              15.99844517356057,
+              15.99844517356057
+            ],
+            "tcp_to_target_m": 0.29693035718839383,
+            "retry_available": false,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.28274667322892566,
+            "best_step": 159,
+            "drift_from_best_m": 0.0142,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "stop",
+              "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+            }
+          },
+          "answer": {
+            "cause": "stalled",
+            "action": "stop",
+            "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+          },
+          "effective_action": "stop"
+        }
+      ],
+      "peak_pad_force_n": 0.0,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 59.880000000027216,
+      "policy_calls": 150,
+      "policy_calls_are_S_or_R": true
+    },
+    {
+      "id": "Apple_005-000mm",
+      "target": "Apple_005",
+      "scene": "L1-A",
+      "seed": 6200004,
+      "shift_mm": 0,
+      "gripper": "cradle",
+      "center_m": [
+        -0.041999999433755875,
+        -0.1599999964237213,
+        0.4560000002384186
+      ],
+      "delta_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nearest_training_mm": 0.0,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {
+        "ik_or_hard_contact": 6
+      },
+      "reference_dynamic_id": "4",
+      "instruction": "请只摘画面中的 4 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous observed number",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_dagger_scratch20k_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_dagger_scratch20k_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10
+      },
+      "elapsed_s": 86.36,
+      "initial_anchors": {
+        "1": [
+          [
+            -0.22584339124666178,
+            -0.033768646633784,
+            0.7403703359514816
+          ],
+          0.031209240322173273
+        ],
+        "2": [
+          [
+            -0.11280305661930884,
+            -0.12746697128674836,
+            0.9041681439298178
+          ],
+          0.024876780180600605
+        ],
+        "3": [
+          [
+            -0.16430264968837752,
+            -0.1288148982884122,
+            0.5609168521186151
+          ],
+          0.028174260185887014
+        ],
+        "4": [
+          [
+            -0.04356921847835965,
+            -0.1609774644006859,
+            0.456517336378203
+          ],
+          0.02840511118936203
+        ],
+        "5": [
+          [
+            0.1577418860522809,
+            -0.13404173952884674,
+            0.8285510402433311
+          ],
+          0.029796269660105856
+        ],
+        "6": [
+          [
+            0.06640047486382131,
+            -0.17717736002496537,
+            0.6842222114545018
+          ],
+          0.025489249563076747
+        ]
+      },
+      "initial_target_matched": true,
+      "initial_anchor_error_mm": 1.9197730953072218,
+      "selection_correct": true,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [],
+            "deficit": 1,
+            "status": "violated"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 2,
+        "retries": 1,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_001",
+          "Apple_002",
+          "Apple_003",
+          "Apple_004",
+          "Apple_005",
+          "Apple_007"
+        ],
+        "detached": [],
+        "basket": [],
+        "dropped_or_lost": [],
+        "rest_error_rad": 0.00421555561033804
+      },
+      "traces": [
+        {
+          "target": "4",
+          "cycle": 1,
+          "steps": 211,
+          "home_steps": 58,
+          "vetoed": false,
+          "timed_out": false,
+          "hold_confirmed": false,
+          "hold_lost": false,
+          "released": false,
+          "released_in_basket": false,
+          "events": [
+            {
+              "type": "RECOVERY_DIAGNOSIS",
+              "cycle": 1,
+              "event_id": "1/1",
+              "diagnosis": {
+                "kind": "diagnosis",
+                "target": "4",
+                "cycle": 1,
+                "telemetry": {
+                  "phase": "approach",
+                  "trigger": "stagnation",
+                  "step": 211,
+                  "contact": false,
+                  "target_pixel": [
+                    220.4644546187528,
+                    316.05073537334977,
+                    14.631153265052687,
+                    14.631153265052687
+                  ],
+                  "tcp_to_target_m": 0.22753967004405257,
+                  "retry_available": true,
+                  "available_skills": [
+                    "S",
+                    "R"
+                  ],
+                  "best_remaining": 0.20777701763703343,
+                  "best_step": 90,
+                  "drift_from_best_m": 0.0198,
+                  "drift_streak": 0,
+                  "steps_since_progress": 121,
+                  "meaningful_progress_threshold": 0.004,
+                  "telemetry_hint": {
+                    "cause": "stalled",
+                    "action": "reobserve_retry",
+                    "note": "No observable progress in approach (stagnation); reobserve and retry."
+                  }
+                },
+                "answer": {
+                  "cause": "stalled",
+                  "action": "reobserve_retry",
+                  "note": "No observable progress in approach (stagnation); reobserve and retry."
+                },
+                "effective_action": "reobserve_retry"
+              }
+            },
+            {
+              "type": "PROGRESS_STALLED",
+              "cycle": 1,
+              "event_id": "1/2",
+              "phase": "approach",
+              "trigger": "stagnation",
+              "remaining": 0.227528087408679,
+              "best_remaining": 0.20777701763703343,
+              "action": "reobserve_retry"
+            }
+          ]
+        },
+        {
+          "target": "4",
+          "cycle": 2,
+          "steps": 277,
+          "home_steps": 113,
+          "vetoed": false,
+          "timed_out": false,
+          "hold_confirmed": false,
+          "hold_lost": false,
+          "released": false,
+          "released_in_basket": false,
+          "events": [
+            {
+              "type": "RECOVERY_DIAGNOSIS",
+              "cycle": 2,
+              "event_id": "2/1",
+              "diagnosis": {
+                "kind": "diagnosis",
+                "target": "4",
+                "cycle": 2,
+                "telemetry": {
+                  "phase": "approach",
+                  "trigger": "stagnation",
+                  "step": 277,
+                  "contact": false,
+                  "target_pixel": [
+                    220.4644546187528,
+                    316.05073537334977,
+                    14.631153265052687,
+                    14.631153265052687
+                  ],
+                  "tcp_to_target_m": 0.2006662941886442,
+                  "retry_available": false,
+                  "available_skills": [
+                    "S",
+                    "R"
+                  ],
+                  "best_remaining": 0.19459159491699987,
+                  "best_step": 156,
+                  "drift_from_best_m": 0.0061,
+                  "drift_streak": 0,
+                  "steps_since_progress": 121,
+                  "meaningful_progress_threshold": 0.004,
+                  "telemetry_hint": {
+                    "cause": "stalled",
+                    "action": "stop",
+                    "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+                  }
+                },
+                "answer": {
+                  "cause": "stalled",
+                  "action": "stop",
+                  "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+                },
+                "effective_action": "stop"
+              }
+            },
+            {
+              "type": "PROGRESS_STALLED",
+              "cycle": 2,
+              "event_id": "2/2",
+              "phase": "approach",
+              "trigger": "stagnation",
+              "remaining": 0.20069842603942972,
+              "best_remaining": 0.19459159491699987,
+              "action": "stop"
+            }
+          ]
+        }
+      ],
+      "cycle_scores": [
+        {
+          "cycle": 1,
+          "start_time": 0.0,
+          "end_time": 26.89999999999597,
+          "trace": {
+            "target": "4",
+            "cycle": 1,
+            "steps": 211,
+            "home_steps": 58,
+            "vetoed": false,
+            "timed_out": false,
+            "hold_confirmed": false,
+            "hold_lost": false,
+            "released": false,
+            "released_in_basket": false,
+            "events": [
+              {
+                "type": "RECOVERY_DIAGNOSIS",
+                "cycle": 1,
+                "event_id": "1/1",
+                "diagnosis": {
+                  "kind": "diagnosis",
+                  "target": "4",
+                  "cycle": 1,
+                  "telemetry": {
+                    "phase": "approach",
+                    "trigger": "stagnation",
+                    "step": 211,
+                    "contact": false,
+                    "target_pixel": [
+                      220.4644546187528,
+                      316.05073537334977,
+                      14.631153265052687,
+                      14.631153265052687
+                    ],
+                    "tcp_to_target_m": 0.22753967004405257,
+                    "retry_available": true,
+                    "available_skills": [
+                      "S",
+                      "R"
+                    ],
+                    "best_remaining": 0.20777701763703343,
+                    "best_step": 90,
+                    "drift_from_best_m": 0.0198,
+                    "drift_streak": 0,
+                    "steps_since_progress": 121,
+                    "meaningful_progress_threshold": 0.004,
+                    "telemetry_hint": {
+                      "cause": "stalled",
+                      "action": "reobserve_retry",
+                      "note": "No observable progress in approach (stagnation); reobserve and retry."
+                    }
+                  },
+                  "answer": {
+                    "cause": "stalled",
+                    "action": "reobserve_retry",
+                    "note": "No observable progress in approach (stagnation); reobserve and retry."
+                  },
+                  "effective_action": "reobserve_retry"
+                }
+              },
+              {
+                "type": "PROGRESS_STALLED",
+                "cycle": 1,
+                "event_id": "1/2",
+                "phase": "approach",
+                "trigger": "stagnation",
+                "remaining": 0.227528087408679,
+                "best_remaining": 0.20777701763703343,
+                "action": "reobserve_retry"
+              }
+            ]
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_003",
+              "Apple_004",
+              "Apple_005",
+              "Apple_007"
+            ],
+            "detached": [],
+            "basket": [],
+            "dropped_or_lost": [],
+            "rest_error_rad": 0.008729172813738195
+          },
+          "returned_open": true,
+          "still_held": false,
+          "strict_success": false
+        },
+        {
+          "cycle": 2,
+          "start_time": 27.09999999999586,
+          "end_time": 66.10000000002735,
+          "trace": {
+            "target": "4",
+            "cycle": 2,
+            "steps": 277,
+            "home_steps": 113,
+            "vetoed": false,
+            "timed_out": false,
+            "hold_confirmed": false,
+            "hold_lost": false,
+            "released": false,
+            "released_in_basket": false,
+            "events": [
+              {
+                "type": "RECOVERY_DIAGNOSIS",
+                "cycle": 2,
+                "event_id": "2/1",
+                "diagnosis": {
+                  "kind": "diagnosis",
+                  "target": "4",
+                  "cycle": 2,
+                  "telemetry": {
+                    "phase": "approach",
+                    "trigger": "stagnation",
+                    "step": 277,
+                    "contact": false,
+                    "target_pixel": [
+                      220.4644546187528,
+                      316.05073537334977,
+                      14.631153265052687,
+                      14.631153265052687
+                    ],
+                    "tcp_to_target_m": 0.2006662941886442,
+                    "retry_available": false,
+                    "available_skills": [
+                      "S",
+                      "R"
+                    ],
+                    "best_remaining": 0.19459159491699987,
+                    "best_step": 156,
+                    "drift_from_best_m": 0.0061,
+                    "drift_streak": 0,
+                    "steps_since_progress": 121,
+                    "meaningful_progress_threshold": 0.004,
+                    "telemetry_hint": {
+                      "cause": "stalled",
+                      "action": "stop",
+                      "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+                    }
+                  },
+                  "answer": {
+                    "cause": "stalled",
+                    "action": "stop",
+                    "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+                  },
+                  "effective_action": "stop"
+                }
+              },
+              {
+                "type": "PROGRESS_STALLED",
+                "cycle": 2,
+                "event_id": "2/2",
+                "phase": "approach",
+                "trigger": "stagnation",
+                "remaining": 0.20069842603942972,
+                "best_remaining": 0.19459159491699987,
+                "action": "stop"
+              }
+            ]
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_003",
+              "Apple_004",
+              "Apple_005",
+              "Apple_007"
+            ],
+            "detached": [],
+            "basket": [],
+            "dropped_or_lost": [],
+            "rest_error_rad": 0.005434821751760133
+          },
+          "returned_open": true,
+          "still_held": false,
+          "strict_success": false
+        }
+      ],
+      "vlm_calls": [
+        {
+          "kind": "compile",
+          "instruction": "请只摘画面中的 4 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "raw": "{\n  \"groups\": [\n    {\n      \"count\": 1,\n      \"mode\": \"exact\",\n      \"where\": [],\n      \"rank\": [],\n      \"ids\": [\"4\"],\n      \"relax_where\": []\n    }\n  ],\n  \"exclude_ids\": []\n}",
+          "attempt": 0,
+          "seconds": 0.891,
+          "valid": true
+        },
+        {
+          "kind": "diagnose_failure",
+          "target": "4",
+          "images": 5,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 211,
+            "contact": false,
+            "target_pixel": [
+              220.4644546187528,
+              316.05073537334977,
+              14.631153265052687,
+              14.631153265052687
+            ],
+            "tcp_to_target_m": 0.22753967004405257,
+            "retry_available": true,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.20777701763703343,
+            "best_step": 90,
+            "drift_from_best_m": 0.0198,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "reobserve_retry",
+              "note": "No observable progress in approach (stagnation); reobserve and retry."
+            }
+          },
+          "raw": "{\"cause\": \"stalled\", \"action\": \"reobserve_retry\", \"note\": \"No observable progress in approach (stagnation); reobserve and retry.\"}",
+          "valid": true,
+          "seconds": 0.983
+        },
+        {
+          "kind": "diagnose_failure",
+          "target": "4",
+          "images": 5,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 277,
+            "contact": false,
+            "target_pixel": [
+              220.4644546187528,
+              316.05073537334977,
+              14.631153265052687,
+              14.631153265052687
+            ],
+            "tcp_to_target_m": 0.2006662941886442,
+            "retry_available": false,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.19459159491699987,
+            "best_step": 156,
+            "drift_from_best_m": 0.0061,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "stop",
+              "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+            }
+          },
+          "raw": "{\"cause\": \"stalled\", \"action\": \"stop\", \"note\": \"No observable progress in approach (stagnation); stop (no retry budget).\"}",
+          "valid": true,
+          "seconds": 1.053
+        }
+      ],
+      "dispatch_inputs": [
+        {
+          "cycle": 1,
+          "target": "4",
+          "isolated_sha256": "0f1a9791dd12e12b8bac68d627ced0aafc364dc6ceb674bac181ad8160ee5bcd",
+          "wrist_sha256": "556f07882b9f080c8e08ce8f932e92571aee6fe24b8cce07ac6e8ff1f710332c"
+        },
+        {
+          "cycle": 2,
+          "target": "4",
+          "isolated_sha256": "a44a713fab6e5cb715d80d6f2dfe13f9e051fd60e66b2a1e41c8d019d14bcd3e",
+          "wrist_sha256": "0580cbacb161206cbffedfd66383bcd0ee08c2a04437fec1919bb459c6e79052"
+        }
+      ],
+      "first_attempt_success": false,
+      "physical_success": false,
+      "strict_success": false,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": false,
+      "target_in_basket": false,
+      "returned_open": true,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 2,
+      "recovery_config": {
+        "progress": true,
+        "drift_back": true,
+        "refresh": true,
+        "detach": true,
+        "adaptive_chunks": false,
+        "diagnosis": true,
+        "telemetry_diagnosis": true,
+        "cautious_memory": true,
+        "preclose_guard": true,
+        "retry_diversification": true,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "none"
+      },
+      "recovery_log": [
+        {
+          "kind": "diagnosis",
+          "target": "4",
+          "cycle": 1,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 211,
+            "contact": false,
+            "target_pixel": [
+              220.4644546187528,
+              316.05073537334977,
+              14.631153265052687,
+              14.631153265052687
+            ],
+            "tcp_to_target_m": 0.22753967004405257,
+            "retry_available": true,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.20777701763703343,
+            "best_step": 90,
+            "drift_from_best_m": 0.0198,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "reobserve_retry",
+              "note": "No observable progress in approach (stagnation); reobserve and retry."
+            }
+          },
+          "answer": {
+            "cause": "stalled",
+            "action": "reobserve_retry",
+            "note": "No observable progress in approach (stagnation); reobserve and retry."
+          },
+          "effective_action": "reobserve_retry"
+        },
+        {
+          "kind": "refresh",
+          "target": "4",
+          "cycle": 1,
+          "ok": true,
+          "updates": {
+            "1": {
+              "anchor_std_m": [
+                -0.22584339124666178,
+                -0.033768646633784,
+                0.7403703359514816
+              ],
+              "visible_ratio": 1.0,
+              "checkable_now": true
+            },
+            "2": {
+              "anchor_std_m": [
+                -0.11280305661930884,
+                -0.12746697128674836,
+                0.9041681439298178
+              ],
+              "visible_ratio": 0.982,
+              "checkable_now": true
+            },
+            "3": {
+              "anchor_std_m": [
+                -0.16430264968837752,
+                -0.1288148982884122,
+                0.5609168521186151
+              ],
+              "visible_ratio": 0.873,
+              "checkable_now": true
+            },
+            "4": {
+              "anchor_std_m": [
+                -0.04356921847835965,
+                -0.1609774644006859,
+                0.456517336378203
+              ],
+              "visible_ratio": 0.939,
+              "checkable_now": true
+            },
+            "5": {
+              "anchor_std_m": [
+                0.16275751541631303,
+                -0.13553794541066477,
+                0.8278590424708648
+              ],
+              "visible_ratio": 1.0,
+              "checkable_now": true
+            },
+            "6": {
+              "anchor_std_m": [
+                0.06209315301360407,
+                -0.17381054754952208,
+                0.6838538141103813
+              ],
+              "visible_ratio": 0.886,
+              "checkable_now": true
+            }
+          },
+          "matched_ids": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "reason": "reacquired"
+        },
+        {
+          "kind": "diagnosis",
+          "target": "4",
+          "cycle": 2,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 277,
+            "contact": false,
+            "target_pixel": [
+              220.4644546187528,
+              316.05073537334977,
+              14.631153265052687,
+              14.631153265052687
+            ],
+            "tcp_to_target_m": 0.2006662941886442,
+            "retry_available": false,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.19459159491699987,
+            "best_step": 156,
+            "drift_from_best_m": 0.0061,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "stop",
+              "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+            }
+          },
+          "answer": {
+            "cause": "stalled",
+            "action": "stop",
+            "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+          },
+          "effective_action": "stop"
+        }
+      ],
+      "peak_pad_force_n": 0.0,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 66.58000000002623,
+      "policy_calls": 167,
+      "policy_calls_are_S_or_R": true
+    },
+    {
+      "id": "Apple_007-000mm",
+      "target": "Apple_007",
+      "scene": "L1-A",
+      "seed": 6200005,
+      "shift_mm": 0,
+      "gripper": "cradle",
+      "center_m": [
+        -0.22499999403953552,
+        -0.032999999821186066,
+        0.7390000224113464
+      ],
+      "delta_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nearest_training_mm": 0.0,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {},
+      "reference_dynamic_id": "1",
+      "instruction": "请只摘画面中的 1 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous observed number",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_dagger_scratch20k_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_dagger_scratch20k_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10
+      },
+      "elapsed_s": 82.54,
+      "initial_anchors": {
+        "1": [
+          [
+            -0.22584339124666178,
+            -0.033768646633784,
+            0.7403703359514816
+          ],
+          0.031209240322173273
+        ],
+        "2": [
+          [
+            -0.11280305661930884,
+            -0.12746697128674836,
+            0.9041681439298178
+          ],
+          0.024876780180600605
+        ],
+        "3": [
+          [
+            -0.16430264968837752,
+            -0.1288148982884122,
+            0.5609168521186151
+          ],
+          0.028174260185887014
+        ],
+        "4": [
+          [
+            -0.04356921847835965,
+            -0.1609774644006859,
+            0.456517336378203
+          ],
+          0.02840511118936203
+        ],
+        "5": [
+          [
+            0.1577418860522809,
+            -0.13404173952884674,
+            0.8285510402433311
+          ],
+          0.029796269660105856
+        ],
+        "6": [
+          [
+            0.06640047486382131,
+            -0.17717736002496537,
+            0.6842222114545018
+          ],
+          0.025489249563076747
+        ]
+      },
+      "initial_target_matched": true,
+      "initial_anchor_error_mm": 1.7832262811497348,
+      "selection_correct": true,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [],
+            "deficit": 1,
+            "status": "violated"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 2,
+        "retries": 1,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_001",
+          "Apple_002",
+          "Apple_003",
+          "Apple_004",
+          "Apple_005",
+          "Apple_007"
+        ],
+        "detached": [],
+        "basket": [],
+        "dropped_or_lost": [],
+        "rest_error_rad": 0.004771307695729199
+      },
+      "traces": [
+        {
+          "target": "1",
+          "cycle": 1,
+          "steps": 255,
+          "home_steps": 46,
+          "vetoed": false,
+          "timed_out": false,
+          "hold_confirmed": false,
+          "hold_lost": false,
+          "released": false,
+          "released_in_basket": false,
+          "events": [
+            {
+              "type": "RECOVERY_DIAGNOSIS",
+              "cycle": 1,
+              "event_id": "1/1",
+              "diagnosis": {
+                "kind": "diagnosis",
+                "target": "1",
+                "cycle": 1,
+                "telemetry": {
+                  "phase": "approach",
+                  "trigger": "stagnation",
+                  "step": 255,
+                  "contact": false,
+                  "target_pixel": [
+                    81.54480617385124,
+                    214.4698503157436,
+                    19.797183942009507,
+                    19.797183942009507
+                  ],
+                  "tcp_to_target_m": 0.2593938575367261,
+                  "retry_available": true,
+                  "available_skills": [
+                    "S",
+                    "R"
+                  ],
+                  "best_remaining": 0.258837336057398,
+                  "best_step": 134,
+                  "drift_from_best_m": 0.0006,
+                  "drift_streak": 0,
+                  "steps_since_progress": 121,
+                  "meaningful_progress_threshold": 0.004,
+                  "telemetry_hint": {
+                    "cause": "stalled",
+                    "action": "reobserve_retry",
+                    "note": "No observable progress in approach (stagnation); reobserve and retry."
+                  }
+                },
+                "answer": {
+                  "cause": "stalled",
+                  "action": "reobserve_retry",
+                  "note": "No observable progress in approach (stagnation); reobserve and retry."
+                },
+                "effective_action": "reobserve_retry"
+              }
+            },
+            {
+              "type": "PROGRESS_STALLED",
+              "cycle": 1,
+              "event_id": "1/2",
+              "phase": "approach",
+              "trigger": "stagnation",
+              "remaining": 0.2593917638052282,
+              "best_remaining": 0.258837336057398,
+              "action": "reobserve_retry"
+            }
+          ]
+        },
+        {
+          "target": "1",
+          "cycle": 2,
+          "steps": 161,
+          "home_steps": 104,
+          "vetoed": false,
+          "timed_out": false,
+          "hold_confirmed": false,
+          "hold_lost": false,
+          "released": false,
+          "released_in_basket": false,
+          "events": [
+            {
+              "type": "RECOVERY_DIAGNOSIS",
+              "cycle": 2,
+              "event_id": "2/1",
+              "diagnosis": {
+                "kind": "diagnosis",
+                "target": "1",
+                "cycle": 2,
+                "telemetry": {
+                  "phase": "approach",
+                  "trigger": "stagnation",
+                  "step": 161,
+                  "contact": false,
+                  "target_pixel": [
+                    81.54480617385124,
+                    214.4698503157436,
+                    19.797183942009507,
+                    19.797183942009507
+                  ],
+                  "tcp_to_target_m": 0.419643452346903,
+                  "retry_available": false,
+                  "available_skills": [
+                    "S",
+                    "R"
+                  ],
+                  "best_remaining": 0.30292174072561245,
+                  "best_step": 40,
+                  "drift_from_best_m": 0.1167,
+                  "drift_streak": 0,
+                  "steps_since_progress": 121,
+                  "meaningful_progress_threshold": 0.004,
+                  "telemetry_hint": {
+                    "cause": "stalled",
+                    "action": "stop",
+                    "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+                  }
+                },
+                "answer": {
+                  "cause": "stalled",
+                  "action": "stop",
+                  "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+                },
+                "effective_action": "stop"
+              }
+            },
+            {
+              "type": "PROGRESS_STALLED",
+              "cycle": 2,
+              "event_id": "2/2",
+              "phase": "approach",
+              "trigger": "stagnation",
+              "remaining": 0.4196489040213743,
+              "best_remaining": 0.30292174072561245,
+              "action": "stop"
+            }
+          ]
+        }
+      ],
+      "cycle_scores": [
+        {
+          "cycle": 1,
+          "start_time": 0.0,
+          "end_time": 30.099999999994196,
+          "trace": {
+            "target": "1",
+            "cycle": 1,
+            "steps": 255,
+            "home_steps": 46,
+            "vetoed": false,
+            "timed_out": false,
+            "hold_confirmed": false,
+            "hold_lost": false,
+            "released": false,
+            "released_in_basket": false,
+            "events": [
+              {
+                "type": "RECOVERY_DIAGNOSIS",
+                "cycle": 1,
+                "event_id": "1/1",
+                "diagnosis": {
+                  "kind": "diagnosis",
+                  "target": "1",
+                  "cycle": 1,
+                  "telemetry": {
+                    "phase": "approach",
+                    "trigger": "stagnation",
+                    "step": 255,
+                    "contact": false,
+                    "target_pixel": [
+                      81.54480617385124,
+                      214.4698503157436,
+                      19.797183942009507,
+                      19.797183942009507
+                    ],
+                    "tcp_to_target_m": 0.2593938575367261,
+                    "retry_available": true,
+                    "available_skills": [
+                      "S",
+                      "R"
+                    ],
+                    "best_remaining": 0.258837336057398,
+                    "best_step": 134,
+                    "drift_from_best_m": 0.0006,
+                    "drift_streak": 0,
+                    "steps_since_progress": 121,
+                    "meaningful_progress_threshold": 0.004,
+                    "telemetry_hint": {
+                      "cause": "stalled",
+                      "action": "reobserve_retry",
+                      "note": "No observable progress in approach (stagnation); reobserve and retry."
+                    }
+                  },
+                  "answer": {
+                    "cause": "stalled",
+                    "action": "reobserve_retry",
+                    "note": "No observable progress in approach (stagnation); reobserve and retry."
+                  },
+                  "effective_action": "reobserve_retry"
+                }
+              },
+              {
+                "type": "PROGRESS_STALLED",
+                "cycle": 1,
+                "event_id": "1/2",
+                "phase": "approach",
+                "trigger": "stagnation",
+                "remaining": 0.2593917638052282,
+                "best_remaining": 0.258837336057398,
+                "action": "reobserve_retry"
+              }
+            ]
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_003",
+              "Apple_004",
+              "Apple_005",
+              "Apple_007"
+            ],
+            "detached": [],
+            "basket": [],
+            "dropped_or_lost": [],
+            "rest_error_rad": 0.006835434278930297
+          },
+          "returned_open": true,
+          "still_held": false,
+          "strict_success": false
+        },
+        {
+          "cycle": 2,
+          "start_time": 30.299999999994085,
+          "end_time": 56.80000000002345,
+          "trace": {
+            "target": "1",
+            "cycle": 2,
+            "steps": 161,
+            "home_steps": 104,
+            "vetoed": false,
+            "timed_out": false,
+            "hold_confirmed": false,
+            "hold_lost": false,
+            "released": false,
+            "released_in_basket": false,
+            "events": [
+              {
+                "type": "RECOVERY_DIAGNOSIS",
+                "cycle": 2,
+                "event_id": "2/1",
+                "diagnosis": {
+                  "kind": "diagnosis",
+                  "target": "1",
+                  "cycle": 2,
+                  "telemetry": {
+                    "phase": "approach",
+                    "trigger": "stagnation",
+                    "step": 161,
+                    "contact": false,
+                    "target_pixel": [
+                      81.54480617385124,
+                      214.4698503157436,
+                      19.797183942009507,
+                      19.797183942009507
+                    ],
+                    "tcp_to_target_m": 0.419643452346903,
+                    "retry_available": false,
+                    "available_skills": [
+                      "S",
+                      "R"
+                    ],
+                    "best_remaining": 0.30292174072561245,
+                    "best_step": 40,
+                    "drift_from_best_m": 0.1167,
+                    "drift_streak": 0,
+                    "steps_since_progress": 121,
+                    "meaningful_progress_threshold": 0.004,
+                    "telemetry_hint": {
+                      "cause": "stalled",
+                      "action": "stop",
+                      "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+                    }
+                  },
+                  "answer": {
+                    "cause": "stalled",
+                    "action": "stop",
+                    "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+                  },
+                  "effective_action": "stop"
+                }
+              },
+              {
+                "type": "PROGRESS_STALLED",
+                "cycle": 2,
+                "event_id": "2/2",
+                "phase": "approach",
+                "trigger": "stagnation",
+                "remaining": 0.4196489040213743,
+                "best_remaining": 0.30292174072561245,
+                "action": "stop"
+              }
+            ]
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_003",
+              "Apple_004",
+              "Apple_005",
+              "Apple_007"
+            ],
+            "detached": [],
+            "basket": [],
+            "dropped_or_lost": [],
+            "rest_error_rad": 0.005110544221184732
+          },
+          "returned_open": true,
+          "still_held": false,
+          "strict_success": false
+        }
+      ],
+      "vlm_calls": [
+        {
+          "kind": "compile",
+          "instruction": "请只摘画面中的 1 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "raw": "{\n  \"groups\": [\n    {\n      \"count\": 1,\n      \"mode\": \"exact\",\n      \"where\": [],\n      \"rank\": [],\n      \"ids\": [\"1\"],\n      \"relax_where\": []\n    }\n  ],\n  \"exclude_ids\": []\n}",
+          "attempt": 0,
+          "seconds": 1.016,
+          "valid": true
+        },
+        {
+          "kind": "diagnose_failure",
+          "target": "1",
+          "images": 5,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 255,
+            "contact": false,
+            "target_pixel": [
+              81.54480617385124,
+              214.4698503157436,
+              19.797183942009507,
+              19.797183942009507
+            ],
+            "tcp_to_target_m": 0.2593938575367261,
+            "retry_available": true,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.258837336057398,
+            "best_step": 134,
+            "drift_from_best_m": 0.0006,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "reobserve_retry",
+              "note": "No observable progress in approach (stagnation); reobserve and retry."
+            }
+          },
+          "raw": "{\"cause\": \"stalled\", \"action\": \"reobserve_retry\", \"note\": \"No observable progress in approach (stagnation); reobserve and retry.\"}",
+          "valid": true,
+          "seconds": 0.982
+        },
+        {
+          "kind": "diagnose_failure",
+          "target": "1",
+          "images": 5,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 161,
+            "contact": false,
+            "target_pixel": [
+              81.54480617385124,
+              214.4698503157436,
+              19.797183942009507,
+              19.797183942009507
+            ],
+            "tcp_to_target_m": 0.419643452346903,
+            "retry_available": false,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.30292174072561245,
+            "best_step": 40,
+            "drift_from_best_m": 0.1167,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "stop",
+              "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+            }
+          },
+          "raw": "{\"cause\": \"stalled\", \"action\": \"stop\", \"note\": \"No observable progress in approach (stagnation); stop (no retry budget).\"}",
+          "valid": true,
+          "seconds": 1.05
+        }
+      ],
+      "dispatch_inputs": [
+        {
+          "cycle": 1,
+          "target": "1",
+          "isolated_sha256": "0f1a9791dd12e12b8bac68d627ced0aafc364dc6ceb674bac181ad8160ee5bcd",
+          "wrist_sha256": "556f07882b9f080c8e08ce8f932e92571aee6fe24b8cce07ac6e8ff1f710332c"
+        },
+        {
+          "cycle": 2,
+          "target": "1",
+          "isolated_sha256": "77920db77ff8c26394adb2fbecfb4a39ffdd48088964919127ac535e2670e555",
+          "wrist_sha256": "398a468143576dde679122a6ea493906990cdad2a33077eff2c5d3debe59fe31"
+        }
+      ],
+      "first_attempt_success": false,
+      "physical_success": false,
+      "strict_success": false,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": false,
+      "target_in_basket": false,
+      "returned_open": true,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 2,
+      "recovery_config": {
+        "progress": true,
+        "drift_back": true,
+        "refresh": true,
+        "detach": true,
+        "adaptive_chunks": false,
+        "diagnosis": true,
+        "telemetry_diagnosis": true,
+        "cautious_memory": true,
+        "preclose_guard": true,
+        "retry_diversification": true,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "none"
+      },
+      "recovery_log": [
+        {
+          "kind": "diagnosis",
+          "target": "1",
+          "cycle": 1,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 255,
+            "contact": false,
+            "target_pixel": [
+              81.54480617385124,
+              214.4698503157436,
+              19.797183942009507,
+              19.797183942009507
+            ],
+            "tcp_to_target_m": 0.2593938575367261,
+            "retry_available": true,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.258837336057398,
+            "best_step": 134,
+            "drift_from_best_m": 0.0006,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "reobserve_retry",
+              "note": "No observable progress in approach (stagnation); reobserve and retry."
+            }
+          },
+          "answer": {
+            "cause": "stalled",
+            "action": "reobserve_retry",
+            "note": "No observable progress in approach (stagnation); reobserve and retry."
+          },
+          "effective_action": "reobserve_retry"
+        },
+        {
+          "kind": "refresh",
+          "target": "1",
+          "cycle": 1,
+          "ok": true,
+          "updates": {
+            "1": {
+              "anchor_std_m": [
+                -0.22584339124666178,
+                -0.033768646633784,
+                0.7403703359514816
+              ],
+              "visible_ratio": 1.0,
+              "checkable_now": true
+            },
+            "2": {
+              "anchor_std_m": [
+                -0.11280305661930884,
+                -0.12746697128674836,
+                0.9041681439298178
+              ],
+              "visible_ratio": 0.981,
+              "checkable_now": true
+            },
+            "3": {
+              "anchor_std_m": [
+                -0.16430264968837752,
+                -0.1288148982884122,
+                0.5609168521186151
+              ],
+              "visible_ratio": 0.877,
+              "checkable_now": true
+            },
+            "4": {
+              "anchor_std_m": [
+                -0.04356921847835965,
+                -0.1609774644006859,
+                0.456517336378203
+              ],
+              "visible_ratio": 0.94,
+              "checkable_now": true
+            },
+            "5": {
+              "anchor_std_m": [
+                0.16275748365397344,
+                -0.1355379282464157,
+                0.8278590344115146
+              ],
+              "visible_ratio": 1.0,
+              "checkable_now": true
+            },
+            "6": {
+              "anchor_std_m": [
+                0.06217621500610826,
+                -0.17382243417760918,
+                0.6838544759799652
+              ],
+              "visible_ratio": 0.886,
+              "checkable_now": true
+            }
+          },
+          "matched_ids": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "reason": "reacquired"
+        },
+        {
+          "kind": "diagnosis",
+          "target": "1",
+          "cycle": 2,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 161,
+            "contact": false,
+            "target_pixel": [
+              81.54480617385124,
+              214.4698503157436,
+              19.797183942009507,
+              19.797183942009507
+            ],
+            "tcp_to_target_m": 0.419643452346903,
+            "retry_available": false,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.30292174072561245,
+            "best_step": 40,
+            "drift_from_best_m": 0.1167,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "stop",
+              "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+            }
+          },
+          "answer": {
+            "cause": "stalled",
+            "action": "stop",
+            "note": "No observable progress in approach (stagnation); stop (no retry budget)."
+          },
+          "effective_action": "stop"
+        }
+      ],
+      "peak_pad_force_n": 0.0,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 57.28000000002404,
+      "policy_calls": 143,
+      "policy_calls_are_S_or_R": true
+    },
+    {
+      "id": "Apple_008-000mm",
+      "target": "Apple_008",
+      "scene": "L2-A",
+      "seed": 6200006,
+      "shift_mm": 0,
+      "gripper": "cradle",
+      "center_m": [
+        0.023000000044703484,
+        -0.0820000022649765,
+        0.9380000233650208
+      ],
+      "delta_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nearest_training_mm": 0.0,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {},
+      "reference_dynamic_id": "2",
+      "instruction": "请只摘画面中的 2 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous observed number",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_dagger_scratch20k_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_dagger_scratch20k_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10
+      },
+      "elapsed_s": 84.0,
+      "initial_anchors": {
+        "1": [
+          [
+            -0.1643601287925271,
+            -0.1288756886274442,
+            0.5609047025327705
+          ],
+          0.0281120755326816
+        ],
+        "2": [
+          [
+            0.006312782303974886,
+            -0.14741355083989888,
+            0.9510904624961418
+          ],
+          0.0452550699127852
+        ],
+        "3": [
+          [
+            0.06634217908242618,
+            -0.17721449264783112,
+            0.6842153006713207
+          ],
+          0.02543729503912377
+        ]
+      },
+      "initial_target_matched": false,
+      "initial_anchor_error_mm": 68.76594483998458,
+      "selection_correct": false,
+      "report": {
+        "version": 1,
+        "state": "blocked",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [],
+            "deficit": 1,
+            "status": "unverified"
+          }
+        ],
+        "unverified": [
+          "2"
+        ],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 1,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_001",
+          "Apple_002",
+          "Apple_008",
+          "Apple_010",
+          "Apple_015"
+        ],
+        "detached": [],
+        "basket": [],
+        "dropped_or_lost": [],
+        "rest_error_rad": 4.886087054628204
+      },
+      "traces": [
+        {
+          "target": "2",
+          "cycle": 1,
+          "steps": 234,
+          "home_steps": 150,
+          "vetoed": false,
+          "timed_out": false,
+          "hold_confirmed": false,
+          "hold_lost": false,
+          "released": false,
+          "released_in_basket": false,
+          "events": [
+            {
+              "type": "RECOVERY_DIAGNOSIS",
+              "cycle": 1,
+              "event_id": "1/1",
+              "diagnosis": {
+                "kind": "diagnosis",
+                "target": "2",
+                "cycle": 1,
+                "telemetry": {
+                  "phase": "approach",
+                  "trigger": "stagnation",
+                  "step": 234,
+                  "contact": false,
+                  "target_pixel": [
+                    206.33500434704595,
+                    52.644801281243474,
+                    27.32754304641902,
+                    27.32754304641902
+                  ],
+                  "tcp_to_target_m": 0.08491275330193722,
+                  "retry_available": true,
+                  "available_skills": [
+                    "S",
+                    "R"
+                  ],
+                  "best_remaining": 0.0742146996442503,
+                  "best_step": 113,
+                  "drift_from_best_m": 0.0107,
+                  "drift_streak": 0,
+                  "steps_since_progress": 121,
+                  "meaningful_progress_threshold": 0.004,
+                  "telemetry_hint": {
+                    "cause": "stalled",
+                    "action": "reobserve_retry",
+                    "note": "No observable progress in approach (stagnation); reobserve and retry."
+                  }
+                },
+                "answer": {
+                  "cause": "stalled",
+                  "action": "reobserve_retry",
+                  "note": "No observable progress in approach (stagnation); reobserve and retry."
+                },
+                "effective_action": "reobserve_retry"
+              }
+            },
+            {
+              "type": "PROGRESS_STALLED",
+              "cycle": 1,
+              "event_id": "1/2",
+              "phase": "approach",
+              "trigger": "stagnation",
+              "remaining": 0.08490289375144347,
+              "best_remaining": 0.0742146996442503,
+              "action": "reobserve_retry"
+            }
+          ]
+        }
+      ],
+      "cycle_scores": [
+        {
+          "cycle": 1,
+          "start_time": 0.0,
+          "end_time": 38.400000000000965,
+          "trace": {
+            "target": "2",
+            "cycle": 1,
+            "steps": 234,
+            "home_steps": 150,
+            "vetoed": false,
+            "timed_out": false,
+            "hold_confirmed": false,
+            "hold_lost": false,
+            "released": false,
+            "released_in_basket": false,
+            "events": [
+              {
+                "type": "RECOVERY_DIAGNOSIS",
+                "cycle": 1,
+                "event_id": "1/1",
+                "diagnosis": {
+                  "kind": "diagnosis",
+                  "target": "2",
+                  "cycle": 1,
+                  "telemetry": {
+                    "phase": "approach",
+                    "trigger": "stagnation",
+                    "step": 234,
+                    "contact": false,
+                    "target_pixel": [
+                      206.33500434704595,
+                      52.644801281243474,
+                      27.32754304641902,
+                      27.32754304641902
+                    ],
+                    "tcp_to_target_m": 0.08491275330193722,
+                    "retry_available": true,
+                    "available_skills": [
+                      "S",
+                      "R"
+                    ],
+                    "best_remaining": 0.0742146996442503,
+                    "best_step": 113,
+                    "drift_from_best_m": 0.0107,
+                    "drift_streak": 0,
+                    "steps_since_progress": 121,
+                    "meaningful_progress_threshold": 0.004,
+                    "telemetry_hint": {
+                      "cause": "stalled",
+                      "action": "reobserve_retry",
+                      "note": "No observable progress in approach (stagnation); reobserve and retry."
+                    }
+                  },
+                  "answer": {
+                    "cause": "stalled",
+                    "action": "reobserve_retry",
+                    "note": "No observable progress in approach (stagnation); reobserve and retry."
+                  },
+                  "effective_action": "reobserve_retry"
+                }
+              },
+              {
+                "type": "PROGRESS_STALLED",
+                "cycle": 1,
+                "event_id": "1/2",
+                "phase": "approach",
+                "trigger": "stagnation",
+                "remaining": 0.08490289375144347,
+                "best_remaining": 0.0742146996442503,
+                "action": "reobserve_retry"
+              }
+            ]
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_008",
+              "Apple_010",
+              "Apple_015"
+            ],
+            "detached": [],
+            "basket": [],
+            "dropped_or_lost": [],
+            "rest_error_rad": 4.874902362823562
+          },
+          "returned_open": false,
+          "still_held": false,
+          "strict_success": false
+        }
+      ],
+      "vlm_calls": [
+        {
+          "kind": "compile",
+          "instruction": "请只摘画面中的 2 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "raw": "{\n  \"groups\": [\n    {\n      \"count\": 1,\n      \"mode\": \"exact\",\n      \"where\": [],\n      \"rank\": [],\n      \"ids\": [\"2\"],\n      \"relax_where\": []\n    }\n  ],\n  \"exclude_ids\": [\"1\", \"3\"]\n}",
+          "attempt": 0,
+          "seconds": 0.918,
+          "valid": true
+        },
+        {
+          "kind": "diagnose_failure",
+          "target": "2",
+          "images": 5,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 234,
+            "contact": false,
+            "target_pixel": [
+              206.33500434704595,
+              52.644801281243474,
+              27.32754304641902,
+              27.32754304641902
+            ],
+            "tcp_to_target_m": 0.08491275330193722,
+            "retry_available": true,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.0742146996442503,
+            "best_step": 113,
+            "drift_from_best_m": 0.0107,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "reobserve_retry",
+              "note": "No observable progress in approach (stagnation); reobserve and retry."
+            }
+          },
+          "raw": "{\"cause\": \"stalled\", \"action\": \"reobserve_retry\", \"note\": \"No observable progress in approach (stagnation); reobserve and retry.\"}",
+          "valid": true,
+          "seconds": 0.985
+        }
+      ],
+      "dispatch_inputs": [
+        {
+          "cycle": 1,
+          "target": "2",
+          "isolated_sha256": "26853cb280948692890235d8b94fd36a39fd0b142fe911c8034332d41e9de052",
+          "wrist_sha256": "556f07882b9f080c8e08ce8f932e92571aee6fe24b8cce07ac6e8ff1f710332c"
+        }
+      ],
+      "first_attempt_success": false,
+      "physical_success": false,
+      "strict_success": false,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": false,
+      "target_in_basket": false,
+      "returned_open": false,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 1,
+      "recovery_config": {
+        "progress": true,
+        "drift_back": true,
+        "refresh": true,
+        "detach": true,
+        "adaptive_chunks": false,
+        "diagnosis": true,
+        "telemetry_diagnosis": true,
+        "cautious_memory": true,
+        "preclose_guard": true,
+        "retry_diversification": true,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "none"
+      },
+      "recovery_log": [
+        {
+          "kind": "diagnosis",
+          "target": "2",
+          "cycle": 1,
+          "telemetry": {
+            "phase": "approach",
+            "trigger": "stagnation",
+            "step": 234,
+            "contact": false,
+            "target_pixel": [
+              206.33500434704595,
+              52.644801281243474,
+              27.32754304641902,
+              27.32754304641902
+            ],
+            "tcp_to_target_m": 0.08491275330193722,
+            "retry_available": true,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.0742146996442503,
+            "best_step": 113,
+            "drift_from_best_m": 0.0107,
+            "drift_streak": 0,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004,
+            "telemetry_hint": {
+              "cause": "stalled",
+              "action": "reobserve_retry",
+              "note": "No observable progress in approach (stagnation); reobserve and retry."
+            }
+          },
+          "answer": {
+            "cause": "stalled",
+            "action": "reobserve_retry",
+            "note": "No observable progress in approach (stagnation); reobserve and retry."
+          },
+          "effective_action": "reobserve_retry"
+        },
+        {
+          "kind": "refresh",
+          "target": "2",
+          "cycle": 1,
+          "ok": false,
+          "updates": {},
+          "reason": "perception_error",
+          "error": "Reacquisition requires safe open rest"
+        }
+      ],
+      "peak_pad_force_n": 0.0,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 68.88000000002087,
+      "policy_calls": 173,
+      "policy_calls_are_S_or_R": true
+    },
+    {
+      "id": "Apple_010-000mm",
+      "target": "Apple_010",
+      "scene": "L2-A",
+      "seed": 6200007,
+      "shift_mm": 0,
+      "gripper": "cradle",
+      "center_m": [
+        0.20499999821186066,
+        0.0820000022649765,
+        0.7300000190734863
+      ],
+      "delta_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nearest_training_mm": 0.0,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {
+        "ik_or_hard_contact": 2
+      },
+      "reference_dynamic_id": null,
+      "instruction": "请只摘Apple_010这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous target undetected; unknown reference must be rejected",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_dagger_scratch20k_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_dagger_scratch20k_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10
+      },
+      "elapsed_s": 2.29,
+      "initial_anchors": {
+        "1": [
+          [
+            -0.1643601287925271,
+            -0.1288756886274442,
+            0.5609047025327705
+          ],
+          0.0281120755326816
+        ],
+        "2": [
+          [
+            0.006312782303974886,
+            -0.14741355083989888,
+            0.9510904624961418
+          ],
+          0.0452550699127852
+        ],
+        "3": [
+          [
+            0.06634217908242618,
+            -0.17721449264783112,
+            0.6842153006713207
+          ],
+          0.02543729503912377
+        ]
+      },
+      "initial_target_matched": false,
+      "initial_anchor_error_mm": null,
+      "selection_correct": false,
+      "report": {
+        "version": 1,
+        "state": "rejected",
+        "constraints": [],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 0,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_001",
+          "Apple_002",
+          "Apple_008",
+          "Apple_010",
+          "Apple_015"
+        ],
+        "detached": [],
+        "basket": [],
+        "dropped_or_lost": [],
+        "rest_error_rad": 0.0
+      },
+      "traces": [],
+      "cycle_scores": [],
+      "vlm_calls": [
+        {
+          "kind": "rejected_reference",
+          "instruction": "请只摘Apple_010这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "error": "果位 Apple_010 不在当前可采果位表中"
+        }
+      ],
+      "dispatch_inputs": [],
+      "first_attempt_success": false,
+      "physical_success": false,
+      "strict_success": false,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": false,
+      "target_in_basket": false,
+      "returned_open": true,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 0,
+      "recovery_config": {
+        "progress": true,
+        "drift_back": true,
+        "refresh": true,
+        "detach": true,
+        "adaptive_chunks": false,
+        "diagnosis": true,
+        "telemetry_diagnosis": true,
+        "cautious_memory": true,
+        "preclose_guard": true,
+        "retry_diversification": true,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "none"
+      },
+      "recovery_log": [],
+      "peak_pad_force_n": 0.0,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 0.0,
+      "policy_calls": 0,
+      "policy_calls_are_S_or_R": true
+    },
+    {
+      "id": "Apple_015-000mm",
+      "target": "Apple_015",
+      "scene": "L2-A",
+      "seed": 6200008,
+      "shift_mm": 0,
+      "gripper": "cradle",
+      "center_m": [
+        0.1899999976158142,
+        0.0430000014603138,
+        0.9229999780654907
+      ],
+      "delta_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nearest_training_mm": 0.0,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {},
+      "reference_dynamic_id": null,
+      "instruction": "请只摘Apple_015这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous target undetected; unknown reference must be rejected",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_dagger_scratch20k_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_dagger_scratch20k_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10
+      },
+      "elapsed_s": 2.25,
+      "initial_anchors": {
+        "1": [
+          [
+            -0.1643601287925271,
+            -0.1288756886274442,
+            0.5609047025327705
+          ],
+          0.0281120755326816
+        ],
+        "2": [
+          [
+            0.006312782303974886,
+            -0.14741355083989888,
+            0.9510904624961418
+          ],
+          0.0452550699127852
+        ],
+        "3": [
+          [
+            0.06634217908242618,
+            -0.17721449264783112,
+            0.6842153006713207
+          ],
+          0.02543729503912377
+        ]
+      },
+      "initial_target_matched": false,
+      "initial_anchor_error_mm": null,
+      "selection_correct": false,
+      "report": {
+        "version": 1,
+        "state": "rejected",
+        "constraints": [],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 0,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_001",
+          "Apple_002",
+          "Apple_008",
+          "Apple_010",
+          "Apple_015"
+        ],
+        "detached": [],
+        "basket": [],
+        "dropped_or_lost": [],
+        "rest_error_rad": 0.0
+      },
+      "traces": [],
+      "cycle_scores": [],
+      "vlm_calls": [
+        {
+          "kind": "rejected_reference",
+          "instruction": "请只摘Apple_015这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "error": "果位 Apple_015 不在当前可采果位表中"
+        }
+      ],
+      "dispatch_inputs": [],
+      "first_attempt_success": false,
+      "physical_success": false,
+      "strict_success": false,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": false,
+      "target_in_basket": false,
+      "returned_open": true,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 0,
+      "recovery_config": {
+        "progress": true,
+        "drift_back": true,
+        "refresh": true,
+        "detach": true,
+        "adaptive_chunks": false,
+        "diagnosis": true,
+        "telemetry_diagnosis": true,
+        "cautious_memory": true,
+        "preclose_guard": true,
+        "retry_diversification": true,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "none"
+      },
+      "recovery_log": [],
+      "peak_pad_force_n": 0.0,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 0.0,
+      "policy_calls": 0,
+      "policy_calls_are_S_or_R": true
+    }
+  ],
+  "source_sha256": {
+    "bench_latency.py": "90a17470b4fd3815673dd1f76f5cbe3f3f58b0839fc230d4df7c1065d4bce303",
+    "build_expanded_plans.py": "004c5453320511d925a6b6f5b9b97eafb7d26b364ef1a15f1b10b9960e5dc53e",
+    "eval_ik_baseline.py": "ca53858b27bcf2c254e26319e213a9f2e3260bd9f87923dccf81a0e019ba77c2",
+    "evaluate.py": "244ec868eef1e62c6c7e3cb986dfe93d6a38f129a24fe8728ddc3b4a940802b2",
+    "generalize.py": "cd76db4545e1afa8f4f952488dd82832684fb46d4067b57d3f3e34c3c0d5a1ab",
+    "run.py": "562313fdd7ba7565a7a049e34bf9030ed2a74386b8e5f2b913f02dd35d11df44",
+    "run_comparison.py": "5f745f6c881c1605c634ccb47d5392652b682d5ca4d9e356a9da186a72399811",
+    "runtime/gripper_geometry.py": "10f750d15302a5e122de14068b0daec8d8c230d458bbbae7c29dcc7caaf21cec",
+    "runtime/harness/compiler.py": "cd71e6a4cd47ec3b07ca8e14a95cb10adb17431f08e8b258bc2fd37f1a7aada1",
+    "runtime/harness/isolate.py": "acfd4d2e94b77f520767b1d2b2dcf6cfda4d144ad911802a7da9b9fe266cb30b",
+    "runtime/harness/memory.py": "92213a4f509f6a6d7555a1617b832e3dff92ea005953191b1539c58924fcf075",
+    "runtime/harness/runtime.py": "4a6ae6743a1fdb110c44d77b3452ee918a68b2a103f4e6254ed0011bb5802d76",
+    "runtime/harness/specification.py": "e7ef47e3c07bcaad28a093b20caa5f1cee41438a8802745dbb77e14c7750c9ce",
+    "runtime/harness/verify.py": "05d53e305cc596641f323c227bab3b4ab15513c1cdb72b67b086e3ea2ae722dc",
+    "runtime/online_perception.py": "a19ab54eb18264891179d3371fefa13681cd9912a6bb8f0fb2d461d9cf095305",
+    "runtime/pi05_policy.py": "49df9b29bb91f1369d310139e33ae4d83c8c7c82cbe5d1e5e13cedd94c5ad699",
+    "runtime/protected_grasp.py": "b32316212be041a3e9122989f21a0bba565041a984dce93a2c88fcfaa473b0dc",
+    "runtime/protected_placement.py": "81737de99ca0b8306eb792269463c0c335f6b78d1b5361cb85a74a0b3c170055",
+    "runtime/receipts.py": "baaa11590e3018655ffb5431b8b0e63ff24d7abff1cd0521f73c8b9cb59e8900",
+    "runtime/recovery.py": "cf99c65e1953f01071e98846d2faefb2a38e26bd49c4ecf4b8c7c1680d74fc78",
+    "runtime/robust_perception.py": "dad6fb9b92e325d8bc272bc34c47b74d1d88236149578526d634f5a8faa65294",
+    "runtime/vla_executor.py": "8bfea934770c9eff4432f4363ab420693cecd2b9d8990921180507dcd1b009c7",
+    "stats_audit.py": "e92934ae7a4ec30d13819a2920123aafd3fc0bc77f142367177b1d8fcd9df41e",
+    "summarize.py": "400ec1c56d56f3ce6212b7dd0ddd176fd060dd1da1ab05118a2f48167197aa8a",
+    "vlm_service.py": "040fa50a921183b4b763ef3c45d621405d9bfad11edf9651c2653e5ff573910e"
+  }
+}

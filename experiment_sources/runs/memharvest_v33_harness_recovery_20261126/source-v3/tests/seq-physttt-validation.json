@@ -1,0 +1,16 @@
+{
+  "tests": 115,
+  "existing": 87,
+  "added": 28,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "code_sha256": {
+    "run.py": "900c23fca1e16c629c9d0ad4bcece8866f0e54395f6937dbd5600ac38764da04",
+    "evaluate.py": "e2e003ddc8feb7b147b1c86c0f750360880cb858483e4f153395c2d77863978f",
+    "runtime/pi05_policy.py": "a10a1a0079b320e24ced992cf561c70bbe8a9f1c7fc0aa0f5b9dc95057dd39a1",
+    "runtime/vla_executor.py": "0c9428bd2d63236edb33ff5e4d54008ae414bc81abee3317ec89d6b3a4a80ddd",
+    "tests/test_seq_physttt_runtime.py": "b446b41ee10802adc88e93b012f8fa934f711401c2cf2ce28f9f1b0e516d10af",
+    "tests/smoke_seq_physttt.py": "fc719c9d77fa80edf6c6f757f8f9b9745f18d361bb018d78608afc27cd95ba6b"
+  }
+}

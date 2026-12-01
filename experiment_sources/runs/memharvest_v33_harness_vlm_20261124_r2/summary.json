@@ -1,0 +1,117 @@
+{
+  "executor": "ideal synthetic perception and receipts",
+  "model": "/media/fulei/fuleivla/ecm_vla/cache/memharvest_v33/weights/Qwen3-VL-4B-Instruct",
+  "total": 12,
+  "passed": 12,
+  "model_calls": 15,
+  "cases": [
+    {
+      "case": 0,
+      "scene": "L1-A",
+      "kind": "two",
+      "fault": "miss",
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 1,
+      "scene": "L1-A",
+      "kind": "two",
+      "fault": "timeout",
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 2,
+      "scene": "L1-A",
+      "kind": "two",
+      "fault": "drop",
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 3,
+      "scene": "L1-A",
+      "kind": "two",
+      "fault": "windfall",
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 4,
+      "scene": "L1-A",
+      "kind": "two",
+      "fault": "wrong",
+      "passed": true,
+      "claimed_success": false,
+      "delivered": 1
+    },
+    {
+      "case": 5,
+      "scene": "L1-A",
+      "kind": "two",
+      "fault": "veto",
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 6,
+      "scene": "L1-A",
+      "kind": "two",
+      "fault": "duplicate",
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 7,
+      "scene": "L1-A",
+      "kind": "two",
+      "fault": "uncertain",
+      "passed": true,
+      "claimed_success": false,
+      "delivered": 1
+    },
+    {
+      "case": 8,
+      "scene": "L1-A",
+      "kind": "two",
+      "fault": "arbitrate",
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 9,
+      "scene": "L1-A",
+      "kind": "two",
+      "fault": "always_miss",
+      "passed": true,
+      "claimed_success": false,
+      "delivered": 0
+    },
+    {
+      "case": 10,
+      "scene": "L1-A",
+      "kind": "two",
+      "fault": "update",
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 11,
+      "scene": "L1-B",
+      "kind": "shortage",
+      "fault": null,
+      "passed": true,
+      "claimed_success": false,
+      "delivered": 5
+    }
+  ]
+}

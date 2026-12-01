@@ -1,0 +1,68 @@
+{
+  "total": 32,
+  "passed": 25,
+  "distinct_sentences": 16,
+  "failure_checks": {
+    "selection": 5,
+    "count": 3,
+    "settlement": 6
+  },
+  "coverage": {
+    "stop": {
+      "total": 4,
+      "passed": 4
+    },
+    "update_stop": {
+      "total": 4,
+      "passed": 3
+    },
+    "keep_ids": {
+      "total": 2,
+      "passed": 0
+    },
+    "reverse_mention": {
+      "total": 2,
+      "passed": 0
+    },
+    "fallback_two": {
+      "total": 2,
+      "passed": 2
+    },
+    "no_fallback": {
+      "total": 2,
+      "passed": 2
+    },
+    "one_green": {
+      "total": 2,
+      "passed": 2
+    },
+    "keep_top": {
+      "total": 2,
+      "passed": 2
+    },
+    "exclusive_diameter": {
+      "total": 2,
+      "passed": 2
+    },
+    "min_diameter": {
+      "total": 2,
+      "passed": 2
+    },
+    "diameter_range": {
+      "total": 2,
+      "passed": 0
+    },
+    "ripe_limit": {
+      "total": 2,
+      "passed": 2
+    },
+    "mix_colors": {
+      "total": 2,
+      "passed": 2
+    },
+    "update_largest": {
+      "total": 2,
+      "passed": 2
+    }
+  }
+}

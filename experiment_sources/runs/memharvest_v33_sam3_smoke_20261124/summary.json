@@ -1,0 +1,173 @@
+{
+  "pilot": true,
+  "model": "SAM3",
+  "prompt": "apple",
+  "threshold": 0.5,
+  "init_s": 7.552820414304733,
+  "gpu": "NVIDIA L20",
+  "layouts": [
+    {
+      "layout": "layout-1",
+      "nominal_slots": 6,
+      "visible_slots": 6,
+      "mask_detection_count": 6,
+      "mask_verified_slots": [
+        "Apple_001",
+        "Apple_002",
+        "Apple_003",
+        "Apple_004",
+        "Apple_005",
+        "Apple_007"
+      ],
+      "associated_slots": [
+        "Apple_001",
+        "Apple_002",
+        "Apple_003",
+        "Apple_004",
+        "Apple_005",
+        "Apple_007"
+      ],
+      "confidence": [
+        0.93359375,
+        0.9296875,
+        0.9296875,
+        0.921875,
+        0.9375,
+        0.93359375
+      ],
+      "inference_s": 0.40916961431503296
+    },
+    {
+      "layout": "layout-2",
+      "nominal_slots": 5,
+      "visible_slots": 5,
+      "mask_detection_count": 5,
+      "mask_verified_slots": [
+        "Apple_001",
+        "Apple_002",
+        "Apple_008",
+        "Apple_010",
+        "Apple_015"
+      ],
+      "associated_slots": [
+        "Apple_001",
+        "Apple_002",
+        "Apple_008",
+        "Apple_010",
+        "Apple_015"
+      ],
+      "confidence": [
+        0.90234375,
+        0.921875,
+        0.796875,
+        0.94140625,
+        0.9296875
+      ],
+      "inference_s": 0.11331528797745705
+    },
+    {
+      "layout": "layout-3",
+      "nominal_slots": 5,
+      "visible_slots": 5,
+      "mask_detection_count": 5,
+      "mask_verified_slots": [
+        "Apple_003",
+        "Apple_004",
+        "Apple_005",
+        "Apple_007",
+        "Apple_010"
+      ],
+      "associated_slots": [
+        "Apple_003",
+        "Apple_004",
+        "Apple_005",
+        "Apple_007",
+        "Apple_010"
+      ],
+      "confidence": [
+        0.90234375,
+        0.9296875,
+        0.921875,
+        0.91796875,
+        0.9296875
+      ],
+      "inference_s": 0.11120210587978363
+    },
+    {
+      "layout": "layout-4",
+      "nominal_slots": 5,
+      "visible_slots": 5,
+      "mask_detection_count": 5,
+      "mask_verified_slots": [
+        "Apple_001",
+        "Apple_003",
+        "Apple_008",
+        "Apple_010",
+        "Apple_015"
+      ],
+      "associated_slots": [
+        "Apple_001",
+        "Apple_003",
+        "Apple_008",
+        "Apple_010",
+        "Apple_015"
+      ],
+      "confidence": [
+        0.89453125,
+        0.82421875,
+        0.9140625,
+        0.9375,
+        0.9140625
+      ],
+      "inference_s": 0.11055636778473854
+    },
+    {
+      "layout": "layout-5",
+      "nominal_slots": 4,
+      "visible_slots": 4,
+      "mask_detection_count": 4,
+      "mask_verified_slots": [
+        "Apple_002",
+        "Apple_004",
+        "Apple_005",
+        "Apple_007"
+      ],
+      "associated_slots": [
+        "Apple_002",
+        "Apple_004",
+        "Apple_005",
+        "Apple_007"
+      ],
+      "confidence": [
+        0.91796875,
+        0.9140625,
+        0.91015625,
+        0.921875
+      ],
+      "inference_s": 0.1114901565015316
+    }
+  ],
+  "isolation_by_radius_padding_mm": {
+    "0": {
+      "distractor_retained": 0.012395591360648446,
+      "target_painted": 0.0,
+      "arm_painted": 0.0
+    },
+    "4": {
+      "distractor_retained": 0.0,
+      "target_painted": 0.0,
+      "arm_painted": 0.0
+    }
+  },
+  "diameter_p95_mm": 3.506862195305174,
+  "weights": {
+    "source": "https://www.modelscope.cn/models/Fingsinz/sam3",
+    "file": "/media/fulei/fuleivla/ecm_vla/cache/memharvest_v33/weights/SAM3-Fingsinz/sam3.pt",
+    "sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e",
+    "matches_modelscope_facebook_sam3": true,
+    "meta_code_revision": "31cb7e624e4fe95301b1be1d4e809111593d2e45"
+  },
+  "server": "bjl20",
+  "server_run": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_sam3_smoke_20261124",
+  "scope": "Five nominal MuJoCo layouts, one RGB-D capture at the rest pose per layout"
+}

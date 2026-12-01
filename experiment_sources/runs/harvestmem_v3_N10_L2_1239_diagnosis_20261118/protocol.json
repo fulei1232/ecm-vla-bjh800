@@ -1,0 +1,117 @@
+{
+  "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_907_quota_20261118",
+  "weights": {
+    "control": {
+      "path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_907_quota_20261118/checkpoints/control_400.npz",
+      "sha256": "78eb7c760d8bc2f20892ac00f1a7ca8287a48f26b8a32a4fab7e597d26bd7888"
+    },
+    "rebalanced": {
+      "path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_907_quota_20261118/checkpoints/rebalanced_400.npz",
+      "sha256": "3273149a3db8a50cec09d72347de300582b6b80d76d77f953bce3fb9a536ebad"
+    }
+  },
+  "rest": [
+    -1.7306,
+    -0.5484,
+    -0.0061,
+    2.0666,
+    -0.181,
+    0.0534,
+    -1.3933
+  ],
+  "cases": [
+    {
+      "id": "control_1239_7_0",
+      "arm": "control",
+      "seed": 7,
+      "offset": 0,
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_907_quota_20261118/evals/control_400_holdout_gate/cases/pair_009_k10",
+      "sha256": "6c113a423b67cd4c8716503de0247c8e693308f76d20ef44dcc35bb3c5f58dad"
+    },
+    {
+      "id": "control_1239_37_0",
+      "arm": "control",
+      "seed": 37,
+      "offset": 0,
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_907_quota_20261118/evals/control_400_holdout_gate/cases/pair_021_k10",
+      "sha256": "5c70cb5e79c6a1ed1a85022f8444fc3e042c192858a67841c524d47da1c84396"
+    },
+    {
+      "id": "control_1239_7_16",
+      "arm": "control",
+      "seed": 7,
+      "offset": 16,
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_907_quota_20261118/evals/control_400_holdout_gate/cases/pair_009_k10",
+      "sha256": "6c113a423b67cd4c8716503de0247c8e693308f76d20ef44dcc35bb3c5f58dad"
+    },
+    {
+      "id": "control_1239_7_29",
+      "arm": "control",
+      "seed": 7,
+      "offset": 29,
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_907_quota_20261118/evals/control_400_holdout_gate/cases/pair_009_k10",
+      "sha256": "6c113a423b67cd4c8716503de0247c8e693308f76d20ef44dcc35bb3c5f58dad"
+    },
+    {
+      "id": "control_1239_7_32",
+      "arm": "control",
+      "seed": 7,
+      "offset": 32,
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_907_quota_20261118/evals/control_400_holdout_gate/cases/pair_009_k10",
+      "sha256": "6c113a423b67cd4c8716503de0247c8e693308f76d20ef44dcc35bb3c5f58dad"
+    },
+    {
+      "id": "rebalanced_1239_7_10",
+      "arm": "rebalanced",
+      "seed": 7,
+      "offset": 10,
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_907_quota_20261118/evals/rebalanced_400_holdout_gate/cases/pair_009_k10",
+      "sha256": "f5a6e261fde4191155f57abcf879294ad2fedf0fee1dd7d030e2c20bb6e500fb"
+    },
+    {
+      "id": "rebalanced_1239_7_16",
+      "arm": "rebalanced",
+      "seed": 7,
+      "offset": 16,
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_907_quota_20261118/evals/rebalanced_400_holdout_gate/cases/pair_009_k10",
+      "sha256": "f5a6e261fde4191155f57abcf879294ad2fedf0fee1dd7d030e2c20bb6e500fb"
+    },
+    {
+      "id": "rebalanced_1239_7_32",
+      "arm": "rebalanced",
+      "seed": 7,
+      "offset": 32,
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_907_quota_20261118/evals/rebalanced_400_holdout_gate/cases/pair_009_k10",
+      "sha256": "f5a6e261fde4191155f57abcf879294ad2fedf0fee1dd7d030e2c20bb6e500fb"
+    },
+    {
+      "id": "control_1239_37_16",
+      "arm": "control",
+      "seed": 37,
+      "offset": 16,
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_907_quota_20261118/evals/control_400_holdout_gate/cases/pair_021_k10",
+      "sha256": "5c70cb5e79c6a1ed1a85022f8444fc3e042c192858a67841c524d47da1c84396"
+    },
+    {
+      "id": "rebalanced_1239_37_16",
+      "arm": "rebalanced",
+      "seed": 37,
+      "offset": 16,
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_907_quota_20261118/evals/rebalanced_400_holdout_gate/cases/pair_021_k10",
+      "sha256": "6dd2dbf42615886db9faa4ca01fb22f77a25f05b5cbd34b345e6049c2cde0e1d"
+    },
+    {
+      "id": "rebalanced_1239_37_32",
+      "arm": "rebalanced",
+      "seed": 37,
+      "offset": 32,
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_907_quota_20261118/evals/rebalanced_400_holdout_gate/cases/pair_021_k10",
+      "sha256": "6dd2dbf42615886db9faa4ca01fb22f77a25f05b5cbd34b345e6049c2cde0e1d"
+    }
+  ],
+  "mode": "Frozen held-out diagnosis only. No optimizer, no training bank or quota changes.",
+  "fork": "Identical physical state, camera history, count10 and noise key per paired query. Nonaligned forks retain the preceding query chunk; no extra model query.",
+  "expert": "Measured joint hold when eligible; rest interpolation at 0.01 or 0.001 rad per step. Full expert runs to native40. Single-joint substitutions are causal diagnostics, never model acceptance.",
+  "gate": "Native40; each joint position and speed <=0.05; fingers>=0.03; green and ungrasped. Strict first16 and k9 actual delivery unchanged.",
+  "future_data": "1239 is now inspected development evidence. If used for training or tuning, exclude its layout/episode from independent final holdout and report a fresh untouched holdout."
+}

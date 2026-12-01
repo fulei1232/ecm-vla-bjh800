@@ -1,0 +1,621 @@
+{
+  "all": {
+    "episodes": 2,
+    "contact_events": 4,
+    "detach_event_keyframes": 4,
+    "physical_detach_events": 5,
+    "server_observed_contact_events": 4,
+    "server_observed_detach_event_keyframes": 4,
+    "designated_event_slot_fraction": {
+      "numerator": 92,
+      "denominator": 640,
+      "fraction": 0.14375
+    },
+    "selected_causal_event_slot_fraction": {
+      "numerator": 92,
+      "denominator": 640,
+      "fraction": 0.14375
+    },
+    "zero_event_slot_episodes": [],
+    "all_zero_event_slots_explained": true,
+    "event_validity_passed": true
+  },
+  "by_task": {
+    "FruitCount": {
+      "episodes": 1,
+      "contact_events": 3,
+      "detach_event_keyframes": 3,
+      "physical_detach_events": 3,
+      "server_observed_contact_events": 3,
+      "server_observed_detach_event_keyframes": 3,
+      "designated_event_slot_fraction": {
+        "numerator": 72,
+        "denominator": 416,
+        "fraction": 0.17307692307692307
+      },
+      "selected_causal_event_slot_fraction": {
+        "numerator": 72,
+        "denominator": 416,
+        "fraction": 0.17307692307692307
+      },
+      "zero_event_slot_episodes": [],
+      "all_zero_event_slots_explained": true,
+      "event_validity_passed": true
+    },
+    "FruitOccludedRipe": {
+      "episodes": 1,
+      "contact_events": 1,
+      "detach_event_keyframes": 1,
+      "physical_detach_events": 2,
+      "server_observed_contact_events": 1,
+      "server_observed_detach_event_keyframes": 1,
+      "designated_event_slot_fraction": {
+        "numerator": 20,
+        "denominator": 224,
+        "fraction": 0.08928571428571429
+      },
+      "selected_causal_event_slot_fraction": {
+        "numerator": 20,
+        "denominator": 224,
+        "fraction": 0.08928571428571429
+      },
+      "zero_event_slot_episodes": [],
+      "all_zero_event_slots_explained": true,
+      "event_validity_passed": true
+    }
+  },
+  "per_episode": [
+    {
+      "task": "FruitCount",
+      "episode_id": 200,
+      "condition": "K4",
+      "contact_events": 3,
+      "detach_event_keyframes": 3,
+      "events": [
+        {
+          "start": 80,
+          "end": 85,
+          "contact": 84,
+          "release": 86
+        },
+        {
+          "start": 216,
+          "end": 221,
+          "contact": 219,
+          "release": 222
+        },
+        {
+          "start": 350,
+          "end": 356,
+          "contact": 354,
+          "release": 357
+        }
+      ],
+      "server_observed_contact_events": 3,
+      "server_observed_detach_event_keyframes": 3,
+      "physical_detach_events": 3,
+      "physical_detaches": [
+        {
+          "frame": 86,
+          "fruit": 0
+        },
+        {
+          "frame": 222,
+          "fruit": 4
+        },
+        {
+          "frame": 357,
+          "fruit": 1
+        }
+      ],
+      "detach_proxy_matches_within_one_frame": 3,
+      "designated_event_slot_fraction": {
+        "numerator": 72,
+        "denominator": 416,
+        "fraction": 0.17307692307692307
+      },
+      "selected_causal_event_slot_fraction": {
+        "numerator": 72,
+        "denominator": 416,
+        "fraction": 0.17307692307692307
+      },
+      "min_distance_before_last_decision": 0.006968800143928635,
+      "zero_event_slot_explanation": null,
+      "event_validity_passed": true,
+      "errors": [],
+      "decisions": [
+        {
+          "decision": 0,
+          "physical_frame": 30,
+          "detected_events": 0,
+          "designated_event_frames": [],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 0
+        },
+        {
+          "decision": 1,
+          "physical_frame": 46,
+          "detected_events": 0,
+          "designated_event_frames": [],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 0
+        },
+        {
+          "decision": 2,
+          "physical_frame": 62,
+          "detected_events": 0,
+          "designated_event_frames": [],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 0
+        },
+        {
+          "decision": 3,
+          "physical_frame": 78,
+          "detected_events": 0,
+          "designated_event_frames": [],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 0
+        },
+        {
+          "decision": 4,
+          "physical_frame": 94,
+          "detected_events": 1,
+          "designated_event_frames": [
+            84,
+            86
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 2
+        },
+        {
+          "decision": 5,
+          "physical_frame": 110,
+          "detected_events": 1,
+          "designated_event_frames": [
+            84,
+            86
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 2
+        },
+        {
+          "decision": 6,
+          "physical_frame": 126,
+          "detected_events": 1,
+          "designated_event_frames": [
+            84,
+            86
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 2
+        },
+        {
+          "decision": 7,
+          "physical_frame": 142,
+          "detected_events": 1,
+          "designated_event_frames": [
+            84,
+            86
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 2
+        },
+        {
+          "decision": 8,
+          "physical_frame": 158,
+          "detected_events": 1,
+          "designated_event_frames": [
+            84,
+            86
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 2
+        },
+        {
+          "decision": 9,
+          "physical_frame": 174,
+          "detected_events": 1,
+          "designated_event_frames": [
+            84,
+            86
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 2
+        },
+        {
+          "decision": 10,
+          "physical_frame": 190,
+          "detected_events": 1,
+          "designated_event_frames": [
+            84,
+            86
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 2
+        },
+        {
+          "decision": 11,
+          "physical_frame": 206,
+          "detected_events": 1,
+          "designated_event_frames": [
+            84,
+            86
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 2
+        },
+        {
+          "decision": 12,
+          "physical_frame": 222,
+          "detected_events": 2,
+          "designated_event_frames": [
+            84,
+            86,
+            219,
+            222
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 4
+        },
+        {
+          "decision": 13,
+          "physical_frame": 238,
+          "detected_events": 2,
+          "designated_event_frames": [
+            84,
+            86,
+            219,
+            222
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 4
+        },
+        {
+          "decision": 14,
+          "physical_frame": 254,
+          "detected_events": 2,
+          "designated_event_frames": [
+            84,
+            86,
+            219,
+            222
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 4
+        },
+        {
+          "decision": 15,
+          "physical_frame": 270,
+          "detected_events": 2,
+          "designated_event_frames": [
+            84,
+            86,
+            219,
+            222
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 4
+        },
+        {
+          "decision": 16,
+          "physical_frame": 286,
+          "detected_events": 2,
+          "designated_event_frames": [
+            84,
+            86,
+            219,
+            222
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 4
+        },
+        {
+          "decision": 17,
+          "physical_frame": 302,
+          "detected_events": 2,
+          "designated_event_frames": [
+            84,
+            86,
+            219,
+            222
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 4
+        },
+        {
+          "decision": 18,
+          "physical_frame": 318,
+          "detected_events": 2,
+          "designated_event_frames": [
+            84,
+            86,
+            219,
+            222
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 4
+        },
+        {
+          "decision": 19,
+          "physical_frame": 334,
+          "detected_events": 2,
+          "designated_event_frames": [
+            84,
+            86,
+            219,
+            222
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 4
+        },
+        {
+          "decision": 20,
+          "physical_frame": 350,
+          "detected_events": 3,
+          "designated_event_frames": [
+            84,
+            219,
+            222,
+            350
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 4
+        },
+        {
+          "decision": 21,
+          "physical_frame": 366,
+          "detected_events": 3,
+          "designated_event_frames": [
+            219,
+            222,
+            354,
+            357
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 4
+        },
+        {
+          "decision": 22,
+          "physical_frame": 382,
+          "detected_events": 3,
+          "designated_event_frames": [
+            219,
+            222,
+            354,
+            357
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 4
+        },
+        {
+          "decision": 23,
+          "physical_frame": 398,
+          "detected_events": 3,
+          "designated_event_frames": [
+            219,
+            222,
+            354,
+            357
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 4
+        },
+        {
+          "decision": 24,
+          "physical_frame": 414,
+          "detected_events": 3,
+          "designated_event_frames": [
+            219,
+            222,
+            354,
+            357
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 4
+        },
+        {
+          "decision": 25,
+          "physical_frame": 430,
+          "detected_events": 3,
+          "designated_event_frames": [
+            219,
+            222,
+            354,
+            357
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 4
+        }
+      ],
+      "definition": "detach_event_keyframe is the unchanged selector release (first far frame), a distance proxy; physical detaches are separate GT transitions. Fractions count valid frame slots, excluding padding."
+    },
+    {
+      "task": "FruitOccludedRipe",
+      "episode_id": 200,
+      "condition": "K4",
+      "contact_events": 1,
+      "detach_event_keyframes": 1,
+      "events": [
+        {
+          "start": 82,
+          "end": 89,
+          "contact": 85,
+          "release": 90
+        }
+      ],
+      "server_observed_contact_events": 1,
+      "server_observed_detach_event_keyframes": 1,
+      "physical_detach_events": 2,
+      "physical_detaches": [
+        {
+          "frame": 90,
+          "fruit": 5
+        },
+        {
+          "frame": 223,
+          "fruit": 2
+        }
+      ],
+      "detach_proxy_matches_within_one_frame": 1,
+      "designated_event_slot_fraction": {
+        "numerator": 20,
+        "denominator": 224,
+        "fraction": 0.08928571428571429
+      },
+      "selected_causal_event_slot_fraction": {
+        "numerator": 20,
+        "denominator": 224,
+        "fraction": 0.08928571428571429
+      },
+      "min_distance_before_last_decision": 0.010056098225683884,
+      "zero_event_slot_explanation": null,
+      "event_validity_passed": true,
+      "errors": [],
+      "decisions": [
+        {
+          "decision": 0,
+          "physical_frame": 30,
+          "detected_events": 0,
+          "designated_event_frames": [],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 0
+        },
+        {
+          "decision": 1,
+          "physical_frame": 46,
+          "detected_events": 0,
+          "designated_event_frames": [],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 0
+        },
+        {
+          "decision": 2,
+          "physical_frame": 62,
+          "detected_events": 0,
+          "designated_event_frames": [],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 0
+        },
+        {
+          "decision": 3,
+          "physical_frame": 78,
+          "detected_events": 0,
+          "designated_event_frames": [],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 0
+        },
+        {
+          "decision": 4,
+          "physical_frame": 94,
+          "detected_events": 1,
+          "designated_event_frames": [
+            85,
+            90
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 2
+        },
+        {
+          "decision": 5,
+          "physical_frame": 110,
+          "detected_events": 1,
+          "designated_event_frames": [
+            85,
+            90
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 2
+        },
+        {
+          "decision": 6,
+          "physical_frame": 126,
+          "detected_events": 1,
+          "designated_event_frames": [
+            85,
+            90
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 2
+        },
+        {
+          "decision": 7,
+          "physical_frame": 142,
+          "detected_events": 1,
+          "designated_event_frames": [
+            85,
+            90
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 2
+        },
+        {
+          "decision": 8,
+          "physical_frame": 158,
+          "detected_events": 1,
+          "designated_event_frames": [
+            85,
+            90
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 2
+        },
+        {
+          "decision": 9,
+          "physical_frame": 174,
+          "detected_events": 1,
+          "designated_event_frames": [
+            85,
+            90
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 2
+        },
+        {
+          "decision": 10,
+          "physical_frame": 190,
+          "detected_events": 1,
+          "designated_event_frames": [
+            85,
+            90
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 2
+        },
+        {
+          "decision": 11,
+          "physical_frame": 206,
+          "detected_events": 1,
+          "designated_event_frames": [
+            85,
+            90
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 2
+        },
+        {
+          "decision": 12,
+          "physical_frame": 222,
+          "detected_events": 1,
+          "designated_event_frames": [
+            85,
+            90
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 2
+        },
+        {
+          "decision": 13,
+          "physical_frame": 238,
+          "detected_events": 1,
+          "designated_event_frames": [
+            85,
+            90
+          ],
+          "valid_memory_slots": 16,
+          "selected_causal_event_frames": 2
+        }
+      ],
+      "definition": "detach_event_keyframe is the unchanged selector release (first far frame), a distance proxy; physical detaches are separate GT transitions. Fractions count valid frame slots, excluding padding."
+    }
+  ]
+}

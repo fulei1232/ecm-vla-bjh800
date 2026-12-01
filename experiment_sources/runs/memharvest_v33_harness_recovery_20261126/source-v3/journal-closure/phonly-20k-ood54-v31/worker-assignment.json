@@ -1,0 +1,120 @@
+[
+  {
+    "worker": 0,
+    "workers": 8,
+    "policy_gpu": 6,
+    "policy_port": 23857,
+    "case_ids": [
+      "Apple_001-050mm",
+      "Apple_005-050mm",
+      "Apple_015-050mm",
+      "Apple_004-050mm-s1",
+      "Apple_010-050mm-s1",
+      "Apple_003-050mm-s2",
+      "Apple_008-050mm-s2"
+    ]
+  },
+  {
+    "worker": 1,
+    "workers": 8,
+    "policy_gpu": 6,
+    "policy_port": 23857,
+    "case_ids": [
+      "Apple_001-100mm",
+      "Apple_005-100mm",
+      "Apple_015-100mm",
+      "Apple_004-100mm-s1",
+      "Apple_010-100mm-s1",
+      "Apple_003-100mm-s2",
+      "Apple_008-100mm-s2"
+    ]
+  },
+  {
+    "worker": 2,
+    "workers": 8,
+    "policy_gpu": 6,
+    "policy_port": 23857,
+    "case_ids": [
+      "Apple_002-050mm",
+      "Apple_007-050mm",
+      "Apple_001-050mm-s1",
+      "Apple_005-050mm-s1",
+      "Apple_015-050mm-s1",
+      "Apple_004-050mm-s2",
+      "Apple_010-050mm-s2"
+    ]
+  },
+  {
+    "worker": 3,
+    "workers": 8,
+    "policy_gpu": 6,
+    "policy_port": 23857,
+    "case_ids": [
+      "Apple_002-100mm",
+      "Apple_007-100mm",
+      "Apple_001-100mm-s1",
+      "Apple_005-100mm-s1",
+      "Apple_015-100mm-s1",
+      "Apple_004-100mm-s2",
+      "Apple_010-100mm-s2"
+    ]
+  },
+  {
+    "worker": 4,
+    "workers": 8,
+    "policy_gpu": 5,
+    "policy_port": 23860,
+    "case_ids": [
+      "Apple_003-050mm",
+      "Apple_008-050mm",
+      "Apple_002-050mm-s1",
+      "Apple_007-050mm-s1",
+      "Apple_001-050mm-s2",
+      "Apple_005-050mm-s2",
+      "Apple_015-050mm-s2"
+    ]
+  },
+  {
+    "worker": 5,
+    "workers": 8,
+    "policy_gpu": 5,
+    "policy_port": 23860,
+    "case_ids": [
+      "Apple_003-100mm",
+      "Apple_008-100mm",
+      "Apple_002-100mm-s1",
+      "Apple_007-100mm-s1",
+      "Apple_001-100mm-s2",
+      "Apple_005-100mm-s2",
+      "Apple_015-100mm-s2"
+    ]
+  },
+  {
+    "worker": 6,
+    "workers": 8,
+    "policy_gpu": 5,
+    "policy_port": 23860,
+    "case_ids": [
+      "Apple_004-050mm",
+      "Apple_010-050mm",
+      "Apple_003-050mm-s1",
+      "Apple_008-050mm-s1",
+      "Apple_002-050mm-s2",
+      "Apple_007-050mm-s2"
+    ]
+  },
+  {
+    "worker": 7,
+    "workers": 8,
+    "policy_gpu": 5,
+    "policy_port": 23860,
+    "case_ids": [
+      "Apple_004-100mm",
+      "Apple_010-100mm",
+      "Apple_003-100mm-s1",
+      "Apple_008-100mm-s1",
+      "Apple_002-100mm-s2",
+      "Apple_007-100mm-s2"
+    ]
+  }
+]

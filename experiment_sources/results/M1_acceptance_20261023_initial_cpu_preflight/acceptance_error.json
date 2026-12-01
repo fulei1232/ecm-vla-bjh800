@@ -1,0 +1,4 @@
+{
+  "error": "Traceback (most recent call last):\n  File \"/media/fulei/fuleivla/ecm_vla/scripts/run_milestone1_acceptance.py\", line 367, in main\n    return run_acceptance(run)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/ecm_vla/scripts/run_milestone1_acceptance.py\", line 312, in run_acceptance\n    raise RuntimeError(\"CUDA unavailable; run acceptance in the user's GPU terminal; see gpu_preflight.json\")\nRuntimeError: CUDA unavailable; run acceptance in the user's GPU terminal; see gpu_preflight.json\n",
+  "updated_utc": "2026-10-23T05:22:06.157931+00:00"
+}

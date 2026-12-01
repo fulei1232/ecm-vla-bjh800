@@ -1,0 +1,1946 @@
+{
+  "label": "探索性、非预登记，不改变D5结论，不写入论文",
+  "part": "§14.3 posthoc",
+  "episodes": 1200,
+  "generated_utc": "2026-11-04T14:40:14.054522+00:00",
+  "new_val_rollouts": 0,
+  "val_source_layouts_or_demonstrations_opened": false,
+  "layout_labels_from_recorded_seed_verified_against_initial_gt": true,
+  "conditions": {
+    "main": {
+      "K0": {
+        "hidden": {
+          "episodes": 150,
+          "omission_hidden_ripe": {
+            "numerator": 16,
+            "denominator": 150,
+            "fraction": 0.10666666666666667
+          },
+          "checked_hidden_unripe": {
+            "numerator": 63,
+            "denominator": 150,
+            "fraction": 0.42
+          },
+          "wrong_fruit": {
+            "numerator": 12,
+            "denominator": 150,
+            "fraction": 0.08
+          },
+          "wrong_in_basket": {
+            "numerator": 8,
+            "denominator": 150,
+            "fraction": 0.05333333333333334
+          },
+          "wrong_hidden_unripe": {
+            "numerator": 3,
+            "denominator": 150,
+            "fraction": 0.02
+          },
+          "wrong_visible_unripe": {
+            "numerator": 9,
+            "denominator": 150,
+            "fraction": 0.06
+          },
+          "omission_or_wrong_fruit": {
+            "numerator": 26,
+            "denominator": 150,
+            "fraction": 0.17333333333333334
+          },
+          "checked_hidden_unripe_among_eligible": {
+            "numerator": 63,
+            "denominator": 81,
+            "fraction": 0.7777777777777778
+          },
+          "omission_plus_wrong_fruit": {
+            "score_sum": 28,
+            "episodes": 150,
+            "mean_score": 0.18666666666666668
+          },
+          "omitted_hidden_ripe_fruits": {
+            "numerator": 16,
+            "denominator": 219,
+            "fraction": 0.0730593607305936
+          }
+        },
+        "fruit_behavior": {
+          "hidden_ripe": {
+            "fruits": 219,
+            "approached": {
+              "numerator": 203,
+              "denominator": 219,
+              "fraction": 0.9269406392694064
+            },
+            "approached_then_detached": {
+              "numerator": 129,
+              "denominator": 219,
+              "fraction": 0.589041095890411
+            },
+            "approached_without_detachment": {
+              "numerator": 74,
+              "denominator": 219,
+              "fraction": 0.3378995433789954
+            },
+            "wrong_fruit": {
+              "numerator": 0,
+              "denominator": 219,
+              "fraction": 0.0
+            },
+            "actual_leaf_push": {
+              "numerator": 207,
+              "denominator": 219,
+              "fraction": 0.9452054794520548
+            }
+          },
+          "hidden_unripe": {
+            "fruits": 81,
+            "approached": {
+              "numerator": 66,
+              "denominator": 81,
+              "fraction": 0.8148148148148148
+            },
+            "approached_then_detached": {
+              "numerator": 3,
+              "denominator": 81,
+              "fraction": 0.037037037037037035
+            },
+            "approached_without_detachment": {
+              "numerator": 63,
+              "denominator": 81,
+              "fraction": 0.7777777777777778
+            },
+            "wrong_fruit": {
+              "numerator": 3,
+              "denominator": 81,
+              "fraction": 0.037037037037037035
+            },
+            "actual_leaf_push": {
+              "numerator": 77,
+              "denominator": 81,
+              "fraction": 0.9506172839506173
+            }
+          },
+          "visible_unripe": {
+            "fruits": 237,
+            "approached": {
+              "numerator": 188,
+              "denominator": 237,
+              "fraction": 0.7932489451476793
+            },
+            "approached_then_detached": {
+              "numerator": 9,
+              "denominator": 237,
+              "fraction": 0.0379746835443038
+            },
+            "approached_without_detachment": {
+              "numerator": 179,
+              "denominator": 237,
+              "fraction": 0.7552742616033755
+            },
+            "wrong_fruit": {
+              "numerator": 9,
+              "denominator": 237,
+              "fraction": 0.0379746835443038
+            },
+            "actual_leaf_push": {
+              "numerator": 0,
+              "denominator": 237,
+              "fraction": 0.0
+            }
+          }
+        },
+        "pre_gust_retained": {
+          "all": {
+            "numerator": 6656,
+            "denominator": 6656,
+            "fraction": 1.0
+          },
+          "frame_zero_selected": {
+            "numerator": 6656,
+            "denominator": 6656,
+            "fraction": 1.0
+          },
+          "by_phase": {
+            "before_target_1": {
+              "numerator": 1699,
+              "denominator": 1699,
+              "fraction": 1.0
+            },
+            "before_target_2": {
+              "numerator": 3243,
+              "denominator": 3243,
+              "fraction": 1.0
+            },
+            "before_target_3": {
+              "numerator": 1425,
+              "denominator": 1425,
+              "fraction": 1.0
+            },
+            "after_all_targets": {
+              "numerator": 289,
+              "denominator": 289,
+              "fraction": 1.0
+            }
+          }
+        },
+        "count_failure": {
+          "episodes": 150,
+          "failed_episodes": 39,
+          "dropped_fruit_events": 39,
+          "drop_phases": {
+            "grasp": {
+              "numerator": 1,
+              "denominator": 39,
+              "fraction": 0.02564102564102564
+            },
+            "pull": {
+              "numerator": 26,
+              "denominator": 39,
+              "fraction": 0.6666666666666666
+            },
+            "carry": {
+              "numerator": 11,
+              "denominator": 39,
+              "fraction": 0.28205128205128205
+            },
+            "release": {
+              "numerator": 1,
+              "denominator": 39,
+              "fraction": 0.02564102564102564
+            }
+          },
+          "timeout_episodes": 10,
+          "timeout_tail_labels": {
+            "ongoing_motion": 10
+          }
+        }
+      },
+      "K4": {
+        "hidden": {
+          "episodes": 150,
+          "omission_hidden_ripe": {
+            "numerator": 23,
+            "denominator": 150,
+            "fraction": 0.15333333333333332
+          },
+          "checked_hidden_unripe": {
+            "numerator": 61,
+            "denominator": 150,
+            "fraction": 0.4066666666666667
+          },
+          "wrong_fruit": {
+            "numerator": 21,
+            "denominator": 150,
+            "fraction": 0.14
+          },
+          "wrong_in_basket": {
+            "numerator": 14,
+            "denominator": 150,
+            "fraction": 0.09333333333333334
+          },
+          "wrong_hidden_unripe": {
+            "numerator": 8,
+            "denominator": 150,
+            "fraction": 0.05333333333333334
+          },
+          "wrong_visible_unripe": {
+            "numerator": 13,
+            "denominator": 150,
+            "fraction": 0.08666666666666667
+          },
+          "omission_or_wrong_fruit": {
+            "numerator": 37,
+            "denominator": 150,
+            "fraction": 0.24666666666666667
+          },
+          "checked_hidden_unripe_among_eligible": {
+            "numerator": 61,
+            "denominator": 81,
+            "fraction": 0.7530864197530864
+          },
+          "omission_plus_wrong_fruit": {
+            "score_sum": 44,
+            "episodes": 150,
+            "mean_score": 0.29333333333333333
+          },
+          "omitted_hidden_ripe_fruits": {
+            "numerator": 23,
+            "denominator": 219,
+            "fraction": 0.1050228310502283
+          }
+        },
+        "fruit_behavior": {
+          "hidden_ripe": {
+            "fruits": 219,
+            "approached": {
+              "numerator": 196,
+              "denominator": 219,
+              "fraction": 0.8949771689497716
+            },
+            "approached_then_detached": {
+              "numerator": 124,
+              "denominator": 219,
+              "fraction": 0.5662100456621004
+            },
+            "approached_without_detachment": {
+              "numerator": 72,
+              "denominator": 219,
+              "fraction": 0.3287671232876712
+            },
+            "wrong_fruit": {
+              "numerator": 0,
+              "denominator": 219,
+              "fraction": 0.0
+            },
+            "actual_leaf_push": {
+              "numerator": 201,
+              "denominator": 219,
+              "fraction": 0.9178082191780822
+            }
+          },
+          "hidden_unripe": {
+            "fruits": 81,
+            "approached": {
+              "numerator": 69,
+              "denominator": 81,
+              "fraction": 0.8518518518518519
+            },
+            "approached_then_detached": {
+              "numerator": 8,
+              "denominator": 81,
+              "fraction": 0.09876543209876543
+            },
+            "approached_without_detachment": {
+              "numerator": 61,
+              "denominator": 81,
+              "fraction": 0.7530864197530864
+            },
+            "wrong_fruit": {
+              "numerator": 8,
+              "denominator": 81,
+              "fraction": 0.09876543209876543
+            },
+            "actual_leaf_push": {
+              "numerator": 73,
+              "denominator": 81,
+              "fraction": 0.9012345679012346
+            }
+          },
+          "visible_unripe": {
+            "fruits": 237,
+            "approached": {
+              "numerator": 179,
+              "denominator": 237,
+              "fraction": 0.7552742616033755
+            },
+            "approached_then_detached": {
+              "numerator": 13,
+              "denominator": 237,
+              "fraction": 0.05485232067510549
+            },
+            "approached_without_detachment": {
+              "numerator": 166,
+              "denominator": 237,
+              "fraction": 0.70042194092827
+            },
+            "wrong_fruit": {
+              "numerator": 13,
+              "denominator": 237,
+              "fraction": 0.05485232067510549
+            },
+            "actual_leaf_push": {
+              "numerator": 0,
+              "denominator": 237,
+              "fraction": 0.0
+            }
+          }
+        },
+        "pre_gust_retained": {
+          "all": {
+            "numerator": 5239,
+            "denominator": 5239,
+            "fraction": 1.0
+          },
+          "frame_zero_selected": {
+            "numerator": 5239,
+            "denominator": 5239,
+            "fraction": 1.0
+          },
+          "by_phase": {
+            "before_target_1": {
+              "numerator": 1649,
+              "denominator": 1649,
+              "fraction": 1.0
+            },
+            "before_target_2": {
+              "numerator": 2350,
+              "denominator": 2350,
+              "fraction": 1.0
+            },
+            "before_target_3": {
+              "numerator": 991,
+              "denominator": 991,
+              "fraction": 1.0
+            },
+            "after_all_targets": {
+              "numerator": 249,
+              "denominator": 249,
+              "fraction": 1.0
+            }
+          }
+        },
+        "count_failure": {
+          "episodes": 150,
+          "failed_episodes": 42,
+          "dropped_fruit_events": 42,
+          "drop_phases": {
+            "grasp": {
+              "numerator": 6,
+              "denominator": 42,
+              "fraction": 0.14285714285714285
+            },
+            "pull": {
+              "numerator": 24,
+              "denominator": 42,
+              "fraction": 0.5714285714285714
+            },
+            "carry": {
+              "numerator": 11,
+              "denominator": 42,
+              "fraction": 0.2619047619047619
+            },
+            "release": {
+              "numerator": 1,
+              "denominator": 42,
+              "fraction": 0.023809523809523808
+            }
+          },
+          "timeout_episodes": 15,
+          "timeout_tail_labels": {
+            "ongoing_motion": 15
+          }
+        }
+      },
+      "K8": {
+        "hidden": {
+          "episodes": 150,
+          "omission_hidden_ripe": {
+            "numerator": 20,
+            "denominator": 150,
+            "fraction": 0.13333333333333333
+          },
+          "checked_hidden_unripe": {
+            "numerator": 57,
+            "denominator": 150,
+            "fraction": 0.38
+          },
+          "wrong_fruit": {
+            "numerator": 20,
+            "denominator": 150,
+            "fraction": 0.13333333333333333
+          },
+          "wrong_in_basket": {
+            "numerator": 12,
+            "denominator": 150,
+            "fraction": 0.08
+          },
+          "wrong_hidden_unripe": {
+            "numerator": 6,
+            "denominator": 150,
+            "fraction": 0.04
+          },
+          "wrong_visible_unripe": {
+            "numerator": 14,
+            "denominator": 150,
+            "fraction": 0.09333333333333334
+          },
+          "omission_or_wrong_fruit": {
+            "numerator": 34,
+            "denominator": 150,
+            "fraction": 0.22666666666666666
+          },
+          "checked_hidden_unripe_among_eligible": {
+            "numerator": 57,
+            "denominator": 81,
+            "fraction": 0.7037037037037037
+          },
+          "omission_plus_wrong_fruit": {
+            "score_sum": 40,
+            "episodes": 150,
+            "mean_score": 0.26666666666666666
+          },
+          "omitted_hidden_ripe_fruits": {
+            "numerator": 21,
+            "denominator": 219,
+            "fraction": 0.0958904109589041
+          }
+        },
+        "fruit_behavior": {
+          "hidden_ripe": {
+            "fruits": 219,
+            "approached": {
+              "numerator": 198,
+              "denominator": 219,
+              "fraction": 0.9041095890410958
+            },
+            "approached_then_detached": {
+              "numerator": 127,
+              "denominator": 219,
+              "fraction": 0.5799086757990868
+            },
+            "approached_without_detachment": {
+              "numerator": 71,
+              "denominator": 219,
+              "fraction": 0.3242009132420091
+            },
+            "wrong_fruit": {
+              "numerator": 0,
+              "denominator": 219,
+              "fraction": 0.0
+            },
+            "actual_leaf_push": {
+              "numerator": 206,
+              "denominator": 219,
+              "fraction": 0.9406392694063926
+            }
+          },
+          "hidden_unripe": {
+            "fruits": 81,
+            "approached": {
+              "numerator": 63,
+              "denominator": 81,
+              "fraction": 0.7777777777777778
+            },
+            "approached_then_detached": {
+              "numerator": 6,
+              "denominator": 81,
+              "fraction": 0.07407407407407407
+            },
+            "approached_without_detachment": {
+              "numerator": 57,
+              "denominator": 81,
+              "fraction": 0.7037037037037037
+            },
+            "wrong_fruit": {
+              "numerator": 6,
+              "denominator": 81,
+              "fraction": 0.07407407407407407
+            },
+            "actual_leaf_push": {
+              "numerator": 74,
+              "denominator": 81,
+              "fraction": 0.9135802469135802
+            }
+          },
+          "visible_unripe": {
+            "fruits": 237,
+            "approached": {
+              "numerator": 184,
+              "denominator": 237,
+              "fraction": 0.7763713080168776
+            },
+            "approached_then_detached": {
+              "numerator": 14,
+              "denominator": 237,
+              "fraction": 0.05907172995780591
+            },
+            "approached_without_detachment": {
+              "numerator": 170,
+              "denominator": 237,
+              "fraction": 0.7172995780590717
+            },
+            "wrong_fruit": {
+              "numerator": 14,
+              "denominator": 237,
+              "fraction": 0.05907172995780591
+            },
+            "actual_leaf_push": {
+              "numerator": 0,
+              "denominator": 237,
+              "fraction": 0.0
+            }
+          }
+        },
+        "pre_gust_retained": {
+          "all": {
+            "numerator": 6113,
+            "denominator": 6113,
+            "fraction": 1.0
+          },
+          "frame_zero_selected": {
+            "numerator": 6113,
+            "denominator": 6113,
+            "fraction": 1.0
+          },
+          "by_phase": {
+            "before_target_1": {
+              "numerator": 1233,
+              "denominator": 1233,
+              "fraction": 1.0
+            },
+            "before_target_2": {
+              "numerator": 2945,
+              "denominator": 2945,
+              "fraction": 1.0
+            },
+            "before_target_3": {
+              "numerator": 1666,
+              "denominator": 1666,
+              "fraction": 1.0
+            },
+            "after_all_targets": {
+              "numerator": 269,
+              "denominator": 269,
+              "fraction": 1.0
+            }
+          }
+        },
+        "count_failure": {
+          "episodes": 150,
+          "failed_episodes": 35,
+          "dropped_fruit_events": 35,
+          "drop_phases": {
+            "grasp": {
+              "numerator": 5,
+              "denominator": 35,
+              "fraction": 0.14285714285714285
+            },
+            "pull": {
+              "numerator": 18,
+              "denominator": 35,
+              "fraction": 0.5142857142857142
+            },
+            "carry": {
+              "numerator": 11,
+              "denominator": 35,
+              "fraction": 0.3142857142857143
+            },
+            "release": {
+              "numerator": 1,
+              "denominator": 35,
+              "fraction": 0.02857142857142857
+            }
+          },
+          "timeout_episodes": 9,
+          "timeout_tail_labels": {
+            "ongoing_motion": 9
+          }
+        }
+      }
+    },
+    "sensitivity": {
+      "K0": {
+        "hidden": {
+          "episodes": 50,
+          "omission_hidden_ripe": {
+            "numerator": 8,
+            "denominator": 50,
+            "fraction": 0.16
+          },
+          "checked_hidden_unripe": {
+            "numerator": 20,
+            "denominator": 50,
+            "fraction": 0.4
+          },
+          "wrong_fruit": {
+            "numerator": 7,
+            "denominator": 50,
+            "fraction": 0.14
+          },
+          "wrong_in_basket": {
+            "numerator": 6,
+            "denominator": 50,
+            "fraction": 0.12
+          },
+          "wrong_hidden_unripe": {
+            "numerator": 1,
+            "denominator": 50,
+            "fraction": 0.02
+          },
+          "wrong_visible_unripe": {
+            "numerator": 6,
+            "denominator": 50,
+            "fraction": 0.12
+          },
+          "omission_or_wrong_fruit": {
+            "numerator": 15,
+            "denominator": 50,
+            "fraction": 0.3
+          },
+          "checked_hidden_unripe_among_eligible": {
+            "numerator": 20,
+            "denominator": 27,
+            "fraction": 0.7407407407407407
+          },
+          "omission_plus_wrong_fruit": {
+            "score_sum": 15,
+            "episodes": 50,
+            "mean_score": 0.3
+          },
+          "omitted_hidden_ripe_fruits": {
+            "numerator": 8,
+            "denominator": 73,
+            "fraction": 0.1095890410958904
+          }
+        },
+        "fruit_behavior": {
+          "hidden_ripe": {
+            "fruits": 73,
+            "approached": {
+              "numerator": 65,
+              "denominator": 73,
+              "fraction": 0.8904109589041096
+            },
+            "approached_then_detached": {
+              "numerator": 40,
+              "denominator": 73,
+              "fraction": 0.547945205479452
+            },
+            "approached_without_detachment": {
+              "numerator": 25,
+              "denominator": 73,
+              "fraction": 0.3424657534246575
+            },
+            "wrong_fruit": {
+              "numerator": 0,
+              "denominator": 73,
+              "fraction": 0.0
+            },
+            "actual_leaf_push": {
+              "numerator": 64,
+              "denominator": 73,
+              "fraction": 0.8767123287671232
+            }
+          },
+          "hidden_unripe": {
+            "fruits": 27,
+            "approached": {
+              "numerator": 21,
+              "denominator": 27,
+              "fraction": 0.7777777777777778
+            },
+            "approached_then_detached": {
+              "numerator": 1,
+              "denominator": 27,
+              "fraction": 0.037037037037037035
+            },
+            "approached_without_detachment": {
+              "numerator": 20,
+              "denominator": 27,
+              "fraction": 0.7407407407407407
+            },
+            "wrong_fruit": {
+              "numerator": 1,
+              "denominator": 27,
+              "fraction": 0.037037037037037035
+            },
+            "actual_leaf_push": {
+              "numerator": 25,
+              "denominator": 27,
+              "fraction": 0.9259259259259259
+            }
+          },
+          "visible_unripe": {
+            "fruits": 79,
+            "approached": {
+              "numerator": 61,
+              "denominator": 79,
+              "fraction": 0.7721518987341772
+            },
+            "approached_then_detached": {
+              "numerator": 6,
+              "denominator": 79,
+              "fraction": 0.0759493670886076
+            },
+            "approached_without_detachment": {
+              "numerator": 55,
+              "denominator": 79,
+              "fraction": 0.6962025316455697
+            },
+            "wrong_fruit": {
+              "numerator": 6,
+              "denominator": 79,
+              "fraction": 0.0759493670886076
+            },
+            "actual_leaf_push": {
+              "numerator": 0,
+              "denominator": 79,
+              "fraction": 0.0
+            }
+          }
+        },
+        "pre_gust_retained": {
+          "all": {
+            "numerator": 1996,
+            "denominator": 1996,
+            "fraction": 1.0
+          },
+          "frame_zero_selected": {
+            "numerator": 1996,
+            "denominator": 1996,
+            "fraction": 1.0
+          },
+          "by_phase": {
+            "before_target_1": {
+              "numerator": 524,
+              "denominator": 524,
+              "fraction": 1.0
+            },
+            "before_target_2": {
+              "numerator": 981,
+              "denominator": 981,
+              "fraction": 1.0
+            },
+            "before_target_3": {
+              "numerator": 378,
+              "denominator": 378,
+              "fraction": 1.0
+            },
+            "after_all_targets": {
+              "numerator": 113,
+              "denominator": 113,
+              "fraction": 1.0
+            }
+          }
+        },
+        "count_failure": {
+          "episodes": 50,
+          "failed_episodes": 13,
+          "dropped_fruit_events": 13,
+          "drop_phases": {
+            "grasp": {
+              "numerator": 1,
+              "denominator": 13,
+              "fraction": 0.07692307692307693
+            },
+            "pull": {
+              "numerator": 5,
+              "denominator": 13,
+              "fraction": 0.38461538461538464
+            },
+            "carry": {
+              "numerator": 5,
+              "denominator": 13,
+              "fraction": 0.38461538461538464
+            },
+            "release": {
+              "numerator": 2,
+              "denominator": 13,
+              "fraction": 0.15384615384615385
+            }
+          },
+          "timeout_episodes": 3,
+          "timeout_tail_labels": {
+            "ongoing_motion": 3
+          }
+        }
+      },
+      "K4": {
+        "hidden": {
+          "episodes": 50,
+          "omission_hidden_ripe": {
+            "numerator": 7,
+            "denominator": 50,
+            "fraction": 0.14
+          },
+          "checked_hidden_unripe": {
+            "numerator": 21,
+            "denominator": 50,
+            "fraction": 0.42
+          },
+          "wrong_fruit": {
+            "numerator": 5,
+            "denominator": 50,
+            "fraction": 0.1
+          },
+          "wrong_in_basket": {
+            "numerator": 3,
+            "denominator": 50,
+            "fraction": 0.06
+          },
+          "wrong_hidden_unripe": {
+            "numerator": 2,
+            "denominator": 50,
+            "fraction": 0.04
+          },
+          "wrong_visible_unripe": {
+            "numerator": 3,
+            "denominator": 50,
+            "fraction": 0.06
+          },
+          "omission_or_wrong_fruit": {
+            "numerator": 10,
+            "denominator": 50,
+            "fraction": 0.2
+          },
+          "checked_hidden_unripe_among_eligible": {
+            "numerator": 21,
+            "denominator": 27,
+            "fraction": 0.7777777777777778
+          },
+          "omission_plus_wrong_fruit": {
+            "score_sum": 12,
+            "episodes": 50,
+            "mean_score": 0.24
+          },
+          "omitted_hidden_ripe_fruits": {
+            "numerator": 7,
+            "denominator": 73,
+            "fraction": 0.0958904109589041
+          }
+        },
+        "fruit_behavior": {
+          "hidden_ripe": {
+            "fruits": 73,
+            "approached": {
+              "numerator": 66,
+              "denominator": 73,
+              "fraction": 0.9041095890410958
+            },
+            "approached_then_detached": {
+              "numerator": 35,
+              "denominator": 73,
+              "fraction": 0.4794520547945205
+            },
+            "approached_without_detachment": {
+              "numerator": 31,
+              "denominator": 73,
+              "fraction": 0.4246575342465753
+            },
+            "wrong_fruit": {
+              "numerator": 0,
+              "denominator": 73,
+              "fraction": 0.0
+            },
+            "actual_leaf_push": {
+              "numerator": 68,
+              "denominator": 73,
+              "fraction": 0.9315068493150684
+            }
+          },
+          "hidden_unripe": {
+            "fruits": 27,
+            "approached": {
+              "numerator": 23,
+              "denominator": 27,
+              "fraction": 0.8518518518518519
+            },
+            "approached_then_detached": {
+              "numerator": 2,
+              "denominator": 27,
+              "fraction": 0.07407407407407407
+            },
+            "approached_without_detachment": {
+              "numerator": 21,
+              "denominator": 27,
+              "fraction": 0.7777777777777778
+            },
+            "wrong_fruit": {
+              "numerator": 2,
+              "denominator": 27,
+              "fraction": 0.07407407407407407
+            },
+            "actual_leaf_push": {
+              "numerator": 23,
+              "denominator": 27,
+              "fraction": 0.8518518518518519
+            }
+          },
+          "visible_unripe": {
+            "fruits": 79,
+            "approached": {
+              "numerator": 59,
+              "denominator": 79,
+              "fraction": 0.7468354430379747
+            },
+            "approached_then_detached": {
+              "numerator": 3,
+              "denominator": 79,
+              "fraction": 0.0379746835443038
+            },
+            "approached_without_detachment": {
+              "numerator": 56,
+              "denominator": 79,
+              "fraction": 0.7088607594936709
+            },
+            "wrong_fruit": {
+              "numerator": 3,
+              "denominator": 79,
+              "fraction": 0.0379746835443038
+            },
+            "actual_leaf_push": {
+              "numerator": 0,
+              "denominator": 79,
+              "fraction": 0.0
+            }
+          }
+        },
+        "pre_gust_retained": {
+          "all": {
+            "numerator": 1867,
+            "denominator": 1867,
+            "fraction": 1.0
+          },
+          "frame_zero_selected": {
+            "numerator": 1867,
+            "denominator": 1867,
+            "fraction": 1.0
+          },
+          "by_phase": {
+            "before_target_1": {
+              "numerator": 671,
+              "denominator": 671,
+              "fraction": 1.0
+            },
+            "before_target_2": {
+              "numerator": 882,
+              "denominator": 882,
+              "fraction": 1.0
+            },
+            "before_target_3": {
+              "numerator": 240,
+              "denominator": 240,
+              "fraction": 1.0
+            },
+            "after_all_targets": {
+              "numerator": 74,
+              "denominator": 74,
+              "fraction": 1.0
+            }
+          }
+        },
+        "count_failure": {
+          "episodes": 50,
+          "failed_episodes": 12,
+          "dropped_fruit_events": 12,
+          "drop_phases": {
+            "grasp": {
+              "numerator": 1,
+              "denominator": 12,
+              "fraction": 0.08333333333333333
+            },
+            "pull": {
+              "numerator": 8,
+              "denominator": 12,
+              "fraction": 0.6666666666666666
+            },
+            "carry": {
+              "numerator": 1,
+              "denominator": 12,
+              "fraction": 0.08333333333333333
+            },
+            "release": {
+              "numerator": 2,
+              "denominator": 12,
+              "fraction": 0.16666666666666666
+            }
+          },
+          "timeout_episodes": 9,
+          "timeout_tail_labels": {
+            "ongoing_motion": 9
+          }
+        }
+      },
+      "K8": {
+        "hidden": {
+          "episodes": 50,
+          "omission_hidden_ripe": {
+            "numerator": 8,
+            "denominator": 50,
+            "fraction": 0.16
+          },
+          "checked_hidden_unripe": {
+            "numerator": 17,
+            "denominator": 50,
+            "fraction": 0.34
+          },
+          "wrong_fruit": {
+            "numerator": 9,
+            "denominator": 50,
+            "fraction": 0.18
+          },
+          "wrong_in_basket": {
+            "numerator": 4,
+            "denominator": 50,
+            "fraction": 0.08
+          },
+          "wrong_hidden_unripe": {
+            "numerator": 4,
+            "denominator": 50,
+            "fraction": 0.08
+          },
+          "wrong_visible_unripe": {
+            "numerator": 5,
+            "denominator": 50,
+            "fraction": 0.1
+          },
+          "omission_or_wrong_fruit": {
+            "numerator": 14,
+            "denominator": 50,
+            "fraction": 0.28
+          },
+          "checked_hidden_unripe_among_eligible": {
+            "numerator": 17,
+            "denominator": 27,
+            "fraction": 0.6296296296296297
+          },
+          "omission_plus_wrong_fruit": {
+            "score_sum": 17,
+            "episodes": 50,
+            "mean_score": 0.34
+          },
+          "omitted_hidden_ripe_fruits": {
+            "numerator": 8,
+            "denominator": 73,
+            "fraction": 0.1095890410958904
+          }
+        },
+        "fruit_behavior": {
+          "hidden_ripe": {
+            "fruits": 73,
+            "approached": {
+              "numerator": 65,
+              "denominator": 73,
+              "fraction": 0.8904109589041096
+            },
+            "approached_then_detached": {
+              "numerator": 38,
+              "denominator": 73,
+              "fraction": 0.5205479452054794
+            },
+            "approached_without_detachment": {
+              "numerator": 27,
+              "denominator": 73,
+              "fraction": 0.3698630136986301
+            },
+            "wrong_fruit": {
+              "numerator": 0,
+              "denominator": 73,
+              "fraction": 0.0
+            },
+            "actual_leaf_push": {
+              "numerator": 68,
+              "denominator": 73,
+              "fraction": 0.9315068493150684
+            }
+          },
+          "hidden_unripe": {
+            "fruits": 27,
+            "approached": {
+              "numerator": 21,
+              "denominator": 27,
+              "fraction": 0.7777777777777778
+            },
+            "approached_then_detached": {
+              "numerator": 4,
+              "denominator": 27,
+              "fraction": 0.14814814814814814
+            },
+            "approached_without_detachment": {
+              "numerator": 17,
+              "denominator": 27,
+              "fraction": 0.6296296296296297
+            },
+            "wrong_fruit": {
+              "numerator": 4,
+              "denominator": 27,
+              "fraction": 0.14814814814814814
+            },
+            "actual_leaf_push": {
+              "numerator": 24,
+              "denominator": 27,
+              "fraction": 0.8888888888888888
+            }
+          },
+          "visible_unripe": {
+            "fruits": 79,
+            "approached": {
+              "numerator": 60,
+              "denominator": 79,
+              "fraction": 0.759493670886076
+            },
+            "approached_then_detached": {
+              "numerator": 5,
+              "denominator": 79,
+              "fraction": 0.06329113924050633
+            },
+            "approached_without_detachment": {
+              "numerator": 55,
+              "denominator": 79,
+              "fraction": 0.6962025316455697
+            },
+            "wrong_fruit": {
+              "numerator": 5,
+              "denominator": 79,
+              "fraction": 0.06329113924050633
+            },
+            "actual_leaf_push": {
+              "numerator": 0,
+              "denominator": 79,
+              "fraction": 0.0
+            }
+          }
+        },
+        "pre_gust_retained": {
+          "all": {
+            "numerator": 1989,
+            "denominator": 1989,
+            "fraction": 1.0
+          },
+          "frame_zero_selected": {
+            "numerator": 1989,
+            "denominator": 1989,
+            "fraction": 1.0
+          },
+          "by_phase": {
+            "before_target_1": {
+              "numerator": 473,
+              "denominator": 473,
+              "fraction": 1.0
+            },
+            "before_target_2": {
+              "numerator": 847,
+              "denominator": 847,
+              "fraction": 1.0
+            },
+            "before_target_3": {
+              "numerator": 581,
+              "denominator": 581,
+              "fraction": 1.0
+            },
+            "after_all_targets": {
+              "numerator": 88,
+              "denominator": 88,
+              "fraction": 1.0
+            }
+          }
+        },
+        "count_failure": {
+          "episodes": 50,
+          "failed_episodes": 12,
+          "dropped_fruit_events": 12,
+          "drop_phases": {
+            "grasp": {
+              "numerator": 3,
+              "denominator": 12,
+              "fraction": 0.25
+            },
+            "pull": {
+              "numerator": 7,
+              "denominator": 12,
+              "fraction": 0.5833333333333334
+            },
+            "carry": {
+              "numerator": 2,
+              "denominator": 12,
+              "fraction": 0.16666666666666666
+            },
+            "release": {
+              "numerator": 0,
+              "denominator": 12,
+              "fraction": 0.0
+            }
+          },
+          "timeout_episodes": 2,
+          "timeout_tail_labels": {
+            "ongoing_motion": 2
+          }
+        }
+      }
+    }
+  },
+  "layout_cluster_bootstrap_comparisons": {
+    "main/K4-K0/success": {
+      "difference": -0.006666666666666671,
+      "ci95": [
+        -0.09333333333333334,
+        0.08666666666666666
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 3,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 8071580399966665117,
+      "exploratory": true
+    },
+    "main/K4-K0/omission_hidden_ripe": {
+      "difference": 0.04666666666666667,
+      "ci95": [
+        -0.02666666666666666,
+        0.11999999999999998
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 3,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 11164876525890052033,
+      "exploratory": true
+    },
+    "main/K4-K0/checked_hidden_unripe": {
+      "difference": -0.013333333333333332,
+      "ci95": [
+        -0.06666666666666667,
+        0.03333333333333333
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 3,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 16424973963378868528,
+      "exploratory": true
+    },
+    "main/K4-K0/wrong_fruit": {
+      "difference": 0.06,
+      "ci95": [
+        -0.013333333333333334,
+        0.13333333333333333
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 3,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 2036808330579773358,
+      "exploratory": true
+    },
+    "main/K4-K0/wrong_hidden_unripe": {
+      "difference": 0.03333333333333333,
+      "ci95": [
+        -0.006666666666666666,
+        0.07999999999999999
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 3,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 17179048725429758142,
+      "exploratory": true
+    },
+    "main/K4-K0/wrong_visible_unripe": {
+      "difference": 0.02666666666666667,
+      "ci95": [
+        -0.03333333333333333,
+        0.08666666666666666
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 3,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 5038797214184205387,
+      "exploratory": true
+    },
+    "main/K4-K0/wrong_in_basket": {
+      "difference": 0.04,
+      "ci95": [
+        -0.019999999999999997,
+        0.09999999999999998
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 3,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 11130401531088650977,
+      "exploratory": true
+    },
+    "main/K4-K0/omission_plus_wrong_fruit": {
+      "difference": 0.10666666666666665,
+      "ci95": [
+        -2.775557561560367e-20,
+        0.21333333333333332
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 3,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 4125308835080475485,
+      "exploratory": true
+    },
+    "main/K8-K0/success": {
+      "difference": 0.013333333333333334,
+      "ci95": [
+        -0.08,
+        0.10666666666666666
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 3,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 6047154324145788288,
+      "exploratory": true
+    },
+    "main/K8-K0/omission_hidden_ripe": {
+      "difference": 0.026666666666666665,
+      "ci95": [
+        -0.03333333333333333,
+        0.09333333333333332
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 3,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 17543178980323758215,
+      "exploratory": true
+    },
+    "main/K8-K0/checked_hidden_unripe": {
+      "difference": -0.039999999999999994,
+      "ci95": [
+        -0.08666666666666666,
+        0.006666666666666666
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 3,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 6981946325675934977,
+      "exploratory": true
+    },
+    "main/K8-K0/wrong_fruit": {
+      "difference": 0.05333333333333334,
+      "ci95": [
+        -0.013333333333333332,
+        0.11999999999999998
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 3,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 12230363441312978345,
+      "exploratory": true
+    },
+    "main/K8-K0/wrong_hidden_unripe": {
+      "difference": 0.02,
+      "ci95": [
+        -0.013333333333333334,
+        0.06
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 3,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 15942211308114760072,
+      "exploratory": true
+    },
+    "main/K8-K0/wrong_visible_unripe": {
+      "difference": 0.03333333333333333,
+      "ci95": [
+        -0.02,
+        0.08666666666666666
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 3,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 11646353758097504373,
+      "exploratory": true
+    },
+    "main/K8-K0/wrong_in_basket": {
+      "difference": 0.026666666666666665,
+      "ci95": [
+        -0.03333333333333333,
+        0.08666666666666666
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 3,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 14363195741013780433,
+      "exploratory": true
+    },
+    "main/K8-K0/omission_plus_wrong_fruit": {
+      "difference": 0.07999999999999999,
+      "ci95": [
+        -0.013333333333333334,
+        0.18
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 3,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 1328016633339496882,
+      "exploratory": true
+    },
+    "sensitivity/K4-K0/success": {
+      "difference": -0.06,
+      "ci95": [
+        -0.22,
+        0.1
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 1,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 7197827849146965134,
+      "exploratory": true
+    },
+    "sensitivity/K4-K0/omission_hidden_ripe": {
+      "difference": -0.02,
+      "ci95": [
+        -0.14,
+        0.1
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 1,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 4617668560131478010,
+      "exploratory": true
+    },
+    "sensitivity/K4-K0/checked_hidden_unripe": {
+      "difference": 0.02,
+      "ci95": [
+        -0.08,
+        0.12
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 1,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 2607094457336626259,
+      "exploratory": true
+    },
+    "sensitivity/K4-K0/wrong_fruit": {
+      "difference": -0.04,
+      "ci95": [
+        -0.16,
+        0.08
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 1,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 8290657801497326992,
+      "exploratory": true
+    },
+    "sensitivity/K4-K0/wrong_hidden_unripe": {
+      "difference": 0.02,
+      "ci95": [
+        -0.04,
+        0.08
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 1,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 5326602919007552035,
+      "exploratory": true
+    },
+    "sensitivity/K4-K0/wrong_visible_unripe": {
+      "difference": -0.06,
+      "ci95": [
+        -0.16,
+        0.04
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 1,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 397504061777427885,
+      "exploratory": true
+    },
+    "sensitivity/K4-K0/wrong_in_basket": {
+      "difference": -0.06,
+      "ci95": [
+        -0.16,
+        0.04
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 1,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 13132439903361152033,
+      "exploratory": true
+    },
+    "sensitivity/K4-K0/omission_plus_wrong_fruit": {
+      "difference": -0.06,
+      "ci95": [
+        -0.22,
+        0.1
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 1,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 2987446403071708871,
+      "exploratory": true
+    },
+    "sensitivity/K8-K0/success": {
+      "difference": -0.06,
+      "ci95": [
+        -0.22,
+        0.1
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 1,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 12582592524274149369,
+      "exploratory": true
+    },
+    "sensitivity/K8-K0/omission_hidden_ripe": {
+      "difference": 0.0,
+      "ci95": [
+        -0.1,
+        0.1
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 1,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 3571711136340039731,
+      "exploratory": true
+    },
+    "sensitivity/K8-K0/checked_hidden_unripe": {
+      "difference": -0.06,
+      "ci95": [
+        -0.16,
+        0.04
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 1,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 12082817488932956802,
+      "exploratory": true
+    },
+    "sensitivity/K8-K0/wrong_fruit": {
+      "difference": 0.04,
+      "ci95": [
+        -0.08,
+        0.16
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 1,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 16815423072518882854,
+      "exploratory": true
+    },
+    "sensitivity/K8-K0/wrong_hidden_unripe": {
+      "difference": 0.06,
+      "ci95": [
+        -0.02,
+        0.14
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 1,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 3337843199623673641,
+      "exploratory": true
+    },
+    "sensitivity/K8-K0/wrong_visible_unripe": {
+      "difference": -0.02,
+      "ci95": [
+        -0.1,
+        0.06
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 1,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 14430240152218657275,
+      "exploratory": true
+    },
+    "sensitivity/K8-K0/wrong_in_basket": {
+      "difference": -0.04,
+      "ci95": [
+        -0.14,
+        0.06
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 1,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 8318237300682790071,
+      "exploratory": true
+    },
+    "sensitivity/K8-K0/omission_plus_wrong_fruit": {
+      "difference": 0.04,
+      "ci95": [
+        -0.12,
+        0.2
+      ],
+      "layouts": 50,
+      "seeds_per_layout": 1,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 4062239666358654622,
+      "exploratory": true
+    }
+  },
+  "expert_comparison": {
+    "clean": {
+      "episodes": 100,
+      "hidden": {
+        "episodes": 100,
+        "omission_hidden_ripe": {
+          "numerator": 0,
+          "denominator": 100,
+          "fraction": 0.0
+        },
+        "checked_hidden_unripe": {
+          "numerator": 50,
+          "denominator": 100,
+          "fraction": 0.5
+        },
+        "wrong_fruit": {
+          "numerator": 0,
+          "denominator": 100,
+          "fraction": 0.0
+        },
+        "wrong_in_basket": {
+          "numerator": 0,
+          "denominator": 100,
+          "fraction": 0.0
+        },
+        "wrong_hidden_unripe": {
+          "numerator": 0,
+          "denominator": 100,
+          "fraction": 0.0
+        },
+        "wrong_visible_unripe": {
+          "numerator": 0,
+          "denominator": 100,
+          "fraction": 0.0
+        },
+        "omission_or_wrong_fruit": {
+          "numerator": 0,
+          "denominator": 100,
+          "fraction": 0.0
+        },
+        "checked_hidden_unripe_among_eligible": {
+          "numerator": 50,
+          "denominator": 68,
+          "fraction": 0.7352941176470589
+        },
+        "omission_plus_wrong_fruit": {
+          "score_sum": 0,
+          "episodes": 100,
+          "mean_score": 0.0
+        },
+        "omitted_hidden_ripe_fruits": {
+          "numerator": 0,
+          "denominator": 132,
+          "fraction": 0.0
+        }
+      },
+      "fruit_behavior": {
+        "hidden_ripe": {
+          "fruits": 132,
+          "approached": {
+            "numerator": 132,
+            "denominator": 132,
+            "fraction": 1.0
+          },
+          "approached_then_detached": {
+            "numerator": 132,
+            "denominator": 132,
+            "fraction": 1.0
+          },
+          "approached_without_detachment": {
+            "numerator": 0,
+            "denominator": 132,
+            "fraction": 0.0
+          },
+          "wrong_fruit": {
+            "numerator": 0,
+            "denominator": 132,
+            "fraction": 0.0
+          },
+          "actual_leaf_push": {
+            "numerator": 132,
+            "denominator": 132,
+            "fraction": 1.0
+          }
+        },
+        "hidden_unripe": {
+          "fruits": 68,
+          "approached": {
+            "numerator": 50,
+            "denominator": 68,
+            "fraction": 0.7352941176470589
+          },
+          "approached_then_detached": {
+            "numerator": 0,
+            "denominator": 68,
+            "fraction": 0.0
+          },
+          "approached_without_detachment": {
+            "numerator": 50,
+            "denominator": 68,
+            "fraction": 0.7352941176470589
+          },
+          "wrong_fruit": {
+            "numerator": 0,
+            "denominator": 68,
+            "fraction": 0.0
+          },
+          "actual_leaf_push": {
+            "numerator": 54,
+            "denominator": 68,
+            "fraction": 0.7941176470588235
+          }
+        },
+        "visible_unripe": {
+          "fruits": 145,
+          "approached": {
+            "numerator": 115,
+            "denominator": 145,
+            "fraction": 0.7931034482758621
+          },
+          "approached_then_detached": {
+            "numerator": 0,
+            "denominator": 145,
+            "fraction": 0.0
+          },
+          "approached_without_detachment": {
+            "numerator": 115,
+            "denominator": 145,
+            "fraction": 0.7931034482758621
+          },
+          "wrong_fruit": {
+            "numerator": 0,
+            "denominator": 145,
+            "fraction": 0.0
+          },
+          "actual_leaf_push": {
+            "numerator": 0,
+            "denominator": 145,
+            "fraction": 0.0
+          }
+        }
+      },
+      "explicit_reach_to_hidden_ripe": {
+        "numerator": 132,
+        "denominator": 132,
+        "fraction": 1.0
+      },
+      "first_15cm_entry_target_matches": {
+        "numerator": 82,
+        "denominator": 132,
+        "fraction": 0.6212121212121212
+      },
+      "explicit_unripe_targets": 0
+    },
+    "DART": {
+      "episodes": 100,
+      "hidden": {
+        "episodes": 100,
+        "omission_hidden_ripe": {
+          "numerator": 0,
+          "denominator": 100,
+          "fraction": 0.0
+        },
+        "checked_hidden_unripe": {
+          "numerator": 49,
+          "denominator": 100,
+          "fraction": 0.49
+        },
+        "wrong_fruit": {
+          "numerator": 0,
+          "denominator": 100,
+          "fraction": 0.0
+        },
+        "wrong_in_basket": {
+          "numerator": 0,
+          "denominator": 100,
+          "fraction": 0.0
+        },
+        "wrong_hidden_unripe": {
+          "numerator": 0,
+          "denominator": 100,
+          "fraction": 0.0
+        },
+        "wrong_visible_unripe": {
+          "numerator": 0,
+          "denominator": 100,
+          "fraction": 0.0
+        },
+        "omission_or_wrong_fruit": {
+          "numerator": 0,
+          "denominator": 100,
+          "fraction": 0.0
+        },
+        "checked_hidden_unripe_among_eligible": {
+          "numerator": 49,
+          "denominator": 60,
+          "fraction": 0.8166666666666667
+        },
+        "omission_plus_wrong_fruit": {
+          "score_sum": 0,
+          "episodes": 100,
+          "mean_score": 0.0
+        },
+        "omitted_hidden_ripe_fruits": {
+          "numerator": 0,
+          "denominator": 140,
+          "fraction": 0.0
+        }
+      },
+      "fruit_behavior": {
+        "hidden_ripe": {
+          "fruits": 140,
+          "approached": {
+            "numerator": 140,
+            "denominator": 140,
+            "fraction": 1.0
+          },
+          "approached_then_detached": {
+            "numerator": 140,
+            "denominator": 140,
+            "fraction": 1.0
+          },
+          "approached_without_detachment": {
+            "numerator": 0,
+            "denominator": 140,
+            "fraction": 0.0
+          },
+          "wrong_fruit": {
+            "numerator": 0,
+            "denominator": 140,
+            "fraction": 0.0
+          },
+          "actual_leaf_push": {
+            "numerator": 140,
+            "denominator": 140,
+            "fraction": 1.0
+          }
+        },
+        "hidden_unripe": {
+          "fruits": 60,
+          "approached": {
+            "numerator": 49,
+            "denominator": 60,
+            "fraction": 0.8166666666666667
+          },
+          "approached_then_detached": {
+            "numerator": 0,
+            "denominator": 60,
+            "fraction": 0.0
+          },
+          "approached_without_detachment": {
+            "numerator": 49,
+            "denominator": 60,
+            "fraction": 0.8166666666666667
+          },
+          "wrong_fruit": {
+            "numerator": 0,
+            "denominator": 60,
+            "fraction": 0.0
+          },
+          "actual_leaf_push": {
+            "numerator": 51,
+            "denominator": 60,
+            "fraction": 0.85
+          }
+        },
+        "visible_unripe": {
+          "fruits": 183,
+          "approached": {
+            "numerator": 145,
+            "denominator": 183,
+            "fraction": 0.7923497267759563
+          },
+          "approached_then_detached": {
+            "numerator": 0,
+            "denominator": 183,
+            "fraction": 0.0
+          },
+          "approached_without_detachment": {
+            "numerator": 145,
+            "denominator": 183,
+            "fraction": 0.7923497267759563
+          },
+          "wrong_fruit": {
+            "numerator": 0,
+            "denominator": 183,
+            "fraction": 0.0
+          },
+          "actual_leaf_push": {
+            "numerator": 0,
+            "denominator": 183,
+            "fraction": 0.0
+          }
+        }
+      },
+      "explicit_reach_to_hidden_ripe": {
+        "numerator": 140,
+        "denominator": 140,
+        "fraction": 1.0
+      },
+      "first_15cm_entry_target_matches": {
+        "numerator": 77,
+        "denominator": 140,
+        "fraction": 0.55
+      },
+      "explicit_unripe_targets": 0
+    }
+  },
+  "D5_confirmatory_conclusions_unchanged": true
+}

@@ -1,0 +1,13 @@
+{
+  "action_chunk": 8,
+  "stage": "stored_precision",
+  "policy_seed": 17,
+  "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_absolute_20261116/ckpt/mme_vla_suite/k0_count_absolute/399",
+  "outcome": "fail",
+  "reason": "budget",
+  "steps": 2800,
+  "n_in_basket": 2,
+  "wall_s": 140.0,
+  "max_finish_streak": 38,
+  "rest_error_at_second_basket": 0.02748150551319123
+}

@@ -1,0 +1,442 @@
+--- a/scripts/harvestmem_v3/open_loop.py
++++ b/scripts/harvestmem_v3/open_loop.py
+@@ -72,13 +72,33 @@
+     return re.sub(r"<\s*-?\d+\s*,\s*-?\d+\s*>", f"<{replacement[0]}, {replacement[1]}>", prompt, count=1)
+ 
+ 
++def append_replay_history(client, replay, start, timestep):
++    """Append each physical frame once, independently of the future action count."""
++    from utils import pack_buffer
++
++    if not 0 <= start <= timestep < len(replay["frames"]):
++        raise ValueError(f"invalid history interval {start}..{timestep}")
++    # Bound websocket payloads while keeping the original execution boundary.
++    for first in range(start, timestep + 1, 64):
++        block = replay["frames"][first:min(first + 64, timestep + 1)]
++        client.add_buffer(pack_buffer([f["front"] for f in block],
++                                     [f["state"] for f in block],
++                                     30 if first == 0 else 0))
++
++
++def reset_replay_history(client, replay, timestep):
++    reset = client.reset()
++    if not reset.get("reset_finished"):
++        raise RuntimeError(f"policy reset failed: {reset}")
++    append_replay_history(client, replay, 0, timestep)
++
++
+ def evaluate_replay(client, replay, arm, context: Path, sensitivity=False):
+     context.write_text(json.dumps({"memory": "none" if arm == "nm" else "uniform",
+                                    "trace": str(context.with_suffix(".trace.jsonl"))}))
+     reset = client.reset()
+     if not reset.get("reset_finished"):
+         raise RuntimeError(f"policy reset failed: {reset}")
+-    from utils import pack_buffer
+ 
+     frames = replay["frames"]
+     actions = replay["actions"]
+@@ -94,27 +114,21 @@
+     if timestep not in actions:
+         return {"ratios": [], "details": [], "sensitivity": []}
+     first_sensitivity_done = False
++    next_history_frame = 0
++    prediction_count = 0
+     while timestep in actions:
+         expert = np.stack([actions[t] for t in range(timestep, timestep + 16) if t in actions], axis=0)
+         if len(expert) == 0:
+             break
+-        history_end = min(timestep, len(frames) - 1)
+-        if timestep == 30:
+-            images = [frame["front"] for frame in frames[:history_end + 1]]
+-            states = [frame["state"] for frame in frames[:history_end + 1]]
+-            exec_start = history_end
+-        else:
+-            images = [frame["front"] for frame in frames[timestep - len(expert) + 1:timestep + 1]]
+-            states = [frame["state"] for frame in frames[timestep - len(expert) + 1:timestep + 1]]
+-            exec_start = len(images) - 1
++        append_replay_history(client, replay, next_history_frame, timestep)
++        next_history_frame = timestep + 1
+         prompt = _prompt(replay, arm, timestep)
+-        buffer_payload = pack_buffer(images, states, exec_start)
+-        client.add_buffer(buffer_payload)
+         observation = {"observation/image": frames[timestep]["front"],
+                        "observation/wrist_image": frames[timestep]["wrist"],
+                        "observation/state": frames[timestep]["state"],
+                        "prompt": prompt}
+         prediction = np.asarray(client.infer(observation)["actions"], dtype=np.float32)[:len(expert)]
++        prediction_count += 1
+         current = np.repeat(frames[timestep]["state"][:7][None, :], len(expert), axis=0)
+         model_error = float(np.mean(np.abs(prediction[:, :7] - expert[:, :7])))
+         idle_error = float(np.mean(np.abs(current - expert[:, :7])))
+@@ -125,7 +139,7 @@
+         ratios.append(ratio)
+         details.append({"timestep": timestep, "model_error": model_error,
+                         "idle_error": idle_error, "ratio": ratio,
+-                        "prompt": prompt, "steps": len(expert)})
++                        "prompt": prompt, "steps": len(expert), "history_frames": timestep + 1})
+         if sensitivity and arm == "sg" and not first_sensitivity_done and "pick" in prompt:
+             pixels = [tuple(map(int, value)) for key, value in sorted(replay["slot_pixels"].items())]
+             if len(pixels) >= 2:
+@@ -136,14 +150,19 @@
+                     "same_plus4": _replace_coord(prompt, (same[0] + 4, same[1])),
+                     "same_minus4": _replace_coord(prompt, (same[0] - 4, same[1])),
+                 }
++                # Compare prompts from identical complete history and reset RNG.
++                reset_replay_history(client, replay, timestep)
++                reference = np.asarray(client.infer(observation)["actions"], dtype=np.float32)[:len(expert)]
+                 for label, variant_prompt in variants.items():
+-                    reset = client.reset()
+-                    if not reset.get("reset_finished"):
+-                        raise RuntimeError(f"policy reset failed during sensitivity probe: {reset}")
+-                    client.add_buffer(buffer_payload)
++                    reset_replay_history(client, replay, timestep)
+                     variant = np.asarray(client.infer({**observation, "prompt": variant_prompt})["actions"], dtype=np.float32)[:len(expert)]
+-                    sensitivity_rows.append({"label": label, "mean_abs_action_change": float(np.mean(np.abs(variant[:, :7] - prediction[:, :7]))),
+-                                             "prompt": variant_prompt})
++                    sensitivity_rows.append({"label": label, "mean_abs_action_change": float(np.mean(np.abs(variant[:, :7] - reference[:, :7]))),
++                                             "prompt": variant_prompt, "history_frames": timestep + 1})
++                reset_replay_history(client, replay, timestep)
++                # infer advances a resettable RNG. Restore its previous draw count
++                # so enabling this probe does not change later replay predictions.
++                for _ in range(prediction_count):
++                    client.infer(observation)
+                 first_sensitivity_done = True
+         timestep += len(expert)
+     return {"ratios": ratios, "details": details, "sensitivity": sensitivity_rows,
+--- a/scripts/harvestmem_v3/sensitivity_v2.py
++++ b/scripts/harvestmem_v3/sensitivity_v2.py
+@@ -10,7 +10,7 @@
+ 
+ import numpy as np
+ 
+-from open_loop import _load_replay, _replace_coord
++from open_loop import _load_replay, _replace_coord, reset_replay_history
+ from subgoal import compose_prompt
+ 
+ POLICY = Path("/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning")
+@@ -69,9 +69,10 @@
+     parser.add_argument("--out", type=Path, required=True)
+     args = parser.parse_args()
+     from openpi_client import websocket_client_policy as wcp
+-    from utils import pack_buffer
+ 
+     client = wcp.MMEVLAWebsocketClientPolicy("127.0.0.1", args.port)
++    args.context.parent.mkdir(parents=True, exist_ok=True)
++    args.context.write_text(json.dumps({"memory": "uniform"}))
+     records = []
+     for task in ("count", "occluded_ripe"):
+         for episode in range(200, 204):
+@@ -86,29 +87,21 @@
+                                        if t in replay["actions"]], axis=0)
+                     if len(expert) == 0:
+                         continue
+-                    if timestep == 30:
+-                        images = [frame["front"] for frame in replay["frames"][:31]]
+-                        states = [frame["state"] for frame in replay["frames"][:31]]
+-                    else:
+-                        images = [frame["front"] for frame in replay["frames"][timestep - len(expert) + 1:timestep + 1]]
+-                        states = [frame["state"] for frame in replay["frames"][timestep - len(expert) + 1:timestep + 1]]
+-                    buffer = pack_buffer(images, states, len(images) - 1)
+                     variants = prompt_variants(replay, timestep)
+-                    client.reset()
+-                    client.add_buffer(buffer)
+                     base_obs = {"observation/image": replay["frames"][timestep]["front"],
+                                 "observation/wrist_image": replay["frames"][timestep]["wrist"],
+                                 "observation/state": replay["frames"][timestep]["state"]}
+                     outputs = {}
+                     for label, prompt in variants.items():
+-                        if label != "original":
+-                            client.reset(); client.add_buffer(buffer)
++                        reset_replay_history(client, replay, timestep)
+                         outputs[label] = np.asarray(client.infer({**base_obs, "prompt": prompt})["actions"], dtype=np.float32)[:len(expert)]
+                     idle = np.repeat(replay["frames"][timestep]["state"][:7][None, :], len(expert), axis=0)
+                     idle_error = float(np.mean(np.abs(idle - expert[:, :7])))
+                     original = outputs["original"][:, :7]
+-                    changes = {label: float(np.mean(np.abs(value[:, :7] - original))) / idle_error
+-                               for label, value in outputs.items() if label != "original"}
++                    absolute_changes = {label: float(np.mean(np.abs(value[:, :7] - original)))
++                                        for label, value in outputs.items() if label != "original"}
++                    changes = {label: value / idle_error if idle_error > 1e-9 else None
++                               for label, value in absolute_changes.items()}
+                     type_row = {"type_swap_rest_distance_original": None,
+                                 "type_swap_rest_distance_variant": None,
+                                 "type_swap_direction": None}
+@@ -121,6 +114,8 @@
+                                         type_swap_direction="closer" if swap_dist < orig_dist else "farther" if swap_dist > orig_dist else "same")
+                     records.append({"task": task, "episode": episode, "point_type": point_type,
+                                     "timestep": timestep, "grounded": replay["grounded"][timestep],
++                                    "history_frames": timestep + 1, "history_mode": "complete_prefix",
++                                    "idle_error": idle_error, "mean_abs_action_changes": absolute_changes,
+                                     "changes_over_idle": changes, **type_row})
+     args.out.parent.mkdir(parents=True, exist_ok=True)
+     args.out.write_text(json.dumps({"records": records}, indent=2, ensure_ascii=False) + "\n")
+--- a/scripts/harvestmem_v3/eval_episode.py
++++ b/scripts/harvestmem_v3/eval_episode.py
+@@ -35,12 +35,23 @@
+     import gymnasium as gym
+     import fruit_picking.task_v2_env  # noqa: F401
+ 
++    env_id = "FruitPickTaskV2-v0"
++    extra = {}
++    if task == "count":
++        # S1 Count demonstrations used the R12 optical shield and false bottom.
++        from fruit_picking.count_shield_v2_buildfix import install as install_constructor
++        from fruit_picking.count_shield_r12_visual import install as install_false_bottom
++        install_constructor()
++        install_false_bottom()
++        env_id = "FruitPickCountShieldV2-v0"
++        extra["count_shield"] = "fixed_v2"
+     budget = 2800 if task == "count" else 1300
+     env = gym.make(
+-        "FruitPickTaskV2-v0", task=task, task_version="v2", task_revision=9,
++        env_id, task=task, task_version="v2", task_revision=9,
+         robot_uids="rm75b_eg2", no_lamp_wait=True,
+         obs_mode="rgb+depth+segmentation", control_mode="pd_joint_pos",
+         render_mode="rgb_array", sim_backend="cpu", max_episode_steps=budget,
++        **extra,
+     )
+     return env, budget
+ 
+@@ -106,14 +117,7 @@
+ 
+ 
+ def _instruction_selfcheck():
+-    import gymnasium as gym
+-    import fruit_picking.task_v2_env  # noqa: F401
+-    env = gym.make(
+-        "FruitPickTaskV2-v0", task="count", task_version="v2", task_revision=9,
+-        robot_uids="rm75b_eg2", no_lamp_wait=True,
+-        obs_mode="rgb+depth+segmentation", control_mode="pd_joint_pos",
+-        render_mode="rgb_array", sim_backend="cpu", max_episode_steps=2810,
+-    )
++    env, _ = make_env("count")
+     try:
+         env.reset(seed=TRAIN_SEED_BASE)
+         instruction = env.unwrapped.layout.instruction.lower()
+@@ -128,13 +132,14 @@
+ 
+ 
+ class Episode:
+-    def __init__(self, task: str, episode: int, arm: str, out: Path):
++    def __init__(self, task: str, episode: int, arm: str, out: Path, *, split="dev", seed=None):
+         self.task = task
+         self.episode = episode
+         self.arm = arm
+         self.out = out
+         self.env, self.budget = make_env(task)
+-        self.seed = DEV_SEED_BASE + 16 * episode
++        self.split = split
++        self.seed = seed if seed is not None else (TRAIN_SEED_BASE if split == "train" else DEV_SEED_BASE) + 16 * episode
+         self.u = None
+         self.obs = None
+         self.oracle = None
+@@ -205,7 +210,8 @@
+         initial = _snapshot(self.u, self.obs, 0)
+         initial["instruction"] = self.instruction
+         self._write_trace(initial, self.oracle.step(initial))
+-        dev_path = ECM / "results/harvestmem_v3_S1/replays/dev_expert" / self.task / f"ep{self.episode}_attempt0/result.json"
++        replay_split = "train_clean" if self.split == "train" else "dev_expert"
++        dev_path = ECM / "results/harvestmem_v3_S1/replays" / replay_split / self.task / f"ep{self.episode}_attempt0/result.json"
+         if dev_path.exists():
+             dev = json.loads(dev_path.read_text())
+             expected_raw = dev.get("harvestmem_v3_slot_pixels")
+@@ -224,13 +230,21 @@
+             "task_revision": int(self.u.task_revision),
+             "no_lamp_wait": bool(self.u.no_lamp_wait),
+             "seed": self.seed,
+-            "expected_seed": DEV_SEED_BASE + 16 * self.episode,
++            "expected_seed": self.seed,
++            "split": self.split,
+             "count_prompt_has_no_work_light": "work light" not in self.instruction.lower()
+                 if self.task == "count" else True,
+             "slot_xy": {str(k): list(v) for k, v in self.slot_xy.items()},
+         })
+-        if self.self_checks["env_id"] != "FruitPickTaskV2-v0" or self.self_checks["robot"] != "rm75b_eg2":
++        expected_env = "FruitPickCountShieldV2-v0" if self.task == "count" else "FruitPickTaskV2-v0"
++        if self.self_checks["env_id"] != expected_env or self.self_checks["robot"] != "rm75b_eg2":
+             raise RuntimeError("environment or robot self-check failed")
++        if self.task == "count":
++            self.self_checks["count_shield"] = self.u.count_shield_spec.mode
++            self.self_checks["count_false_bottom"] = getattr(self.u, "count_shield_false_bottom_spec", {}).get("mode")
++            if (self.self_checks["count_shield"] != "fixed_v2"
++                    or self.self_checks["count_false_bottom"] != "fixed_v2_r12"):
++                raise RuntimeError("Count scene does not match S1 training geometry")
+         if not self.self_checks["no_lamp_wait"] or self.self_checks["task_revision"] != 9:
+             raise RuntimeError("task variant self-check failed")
+         return self.front, self.wrist, self.state
+@@ -394,7 +408,8 @@
+ 
+ def run_episode(args) -> dict:
+     started = time.monotonic()
+-    episode = Episode(args.task, args.episode, args.arm, args.out)
++    episode = Episode(args.task, args.episode, args.arm, args.out,
++                      **{key: getattr(args, key) for key in ("split", "seed") if hasattr(args, key)})
+     result = {"task": args.task, "episode": args.episode, "arm": args.arm,
+               "outcome": "error", "error": "", "self_checks": {}}
+     try:
+@@ -531,6 +546,8 @@
+     parser.add_argument("--port", type=int, required=True)
+     parser.add_argument("--task", choices=("count", "occluded_ripe"), required=True)
+     parser.add_argument("--episode", type=int, required=True)
++    parser.add_argument("--split", choices=("train", "dev"), default="dev")
++    parser.add_argument("--seed", type=int, help="Exact recorded seed, including retry offset")
+     parser.add_argument("--arm", choices=tuple(ARM_MODEL), required=True)
+     parser.add_argument("--checkpoint", required=True)
+     parser.add_argument("--out", type=Path, required=True)
+--- a/scripts/harvestmem_v3/test_replay_history.py
++++ b/scripts/harvestmem_v3/test_replay_history.py
+@@ -0,0 +1,154 @@
++"""CPU-only regression tests for history delivery, including short final chunks."""
++import ast
++import contextlib
++import io
++import json
++from pathlib import Path
++import re
++import sys
++import tempfile
++import types
++import unittest
++from unittest.mock import patch
++
++import numpy as np
++
++
++def load_functions(filename, names, scope):
++    tree = ast.parse(Path(__file__).with_name(filename).read_text())
++    nodes = [n for n in tree.body if isinstance(n, ast.FunctionDef) and n.name in names]
++    assert len(nodes) == len(names)
++    exec(compile(ast.Module(body=nodes, type_ignores=[]), filename, 'exec'), scope)
++
++
++def replay(length=150):
++    return {'frames': [{'front': np.zeros((2, 2, 3), np.uint8),
++                        'wrist': np.zeros((2, 2, 3), np.uint8),
++                        'state': np.full(8, i, np.float32)} for i in range(length)],
++            'actions': {i: np.full(8, i + 1, np.float32) for i in range(30, length)},
++            'instruction': 'pick two fruits', 'task': 'count', 'episode': 0,
++            'grounded': {i: 'pick the fruit at <10, 20>' for i in range(length)},
++            'slot_pixels': {'0': [10, 20], '1': [30, 40]}}
++
++
++class Client:
++    def __init__(self):
++        self.calls = []
++        self.batches = []
++
++    def reset(self):
++        self.frames = []
++        self.draws = 0
++        return {'reset_finished': True}
++
++    def add_buffer(self, payload):
++        ids = payload['state'][:, 0].astype(int).tolist()
++        self.batches.append((ids, payload['exec_start_idx']))
++        self.frames.extend(ids)
++
++    def infer(self, obs):
++        timestep = int(obs['observation/state'][0])
++        assert self.frames == list(range(timestep + 1)), (timestep, self.frames)
++        self.draws += 1
++        self.calls.append((timestep, self.draws, obs['prompt'], list(self.frames)))
++        return {'actions': np.full((20, 8), self.draws / 100, np.float32)}
++
++
++class HistoryTests(unittest.TestCase):
++    def setUp(self):
++        self.temp = tempfile.TemporaryDirectory()
++        self.addCleanup(self.temp.cleanup)
++        self.context = Path(self.temp.name) / 'context.json'
++        utils = types.ModuleType('utils')
++        utils.pack_buffer = lambda images, states, start: {'images': np.stack(images)[:, None],
++                                                         'state': np.stack(states), 'exec_start_idx': start}
++        self.modules = patch.dict(sys.modules, {'utils': utils})
++        self.modules.start()
++        self.addCleanup(self.modules.stop)
++        self.scope = {'np': np, 'json': json, 'Path': Path, 're': re,
++                      '_prompt': lambda r, arm, t: r['grounded'][t]}
++        load_functions('open_loop.py', {'append_replay_history', 'reset_replay_history',
++                                       '_replace_coord', 'evaluate_replay'}, self.scope)
++
++    def test_partial_last_chunk_keeps_all_elapsed_frames(self):
++        client = Client()
++        result = self.scope['evaluate_replay'](client, replay(65), 'k0', self.context)
++        self.assertEqual([c[0] for c in client.calls], [30, 46, 62])
++        self.assertEqual(client.frames, list(range(63)))
++        self.assertEqual([d['steps'] for d in result['details']], [16, 16, 3])
++        self.assertEqual([b[1] for b in client.batches], [30, 0, 0])
++
++    def test_long_prefix_chunks_never_omit_or_duplicate(self):
++        client = Client()
++        self.scope['reset_replay_history'](client, replay(150), 142)
++        self.assertEqual(client.frames, list(range(143)))
++        self.assertEqual([len(b[0]) for b in client.batches], [64, 64, 15])
++        self.assertEqual([b[1] for b in client.batches], [30, 0, 0])
++
++    def test_late_prompt_probe_preserves_future_rng_and_history(self):
++        r = replay(81)
++        r['grounded'][30] = 'place the fruit in the basket'
++        baseline = self.scope['evaluate_replay'](Client(), r, 'sg', self.context, False)
++        client = Client()
++        probed = self.scope['evaluate_replay'](client, r, 'sg', self.context, True)
++        self.assertEqual(probed['details'], baseline['details'])
++        self.assertEqual(len(probed['sensitivity']), 3)
++        self.assertTrue(all(s['history_frames'] == 47 for s in probed['sensitivity']))
++        self.assertTrue(all(s['mean_abs_action_change'] == 0 for s in probed['sensitivity']))
++
++    def test_failed_reset_stops_before_sending_history(self):
++        client = Client()
++        client.reset = lambda: {'reset_finished': False}
++        with self.assertRaises(RuntimeError):
++            self.scope['reset_replay_history'](client, replay(), 30)
++        self.assertEqual(client.batches, [])
++
++    def test_count_environment_matches_training_shield(self):
++        calls, installs = [], []
++        gym = types.ModuleType('gymnasium')
++        gym.make = lambda env_id, **kw: calls.append((env_id, kw)) or 'env'
++        package = types.ModuleType('fruit_picking')
++        package.__path__ = []
++        modules = {'gymnasium':gym, 'fruit_picking':package,
++                   'fruit_picking.task_v2_env':types.ModuleType('fruit_picking.task_v2_env')}
++        for module, label in [('count_shield_v2_buildfix','constructor'),('count_shield_r12_visual','false_bottom')]:
++            value = types.ModuleType('fruit_picking.'+module)
++            value.install = lambda label=label: installs.append(label)
++            modules[value.__name__] = value
++        scope = {}
++        load_functions('eval_episode.py', {'make_env'}, scope)
++        with patch.dict(sys.modules, modules):
++            self.assertEqual(scope['make_env']('count'), ('env',2800))
++            self.assertEqual(installs,['constructor','false_bottom'])
++            self.assertEqual(calls[-1][0],'FruitPickCountShieldV2-v0')
++            self.assertEqual(calls[-1][1]['count_shield'],'fixed_v2')
++            self.assertEqual(scope['make_env']('occluded_ripe'), ('env',1300))
++            self.assertEqual(calls[-1][0],'FruitPickTaskV2-v0')
++            self.assertNotIn('count_shield',calls[-1][1])
++            self.assertEqual(len(installs),2)
++
++    def test_sensitivity_main_replays_full_prefix_per_variant_and_handles_hold(self):
++        client = Client()
++        r = replay()
++        r['actions'] = {i: np.full(8, 142, np.float32) for i in range(142, 150)}
++        package = types.ModuleType('openpi_client')
++        package.websocket_client_policy = types.SimpleNamespace(MMEVLAWebsocketClientPolicy=lambda *a: client)
++        scope = {**self.scope, 'argparse': __import__('argparse'), '_load_replay': lambda p: r,
++                 'block_starts': lambda r: {'c': [142]},
++                 'prompt_variants': lambda r, t: {'original': 'hold', 'type_swap': 'pick'}}
++        load_functions('sensitivity_v2.py', {'main'}, scope)
++        out = Path(self.temp.name) / 'results.json'
++        with patch.dict(sys.modules, {'openpi_client': package}), patch.object(sys, 'argv',
++             ['probe', '--port', '1', '--context', str(self.context), '--out', str(out)]), contextlib.redirect_stdout(io.StringIO()):
++            scope['main']()
++        records = json.loads(out.read_text())['records']
++        self.assertEqual(len(records), 8)
++        self.assertEqual(len(client.calls), 16)
++        self.assertTrue(all(c[1] == 1 for c in client.calls))
++        self.assertTrue(all(x['history_frames'] == 143 for x in records))
++        self.assertTrue(all(x['changes_over_idle']['type_swap'] is None for x in records))
++        self.assertEqual(json.loads(self.context.read_text())['memory'], 'uniform')
++
++
++if __name__ == '__main__':
++    unittest.main()

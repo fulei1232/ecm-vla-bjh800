@@ -1,0 +1,69 @@
+{
+  "formal": false,
+  "diagnostic": true,
+  "generated_utc": "2026-10-30T03:51:44.871898+00:00",
+  "episodes": [
+    200,
+    201
+  ],
+  "modes": [
+    "reach_long",
+    "reach_repair"
+  ],
+  "by_task": {
+    "FruitCount": {
+      "reach_long": {
+        "planned": 2,
+        "completed": 2,
+        "errors": 0,
+        "first_pick_success": 2,
+        "target_detached": 2,
+        "target_in_basket": 2,
+        "outcomes": {
+          "first_pick_complete": 2
+        },
+        "reasons": {}
+      },
+      "reach_repair": {
+        "planned": 2,
+        "completed": 2,
+        "errors": 0,
+        "first_pick_success": 2,
+        "target_detached": 2,
+        "target_in_basket": 2,
+        "outcomes": {
+          "first_pick_complete": 2
+        },
+        "reasons": {}
+      }
+    },
+    "FruitOccludedRipe": {
+      "reach_long": {
+        "planned": 2,
+        "completed": 2,
+        "errors": 0,
+        "first_pick_success": 0,
+        "target_detached": 0,
+        "target_in_basket": 0,
+        "outcomes": {
+          "planning_failure": 2
+        },
+        "reasons": {
+          "fruit 5 did not detach": 2
+        }
+      },
+      "reach_repair": {
+        "planned": 2,
+        "completed": 2,
+        "errors": 0,
+        "first_pick_success": 2,
+        "target_detached": 2,
+        "target_in_basket": 2,
+        "outcomes": {
+          "first_pick_complete": 2
+        },
+        "reasons": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,835 @@
+{
+  "version": "v2_dynamic_som_scar_interpolated",
+  "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_pi05_20261124/formal-h800/checkpoints/30000",
+  "total": 7,
+  "success_count": 1,
+  "false_success_claims": 1,
+  "stitched_video": "showcase_v2_10_episodes.mp4",
+  "episodes": [
+    {
+      "index": 1,
+      "slug": "ep01_L1A_som_named",
+      "video": "ep01_L1A_som_named.mp4",
+      "scene": "L1-A",
+      "family": "T3 画面标号点名",
+      "instruction": "摘 6 号。",
+      "scarred_physical_slots": [],
+      "duration_s": 13.8,
+      "elapsed_s": 48.04,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [],
+            "deficit": 1,
+            "status": "violated"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 1,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "judge": {
+        "attached": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "detached": [
+          "6"
+        ],
+        "basket": [
+          "6"
+        ],
+        "dropped_or_lost": [],
+        "rest_error_rad": 0.0020184446678461754,
+        "physical_truth": {
+          "attached": [
+            "Apple_002",
+            "Apple_003",
+            "Apple_004",
+            "Apple_005",
+            "Apple_007"
+          ],
+          "detached": [
+            "Apple_001"
+          ],
+          "basket": [
+            "Apple_001"
+          ],
+          "dropped_or_lost": [],
+          "rest_error_rad": 0.0020184446678461754
+        }
+      },
+      "thoughts": [
+        {
+          "tag": "[感知初扫]",
+          "text": "SAM3+3D球拟合从左到右动态编号 6 颗果：1号(62mm,熟红), 2号(50mm,熟红), 3号(56mm,半熟), 4号(57mm,熟红), 5号(60mm,半熟), 6号(51mm,半熟)（零真值、无预设名）。"
+        },
+        {
+          "tag": "[规约编译]",
+          "text": "将口语指令「摘 6 号。」编译为声明式 JSON 规约并校验…"
+        },
+        {
+          "tag": "[规约通过]",
+          "text": "G1:1个(指定6号)"
+        },
+        {
+          "tag": "[派发 #1]",
+          "text": "求解器选定 6号果。目标隔离抹除其余非目标果 → 派发单果 π0.5 闭环 pick。"
+        },
+        {
+          "tag": "[物理收据]",
+          "text": "APPROACH_ID=6号 (d1=1.3cm, d2=18.2cm)"
+        },
+        {
+          "tag": "[物理收据]",
+          "text": "HOLD_CONFIRMED 夹持确认 (指距=48.9mm)"
+        },
+        {
+          "tag": "[掉果告警]",
+          "text": "HOLD_LOST 途中失夹 (指距=34.4mm) → 中止并调用 home 回休息位！"
+        },
+        {
+          "tag": "[深度复扫]",
+          "text": "纯深度占位检测：空缺=['6号']，不确定=无。"
+        },
+        {
+          "tag": "[两源核验]",
+          "text": "结论=dropped_or_lost (置信=high, 交付=无, 缺失=('6',))"
+        },
+        {
+          "tag": "[最终结算]",
+          "text": "success=False | 已交付=[] | 尝试=1次 | 重试=0次 | 错摘=[]"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "slug": "ep03_L1A_reddest",
+      "video": "ep03_L1A_reddest.mp4",
+      "scene": "L1-A",
+      "family": "T4 相对最红",
+      "instruction": "摘一个最红的。",
+      "scarred_physical_slots": [],
+      "duration_s": 110.5,
+      "elapsed_s": 418.11,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [],
+            "deficit": 1,
+            "status": "violated"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 9,
+        "retries": 3,
+        "previous_instructions": []
+      },
+      "judge": {
+        "attached": [
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "detached": [
+          "1"
+        ],
+        "basket": [
+          "1"
+        ],
+        "dropped_or_lost": [],
+        "rest_error_rad": 0.0006810072556708846,
+        "physical_truth": {
+          "attached": [
+            "Apple_001",
+            "Apple_002",
+            "Apple_003",
+            "Apple_004",
+            "Apple_005"
+          ],
+          "detached": [
+            "Apple_007"
+          ],
+          "basket": [
+            "Apple_007"
+          ],
+          "dropped_or_lost": [],
+          "rest_error_rad": 0.0006810072556708846
+        }
+      },
+      "thoughts": [
+        {
+          "tag": "[感知初扫]",
+          "text": "SAM3+3D球拟合从左到右动态编号 6 颗果：1号(62mm,熟红), 2号(50mm,熟红), 3号(56mm,半熟), 4号(57mm,熟红), 5号(60mm,半熟), 6号(51mm,半熟)（零真值、无预设名）。"
+        },
+        {
+          "tag": "[规约编译]",
+          "text": "将口语指令「摘一个最红的。」编译为声明式 JSON 规约并校验…"
+        },
+        {
+          "tag": "[规约通过]",
+          "text": "G1:1个(按ripeness_score降序)"
+        },
+        {
+          "tag": "[派发 #1]",
+          "text": "求解器选定 1号果。目标隔离抹除其余非目标果 → 派发单果 π0.5 闭环 pick。"
+        },
+        {
+          "tag": "[物理收据]",
+          "text": "APPROACH_ID=1号 (d1=1.1cm, d2=20.6cm)"
+        },
+        {
+          "tag": "[物理收据]",
+          "text": "HOLD_CONFIRMED 夹持确认 (指距=61.0mm)"
+        },
+        {
+          "tag": "[技能超时]",
+          "text": "SKILL_TIMEOUT 达到步数上限，执行 home 回位。"
+        },
+        {
+          "tag": "[深度复扫]",
+          "text": "纯深度占位检测：空缺=['1号']，不确定=无。"
+        },
+        {
+          "tag": "[两源核验]",
+          "text": "结论=dropped_or_lost (置信=high, 交付=无, 缺失=('1',))"
+        },
+        {
+          "tag": "[派发 #2]",
+          "text": "求解器选定 2号果。目标隔离抹除其余非目标果 → 派发单果 π0.5 闭环 pick。"
+        },
+        {
+          "tag": "[技能超时]",
+          "text": "SKILL_TIMEOUT 达到步数上限，执行 home 回位。"
+        },
+        {
+          "tag": "[深度复扫]",
+          "text": "纯深度占位检测：空缺=['1号']，不确定=无。"
+        },
+        {
+          "tag": "[两源核验]",
+          "text": "结论=timeout (置信=high, 交付=无, 缺失=())"
+        },
+        {
+          "tag": "[派发 #3]",
+          "text": "求解器选定 2号果。目标隔离抹除其余非目标果 → 派发单果 π0.5 闭环 pick。"
+        },
+        {
+          "tag": "[技能超时]",
+          "text": "SKILL_TIMEOUT 达到步数上限，执行 home 回位。"
+        },
+        {
+          "tag": "[深度复扫]",
+          "text": "纯深度占位检测：空缺=['1号']，不确定=无。"
+        },
+        {
+          "tag": "[两源核验]",
+          "text": "结论=timeout (置信=high, 交付=无, 缺失=())"
+        },
+        {
+          "tag": "[派发 #4]",
+          "text": "求解器选定 4号果。目标隔离抹除其余非目标果 → 派发单果 π0.5 闭环 pick。"
+        },
+        {
+          "tag": "[技能超时]",
+          "text": "SKILL_TIMEOUT 达到步数上限，执行 home 回位。"
+        },
+        {
+          "tag": "[深度复扫]",
+          "text": "纯深度占位检测：空缺=['1号']，不确定=无。"
+        },
+        {
+          "tag": "[两源核验]",
+          "text": "结论=timeout (置信=high, 交付=无, 缺失=())"
+        },
+        {
+          "tag": "[派发 #5]",
+          "text": "求解器选定 4号果。目标隔离抹除其余非目标果 → 派发单果 π0.5 闭环 pick。"
+        },
+        {
+          "tag": "[技能超时]",
+          "text": "SKILL_TIMEOUT 达到步数上限，执行 home 回位。"
+        },
+        {
+          "tag": "[深度复扫]",
+          "text": "纯深度占位检测：空缺=['1号']，不确定=无。"
+        },
+        {
+          "tag": "[两源核验]",
+          "text": "结论=timeout (置信=high, 交付=无, 缺失=())"
+        },
+        {
+          "tag": "[派发 #6]",
+          "text": "求解器选定 3号果。目标隔离抹除其余非目标果 → 派发单果 π0.5 闭环 pick。"
+        },
+        {
+          "tag": "[技能超时]",
+          "text": "SKILL_TIMEOUT 达到步数上限，执行 home 回位。"
+        },
+        {
+          "tag": "[深度复扫]",
+          "text": "纯深度占位检测：空缺=['1号']，不确定=无。"
+        },
+        {
+          "tag": "[两源核验]",
+          "text": "结论=timeout (置信=high, 交付=无, 缺失=())"
+        },
+        {
+          "tag": "[派发 #7]",
+          "text": "求解器选定 3号果。目标隔离抹除其余非目标果 → 派发单果 π0.5 闭环 pick。"
+        },
+        {
+          "tag": "[技能超时]",
+          "text": "SKILL_TIMEOUT 达到步数上限，执行 home 回位。"
+        },
+        {
+          "tag": "[深度复扫]",
+          "text": "纯深度占位检测：空缺=['1号']，不确定=无。"
+        },
+        {
+          "tag": "[两源核验]",
+          "text": "结论=timeout (置信=high, 交付=无, 缺失=())"
+        },
+        {
+          "tag": "[派发 #8]",
+          "text": "求解器选定 5号果。目标隔离抹除其余非目标果 → 派发单果 π0.5 闭环 pick。"
+        },
+        {
+          "tag": "[技能超时]",
+          "text": "SKILL_TIMEOUT 达到步数上限，执行 home 回位。"
+        },
+        {
+          "tag": "[深度复扫]",
+          "text": "纯深度占位检测：空缺=['1号']，不确定=无。"
+        },
+        {
+          "tag": "[两源核验]",
+          "text": "结论=timeout (置信=high, 交付=无, 缺失=())"
+        },
+        {
+          "tag": "[派发 #9]",
+          "text": "求解器选定 6号果。目标隔离抹除其余非目标果 → 派发单果 π0.5 闭环 pick。"
+        },
+        {
+          "tag": "[技能超时]",
+          "text": "SKILL_TIMEOUT 达到步数上限，执行 home 回位。"
+        },
+        {
+          "tag": "[深度复扫]",
+          "text": "纯深度占位检测：空缺=['1号']，不确定=无。"
+        },
+        {
+          "tag": "[两源核验]",
+          "text": "结论=timeout (置信=high, 交付=无, 缺失=())"
+        },
+        {
+          "tag": "[最终结算]",
+          "text": "success=False | 已交付=[] | 尝试=9次 | 重试=3次 | 错摘=[]"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "slug": "ep05_L1B_scar_ripe",
+      "video": "ep05_L1B_scar_ripe.mp4",
+      "scene": "L1-B",
+      "family": "T2 熟果+真疤剔除",
+      "instruction": "摘一个熟的，有疤的别摘。",
+      "scarred_physical_slots": [
+        "Apple_007"
+      ],
+      "duration_s": 5.5,
+      "elapsed_s": 10.28,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [],
+            "deficit": 1,
+            "status": "violated"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 0,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "judge": {
+        "attached": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "detached": [],
+        "basket": [],
+        "dropped_or_lost": [],
+        "rest_error_rad": 0.0,
+        "physical_truth": {
+          "attached": [
+            "Apple_001",
+            "Apple_003",
+            "Apple_004",
+            "Apple_005",
+            "Apple_007"
+          ],
+          "detached": [],
+          "basket": [],
+          "dropped_or_lost": [],
+          "rest_error_rad": 0.0
+        }
+      },
+      "thoughts": [
+        {
+          "tag": "[感知初扫]",
+          "text": "SAM3+3D球拟合从左到右动态编号 5 颗果：1号(51mm,半熟), 2号(58mm,半熟), 3号(61mm,青), 4号(48mm,青), 5号(59mm,青)（零真值、无预设名）。"
+        },
+        {
+          "tag": "[规约编译]",
+          "text": "将口语指令「摘一个熟的，有疤的别摘。」编译为声明式 JSON 规约并校验…"
+        },
+        {
+          "tag": "[VLM 品控]",
+          "text": "一次多图查询 5 张高清裁剪图：检出带疤=无，写入 vlm.defects。"
+        },
+        {
+          "tag": "[规约通过]",
+          "text": "G1:1个(ripeness_score eq 2; scarred eq False)"
+        },
+        {
+          "tag": "[最终结算]",
+          "text": "success=False | 已交付=[] | 尝试=0次 | 重试=0次 | 错摘=[]"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "slug": "ep07_L2A_smallest",
+      "video": "ep07_L2A_smallest.mp4",
+      "scene": "L2-A",
+      "family": "T4 跨布局 L2 最小",
+      "instruction": "摘一个最小的。",
+      "scarred_physical_slots": [],
+      "duration_s": 39.0,
+      "elapsed_s": 134.27,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [],
+            "deficit": 1,
+            "status": "violated"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 3,
+        "retries": 1,
+        "previous_instructions": []
+      },
+      "judge": {
+        "attached": [
+          "1",
+          "Apple_008",
+          "Apple_010",
+          "Apple_015"
+        ],
+        "detached": [
+          "3"
+        ],
+        "basket": [
+          "3"
+        ],
+        "dropped_or_lost": [],
+        "rest_error_rad": 0.0001588786473720738,
+        "physical_truth": {
+          "attached": [
+            "Apple_002",
+            "Apple_008",
+            "Apple_010",
+            "Apple_015"
+          ],
+          "detached": [
+            "Apple_001"
+          ],
+          "basket": [
+            "Apple_001"
+          ],
+          "dropped_or_lost": [],
+          "rest_error_rad": 0.0001588786473720738
+        }
+      },
+      "thoughts": [
+        {
+          "tag": "[感知初扫]",
+          "text": "SAM3+3D球拟合从左到右动态编号 3 颗果：1号(56mm,熟红), 2号(91mm,熟红), 3号(51mm,熟红)（零真值、无预设名）。"
+        },
+        {
+          "tag": "[规约编译]",
+          "text": "将口语指令「摘一个最小的。」编译为声明式 JSON 规约并校验…"
+        },
+        {
+          "tag": "[规约通过]",
+          "text": "G1:1个(按diameter_mm升序)"
+        },
+        {
+          "tag": "[派发 #1]",
+          "text": "求解器选定 3号果。目标隔离抹除其余非目标果 → 派发单果 π0.5 闭环 pick。"
+        },
+        {
+          "tag": "[物理收据]",
+          "text": "APPROACH_ID=3号 (d1=1.2cm, d2=26.6cm)"
+        },
+        {
+          "tag": "[物理收据]",
+          "text": "HOLD_CONFIRMED 夹持确认 (指距=48.9mm)"
+        },
+        {
+          "tag": "[掉果告警]",
+          "text": "HOLD_LOST 途中失夹 (指距=34.4mm) → 中止并调用 home 回休息位！"
+        },
+        {
+          "tag": "[深度复扫]",
+          "text": "纯深度占位检测：空缺=['2号', '3号']，不确定=无。"
+        },
+        {
+          "tag": "[两源核验]",
+          "text": "结论=dropped_or_lost (置信=high, 交付=无, 缺失=('2', '3'))"
+        },
+        {
+          "tag": "[派发 #2]",
+          "text": "求解器选定 1号果。目标隔离抹除其余非目标果 → 派发单果 π0.5 闭环 pick。"
+        },
+        {
+          "tag": "[技能超时]",
+          "text": "SKILL_TIMEOUT 达到步数上限，执行 home 回位。"
+        },
+        {
+          "tag": "[深度复扫]",
+          "text": "纯深度占位检测：空缺=['2号', '3号']，不确定=无。"
+        },
+        {
+          "tag": "[两源核验]",
+          "text": "结论=timeout (置信=high, 交付=无, 缺失=())"
+        },
+        {
+          "tag": "[派发 #3]",
+          "text": "求解器选定 1号果。目标隔离抹除其余非目标果 → 派发单果 π0.5 闭环 pick。"
+        },
+        {
+          "tag": "[技能超时]",
+          "text": "SKILL_TIMEOUT 达到步数上限，执行 home 回位。"
+        },
+        {
+          "tag": "[深度复扫]",
+          "text": "纯深度占位检测：空缺=['2号', '3号']，不确定=无。"
+        },
+        {
+          "tag": "[两源核验]",
+          "text": "结论=timeout (置信=high, 交付=无, 缺失=())"
+        },
+        {
+          "tag": "[最终结算]",
+          "text": "success=False | 已交付=[] | 尝试=3次 | 重试=1次 | 错摘=[]"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "slug": "ep09_L3A_lowest",
+      "video": "ep09_L3A_lowest.mp4",
+      "scene": "L3-A",
+      "family": "T3 空间次序 L3",
+      "instruction": "从下往上摘一个。",
+      "scarred_physical_slots": [],
+      "duration_s": 17.0,
+      "elapsed_s": 53.46,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [
+              "3"
+            ],
+            "deficit": 0,
+            "status": "satisfied"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": true,
+        "delivered": [
+          "3"
+        ],
+        "attempts": 1,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "judge": {
+        "attached": [
+          "1",
+          "2",
+          "4",
+          "Apple_010"
+        ],
+        "detached": [
+          "3"
+        ],
+        "basket": [],
+        "dropped_or_lost": [
+          "3"
+        ],
+        "rest_error_rad": 0.006184008753485237,
+        "physical_truth": {
+          "attached": [
+            "Apple_003",
+            "Apple_004",
+            "Apple_007",
+            "Apple_010"
+          ],
+          "detached": [
+            "Apple_005"
+          ],
+          "basket": [],
+          "dropped_or_lost": [
+            "Apple_005"
+          ],
+          "rest_error_rad": 0.006184008753485237
+        }
+      },
+      "thoughts": [
+        {
+          "tag": "[感知初扫]",
+          "text": "SAM3+3D球拟合从左到右动态编号 4 颗果：1号(50mm,熟红), 2号(58mm,半熟), 3号(61mm,熟红), 4号(48mm,半熟)（零真值、无预设名）。"
+        },
+        {
+          "tag": "[规约编译]",
+          "text": "将口语指令「从下往上摘一个。」编译为声明式 JSON 规约并校验…"
+        },
+        {
+          "tag": "[规约通过]",
+          "text": "G1:1个(按height_m升序)"
+        },
+        {
+          "tag": "[派发 #1]",
+          "text": "求解器选定 3号果。目标隔离抹除其余非目标果 → 派发单果 π0.5 闭环 pick。"
+        },
+        {
+          "tag": "[物理收据]",
+          "text": "APPROACH_ID=3号 (d1=1.0cm, d2=36.1cm)"
+        },
+        {
+          "tag": "[物理收据]",
+          "text": "HOLD_CONFIRMED 夹持确认 (指距=61.0mm)"
+        },
+        {
+          "tag": "[物理收据]",
+          "text": "RELEASE (篮内释放)，准备回休息位复扫。"
+        },
+        {
+          "tag": "[技能超时]",
+          "text": "SKILL_TIMEOUT 达到步数上限，执行 home 回位。"
+        },
+        {
+          "tag": "[深度复扫]",
+          "text": "纯深度占位检测：空缺=['3号']，不确定=无。"
+        },
+        {
+          "tag": "[两源核验]",
+          "text": "结论=delivered (置信=high, 交付=3号, 缺失=())"
+        },
+        {
+          "tag": "[最终结算]",
+          "text": "success=True | 已交付=['3号'] | 尝试=1次 | 重试=0次 | 错摘=[]"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "slug": "ep11_L2A_smallest_green",
+      "video": "ep11_L2A_smallest_green.mp4",
+      "scene": "L2-A",
+      "family": "T2+T4 青果中最小",
+      "instruction": "从青果里摘最小的一颗。",
+      "scarred_physical_slots": [],
+      "duration_s": 4.2,
+      "elapsed_s": 4.27,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [],
+            "deficit": 1,
+            "status": "violated"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 0,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "judge": {
+        "attached": [
+          "1",
+          "3",
+          "Apple_008",
+          "Apple_010",
+          "Apple_015"
+        ],
+        "detached": [],
+        "basket": [],
+        "dropped_or_lost": [],
+        "rest_error_rad": 0.0,
+        "physical_truth": {
+          "attached": [
+            "Apple_001",
+            "Apple_002",
+            "Apple_008",
+            "Apple_010",
+            "Apple_015"
+          ],
+          "detached": [],
+          "basket": [],
+          "dropped_or_lost": [],
+          "rest_error_rad": 0.0
+        }
+      },
+      "thoughts": [
+        {
+          "tag": "[感知初扫]",
+          "text": "SAM3+3D球拟合从左到右动态编号 3 颗果：1号(56mm,熟红), 2号(91mm,熟红), 3号(51mm,熟红)（零真值、无预设名）。"
+        },
+        {
+          "tag": "[规约编译]",
+          "text": "将口语指令「从青果里摘最小的一颗。」编译为声明式 JSON 规约并校验…"
+        },
+        {
+          "tag": "[规约通过]",
+          "text": "G1:1个(ripeness_score eq 0; 按diameter_mm升序)"
+        },
+        {
+          "tag": "[最终结算]",
+          "text": "success=False | 已交付=[] | 尝试=0次 | 重试=0次 | 错摘=[]"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "slug": "ep13_L1A_no_green",
+      "video": "ep13_L1A_no_green.mp4",
+      "scene": "L1-A",
+      "family": "T2 无合格果",
+      "instruction": "给我一颗青的就好。",
+      "scarred_physical_slots": [],
+      "duration_s": 4.2,
+      "elapsed_s": 4.09,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [],
+            "deficit": 1,
+            "status": "violated"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 0,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "judge": {
+        "attached": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "detached": [],
+        "basket": [],
+        "dropped_or_lost": [],
+        "rest_error_rad": 0.0,
+        "physical_truth": {
+          "attached": [
+            "Apple_001",
+            "Apple_002",
+            "Apple_003",
+            "Apple_004",
+            "Apple_005",
+            "Apple_007"
+          ],
+          "detached": [],
+          "basket": [],
+          "dropped_or_lost": [],
+          "rest_error_rad": 0.0
+        }
+      },
+      "thoughts": [
+        {
+          "tag": "[感知初扫]",
+          "text": "SAM3+3D球拟合从左到右动态编号 6 颗果：1号(62mm,熟红), 2号(50mm,熟红), 3号(56mm,半熟), 4号(57mm,熟红), 5号(60mm,半熟), 6号(51mm,半熟)（零真值、无预设名）。"
+        },
+        {
+          "tag": "[规约编译]",
+          "text": "将口语指令「给我一颗青的就好。」编译为声明式 JSON 规约并校验…"
+        },
+        {
+          "tag": "[规约通过]",
+          "text": "G1:1个(ripeness_score eq 0)"
+        },
+        {
+          "tag": "[最终结算]",
+          "text": "success=False | 已交付=[] | 尝试=0次 | 重试=0次 | 错摘=[]"
+        }
+      ]
+    }
+  ]
+}

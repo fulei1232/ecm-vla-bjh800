@@ -1,0 +1,130 @@
+{
+  "status": "PASSED",
+  "ports": [
+    23857,
+    23860
+  ],
+  "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_ph_only_pi05_20261127/train/checkpoints/20000",
+  "health": {
+    "status": "ok",
+    "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_ph_only_pi05_20261127/train/checkpoints/20000",
+    "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_ph_only_pi05_20261127/train/assets",
+    "action_horizon": 20,
+    "num_steps": 10,
+    "use_geo_adarms": false,
+    "use_ph_fm": true
+  },
+  "cases": 3,
+  "repeats_per_replica": 2,
+  "exact_actions_and_self_checks": true,
+  "requests": [
+    {
+      "case": "Apple_001-050mm",
+      "repeat": 0,
+      "port": 23857,
+      "input_sha256": "f23ca3c79192f5a9225694765ab227cd3bd3449fc6b52261600f803f419b9e10",
+      "wall_s": 0.175831,
+      "server_s": 0.17281,
+      "action_sha256": "c6c55b7aa3b38575a111aa785f63aa09423e71dd8e9fc11f482b4e82e5225e21"
+    },
+    {
+      "case": "Apple_001-050mm",
+      "repeat": 0,
+      "port": 23860,
+      "input_sha256": "f23ca3c79192f5a9225694765ab227cd3bd3449fc6b52261600f803f419b9e10",
+      "wall_s": 0.176006,
+      "server_s": 0.17291,
+      "action_sha256": "c6c55b7aa3b38575a111aa785f63aa09423e71dd8e9fc11f482b4e82e5225e21"
+    },
+    {
+      "case": "Apple_001-050mm",
+      "repeat": 1,
+      "port": 23857,
+      "input_sha256": "f23ca3c79192f5a9225694765ab227cd3bd3449fc6b52261600f803f419b9e10",
+      "wall_s": 0.172685,
+      "server_s": 0.17098,
+      "action_sha256": "c6c55b7aa3b38575a111aa785f63aa09423e71dd8e9fc11f482b4e82e5225e21"
+    },
+    {
+      "case": "Apple_001-050mm",
+      "repeat": 1,
+      "port": 23860,
+      "input_sha256": "f23ca3c79192f5a9225694765ab227cd3bd3449fc6b52261600f803f419b9e10",
+      "wall_s": 0.171754,
+      "server_s": 0.17013,
+      "action_sha256": "c6c55b7aa3b38575a111aa785f63aa09423e71dd8e9fc11f482b4e82e5225e21"
+    },
+    {
+      "case": "Apple_004-050mm",
+      "repeat": 0,
+      "port": 23857,
+      "input_sha256": "f201e779bcccc6af0ea81fb60aa2af4061d310c2eb52f19ee881df2e5626ad51",
+      "wall_s": 0.172173,
+      "server_s": 0.17043,
+      "action_sha256": "e8c9ad37b5824be130923f08fdb21f5a12b5a479139114857c8630f4bd97c91d"
+    },
+    {
+      "case": "Apple_004-050mm",
+      "repeat": 0,
+      "port": 23860,
+      "input_sha256": "f201e779bcccc6af0ea81fb60aa2af4061d310c2eb52f19ee881df2e5626ad51",
+      "wall_s": 0.171711,
+      "server_s": 0.17009,
+      "action_sha256": "e8c9ad37b5824be130923f08fdb21f5a12b5a479139114857c8630f4bd97c91d"
+    },
+    {
+      "case": "Apple_004-050mm",
+      "repeat": 1,
+      "port": 23857,
+      "input_sha256": "f201e779bcccc6af0ea81fb60aa2af4061d310c2eb52f19ee881df2e5626ad51",
+      "wall_s": 0.171634,
+      "server_s": 0.17009,
+      "action_sha256": "e8c9ad37b5824be130923f08fdb21f5a12b5a479139114857c8630f4bd97c91d"
+    },
+    {
+      "case": "Apple_004-050mm",
+      "repeat": 1,
+      "port": 23860,
+      "input_sha256": "f201e779bcccc6af0ea81fb60aa2af4061d310c2eb52f19ee881df2e5626ad51",
+      "wall_s": 0.171706,
+      "server_s": 0.17027,
+      "action_sha256": "e8c9ad37b5824be130923f08fdb21f5a12b5a479139114857c8630f4bd97c91d"
+    },
+    {
+      "case": "Apple_002-100mm",
+      "repeat": 0,
+      "port": 23857,
+      "input_sha256": "a42f11fc0480e517777545718f81d5342893132a4b43a505a4d8f32f37506202",
+      "wall_s": 0.171812,
+      "server_s": 0.17025,
+      "action_sha256": "b676ded987d91a79b3aea3be3c590a9f2a3023efb7e19f41fe9e06fbc82c6c24"
+    },
+    {
+      "case": "Apple_002-100mm",
+      "repeat": 0,
+      "port": 23860,
+      "input_sha256": "a42f11fc0480e517777545718f81d5342893132a4b43a505a4d8f32f37506202",
+      "wall_s": 0.175467,
+      "server_s": 0.17116,
+      "action_sha256": "b676ded987d91a79b3aea3be3c590a9f2a3023efb7e19f41fe9e06fbc82c6c24"
+    },
+    {
+      "case": "Apple_002-100mm",
+      "repeat": 1,
+      "port": 23857,
+      "input_sha256": "a42f11fc0480e517777545718f81d5342893132a4b43a505a4d8f32f37506202",
+      "wall_s": 0.172005,
+      "server_s": 0.17045,
+      "action_sha256": "b676ded987d91a79b3aea3be3c590a9f2a3023efb7e19f41fe9e06fbc82c6c24"
+    },
+    {
+      "case": "Apple_002-100mm",
+      "repeat": 1,
+      "port": 23860,
+      "input_sha256": "a42f11fc0480e517777545718f81d5342893132a4b43a505a4d8f32f37506202",
+      "wall_s": 0.171822,
+      "server_s": 0.17029,
+      "action_sha256": "b676ded987d91a79b3aea3be3c590a9f2a3023efb7e19f41fe9e06fbc82c6c24"
+    }
+  ]
+}

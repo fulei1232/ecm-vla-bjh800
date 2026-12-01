@@ -1,0 +1,396 @@
+{
+  "schema": "v-b-protocol-v1",
+  "created": "2026-10-23T11:08:14.082364+00:00",
+  "smoke": false,
+  "config": {
+    "demo_source": "train_h5",
+    "tasks": [
+      "BinFill"
+    ],
+    "episodes_per_task": 3,
+    "episode_ids": {
+      "start": 0,
+      "stop": 3
+    },
+    "boundaries_per_episode": 2,
+    "min_cutoff_frame": 64,
+    "decision_stride_frames": 16,
+    "partition": {
+      "anchor_slots": 1,
+      "recent_d0_slots": 4
+    },
+    "candidates": {
+      "kemo_peaks": 2,
+      "planner_keyframe": 1,
+      "random": 3,
+      "kemo": {
+        "joint_dims": 7,
+        "window": 16,
+        "peak_left": 8,
+        "peak_right": 4,
+        "min_event_gap_frames": 8
+      }
+    },
+    "interventions": {
+      "k1": "exhaustive",
+      "k2": {
+        "random_sets": 12,
+        "greedy_sets": 2
+      },
+      "k4": {
+        "random_sets": 12,
+        "greedy_sets": 2
+      }
+    },
+    "future": {
+      "offsets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "memory": "freeze_history_refresh_recent",
+      "discount_primary": 0.7,
+      "discount_sensitivity": [
+        0.5,
+        0.85,
+        1.0
+      ]
+    },
+    "loss": {
+      "target": "expert_demo",
+      "action_dims": 8,
+      "store_padded_dims": true,
+      "mc_samples": 16,
+      "tau": "beta_1.5_1_stratified_quantiles",
+      "split_halves": "even_odd",
+      "prefix_kv_cache": true,
+      "compute_dtype": "float32",
+      "checkpoint_restore_dtype": "bfloat16",
+      "matmul_precision": "highest"
+    },
+    "runtime": {
+      "batch_size": 4,
+      "encode_batch_size": 8,
+      "g0b_report": "results/V_B_cached_loss_g0b_fp32.json",
+      "feature_cache": "cache/v_b_features",
+      "model_seed": 7
+    },
+    "references": [
+      "D0_u",
+      "base_u",
+      "hist_off_u"
+    ],
+    "gates": {
+      "identity_gain_abs_max": 0.0,
+      "cached_vs_full_rel_err_max": 0.001
+    },
+    "reliability_thresholds": {
+      "min_tasks": 2,
+      "spearman_brown_median": 0.5,
+      "snr": 1.0,
+      "top1_agreement": {
+        "k1": 0.111,
+        "k2": 0.214,
+        "k4": 0.214
+      },
+      "memory_sensitive_fraction": 0.3,
+      "additivity_slope": [
+        0.5,
+        1.5
+      ]
+    },
+    "positive_gain_thresholds": {
+      "min_tasks": 2,
+      "xfit_rel_mean_ci95_lower": 0.0,
+      "frac_boundaries_xfit_gt_2se": 0.2,
+      "xfit_o0_mean_ci95_lower": 0.0,
+      "bootstrap_cluster": "episode",
+      "bh_q": 0.1
+    },
+    "rerun_on_fail": {
+      "boundaries": 20,
+      "mc_samples": 64
+    }
+  },
+  "checkpoint_path": "/media/fulei/fuleivla/adaptive_evidence_acquisition_20261009/models/perceptual-framesamp-modul/79999",
+  "policy_config": "mme_vla_suite",
+  "openpi_data_home": "/media/fulei/fuleivla/acm_vla/cache/openpi",
+  "g0b_report": "/media/fulei/fuleivla/ecm_vla/results/V_B_cached_loss_g0b_fp32.json",
+  "g0b_sha256": "50795b12f29c54bb9f974fe0868b7aebe649a95afe43f1cadea0cb2fcfff6407",
+  "analysis_python": "/usr/bin/python3.12",
+  "code_sha256": {
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/acm_copy/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/acm_copy/diagnostic_annotations.py": "a24adf25c84bfb3db0479a2c90e8608b4f0b15c9aba6ec938c1b734a83f33cc4",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/acm_copy/diagnostic_logging.py": "53ea502a38497f073c9167edb2f427147fc57fd382fdac7240939400ae6b55b4",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/acm_selection.py": "503e1538554f8d19e9bfdd2687b72d63e8088435ed63afa5cca008b101e917a7",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/cached_flow_loss.py": "93ce9cf15d15ee66cb11a3c30a85b3f9b777451b3cca97ca271bfc0e2aac6847",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/demo_source.py": "87c6a98e01a4452e181b79fcf9edc40718e0f0927378190937983eeb199bcc6c",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/matched_controls.py": "44f3e744083c51fe9a8f9c220ede208d0de491184b2c4d9606850907fee0ab51",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/online_variants.py": "54f37cc2ad43339a90fb7f729eda24cbc953561bdc3b4ef0bbb610bc5643bc3c",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/partition.py": "e1d7efe16f713506add09e0f2a6b0f2f63ca7f6a20a221503e69067fecab2e7a",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/phase_balanced_fill.py": "f3a215654466e3657d679fcaf1db80d14233e40f7e5e4f9af7fd3473b32b895e",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/probe_analysis.py": "b066fbee65ce9b3a22b3c717969755ba01be6fe7030f26563334d34f6af185b5",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/probe_design.py": "13d362509b828b67548f00a50279348119f118287cfb58606592519a1a059e2f",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/teacher_probe.py": "46dccffb026cbcb98fe0f706d5f6624205f36f2e07c31153387fc72501bb426b",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/v_a_logger.py": "d8e0eb42546409ed96657b45e19c3be2f99e992a93472366ce0c55b1084c203d",
+    "/media/fulei/fuleivla/ecm_vla/scripts/run_v_b_teacher_probe.py": "f79b4e446c2aada0caaf35a9ba5444f22826bbcbbe806cc5c8954fae86543095",
+    "/media/fulei/fuleivla/ecm_vla/scripts/v_b_table_io.py": "2841f56552c61eda5f466a8ecd6a1e515f67fd982b55ca45999c29c7b34516e2",
+    "/media/fulei/fuleivla/ecm_vla/scripts/analyze_v_b.py": "a3215b29834f55a3c0e26c326a79f77115d441b5c04a4f1652d66fd43d0519eb",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/shared/mem_buffer.py": "ed37406c663cc9be9035cbadb2b961ad2babcc26d7fb8883535aaff1698efef7",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/models/integration/history_pi0.py": "a48dbfd412268a4ee689e10e6a6fd26c044eaa2b03cea8c075e2a34de49c4e57",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/models/integration/history_gemma.py": "a4882087a74b52b08a7a002a2a8bf7d64324af3ff05daf99c15a17f30bab60d1"
+  },
+  "manifest_provenance": {
+    "BinFill/0": {
+      "manifest_sha256": "70dc1fd3aac0653e9f363c41dcc158dfb23d406dd65f0c320a69e55f4228e820",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/train_demos/BinFill/hdf5_files/BinFill_ep0_seed4000.h5",
+      "h5_sha256": "644a6b449d3af88592799e27773b7aae45dfeefff6309492c7bb7321b10b97dd"
+    },
+    "BinFill/1": {
+      "manifest_sha256": "99e597950b0fd5265303bb5c17f13cbda89327413237df7c4bd0f9aa2a61f8db",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/train_demos/BinFill/hdf5_files/BinFill_ep1_seed4100.h5",
+      "h5_sha256": "a0a64e4c2e9e648d7992efbc37f2389660fc5d0e0eb14009f8a1922fd0111030"
+    },
+    "BinFill/2": {
+      "manifest_sha256": "f381f50470ec9f5bfee01fd323d6927dc763e0cb58d16a739fcb88490b050fc7",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/train_demos/BinFill/hdf5_files/BinFill_ep2_seed4200.h5",
+      "h5_sha256": "c1e8aefffcc28a542420966a7cc3900f3974b658468c9f38de0f8004ee7d0310"
+    }
+  },
+  "demo_root": "/media/fulei/fuleivla/ecm_vla/data/train_demos",
+  "plan": [
+    {
+      "task": "BinFill",
+      "episode_id": 0,
+      "cutoff": 112,
+      "candidates": [
+        {
+          "frame_id": 1,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 23,
+          "kind": "random",
+          "saliency": 0.9746364923724579
+        },
+        {
+          "frame_id": 56,
+          "kind": "kemo_peak",
+          "saliency": 0.9963196475198095,
+          "prominence": 0.00478739933940342
+        },
+        {
+          "frame_id": 85,
+          "kind": "kemo_peak",
+          "saliency": 0.996586526741162,
+          "prominence": 0.004290410103482856
+        },
+        {
+          "frame_id": 100,
+          "kind": "random",
+          "saliency": 0.9798374709665757
+        }
+      ],
+      "candidate_shortfall": 1
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 0,
+      "cutoff": 352,
+      "candidates": [
+        {
+          "frame_id": 85,
+          "kind": "kemo_peak",
+          "saliency": 0.996586526741162,
+          "prominence": 0.004290410103482856
+        },
+        {
+          "frame_id": 169,
+          "kind": "random",
+          "saliency": 0.9809915952530383
+        },
+        {
+          "frame_id": 222,
+          "kind": "kemo_peak",
+          "saliency": 0.9966635556120397,
+          "prominence": 0.004622017548308821
+        },
+        {
+          "frame_id": 247,
+          "kind": "random",
+          "saliency": 0.9803087609108531
+        },
+        {
+          "frame_id": 284,
+          "kind": "planner_keyframe",
+          "saliency": 0.9797585533348921
+        },
+        {
+          "frame_id": 298,
+          "kind": "random",
+          "saliency": 0.9837444669946743
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 1,
+      "cutoff": 80,
+      "candidates": [
+        {
+          "frame_id": 6,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 31,
+          "kind": "random",
+          "saliency": 0.9613880256972125
+        },
+        {
+          "frame_id": 68,
+          "kind": "random",
+          "saliency": 0.9961237375392887
+        }
+      ],
+      "candidate_shortfall": 3
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 1,
+      "cutoff": 240,
+      "candidates": [
+        {
+          "frame_id": 22,
+          "kind": "random",
+          "saliency": 0.9773624828367944
+        },
+        {
+          "frame_id": 64,
+          "kind": "kemo_peak",
+          "saliency": 0.9985504497570784,
+          "prominence": 0.0038172736621495673
+        },
+        {
+          "frame_id": 83,
+          "kind": "random",
+          "saliency": 0.9825889646980298
+        },
+        {
+          "frame_id": 125,
+          "kind": "random",
+          "saliency": 0.9928463950449236
+        },
+        {
+          "frame_id": 190,
+          "kind": "planner_keyframe",
+          "saliency": 0.9789105932582836
+        },
+        {
+          "frame_id": 198,
+          "kind": "kemo_peak",
+          "saliency": 0.9898973592405641,
+          "prominence": 0.004559030278613707
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 2,
+      "cutoff": 208,
+      "candidates": [
+        {
+          "frame_id": 7,
+          "kind": "random",
+          "saliency": 0.9999173576366837
+        },
+        {
+          "frame_id": 57,
+          "kind": "random",
+          "saliency": 0.9671961655840718
+        },
+        {
+          "frame_id": 108,
+          "kind": "kemo_peak",
+          "saliency": 0.9956322251395892,
+          "prominence": 0.0059780928015874535
+        },
+        {
+          "frame_id": 113,
+          "kind": "random",
+          "saliency": 0.989617517699879
+        },
+        {
+          "frame_id": 133,
+          "kind": "planner_keyframe",
+          "saliency": 0.9774324751126432
+        },
+        {
+          "frame_id": 141,
+          "kind": "kemo_peak",
+          "saliency": 0.9917826527131723,
+          "prominence": 0.004987217381488218
+        }
+      ],
+      "candidate_shortfall": 0
+    },
+    {
+      "task": "BinFill",
+      "episode_id": 2,
+      "cutoff": 624,
+      "candidates": [
+        {
+          "frame_id": 89,
+          "kind": "random",
+          "saliency": 0.9639900662987653
+        },
+        {
+          "frame_id": 108,
+          "kind": "kemo_peak",
+          "saliency": 0.9956322251395892,
+          "prominence": 0.0059780928015874535
+        },
+        {
+          "frame_id": 216,
+          "kind": "random",
+          "saliency": 0.9967286468011715
+        },
+        {
+          "frame_id": 229,
+          "kind": "random",
+          "saliency": 0.9737856065613654
+        },
+        {
+          "frame_id": 424,
+          "kind": "kemo_peak",
+          "saliency": 0.995775434767976,
+          "prominence": 0.005177495121685749
+        },
+        {
+          "frame_id": 537,
+          "kind": "planner_keyframe",
+          "saliency": 0.9841242564392317
+        }
+      ],
+      "candidate_shortfall": 0
+    }
+  ],
+  "excluded_episodes": [],
+  "greedy_analysis": "selected on even seeds, evaluated on odd only; excluded from fixed-pool reliability and symmetric xfit",
+  "candidate_shortfalls": "use available confirmed events; report shortages; never invent event peaks",
+  "prefix_batching": "repeat observation before prefix JIT to match suffix/full batch size",
+  "prefix_batch_size": 4,
+  "primary_dtype": "float32",
+  "checkpoint_restore_dtype": "bfloat16",
+  "matmul_precision": "highest",
+  "feature_cache_imports": {}
+}

@@ -1,0 +1,13 @@
+{
+ "optimizer_updates":800,"checkpoint_steps":[100,200,400,800],"seed":42,"devices":"4 A100","global_episode_batch":8,
+ "architecture":"New independent EventReader: existing frozen front spatial features; per-patch projection32, projected visual differences, observed normalized state/differences, frame128, causal GRU128, event classes HOLD/ADD/REMOVE. Full observed history, no absolute clock. Persistent count stored outside neural hidden state.",
+ "actor_updates":0,"adapter_connected":false,"normal_history_fraction":0.75,"static_repeats":"25% histories, observable stationary frames repeated2-6x; recompute event delta after expansion; no labels as input.",
+ "loss":"Per-episode event CE weight0.4; hard-hold CE0.3 (within8originalframes of true changes and count2/moving>.2rad); other-hold CE0.3; renormalize available groups and average episodes. No imitation of failed actions.",
+ "register":"ADD consumes one observed close/open cycle (q<=0.025m arms on closing edge; ADD accepted with q>=0.03m). Closing/opening alone never increments. Repeated positive predictions cannot rewrite before another closure. No target-N cap. REMOVE supports signed arithmetic with edge latch but lacks real removal training examples; unsupported-recognition flag remains explicit.",
+ "threshold_candidates":[0.5,0.7,0.9],"selection":"Validation only: prefer all count/event/pair gates; then minimum count metric, event F1, mean query accuracy; tie earlier checkpoint then lower threshold. Commit choice before testing. Never select on232/1197.",
+ "count_gates":{"query_accuracy_each_episode":0.95,"per_class_recall":0.90,"ready_accuracy":0.95,"ungrasped_false_positive_queries":0,"matched_pairs":1.0},
+ "event_gates":"Exactly one predicted write per true physical count change, matched from true timestamp through+4originalframes; no early, missed, false, duplicate or wrong-sign writes. No decrease without true decrease. These checks do not relax original decision-window gate.",
+ "test_variants":[0,11,23],"baseline":"Frozen previous independent total-count step800, same episodes and history variants; no baseline retraining. Combined data+architecture repair, not single-factor training ablation.",
+ "closed_loop":"Only after offline passes; frozen original actor, count observational only, originalscene4100000,N2,end40frames,chunk4,EMA0.5,seeds7/37/87/207/1007/1197; independent CPU count process; compare original first4 and actualcommands.",
+ "no_collection":"Only old action replays/cache reconstruction. No new task layouts or rule changes.232 and count_aux/density1197 stay test."
+}

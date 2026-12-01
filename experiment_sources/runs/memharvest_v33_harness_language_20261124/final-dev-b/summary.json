@@ -1,0 +1,64 @@
+{
+  "total": 168,
+  "passed": 168,
+  "distinct_sentences": 84,
+  "failure_checks": {},
+  "coverage": {
+    "diameter_range": {
+      "total": 12,
+      "passed": 12
+    },
+    "fallback_two": {
+      "total": 12,
+      "passed": 12
+    },
+    "no_fallback": {
+      "total": 12,
+      "passed": 12
+    },
+    "green_big": {
+      "total": 12,
+      "passed": 12
+    },
+    "mix_colors": {
+      "total": 12,
+      "passed": 12
+    },
+    "explicit_order": {
+      "total": 12,
+      "passed": 12
+    },
+    "reverse_mention": {
+      "total": 12,
+      "passed": 12
+    },
+    "keep_ids": {
+      "total": 12,
+      "passed": 12
+    },
+    "named_after_free": {
+      "total": 12,
+      "passed": 12
+    },
+    "unknown": {
+      "total": 12,
+      "passed": 12
+    },
+    "scar_exclusion": {
+      "total": 12,
+      "passed": 12
+    },
+    "min_two": {
+      "total": 12,
+      "passed": 12
+    },
+    "update_stop": {
+      "total": 12,
+      "passed": 12
+    },
+    "update_largest": {
+      "total": 12,
+      "passed": 12
+    }
+  }
+}

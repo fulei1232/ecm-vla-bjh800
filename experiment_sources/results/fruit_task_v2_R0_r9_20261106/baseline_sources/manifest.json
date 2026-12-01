@@ -1,0 +1,11 @@
+{
+  "commit": "15401b6",
+  "files_sha256": {
+    "src/memory_management/event_keyframes.py": "d554086f2112a3c443879f4e81164b770e941fa78d8439af7b2a280080c76161",
+    "src/memory_management/policy_adapter.py": "1ae8b9f200d93bc571adaa2cfe79e2740c0756e4ac4202db614ca90425bd50ba",
+    "src/memory_management/validation/teacher_oracle.py": "5d935f63ccefb06b1bd9be30220806c49621d5f3ce480f1f4af7a9112b881f8a",
+    "scripts/finetune_event_keyframes.py": "cdd569935b424231b6b000fc4425aa2dccc6e7536cbf91fe406c01c507b34d2e",
+    "fruit_picking/task_v2_spec.py": "bc4fed11dddc75547a61d323631249da467ca68a9c9e8600a3896e8562893bfa",
+    "fruit_picking/task_v2_env.py": "4358d8b443da0662bd0149c07f5ee9fd08fadb0975d476d7bcd20b0668decece"
+  }
+}

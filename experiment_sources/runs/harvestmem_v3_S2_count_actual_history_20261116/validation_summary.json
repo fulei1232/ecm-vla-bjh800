@@ -1,0 +1,59 @@
+{
+  "rows": [
+    {
+      "label": "trained_seed7",
+      "policy_seed": 7,
+      "gpu": 0,
+      "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_single_balanced_20261116/ckpt/mme_vla_suite/k0_count_balanced/399",
+      "outcome": "success",
+      "steps": 329,
+      "N": 2,
+      "n_in_basket": 2,
+      "reason": "finish_signal",
+      "wall_s": 34.4,
+      "result": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_actual_history_20261116/evaluation/trained_seed7/closed_loop/result.json"
+    },
+    {
+      "label": "trained_seed17",
+      "policy_seed": 17,
+      "gpu": 1,
+      "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_single_balanced_20261116/ckpt/mme_vla_suite/k0_count_balanced/399",
+      "outcome": "success",
+      "steps": 326,
+      "N": 2,
+      "n_in_basket": 2,
+      "reason": "finish_signal",
+      "wall_s": 122.0,
+      "result": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_actual_history_20261116/evaluation/trained_seed17/closed_loop/result.json"
+    },
+    {
+      "label": "trained_seed37",
+      "policy_seed": 37,
+      "gpu": 2,
+      "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_single_balanced_20261116/ckpt/mme_vla_suite/k0_count_balanced/399",
+      "outcome": "fail",
+      "steps": 448,
+      "N": 2,
+      "n_in_basket": 2,
+      "reason": "overpick",
+      "wall_s": 122.7,
+      "result": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_actual_history_20261116/evaluation/trained_seed37/closed_loop/result.json"
+    },
+    {
+      "label": "baseline_seed7",
+      "policy_seed": 7,
+      "gpu": 3,
+      "checkpoint": "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/runs/harvestmem_v3_S2_20261111/k0/ckpt/mme_vla_suite/k0/11999",
+      "outcome": "success",
+      "steps": 359,
+      "N": 2,
+      "n_in_basket": 2,
+      "reason": "finish_signal",
+      "wall_s": 35.9,
+      "result": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_actual_history_20261116/evaluation/baseline_seed7/closed_loop/result.json"
+    }
+  ],
+  "trained_successes": 2,
+  "trained_trials": 3,
+  "scene_and_termination_hashes_unchanged": true
+}

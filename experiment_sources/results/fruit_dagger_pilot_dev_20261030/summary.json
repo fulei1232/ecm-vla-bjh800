@@ -1,0 +1,150 @@
+{
+  "formal": false,
+  "development": true,
+  "episodes": 8,
+  "baseline_success": 1,
+  "pilot_success": 1,
+  "baseline_detached": 7,
+  "pilot_detached": 7,
+  "baseline_in_basket": 3,
+  "pilot_in_basket": 3,
+  "rows": [
+    {
+      "task": "FruitCount",
+      "episode_id": 200,
+      "baseline": {
+        "outcome": "fail",
+        "final_detached": 1,
+        "final_in_basket": 0,
+        "executed_steps": 674
+      },
+      "pilot": {
+        "outcome": "fail",
+        "final_detached": 1,
+        "final_in_basket": 0,
+        "executed_steps": 282,
+        "error": ""
+      }
+    },
+    {
+      "task": "FruitCount",
+      "episode_id": 201,
+      "baseline": {
+        "outcome": "timeout",
+        "final_detached": 1,
+        "final_in_basket": 1,
+        "executed_steps": 1301
+      },
+      "pilot": {
+        "outcome": "timeout",
+        "final_detached": 0,
+        "final_in_basket": 0,
+        "executed_steps": 1301,
+        "error": ""
+      }
+    },
+    {
+      "task": "FruitCount",
+      "episode_id": 202,
+      "baseline": {
+        "outcome": "timeout",
+        "final_detached": 0,
+        "final_in_basket": 0,
+        "executed_steps": 1301
+      },
+      "pilot": {
+        "outcome": "timeout",
+        "final_detached": 0,
+        "final_in_basket": 0,
+        "executed_steps": 1301,
+        "error": ""
+      }
+    },
+    {
+      "task": "FruitCount",
+      "episode_id": 203,
+      "baseline": {
+        "outcome": "timeout",
+        "final_detached": 0,
+        "final_in_basket": 0,
+        "executed_steps": 1301
+      },
+      "pilot": {
+        "outcome": "fail",
+        "final_detached": 1,
+        "final_in_basket": 0,
+        "executed_steps": 251,
+        "error": ""
+      }
+    },
+    {
+      "task": "FruitOccludedRipe",
+      "episode_id": 200,
+      "baseline": {
+        "outcome": "success",
+        "final_detached": 2,
+        "final_in_basket": 2,
+        "executed_steps": 618
+      },
+      "pilot": {
+        "outcome": "success",
+        "final_detached": 2,
+        "final_in_basket": 2,
+        "executed_steps": 656,
+        "error": ""
+      }
+    },
+    {
+      "task": "FruitOccludedRipe",
+      "episode_id": 201,
+      "baseline": {
+        "outcome": "fail",
+        "final_detached": 1,
+        "final_in_basket": 0,
+        "executed_steps": 438
+      },
+      "pilot": {
+        "outcome": "fail",
+        "final_detached": 1,
+        "final_in_basket": 0,
+        "executed_steps": 208,
+        "error": ""
+      }
+    },
+    {
+      "task": "FruitOccludedRipe",
+      "episode_id": 202,
+      "baseline": {
+        "outcome": "fail",
+        "final_detached": 1,
+        "final_in_basket": 0,
+        "executed_steps": 453
+      },
+      "pilot": {
+        "outcome": "timeout",
+        "final_detached": 1,
+        "final_in_basket": 1,
+        "executed_steps": 1301,
+        "error": ""
+      }
+    },
+    {
+      "task": "FruitOccludedRipe",
+      "episode_id": 203,
+      "baseline": {
+        "outcome": "fail",
+        "final_detached": 1,
+        "final_in_basket": 0,
+        "executed_steps": 258
+      },
+      "pilot": {
+        "outcome": "fail",
+        "final_detached": 1,
+        "final_in_basket": 0,
+        "executed_steps": 368,
+        "error": ""
+      }
+    }
+  ],
+  "generated_utc": "2026-10-30T13:03:28.767170+00:00"
+}

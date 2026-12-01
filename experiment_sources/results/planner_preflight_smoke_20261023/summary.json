@@ -1,0 +1,386 @@
+{
+  "formal": false,
+  "analyzed_utc": "2026-10-23T16:08:51.623241+00:00",
+  "overall": {
+    "usable_tasks": [
+      "PatternLock"
+    ],
+    "per_task_usable": {
+      "BinFill": false,
+      "VideoUnmaskSwap": false,
+      "PatternLock": true
+    }
+  },
+  "per_task": {
+    "BinFill": {
+      "gates": {
+        "P0_branch_start": true,
+        "P1_chunk_available": true,
+        "P2_full_competent": true,
+        "P3_rh_competent": false,
+        "P4_deterministic": true
+      },
+      "rates": {
+        "P1_chunk_available": 1.0,
+        "P2_full_success_on_success_episodes": 1.0,
+        "P3_rh_success_on_success_episodes": 0.0
+      },
+      "usable": false,
+      "counts": {
+        "decisions": 3,
+        "success_episode_decisions": 3,
+        "branches": 12,
+        "expected_branches": 12,
+        "missing_jobs": [],
+        "repeat_pairs": 6,
+        "comparable_pairs": 6
+      },
+      "diagnostics": {
+        "outcomes": {
+          "success_episode/full": {
+            "success": 3
+          },
+          "success_episode/rh": {
+            "exception": 1,
+            "stuck": 2
+          },
+          "fail_episode/full": {},
+          "fail_episode/rh": {}
+        },
+        "chunk_metrics": {
+          "success/fresh": {
+            "l2_expert_policy": {
+              "median": 0.0065691635031471405,
+              "n": 1
+            },
+            "l2_hold_policy": {
+              "median": 0.06269098662991533,
+              "n": 1
+            },
+            "l2_hold_expert": {
+              "median": 0.06801810260048573,
+              "n": 1
+            },
+            "direction_cosine": {
+              "median": 0.9993975742212796,
+              "n": 1
+            },
+            "start_speed_expert": {
+              "median": 0.0,
+              "n": 1
+            },
+            "start_speed_policy": {
+              "median": 0.0010812332323270834,
+              "n": 1
+            },
+            "start_speed_ratio": {
+              "median": 0.0,
+              "n": 1
+            },
+            "hold_steps": {
+              "median": 6,
+              "n": 1
+            },
+            "gripper_agreement": {
+              "median": 1.0,
+              "n": 1
+            }
+          },
+          "success/mid": {
+            "l2_expert_policy": {
+              "median": 0.3314432823939186,
+              "n": 2
+            },
+            "l2_hold_policy": {
+              "median": 0.39540367385476566,
+              "n": 2
+            },
+            "l2_hold_expert": {
+              "median": 0.06693991815812148,
+              "n": 2
+            },
+            "direction_cosine": {
+              "median": 0.9683288984274148,
+              "n": 2
+            },
+            "start_speed_expert": {
+              "median": 0.0,
+              "n": 2
+            },
+            "start_speed_policy": {
+              "median": 0.04232886544386906,
+              "n": 2
+            },
+            "start_speed_ratio": {
+              "median": 0.0,
+              "n": 2
+            },
+            "hold_steps": {
+              "median": 6.0,
+              "n": 2
+            },
+            "gripper_agreement": {
+              "median": 1.0,
+              "n": 2
+            }
+          }
+        },
+        "recoverability": {},
+        "planner": {
+          "branches_with_rrt": 0.0,
+          "chunks_with_rrt": 0.0,
+          "branches_with_exhausted": 0.0,
+          "plan_seconds_per_move": 0.007025210084033613,
+          "expert_seconds_mean": 5.531083333333333
+        },
+        "targets_removed": 0,
+        "gripper_init_mismatches": 0,
+        "gripper_inits": 136,
+        "determinism": {
+          "mismatched_pairs": [],
+          "rrt_pairs": 0,
+          "rrt_pairs_equal": 0
+        },
+        "errors": [],
+        "exceptions": [
+          {
+            "t": 0,
+            "mode": "rh",
+            "error": "tion/planner_branch.py\", line 206, in timed\n    return _plan(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mplib/planner.py\", line 858, in plan_screw\n    times, pos, vel, acc, duration = self.TOPP(np.vstack(path), time_step)\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mplib/planner.py\", line 433, in TOPP\n    raise RuntimeError(\"Fail to parameterize path\")\nRuntimeError: Fail to parameterize path\n"
+          },
+          {
+            "t": 0,
+            "mode": "rh",
+            "error": "tion/planner_branch.py\", line 206, in timed\n    return _plan(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mplib/planner.py\", line 858, in plan_screw\n    times, pos, vel, acc, duration = self.TOPP(np.vstack(path), time_step)\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mplib/planner.py\", line 433, in TOPP\n    raise RuntimeError(\"Fail to parameterize path\")\nRuntimeError: Fail to parameterize path\n"
+          }
+        ]
+      }
+    },
+    "VideoUnmaskSwap": {
+      "gates": {
+        "P0_branch_start": true,
+        "P1_chunk_available": true,
+        "P2_full_competent": true,
+        "P3_rh_competent": false,
+        "P4_deterministic": true
+      },
+      "rates": {
+        "P1_chunk_available": 1.0,
+        "P2_full_success_on_success_episodes": 1.0,
+        "P3_rh_success_on_success_episodes": 0.0
+      },
+      "usable": false,
+      "counts": {
+        "decisions": 3,
+        "success_episode_decisions": 3,
+        "branches": 12,
+        "expected_branches": 12,
+        "missing_jobs": [],
+        "repeat_pairs": 6,
+        "comparable_pairs": 5
+      },
+      "diagnostics": {
+        "outcomes": {
+          "success_episode/full": {
+            "success": 3
+          },
+          "success_episode/rh": {
+            "stuck": 3
+          },
+          "fail_episode/full": {},
+          "fail_episode/rh": {}
+        },
+        "chunk_metrics": {
+          "success/fresh": {
+            "l2_expert_policy": {
+              "median": 0.004424617566361215,
+              "n": 1
+            },
+            "l2_hold_policy": {
+              "median": 0.05919193195083498,
+              "n": 1
+            },
+            "l2_hold_expert": {
+              "median": 0.061987601586158035,
+              "n": 1
+            },
+            "direction_cosine": {
+              "median": 0.9999424444678695,
+              "n": 1
+            },
+            "start_speed_expert": {
+              "median": 0.0,
+              "n": 1
+            },
+            "start_speed_policy": {
+              "median": 0.001148012412936085,
+              "n": 1
+            },
+            "start_speed_ratio": {
+              "median": 0.0,
+              "n": 1
+            },
+            "hold_steps": {
+              "median": 6,
+              "n": 1
+            },
+            "gripper_agreement": {
+              "median": 1.0,
+              "n": 1
+            }
+          },
+          "success/mid": {
+            "l2_expert_policy": {
+              "median": 0.41051835597329517,
+              "n": 2
+            },
+            "l2_hold_policy": {
+              "median": 0.474653656476112,
+              "n": 2
+            },
+            "l2_hold_expert": {
+              "median": 0.06554538529366175,
+              "n": 2
+            },
+            "direction_cosine": {
+              "median": 0.9851676589591798,
+              "n": 2
+            },
+            "start_speed_expert": {
+              "median": 0.0,
+              "n": 2
+            },
+            "start_speed_policy": {
+              "median": 0.047334087283386075,
+              "n": 2
+            },
+            "start_speed_ratio": {
+              "median": 0.0,
+              "n": 2
+            },
+            "hold_steps": {
+              "median": 6.0,
+              "n": 2
+            },
+            "gripper_agreement": {
+              "median": 1.0,
+              "n": 2
+            }
+          }
+        },
+        "recoverability": {},
+        "planner": {
+          "branches_with_rrt": 0.16666666666666666,
+          "chunks_with_rrt": 0.0,
+          "branches_with_exhausted": 0.0,
+          "plan_seconds_per_move": 0.015921487603305785,
+          "expert_seconds_mean": 3.9556666666666667
+        },
+        "targets_removed": 0,
+        "gripper_init_mismatches": 0,
+        "gripper_inits": 156,
+        "determinism": {
+          "mismatched_pairs": [],
+          "rrt_pairs": 1,
+          "rrt_pairs_equal": 1
+        },
+        "errors": [],
+        "exceptions": []
+      }
+    },
+    "PatternLock": {
+      "gates": {
+        "P0_branch_start": true,
+        "P1_chunk_available": true,
+        "P2_full_competent": true,
+        "P3_rh_competent": true,
+        "P4_deterministic": true
+      },
+      "rates": {
+        "P1_chunk_available": 1.0,
+        "P2_full_success_on_success_episodes": 1.0,
+        "P3_rh_success_on_success_episodes": 1.0
+      },
+      "usable": true,
+      "counts": {
+        "decisions": 3,
+        "success_episode_decisions": 3,
+        "branches": 12,
+        "expected_branches": 12,
+        "missing_jobs": [],
+        "repeat_pairs": 6,
+        "comparable_pairs": 6
+      },
+      "diagnostics": {
+        "outcomes": {
+          "success_episode/full": {
+            "success": 3
+          },
+          "success_episode/rh": {
+            "success": 3
+          },
+          "fail_episode/full": {},
+          "fail_episode/rh": {}
+        },
+        "chunk_metrics": {
+          "success/fresh": {
+            "l2_expert_policy": {
+              "median": 0.03084109694874635,
+              "n": 3
+            },
+            "l2_hold_policy": {
+              "median": 0.14669896300594254,
+              "n": 3
+            },
+            "l2_hold_expert": {
+              "median": 0.13342363110695254,
+              "n": 3
+            },
+            "direction_cosine": {
+              "median": 0.999596413332473,
+              "n": 3
+            },
+            "start_speed_expert": {
+              "median": 0.0035280145772661592,
+              "n": 3
+            },
+            "start_speed_policy": {
+              "median": 0.006824964626285795,
+              "n": 3
+            },
+            "start_speed_ratio": {
+              "median": 0.516927892003762,
+              "n": 3
+            },
+            "hold_steps": {
+              "median": 0,
+              "n": 3
+            },
+            "gripper_agreement": {
+              "median": null,
+              "n": 0
+            }
+          }
+        },
+        "recoverability": {},
+        "planner": {
+          "branches_with_rrt": 0.0,
+          "chunks_with_rrt": 0.0,
+          "branches_with_exhausted": 0.0,
+          "plan_seconds_per_move": 0.006840909090909091,
+          "expert_seconds_mean": 1.042
+        },
+        "targets_removed": 0,
+        "gripper_init_mismatches": 0,
+        "gripper_inits": 0,
+        "determinism": {
+          "mismatched_pairs": [],
+          "rrt_pairs": 0,
+          "rrt_pairs_equal": 0
+        },
+        "errors": [],
+        "exceptions": []
+      }
+    }
+  }
+}

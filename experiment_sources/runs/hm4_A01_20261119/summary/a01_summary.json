@@ -1,0 +1,26 @@
+{
+  "task": "A-01",
+  "status": "partial",
+  "requirements_in_place": true,
+  "disk": {
+    "total_bytes": 442534371262464,
+    "available_bytes": 15410523013120,
+    "required_bytes": 400000000000,
+    "meets_400GB": true,
+    "caveat": "Filesystem-wide free space; no per-user/project quota verified"
+  },
+  "directory_audit_complete": false,
+  "quota_verified": false,
+  "scan_exit_code": 255,
+  "cleanup_candidate_count": 6,
+  "cleanup_candidate_bytes": 71271387648,
+  "gpu_allocation_verified": false,
+  "simulator_probe_passed": true,
+  "control_freq": 20,
+  "sim_freq": 100,
+  "actions_executed": 0,
+  "training_started": false,
+  "environments_created": false,
+  "deleted_files": [],
+  "stopped_gpu_processes": []
+}

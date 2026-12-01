@@ -1,0 +1,7 @@
+{
+  "status": "COMPLETED",
+  "time": "2026-11-30T03:49:10.924632+00:00",
+  "vlm_gpu": 3,
+  "policy_gpu": 6,
+  "report": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_harness_recovery_20261126/source-v3/journal-closure/a5-seed2-20k-ood54-v31/comparison.json"
+}

@@ -1,0 +1,16 @@
+{
+  "trajectories": 15,
+  "frames": 13758,
+  "unique_events": 25,
+  "events_without_front_visibility": 25,
+  "front_last_visibility_lead_range": [
+    18,
+    33
+  ],
+  "open_gate_lead_range": [
+    2,
+    3
+  ],
+  "test232_and1197_used": false,
+  "training_updates": 0
+}

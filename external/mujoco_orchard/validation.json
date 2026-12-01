@@ -1,0 +1,1152 @@
+{
+  "mujoco_version": "3.12.0",
+  "blender_source": "apple_tree_green_variation.blend",
+  "robot_source_commit": "cff49bb40f5ed0728505c03bff0e521a0dc21acd",
+  "robot_variant": "RM75-B",
+  "selected_base_xyz_m": [
+    0.15,
+    -0.51,
+    0.46
+  ],
+  "table_height_m": 0.46,
+  "table_positions_screened": 39,
+  "tree_apple_count": 20,
+  "initial_hard_contact_count": 0,
+  "interactive_leaves": 602,
+  "static_leaves": 533,
+  "default_detachment_threshold_N": 5.5,
+  "threshold_hold_s": 0.026,
+  "reachability": {
+    "candidate_count": 20,
+    "passed_hard_geometry": 10,
+    "passed_physical_pick": 10
+  },
+  "layout_dynamics_comparison": [
+    {
+      "base_xyz_m": [
+        0.15,
+        -0.51,
+        0.46
+      ],
+      "successful_picks": 10
+    },
+    {
+      "base_xyz_m": [
+        0.15,
+        -0.51,
+        0.34
+      ],
+      "successful_picks": 7
+    }
+  ],
+  "pick_trials": [
+    {
+      "target": "Apple_001",
+      "picked": true,
+      "grasp_detected": true,
+      "events": [
+        {
+          "apple": "Apple_001",
+          "time_s": 3.7399999999998097,
+          "stem_load_N": 5.998853299543546,
+          "threshold_N": 5.5,
+          "pad_normal_N": [
+            13.681606356507665,
+            12.373178751929512
+          ]
+        }
+      ],
+      "peak_pre_break_load_N": 5.9565,
+      "weak_pull_peak_N": 0.7724,
+      "peak_normal_N": [
+        13.7757,
+        13.4037
+      ],
+      "carry_with_both_pads_s": 1.442,
+      "carry_displacement_m": 0.10075,
+      "fall_after_opening_m": 0.64747,
+      "fruit_final_xyz_m": [
+        0.016075360304939255,
+        -0.27330213702055123,
+        0.033247811053781585
+      ],
+      "recovered_leaves": [
+        {
+          "name": "Leaf_001",
+          "peak_deflection_mm": 1.884,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_002",
+          "peak_deflection_mm": 72.081,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_003",
+          "peak_deflection_mm": 59.592,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_004",
+          "peak_deflection_mm": 9.631,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_005",
+          "peak_deflection_mm": 75.695,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        }
+      ],
+      "other_hard_contacts": [],
+      "success": true
+    },
+    {
+      "target": "Apple_005",
+      "picked": true,
+      "grasp_detected": true,
+      "events": [
+        {
+          "apple": "Apple_005",
+          "time_s": 3.9419999999997875,
+          "stem_load_N": 5.6312585831322775,
+          "threshold_N": 5.5,
+          "pad_normal_N": [
+            13.068766979400767,
+            12.806594655206938
+          ]
+        }
+      ],
+      "peak_pre_break_load_N": 5.6202,
+      "weak_pull_peak_N": 0.5259,
+      "peak_normal_N": [
+        13.1126,
+        12.9819
+      ],
+      "carry_with_both_pads_s": 1.24,
+      "carry_displacement_m": 0.09998,
+      "fall_after_opening_m": 0.43918,
+      "fruit_final_xyz_m": [
+        -0.06771163353698796,
+        -0.25968931277339197,
+        0.03207987611142664
+      ],
+      "recovered_leaves": [
+        {
+          "name": "Leaf_154",
+          "peak_deflection_mm": 57.513,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        }
+      ],
+      "other_hard_contacts": [],
+      "success": true
+    },
+    {
+      "target": "Apple_003",
+      "picked": true,
+      "grasp_detected": true,
+      "events": [
+        {
+          "apple": "Apple_003",
+          "time_s": 3.6799999999998163,
+          "stem_load_N": 6.190859943248931,
+          "threshold_N": 5.5,
+          "pad_normal_N": [
+            12.353882154780923,
+            13.464431571628133
+          ]
+        }
+      ],
+      "peak_pre_break_load_N": 6.1362,
+      "weak_pull_peak_N": 0.8011,
+      "peak_normal_N": [
+        13.002,
+        13.4884
+      ],
+      "carry_with_both_pads_s": 1.502,
+      "carry_displacement_m": 0.10658,
+      "fall_after_opening_m": 0.78874,
+      "fruit_final_xyz_m": [
+        1.2444851223358648,
+        -0.20966744649463742,
+        0.036616324110209715
+      ],
+      "recovered_leaves": [
+        {
+          "name": "Leaf_772",
+          "peak_deflection_mm": 9.826,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        }
+      ],
+      "other_hard_contacts": [],
+      "success": true
+    },
+    {
+      "target": "Apple_002",
+      "picked": true,
+      "grasp_detected": true,
+      "events": [
+        {
+          "apple": "Apple_002",
+          "time_s": 3.8239999999998004,
+          "stem_load_N": 5.890881121866717,
+          "threshold_N": 5.5,
+          "pad_normal_N": [
+            13.130216146175838,
+            12.723983222223943
+          ]
+        }
+      ],
+      "peak_pre_break_load_N": 5.8584,
+      "weak_pull_peak_N": 0.4407,
+      "peak_normal_N": [
+        13.1302,
+        12.977
+      ],
+      "carry_with_both_pads_s": 1.358,
+      "carry_displacement_m": 0.10222,
+      "fall_after_opening_m": 0.52737,
+      "fruit_final_xyz_m": [
+        -0.16349635583281913,
+        -0.2308602311817634,
+        0.030630351810742737
+      ],
+      "recovered_leaves": [
+        {
+          "name": "Leaf_023",
+          "peak_deflection_mm": 6.4,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_111",
+          "peak_deflection_mm": 39.65,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_966",
+          "peak_deflection_mm": 26.323,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        }
+      ],
+      "other_hard_contacts": [],
+      "success": true
+    },
+    {
+      "target": "Apple_004",
+      "picked": true,
+      "grasp_detected": true,
+      "events": [
+        {
+          "apple": "Apple_004",
+          "time_s": 3.6799999999998163,
+          "stem_load_N": 6.1551420164653186,
+          "threshold_N": 5.5,
+          "pad_normal_N": [
+            13.187743569559101,
+            12.4976506346593
+          ]
+        }
+      ],
+      "peak_pre_break_load_N": 6.1019,
+      "weak_pull_peak_N": 0.7064,
+      "peak_normal_N": [
+        13.1877,
+        13.0651
+      ],
+      "carry_with_both_pads_s": 1.502,
+      "carry_displacement_m": 0.10602,
+      "fall_after_opening_m": 0.86962,
+      "fruit_final_xyz_m": [
+        -0.10990674144167294,
+        -0.24426588635931834,
+        0.031040142940713087
+      ],
+      "recovered_leaves": [
+        {
+          "name": "Leaf_988",
+          "peak_deflection_mm": 42.054,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_990",
+          "peak_deflection_mm": 12.913,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        }
+      ],
+      "other_hard_contacts": [],
+      "success": true
+    },
+    {
+      "target": "Apple_008",
+      "picked": true,
+      "grasp_detected": true,
+      "events": [
+        {
+          "apple": "Apple_008",
+          "time_s": 3.7339999999998104,
+          "stem_load_N": 6.017702216420791,
+          "threshold_N": 5.5,
+          "pad_normal_N": [
+            10.45629010752815,
+            13.659592014664387
+          ]
+        }
+      ],
+      "peak_pre_break_load_N": 5.9756,
+      "weak_pull_peak_N": 2.7549,
+      "peak_normal_N": [
+        13.0794,
+        13.8738
+      ],
+      "carry_with_both_pads_s": 1.448,
+      "carry_displacement_m": 0.10062,
+      "fall_after_opening_m": 0.89815,
+      "fruit_final_xyz_m": [
+        0.36776987231228964,
+        -0.40868061183479193,
+        0.03863283426045178
+      ],
+      "recovered_leaves": [
+        {
+          "name": "Leaf_048",
+          "peak_deflection_mm": 18.136,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_049",
+          "peak_deflection_mm": 117.862,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_096",
+          "peak_deflection_mm": 63.879,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_280",
+          "peak_deflection_mm": 38.772,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_842",
+          "peak_deflection_mm": 49.123,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_844",
+          "peak_deflection_mm": 75.92,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_883",
+          "peak_deflection_mm": 52.315,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_885",
+          "peak_deflection_mm": 89.129,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_893",
+          "peak_deflection_mm": 37.617,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_902",
+          "peak_deflection_mm": 7.808,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_907",
+          "peak_deflection_mm": 99.021,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_908",
+          "peak_deflection_mm": 17.283,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_930",
+          "peak_deflection_mm": 17.655,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        }
+      ],
+      "other_hard_contacts": [],
+      "success": true
+    },
+    {
+      "target": "Apple_006",
+      "picked": true,
+      "grasp_detected": true,
+      "events": [
+        {
+          "apple": "Apple_006",
+          "time_s": 3.64599999999982,
+          "stem_load_N": 6.5808073400401135,
+          "threshold_N": 5.5,
+          "pad_normal_N": [
+            11.884479191280288,
+            13.301055094575013
+          ]
+        }
+      ],
+      "peak_pre_break_load_N": 6.4968,
+      "weak_pull_peak_N": 1.9123,
+      "peak_normal_N": [
+        13.0015,
+        13.3673
+      ],
+      "carry_with_both_pads_s": 1.536,
+      "carry_displacement_m": 0.10003,
+      "fall_after_opening_m": 0.53267,
+      "fruit_final_xyz_m": [
+        0.2650461173217708,
+        -0.1400952857975095,
+        0.026383042358125025
+      ],
+      "recovered_leaves": [
+        {
+          "name": "Leaf_1002",
+          "peak_deflection_mm": 67.811,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_1003",
+          "peak_deflection_mm": 6.351,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_410",
+          "peak_deflection_mm": 7.664,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_419",
+          "peak_deflection_mm": 29.514,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_458",
+          "peak_deflection_mm": 22.682,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_460",
+          "peak_deflection_mm": 37.068,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_466",
+          "peak_deflection_mm": 22.14,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_470",
+          "peak_deflection_mm": 8.414,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_476",
+          "peak_deflection_mm": 3.271,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_480",
+          "peak_deflection_mm": 2.001,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_482",
+          "peak_deflection_mm": 39.059,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_484",
+          "peak_deflection_mm": 22.073,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        }
+      ],
+      "other_hard_contacts": [],
+      "success": true
+    },
+    {
+      "target": "Apple_007",
+      "picked": true,
+      "grasp_detected": true,
+      "events": [
+        {
+          "apple": "Apple_007",
+          "time_s": 3.665999999999818,
+          "stem_load_N": 6.398774447285919,
+          "threshold_N": 5.5,
+          "pad_normal_N": [
+            6.8524392972477735,
+            7.569539647199053
+          ]
+        }
+      ],
+      "peak_pre_break_load_N": 6.3525,
+      "weak_pull_peak_N": 4.2505,
+      "peak_normal_N": [
+        7.1752,
+        7.8112
+      ],
+      "carry_with_both_pads_s": 1.516,
+      "carry_displacement_m": 0.10257,
+      "fall_after_opening_m": 0.66748,
+      "fruit_final_xyz_m": [
+        -0.4265168712574326,
+        -0.15903705929421783,
+        0.039076556132801206
+      ],
+      "recovered_leaves": [
+        {
+          "name": "Leaf_1007",
+          "peak_deflection_mm": 3.933,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_127",
+          "peak_deflection_mm": 35.757,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_268",
+          "peak_deflection_mm": 2.01,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_610",
+          "peak_deflection_mm": 27.617,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_620",
+          "peak_deflection_mm": 39.406,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_625",
+          "peak_deflection_mm": 3.499,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_677",
+          "peak_deflection_mm": 71.773,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_688",
+          "peak_deflection_mm": 4.615,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        }
+      ],
+      "other_hard_contacts": [],
+      "success": true
+    },
+    {
+      "target": "Apple_015",
+      "picked": true,
+      "grasp_detected": true,
+      "events": [
+        {
+          "apple": "Apple_015",
+          "time_s": 3.6859999999998156,
+          "stem_load_N": 6.17177505223634,
+          "threshold_N": 5.5,
+          "pad_normal_N": [
+            12.460270175080229,
+            11.740276956837068
+          ]
+        }
+      ],
+      "peak_pre_break_load_N": 6.1185,
+      "weak_pull_peak_N": 0.7338,
+      "peak_normal_N": [
+        12.8875,
+        11.9344
+      ],
+      "carry_with_both_pads_s": 1.496,
+      "carry_displacement_m": 0.10411,
+      "fall_after_opening_m": 0.88538,
+      "fruit_final_xyz_m": [
+        0.30910005952808167,
+        -0.1871623696726479,
+        0.03474573505004963
+      ],
+      "recovered_leaves": [
+        {
+          "name": "Leaf_1090",
+          "peak_deflection_mm": 34.394,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_233",
+          "peak_deflection_mm": 21.719,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_764",
+          "peak_deflection_mm": 22.195,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_766",
+          "peak_deflection_mm": 9.588,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_773",
+          "peak_deflection_mm": 9.014,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_774",
+          "peak_deflection_mm": 100.951,
+          "final_deflection_mm": 14.8978,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_843",
+          "peak_deflection_mm": 47.858,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_845",
+          "peak_deflection_mm": 75.937,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_909",
+          "peak_deflection_mm": 47.194,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        }
+      ],
+      "other_hard_contacts": [],
+      "success": true
+    },
+    {
+      "target": "Apple_010",
+      "picked": true,
+      "grasp_detected": true,
+      "events": [
+        {
+          "apple": "Apple_010",
+          "time_s": 3.801999999999803,
+          "stem_load_N": 5.794235189292471,
+          "threshold_N": 5.5,
+          "pad_normal_N": [
+            12.77398131515995,
+            13.111037751457438
+          ]
+        }
+      ],
+      "peak_pre_break_load_N": 5.761,
+      "weak_pull_peak_N": 0.6108,
+      "peak_normal_N": [
+        13.0314,
+        13.125
+      ],
+      "carry_with_both_pads_s": 1.38,
+      "carry_displacement_m": 0.10465,
+      "fall_after_opening_m": 0.71549,
+      "fruit_final_xyz_m": [
+        0.35599021244881396,
+        -0.06585075735936825,
+        0.02917310266301135
+      ],
+      "recovered_leaves": [
+        {
+          "name": "Leaf_130",
+          "peak_deflection_mm": 39.103,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_712",
+          "peak_deflection_mm": 40.209,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_721",
+          "peak_deflection_mm": 3.15,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_724",
+          "peak_deflection_mm": 66.2,
+          "final_deflection_mm": 9.6678,
+          "pushed_by_gripper": true
+        }
+      ],
+      "other_hard_contacts": [],
+      "success": true
+    }
+  ],
+  "continuous_pick_test": {
+    "picks": [
+      {
+        "target": "Apple_001",
+        "picked": true,
+        "grasp_detected": true,
+        "events": [
+          {
+            "apple": "Apple_001",
+            "time_s": 3.7399999999998097,
+            "stem_load_N": 5.998853299543546,
+            "threshold_N": 5.5,
+            "pad_normal_N": [
+              13.681606356507665,
+              12.373178751929512
+            ]
+          }
+        ],
+        "peak_pre_break_load_N": 5.9565,
+        "weak_pull_peak_N": 0.7724,
+        "peak_normal_N": [
+          13.7757,
+          13.4037
+        ],
+        "carry_with_both_pads_s": 1.442,
+        "carry_displacement_m": 0.10075,
+        "fall_after_opening_m": 0.64747,
+        "fruit_final_xyz_m": [
+          0.016075360304939255,
+          -0.27330213702055123,
+          0.033247811053781585
+        ],
+        "recovered_leaves": [
+          {
+            "name": "Leaf_001",
+            "peak_deflection_mm": 1.884,
+            "final_deflection_mm": 0.0,
+            "pushed_by_gripper": true
+          },
+          {
+            "name": "Leaf_002",
+            "peak_deflection_mm": 72.081,
+            "final_deflection_mm": 0.0,
+            "pushed_by_gripper": true
+          },
+          {
+            "name": "Leaf_003",
+            "peak_deflection_mm": 59.592,
+            "final_deflection_mm": 0.0,
+            "pushed_by_gripper": true
+          },
+          {
+            "name": "Leaf_004",
+            "peak_deflection_mm": 9.631,
+            "final_deflection_mm": 0.0,
+            "pushed_by_gripper": true
+          },
+          {
+            "name": "Leaf_005",
+            "peak_deflection_mm": 75.695,
+            "final_deflection_mm": 0.0,
+            "pushed_by_gripper": true
+          }
+        ],
+        "other_hard_contacts": [],
+        "success": true
+      },
+      {
+        "target": "Apple_005",
+        "picked": true,
+        "grasp_detected": true,
+        "events": [
+          {
+            "apple": "Apple_005",
+            "time_s": 12.376000000000802,
+            "stem_load_N": 5.574370330528871,
+            "threshold_N": 5.5,
+            "pad_normal_N": [
+              13.07190901029464,
+              12.804191867273953
+            ]
+          }
+        ],
+        "peak_pre_break_load_N": 5.5682,
+        "weak_pull_peak_N": 0.5419,
+        "peak_normal_N": [
+          13.1155,
+          12.9835
+        ],
+        "carry_with_both_pads_s": 1.242,
+        "carry_displacement_m": 0.09838,
+        "fall_after_opening_m": 0.43887,
+        "fruit_final_xyz_m": [
+          -0.06670851694875331,
+          -0.25517627529907444,
+          0.03225968986352461
+        ],
+        "recovered_leaves": [
+          {
+            "name": "Leaf_154",
+            "peak_deflection_mm": 57.513,
+            "final_deflection_mm": 0.0,
+            "pushed_by_gripper": true
+          }
+        ],
+        "other_hard_contacts": [],
+        "success": true
+      },
+      {
+        "target": "Apple_002",
+        "picked": true,
+        "grasp_detected": true,
+        "events": [
+          {
+            "apple": "Apple_002",
+            "time_s": 20.20799999999968,
+            "stem_load_N": 5.891392043857562,
+            "threshold_N": 5.5,
+            "pad_normal_N": [
+              13.130309501292942,
+              12.723889896856692
+            ]
+          }
+        ],
+        "peak_pre_break_load_N": 5.8589,
+        "weak_pull_peak_N": 0.4407,
+        "peak_normal_N": [
+          13.1303,
+          12.9771
+        ],
+        "carry_with_both_pads_s": 1.358,
+        "carry_displacement_m": 0.10222,
+        "fall_after_opening_m": 0.52737,
+        "fruit_final_xyz_m": [
+          -0.16349641539885376,
+          -0.2308635348039218,
+          0.03063032552141514
+        ],
+        "recovered_leaves": [
+          {
+            "name": "Leaf_023",
+            "peak_deflection_mm": 6.4,
+            "final_deflection_mm": 0.0,
+            "pushed_by_gripper": true
+          },
+          {
+            "name": "Leaf_111",
+            "peak_deflection_mm": 39.65,
+            "final_deflection_mm": 0.0,
+            "pushed_by_gripper": true
+          },
+          {
+            "name": "Leaf_966",
+            "peak_deflection_mm": 26.323,
+            "final_deflection_mm": 0.0,
+            "pushed_by_gripper": true
+          }
+        ],
+        "other_hard_contacts": [],
+        "success": true
+      },
+      {
+        "target": "Apple_004",
+        "picked": true,
+        "grasp_detected": true,
+        "events": [
+          {
+            "apple": "Apple_004",
+            "time_s": 29.471999999994544,
+            "stem_load_N": 6.154633251130999,
+            "threshold_N": 5.5,
+            "pad_normal_N": [
+              13.175920213805735,
+              12.508215396905676
+            ]
+          }
+        ],
+        "peak_pre_break_load_N": 6.1009,
+        "weak_pull_peak_N": 0.7371,
+        "peak_normal_N": [
+          13.1759,
+          13.1025
+        ],
+        "carry_with_both_pads_s": 1.504,
+        "carry_displacement_m": 0.10633,
+        "fall_after_opening_m": 0.86533,
+        "fruit_final_xyz_m": [
+          -0.00914597594316724,
+          0.2699880149293812,
+          0.03532496056126431
+        ],
+        "recovered_leaves": [
+          {
+            "name": "Leaf_988",
+            "peak_deflection_mm": 42.149,
+            "final_deflection_mm": 0.0,
+            "pushed_by_gripper": true
+          },
+          {
+            "name": "Leaf_990",
+            "peak_deflection_mm": 12.913,
+            "final_deflection_mm": 0.0,
+            "pushed_by_gripper": true
+          }
+        ],
+        "other_hard_contacts": [],
+        "success": true
+      },
+      {
+        "target": "Apple_003",
+        "picked": true,
+        "grasp_detected": true,
+        "events": [
+          {
+            "apple": "Apple_003",
+            "time_s": 43.35200000000702,
+            "stem_load_N": 6.20074316890926,
+            "threshold_N": 5.5,
+            "pad_normal_N": [
+              12.366477465298457,
+              13.452382422666371
+            ]
+          }
+        ],
+        "peak_pre_break_load_N": 6.1471,
+        "weak_pull_peak_N": 0.7716,
+        "peak_normal_N": [
+          13.0046,
+          13.4729
+        ],
+        "carry_with_both_pads_s": 1.5,
+        "carry_displacement_m": 0.10608,
+        "fall_after_opening_m": 0.79013,
+        "fruit_final_xyz_m": [
+          1.2327315205519784,
+          -0.20752019527907847,
+          0.03520735307569281
+        ],
+        "recovered_leaves": [
+          {
+            "name": "Leaf_772",
+            "peak_deflection_mm": 9.855,
+            "final_deflection_mm": 0.0,
+            "pushed_by_gripper": true
+          }
+        ],
+        "other_hard_contacts": [],
+        "success": true
+      },
+      {
+        "target": "Apple_006",
+        "picked": true,
+        "grasp_detected": true,
+        "events": [
+          {
+            "apple": "Apple_006",
+            "time_s": 52.86800000001865,
+            "stem_load_N": 6.647744634034287,
+            "threshold_N": 5.5,
+            "pad_normal_N": [
+              11.875031953208575,
+              13.305894105448916
+            ]
+          }
+        ],
+        "peak_pre_break_load_N": 6.5582,
+        "weak_pull_peak_N": 1.8973,
+        "peak_normal_N": [
+          13.0017,
+          13.4055
+        ],
+        "carry_with_both_pads_s": 1.532,
+        "carry_displacement_m": 0.09977,
+        "fall_after_opening_m": 0.53267,
+        "fruit_final_xyz_m": [
+          0.264841552942085,
+          -0.13980086057760957,
+          0.026380980464051535
+        ],
+        "recovered_leaves": [
+          {
+            "name": "Leaf_1002",
+            "peak_deflection_mm": 67.945,
+            "final_deflection_mm": 0.0,
+            "pushed_by_gripper": true
+          },
+          {
+            "name": "Leaf_1003",
+            "peak_deflection_mm": 6.351,
+            "final_deflection_mm": 0.0,
+            "pushed_by_gripper": true
+          },
+          {
+            "name": "Leaf_410",
+            "peak_deflection_mm": 7.664,
+            "final_deflection_mm": 0.0,
+            "pushed_by_gripper": true
+          },
+          {
+            "name": "Leaf_419",
+            "peak_deflection_mm": 29.514,
+            "final_deflection_mm": 0.0,
+            "pushed_by_gripper": true
+          },
+          {
+            "name": "Leaf_458",
+            "peak_deflection_mm": 22.682,
+            "final_deflection_mm": 0.0,
+            "pushed_by_gripper": true
+          },
+          {
+            "name": "Leaf_460",
+            "peak_deflection_mm": 37.068,
+            "final_deflection_mm": 0.0,
+            "pushed_by_gripper": true
+          },
+          {
+            "name": "Leaf_466",
+            "peak_deflection_mm": 22.14,
+            "final_deflection_mm": 0.0,
+            "pushed_by_gripper": true
+          },
+          {
+            "name": "Leaf_470",
+            "peak_deflection_mm": 8.414,
+            "final_deflection_mm": 0.0,
+            "pushed_by_gripper": true
+          },
+          {
+            "name": "Leaf_476",
+            "peak_deflection_mm": 3.271,
+            "final_deflection_mm": 0.0,
+            "pushed_by_gripper": true
+          },
+          {
+            "name": "Leaf_480",
+            "peak_deflection_mm": 2.001,
+            "final_deflection_mm": 0.0,
+            "pushed_by_gripper": true
+          },
+          {
+            "name": "Leaf_482",
+            "peak_deflection_mm": 39.044,
+            "final_deflection_mm": 0.0,
+            "pushed_by_gripper": true
+          },
+          {
+            "name": "Leaf_484",
+            "peak_deflection_mm": 22.073,
+            "final_deflection_mm": 0.0,
+            "pushed_by_gripper": true
+          }
+        ],
+        "other_hard_contacts": [],
+        "success": true
+      }
+    ],
+    "transitions": [
+      {
+        "start": "Apple_001",
+        "end": "Apple_005",
+        "hard_contacts": []
+      },
+      {
+        "start": "Apple_005",
+        "end": "Apple_002",
+        "hard_contacts": []
+      },
+      {
+        "start": "Apple_002",
+        "end": "Apple_004",
+        "hard_contacts": []
+      },
+      {
+        "start": "Apple_004",
+        "end": "Apple_003",
+        "hard_contacts": []
+      },
+      {
+        "start": "Apple_003",
+        "end": "Apple_006",
+        "hard_contacts": []
+      }
+    ],
+    "success": true,
+    "fruit_remaining_attached": 14
+  },
+  "raised_threshold_control": {
+    "target": "Apple_001",
+    "threshold_N": 80,
+    "max_applied_stem_load_N": 46.4937,
+    "stayed_attached": true
+  },
+  "appearance_check": {
+    "source": "apple_tree_green_variation.blend",
+    "blenders_color_transform": "AgX",
+    "bake": "Cycles Combined from authored studio",
+    "preview_target": "Apple_002",
+    "view": "front, camera facing +Y",
+    "zero_change_to_orchard_collision_constraints": true,
+    "same_angle_preview": "appearance_compare.png"
+  },
+  "leaf_clearance_check": {
+    "target": "Apple_002",
+    "timestep_s": 0.002,
+    "inset_mm": 0.2,
+    "earlier_pair_count": 2,
+    "corrected_pair_count": 0,
+    "file": "leaf_clearance.json"
+  }
+}

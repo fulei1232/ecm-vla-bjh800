@@ -1,0 +1,838 @@
+{
+  "initial_checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/checkpoints/scale_6000.npz",
+  "initial_sha256": "41efb07ff76ae3f63257927900d40a2534783ed5b92f05ed03b02bd5904a50af",
+  "old_run": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118",
+  "base_hash": "4ce4e8a80df1897d8257e510a03d3d4b9dad9237e3b5091c46728695d4ccf20c",
+  "rest": [
+    -1.7306,
+    -0.5484,
+    -0.0061,
+    2.0666,
+    -0.181,
+    0.0534,
+    -1.3933
+  ],
+  "decision_spec": {
+    "window": 16,
+    "continue_away_m": 0.02,
+    "stop_toward_m": -0.0005,
+    "rest_joint_tolerance_rad": 0.05
+  },
+  "updates": 2000,
+  "batch": 16,
+  "seed": 42,
+  "peak_lr": 0.0001,
+  "warmup_steps": 100,
+  "collection": [
+    {
+      "row": {
+        "id": 0,
+        "episode": 0,
+        "t": 163,
+        "k": 1,
+        "N": 2,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 133,
+        "layout_sha256": "7ac0246ce07fbe6367f9ddab427c5c51ae15c966d20c6d18bd324a50b752e92f",
+        "seed": 4100000,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 0,
+        "episode": 0,
+        "t": 163,
+        "k": 1,
+        "N": 2,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 133,
+        "layout_sha256": "7ac0246ce07fbe6367f9ddab427c5c51ae15c966d20c6d18bd324a50b752e92f",
+        "seed": 4100000,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 50,
+        "episode": 11,
+        "t": 166,
+        "k": 1,
+        "N": 2,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 10612,
+        "layout_sha256": "ea690addca27797fc5b1754ff7bf53e6ead7f8c2903b15352a874fda5bc3df72",
+        "seed": 4100176,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 50,
+        "episode": 11,
+        "t": 166,
+        "k": 1,
+        "N": 2,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 10612,
+        "layout_sha256": "ea690addca27797fc5b1754ff7bf53e6ead7f8c2903b15352a874fda5bc3df72",
+        "seed": 4100176,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 78,
+        "episode": 16,
+        "t": 306,
+        "k": 2,
+        "N": 3,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 15105,
+        "layout_sha256": "163002176893bde8361d036944ce818d133a24696850912d2cb6dd1c1152f3af",
+        "seed": 4100256,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 78,
+        "episode": 16,
+        "t": 306,
+        "k": 2,
+        "N": 3,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 15105,
+        "layout_sha256": "163002176893bde8361d036944ce818d133a24696850912d2cb6dd1c1152f3af",
+        "seed": 4100256,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 442,
+        "episode": 85,
+        "t": 289,
+        "k": 2,
+        "N": 3,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 85881,
+        "layout_sha256": "8f47263655ca683a231bc5dcc354de5c25a8474d26e9135f972fab6ecb186512",
+        "seed": 4101360,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 442,
+        "episode": 85,
+        "t": 289,
+        "k": 2,
+        "N": 3,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 85881,
+        "layout_sha256": "8f47263655ca683a231bc5dcc354de5c25a8474d26e9135f972fab6ecb186512",
+        "seed": 4101360,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 142,
+        "episode": 31,
+        "t": 449,
+        "k": 3,
+        "N": 4,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 30176,
+        "layout_sha256": "5eaff988a345dba17c02d7ae20ed8c3cb5a12b4647139147b172dc9de1c8fac0",
+        "seed": 4100496,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 142,
+        "episode": 31,
+        "t": 449,
+        "k": 3,
+        "N": 4,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 30176,
+        "layout_sha256": "5eaff988a345dba17c02d7ae20ed8c3cb5a12b4647139147b172dc9de1c8fac0",
+        "seed": 4100496,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 217,
+        "episode": 43,
+        "t": 433,
+        "k": 3,
+        "N": 4,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 43143,
+        "layout_sha256": "e7576f5b8097e24392865712f0c05d2b57c6503f7f412c147455d6dd0fe1aee2",
+        "seed": 4100688,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 217,
+        "episode": 43,
+        "t": 433,
+        "k": 3,
+        "N": 4,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 43143,
+        "layout_sha256": "e7576f5b8097e24392865712f0c05d2b57c6503f7f412c147455d6dd0fe1aee2",
+        "seed": 4100688,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 33,
+        "episode": 7,
+        "t": 581,
+        "k": 4,
+        "N": 5,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 7017,
+        "layout_sha256": "254d923bdadb3de049fe62d2b2196c6c3bc9d2b8434f291c55698eac2404c7a4",
+        "seed": 4100112,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 33,
+        "episode": 7,
+        "t": 581,
+        "k": 4,
+        "N": 5,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 7017,
+        "layout_sha256": "254d923bdadb3de049fe62d2b2196c6c3bc9d2b8434f291c55698eac2404c7a4",
+        "seed": 4100112,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 38,
+        "episode": 9,
+        "t": 576,
+        "k": 4,
+        "N": 5,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 8744,
+        "layout_sha256": "c4c6a2bf389671fe44d663abb2cb21d2a7a355a3584b1118dd2c40c0c557c587",
+        "seed": 4100144,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 38,
+        "episode": 9,
+        "t": 576,
+        "k": 4,
+        "N": 5,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 8744,
+        "layout_sha256": "c4c6a2bf389671fe44d663abb2cb21d2a7a355a3584b1118dd2c40c0c557c587",
+        "seed": 4100144,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 28,
+        "episode": 6,
+        "t": 848,
+        "k": 5,
+        "N": 6,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 6256,
+        "layout_sha256": "df8df8d54a3eb354029dbc1b585a5f2add568b833d223a118bf9d16627aa45eb",
+        "seed": 4100096,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 28,
+        "episode": 6,
+        "t": 848,
+        "k": 5,
+        "N": 6,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 6256,
+        "layout_sha256": "df8df8d54a3eb354029dbc1b585a5f2add568b833d223a118bf9d16627aa45eb",
+        "seed": 4100096,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 56,
+        "episode": 12,
+        "t": 811,
+        "k": 5,
+        "N": 6,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 11574,
+        "layout_sha256": "63aac894529610580fec6eea9daf7db82319da5ee46bfb68da86745bc2a2659e",
+        "seed": 4100192,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 56,
+        "episode": 12,
+        "t": 811,
+        "k": 5,
+        "N": 6,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 11574,
+        "layout_sha256": "63aac894529610580fec6eea9daf7db82319da5ee46bfb68da86745bc2a2659e",
+        "seed": 4100192,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 7,
+        "episode": 1,
+        "t": 879,
+        "k": 6,
+        "N": 7,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 1159,
+        "layout_sha256": "f02afc1150ac61bb36e72a91577734d94e8625eef651f0d4d79a867f1b6fe61f",
+        "seed": 4100016,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 7,
+        "episode": 1,
+        "t": 879,
+        "k": 6,
+        "N": 7,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 1159,
+        "layout_sha256": "f02afc1150ac61bb36e72a91577734d94e8625eef651f0d4d79a867f1b6fe61f",
+        "seed": 4100016,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 22,
+        "episode": 4,
+        "t": 863,
+        "k": 6,
+        "N": 7,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 3917,
+        "layout_sha256": "ce516513e62582d11d6611f6297f2e9e813c5061cc0eaca810fbe179fbe1c8f0",
+        "seed": 4100065,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 22,
+        "episode": 4,
+        "t": 863,
+        "k": 6,
+        "N": 7,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 3917,
+        "layout_sha256": "ce516513e62582d11d6611f6297f2e9e813c5061cc0eaca810fbe179fbe1c8f0",
+        "seed": 4100065,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 15,
+        "episode": 3,
+        "t": 959,
+        "k": 7,
+        "N": 8,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 2907,
+        "layout_sha256": "ad6235459d9e1ab03f56c0ccd9db1bc18f26ccdc054e1d2a0eb68222d444a4f4",
+        "seed": 4100048,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 15,
+        "episode": 3,
+        "t": 959,
+        "k": 7,
+        "N": 8,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 2907,
+        "layout_sha256": "ad6235459d9e1ab03f56c0ccd9db1bc18f26ccdc054e1d2a0eb68222d444a4f4",
+        "seed": 4100048,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 138,
+        "episode": 30,
+        "t": 1000,
+        "k": 7,
+        "N": 8,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 29574,
+        "layout_sha256": "5e68e2f6752adb5a18f6b309db62c1994ac19dec0752352311cfdeb776db035c",
+        "seed": 4100480,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 138,
+        "episode": 30,
+        "t": 1000,
+        "k": 7,
+        "N": 8,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 29574,
+        "layout_sha256": "5e68e2f6752adb5a18f6b309db62c1994ac19dec0752352311cfdeb776db035c",
+        "seed": 4100480,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 70,
+        "episode": 14,
+        "t": 1100,
+        "k": 8,
+        "N": 9,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 13835,
+        "layout_sha256": "ce78ed64851a2e77c8615a6ca675831821b71d42ce9ecad00e9bba5d595d3daa",
+        "seed": 4100224,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 70,
+        "episode": 14,
+        "t": 1100,
+        "k": 8,
+        "N": 9,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 13835,
+        "layout_sha256": "ce78ed64851a2e77c8615a6ca675831821b71d42ce9ecad00e9bba5d595d3daa",
+        "seed": 4100224,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 171,
+        "episode": 35,
+        "t": 1307,
+        "k": 8,
+        "N": 9,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 34764,
+        "layout_sha256": "52c8154220dfe31907b985cd9891f4cfd363285e8bb3a6a5fdc844b3648ef0a1",
+        "seed": 4100560,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 171,
+        "episode": 35,
+        "t": 1307,
+        "k": 8,
+        "N": 9,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 34764,
+        "layout_sha256": "52c8154220dfe31907b985cd9891f4cfd363285e8bb3a6a5fdc844b3648ef0a1",
+        "seed": 4100560,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 48,
+        "episode": 10,
+        "t": 1386,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 10281,
+        "layout_sha256": "8d77db326da9d75c412de6b06b9be9079442b3962042d11eec9eb711594ba7bb",
+        "seed": 4100160,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 48,
+        "episode": 10,
+        "t": 1386,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 10281,
+        "layout_sha256": "8d77db326da9d75c412de6b06b9be9079442b3962042d11eec9eb711594ba7bb",
+        "seed": 4100160,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 88,
+        "episode": 18,
+        "t": 1252,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 17785,
+        "layout_sha256": "6dce80a13f883b52988f7b38b7344f178d4a90d9f07399780fd2148128630e6b",
+        "seed": 4100288,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "row": {
+        "id": 88,
+        "episode": 18,
+        "t": 1252,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 17785,
+        "layout_sha256": "6dce80a13f883b52988f7b38b7344f178d4a90d9f07399780fd2148128630e6b",
+        "seed": 4100288,
+        "branch_split": "train_native_collection"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    }
+  ],
+  "fresh": [
+    {
+      "index": 0,
+      "episode": 8000,
+      "id": 50000,
+      "seed": 6300000,
+      "N": 3,
+      "layout_sha256": "8b72b0cff958a1510ddaf014d83fc0e873df03d9f19672661463084002a6bd4f",
+      "split": "fresh_holdout",
+      "branch_split": "native_independent_holdout"
+    },
+    {
+      "index": 1,
+      "episode": 8001,
+      "id": 50001,
+      "seed": 6300001,
+      "N": 9,
+      "layout_sha256": "00d9fd2567c3d8820c8e0c9f06d7674b8ab38ede96a694a8bda45e617eb83bb1",
+      "split": "fresh_holdout",
+      "branch_split": "native_independent_holdout"
+    },
+    {
+      "index": 2,
+      "episode": 8002,
+      "id": 50002,
+      "seed": 6300002,
+      "N": 6,
+      "layout_sha256": "567c70d6fcb0bf7f266e2fbabfda4aae56e7537b69d449e17fb010e07bebdb8d",
+      "split": "fresh_holdout",
+      "branch_split": "native_independent_holdout"
+    },
+    {
+      "index": 3,
+      "episode": 8003,
+      "id": 50003,
+      "seed": 6300003,
+      "N": 8,
+      "layout_sha256": "6fb64db9e95b4c184f860f733569ff505b2779ecf009c3199e97de7982aa9600",
+      "split": "fresh_holdout",
+      "branch_split": "native_independent_holdout"
+    },
+    {
+      "index": 4,
+      "episode": 8004,
+      "id": 50004,
+      "seed": 6300004,
+      "N": 5,
+      "layout_sha256": "db895c905d2815511221c951bc9eede670456e019f5e7b87aec788b937fca72f",
+      "split": "fresh_holdout",
+      "branch_split": "native_independent_holdout"
+    },
+    {
+      "index": 5,
+      "episode": 8005,
+      "id": 50005,
+      "seed": 6300005,
+      "N": 10,
+      "layout_sha256": "68c5b994f41de30b1cdbf4db56617629e718898a97826bfd9ef795c509385777",
+      "split": "fresh_holdout",
+      "branch_split": "native_independent_holdout"
+    },
+    {
+      "index": 6,
+      "episode": 8006,
+      "id": 50006,
+      "seed": 6300006,
+      "N": 4,
+      "layout_sha256": "129f9d8f473088110278261674d2896268e9d83998d1b3bd868d63dacbe3ec8e",
+      "split": "fresh_holdout",
+      "branch_split": "native_independent_holdout"
+    },
+    {
+      "index": 7,
+      "episode": 8007,
+      "id": 50007,
+      "seed": 6300010,
+      "N": 2,
+      "layout_sha256": "575ba0b51ecf7391ac47c1591717d1cefa73cf3c24e338b9cfd0496e5c61961e",
+      "split": "fresh_holdout",
+      "branch_split": "native_independent_holdout"
+    },
+    {
+      "index": 8,
+      "episode": 8008,
+      "id": 50008,
+      "seed": 6300013,
+      "N": 7,
+      "layout_sha256": "3168feea7f421368b1490bd4fc907de5a7250a2458413efe82848723a1880f35",
+      "split": "fresh_holdout",
+      "branch_split": "native_independent_holdout"
+    }
+  ],
+  "regression": [
+    {
+      "id": 387,
+      "episode": 73,
+      "t": 1270,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "train",
+      "sample_index": 75039,
+      "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+      "seed": 4101168
+    },
+    {
+      "id": 388,
+      "episode": 73,
+      "t": 1407,
+      "k": 10,
+      "N": 10,
+      "label": "stop",
+      "split": "train",
+      "sample_index": 75176,
+      "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+      "seed": 4101168
+    },
+    {
+      "id": 397,
+      "episode": 75,
+      "t": 1286,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "train",
+      "sample_index": 76794,
+      "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+      "seed": 4101200
+    },
+    {
+      "id": 398,
+      "episode": 75,
+      "t": 1424,
+      "k": 10,
+      "N": 10,
+      "label": "stop",
+      "split": "train",
+      "sample_index": 76932,
+      "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+      "seed": 4101200
+    },
+    {
+      "id": 907,
+      "episode": 173,
+      "t": 1266,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "train",
+      "sample_index": 173992,
+      "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+      "seed": 4101168
+    },
+    {
+      "id": 908,
+      "episode": 173,
+      "t": 1404,
+      "k": 10,
+      "N": 10,
+      "label": "stop",
+      "split": "train",
+      "sample_index": 174130,
+      "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+      "seed": 4101168
+    },
+    {
+      "id": 917,
+      "episode": 175,
+      "t": 1286,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "train",
+      "sample_index": 175750,
+      "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+      "seed": 4101200
+    },
+    {
+      "id": 918,
+      "episode": 175,
+      "t": 1425,
+      "k": 10,
+      "N": 10,
+      "label": "stop",
+      "split": "train",
+      "sample_index": 175889,
+      "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+      "seed": 4101200
+    }
+  ],
+  "purpose": "Same initial scale6000 checkpoint, equal 2000 updates each. Only stop data coverage differs. No model architecture/controller/threshold changes.",
+  "collection_policy": "36 full rollouts on18 existing training layouts,N2..10,seeds7/37. Stop observation ends160steps after terminal-count release or native termination. At most4 actual decision states per rollout:first release,32/128step queries,edge or64step query. No sampling from diagnostic/evaluation layouts.",
+  "sampling": "Original8continue/8stop. Control keeps original sampler. Coverage replaces4of8stop slots with actual full-trajectory recovery at the SAME N and count input; retains legacy replay and3other original stop slots. Missing-N collection coverage falls back to original sample and is reported. Continue indices and count inputs exactly matched across arms.",
+  "supervision": "From each captured actual state: existing guarded .01rad/step return, .001rad/step if already holding; then native40. Keep model causal visual history up to intervention and expert history thereafter. Invalid teachers reported, not replaced.",
+  "evaluation": "Fixed final checkpoint each arm. Same unseen9layouts,N2..10,seeds7/37,oracle/memory:36full native episodes per arm. Old8anchor regression×2seeds plus prior16physicalN-1 boundary cases/seed7, without success gates. No extra optimization after results.",
+  "model": "Uniform32-frame memory plus original L2 projection adaptation; unchanged action loss, memory writer and planner.",
+  "no_total_success_requirement": true,
+  "arm": "control"
+}

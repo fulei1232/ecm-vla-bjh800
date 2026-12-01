@@ -1,0 +1,16 @@
+{
+  "started_utc": "2026-11-16T13:20:41.477144+00:00",
+  "validation_returncode": 0,
+  "nvml_host_pids": [
+    892282
+  ],
+  "paused_occupier_pids": [
+    1322798
+  ],
+  "validation_pid": 1324161,
+  "completed": true,
+  "restored_occupier_pids": [
+    1334192
+  ],
+  "ended_utc": "2026-11-16T13:23:53.083933+00:00"
+}

@@ -1,0 +1,2 @@
+task,episode_id,cutoff,history_scale,memory_sensitive,k,gain_xfit,gain_xfit_se,gain_xfit_rel,gain_xfit_o0,greater_than_2se,fixed_variants
+VideoUnmaskSwap,20,184,0.001452201258871355,True,1,2.6627021725289524e-06,9.395941061262235e-06,0.001833562776690053,2.6627021725289524e-06,False,3

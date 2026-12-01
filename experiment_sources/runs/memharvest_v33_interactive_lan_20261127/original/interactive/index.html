@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>果园采摘仿真</title>
+<style>
+:root{color-scheme:dark;--page:#121713;--panel:#1b231d;--line:#435047;--text:#f5f3e8;--muted:#b7c4b7;--green:#cee785}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--text);font:15px/1.55 "Noto Sans CJK SC","PingFang SC",system-ui,sans-serif}main{max-width:1420px;margin:auto;padding:32px 4vw 42px}h1{font-size:clamp(27px,4vw,43px);font-weight:750;margin:0;letter-spacing:-.03em}h2{font-size:16px;margin:0 0 14px}header{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:22px}header p{margin:5px 0 0;color:var(--muted)}.status{color:var(--green);border:1px solid var(--line);border-radius:20px;padding:5px 14px;white-space:nowrap}.grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:18px;align-items:start}.box,.view{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}.box{padding:18px}.box+.box{margin-top:15px}.views{display:grid;grid-template-columns:64fr 36fr;background:#1e2a21;color:var(--muted);font-size:13px}.views span{padding:10px 15px}.views span+span{border-left:1px solid var(--line)}.media{aspect-ratio:1000/480;position:relative;background:#101a15;display:grid;place-items:center}.media img,.media video{width:100%;height:100%;object-fit:contain;display:block}.media [hidden]{display:none}.media p{color:var(--muted);padding:20px;text-align:center}.under{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 15px;border-top:1px solid var(--line);flex-wrap:wrap;min-height:52px}.under a{margin-left:12px}.basket{color:var(--green);font-weight:700}.row{display:flex;gap:8px}label{display:block;font-size:13px;color:var(--muted);margin:10px 0 5px}select,textarea{width:100%;border:1px solid var(--line);color:var(--text);background:#131b15;border-radius:8px;padding:8px 10px;font:inherit}textarea{min-height:86px;resize:vertical}button{font:inherit;border:1px solid var(--line);background:#26332a;color:var(--text);border-radius:8px;padding:7px 11px;cursor:pointer}button:disabled{opacity:.43;cursor:default}.primary{color:#17200f;background:var(--green);border:0;font-weight:700;flex:1}.examples{display:flex;gap:6px;margin:9px 0 14px;flex-wrap:wrap}.examples button{font-size:12px}.help{color:var(--muted);font-size:12px;margin:8px 0 0}ul,ol{padding-left:22px;margin:0;color:var(--muted)}ol{max-height:215px;overflow:auto}li{padding:2px 0}.error{color:#ffc091}.fruit{display:flex;flex-wrap:wrap;gap:5px;margin:7px 0 3px}.fruit span{border:1px solid var(--line);padding:3px 6px;border-radius:6px;font:12px/1.5 system-ui}.fruit .placed{border-color:#a0b862;background:#33402a}a{color:var(--green)}button:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+@media(max-width:860px){main{padding:20px 3vw}.grid{grid-template-columns:1fr}.sidebar{display:grid;gap:13px;grid-template-columns:repeat(auto-fit,minmax(235px,1fr))}.box+.box{margin-top:0}header{align-items:start}}
+</style>
+</head>
+<body>
+<main>
+<header><div><h1>果园采摘仿真</h1><p>Qwen3-VL 4B · Harness · MuJoCo</p></div><span class="status" id="status" role="status">连接中</span></header>
+<div class="grid">
+<section class="view" aria-label="仿真画面">
+<div class="views"><span>环境相机 · 果园近景</span><span>腕部相机</span></div>
+<div class="media"><p id="empty">选择场景并开始执行，双相机画面会显示在这里。</p><img id="frame" hidden alt="同步的环境相机和腕部相机视角"><video id="video" hidden controls playsinline preload="metadata"></video></div>
+<div class="under"><span class="basket" id="count">入篮 0 颗</span><span id="links"></span></div>
+</section>
+<div class="sidebar">
+<section class="box">
+<h2>采摘任务</h2>
+<form id="form">
+<label for="scene">场景</label><select id="scene" required></select>
+<label for="instruction">中文指令</label><textarea id="instruction" required maxlength="360">先摘两个熟的，再摘一个最大的。</textarea>
+<div class="examples"><button type="button" data-text="只摘最大的一个。">最大果</button><button type="button" data-text="先摘两个熟的，再摘一个最大的。">两熟一大</button><button type="button" data-text="先摘 Apple_004，再摘 Apple_005。">点名顺序</button></div>
+<div class="row"><button class="primary" id="run" disabled>开始执行</button><button type="button" id="update" disabled>改指令</button></div>
+<p class="help" id="hint">每次开始执行会重置场景。</p>
+<p class="help error" id="error" role="alert"></p>
+</form></section>
+<section class="box"><h2>果位与结算</h2><div class="fruit" id="fruit"></div><p class="help" id="result">等待执行</p><ol id="events" aria-label="任务进度"></ol></section>
+</div>
+</div>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const statusNames={loading:'模型加载中',idle:'可以执行',starting:'准备场景',compiling:'解析指令',picking:'正在采摘',verifying:'核验入篮',finished:'已结束',failed:'运行失败',unavailable:'模型启动失败'};
+let revision=-1, film='', sending=false, latest={}, eventsKey='', fruitKey='';
+function updateState(state){
+  latest=state;
+  if (!$('scene').options.length) for(const id of state.scenes){$('scene').add(new Option(id,id));}
+  $('status').textContent=statusNames[state.phase]||state.phase;
+  const available=['idle','finished','failed'].includes(state.phase);
+  $('run').disabled=!available||sending;
+  $('scene').disabled=!available;
+  $('update').disabled=state.phase!=='picking'||!!state.pending||sending;
+  $('hint').textContent=state.pending?'更新已提交，本次采摘核验后生效。':state.phase==='picking'?'采摘时可提交新指令，本次采摘核验后生效。':'每次开始执行会重置场景。';
+  if(state.error) $('error').textContent=state.error;
+  $('count').textContent='入篮 '+state.basket.length+' 颗';
+  const nextFruitKey=JSON.stringify([state.fruit,state.basket]);
+  if(nextFruitKey!==fruitKey){
+    fruitKey=nextFruitKey;
+    $('fruit').replaceChildren(...state.fruit.map(f=>{const span=document.createElement('span');span.textContent=f.id.replace('Apple_','#')+' '+f.color+' '+f.diameter_mm+'mm';if(state.basket.includes(f.id))span.className='placed';return span;}));
+  }
+  const report=state.report;
+  $('result').textContent=report?(report.success?'任务达成':report.state==='rejected'?'指令未通过校验':'任务未达成')+
+    (report.constraints.length?' · '+report.constraints.map(x=>`第 ${x.group+1} 组 ${x.delivered.length}/${x.required}`).join(' · '):''):'等待结算';
+  const nextEventsKey=JSON.stringify(state.events);
+  if(nextEventsKey!==eventsKey){
+    eventsKey=nextEventsKey;
+    $('events').replaceChildren(...state.events.map(message=>{const li=document.createElement('li');li.textContent=message;return li;}));
+    $('events').scrollTop=$('events').scrollHeight;
+  }
+  if(state.film){
+    if(film!==state.job){
+      film=state.job;
+      $('frame').hidden=true;$('empty').hidden=true;
+      $('video').hidden=false;$('video').src=`/runs/${film}/replay.mp4`;
+      const result=document.createElement('a');result.href=`/runs/${film}/result.json`;result.target='_blank';result.rel='noopener';result.textContent='结算明细';
+      const log=document.createElement('a');log.href=`/runs/${film}/events.jsonl`;log.target='_blank';log.rel='noopener';log.textContent='事件日志';
+      $('links').replaceChildren(result,log);
+    }
+  } else {
+    if(film){$('video').pause();$('video').hidden=true;film='';$('links').replaceChildren();}
+    if(state.job&&state.revision!==revision){
+      revision=state.revision;
+      const frame=$('frame');
+      frame.onload=()=>{if(!film){frame.hidden=false;$('empty').hidden=true;}};
+      frame.src='/api/preview.jpg?v='+revision;
+    }
+  }
+}
+async function post(path){
+  sending=true;$('error').textContent='';$('run').disabled=true;$('update').disabled=true;
+  try{
+    const response=await fetch(path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({scene:$('scene').value,instruction:$('instruction').value})});
+    const data=await response.json();if(!response.ok)throw new Error(data.error);
+  }catch(err){$('error').textContent=err.message;}finally{sending=false;}
+}
+$('form').addEventListener('submit',event=>{event.preventDefault();post('/api/run');});
+$('update').addEventListener('click',()=>post('/api/update'));
+document.querySelectorAll('[data-text]').forEach(button=>button.addEventListener('click',()=>{$('instruction').value=button.dataset.text;}));
+async function poll(){
+  try{updateState(await (await fetch('/api/state',{cache:'no-store'})).json());}
+  catch{ $('status').textContent='正在重连'; $('run').disabled=true; }
+  setTimeout(poll,650);
+}
+poll();
+</script>
+</body>
+</html>

@@ -1,0 +1,354 @@
+{
+  "stock": {
+    "trials": 6,
+    "counts": {
+      "target_in_basket": 2,
+      "supported_release": 0,
+      "returned": 0,
+      "timed_out": 2,
+      "blocked": 2,
+      "still_held": 1,
+      "target_lost_outside": 2,
+      "wrong_pick": 1,
+      "strict_success": 0
+    },
+    "cases": [
+      {
+        "scene": "L1-A",
+        "target": "Apple_001",
+        "seed": 5200000,
+        "target_in_basket": true,
+        "supported_release": false,
+        "returned": false,
+        "timed_out": false,
+        "blocked": false,
+        "still_held": false,
+        "target_lost_outside": false,
+        "wrong_pick": false,
+        "strict_success": false,
+        "first_contact_loss": {
+          "time_s": 21.299999999999073,
+          "skill": "S",
+          "jaw_command_m": 0.01397104024887085,
+          "floor_clearance_mm": 279.9412076724966,
+          "xyz": [
+            -0.07856290662643464,
+            -0.7559150885559016,
+            0.7808355602899307
+          ]
+        },
+        "final_arm_error_rad": 0.033918315762183404,
+        "final_jaw_positions_m": [
+          0.015460821536008,
+          0.015472603416177306
+        ]
+      },
+      {
+        "scene": "L1-A",
+        "target": "Apple_005",
+        "seed": 5200004,
+        "target_in_basket": false,
+        "supported_release": false,
+        "returned": false,
+        "timed_out": false,
+        "blocked": false,
+        "still_held": false,
+        "target_lost_outside": true,
+        "wrong_pick": false,
+        "strict_success": false,
+        "first_contact_loss": {
+          "time_s": 16.40000000000179,
+          "skill": "S",
+          "jaw_command_m": 0.017811075747013093,
+          "floor_clearance_mm": -4.082967148213212,
+          "xyz": [
+            -0.136341881319117,
+            -0.37909263753567773,
+            0.5005782292545023
+          ]
+        },
+        "final_arm_error_rad": 0.03145776741412387,
+        "final_jaw_positions_m": [
+          0.014514601848243922,
+          0.014525396567197922
+        ]
+      },
+      {
+        "scene": "L3-A",
+        "target": "Apple_005",
+        "seed": 5200008,
+        "target_in_basket": false,
+        "supported_release": false,
+        "returned": false,
+        "timed_out": false,
+        "blocked": false,
+        "still_held": false,
+        "target_lost_outside": true,
+        "wrong_pick": false,
+        "strict_success": false,
+        "first_contact_loss": {
+          "time_s": 15.90000000000198,
+          "skill": "S",
+          "jaw_command_m": 0.014012632966041565,
+          "floor_clearance_mm": -15.940414952625714,
+          "xyz": [
+            -0.13059597480466334,
+            -0.3627403290377065,
+            0.490588168356163
+          ]
+        },
+        "final_arm_error_rad": 0.01874009464678572,
+        "final_jaw_positions_m": [
+          0.01446350842204774,
+          0.014468451259346371
+        ]
+      },
+      {
+        "scene": "L5-A",
+        "target": "Apple_002",
+        "seed": 5200013,
+        "target_in_basket": false,
+        "supported_release": false,
+        "returned": false,
+        "timed_out": true,
+        "blocked": true,
+        "still_held": true,
+        "target_lost_outside": false,
+        "wrong_pick": false,
+        "strict_success": false,
+        "first_contact_loss": null,
+        "final_arm_error_rad": 0.006540963124733845,
+        "final_jaw_positions_m": [
+          0.024364166095038976,
+          0.024264497905109855
+        ]
+      },
+      {
+        "scene": "L1-A",
+        "target": "Apple_007",
+        "seed": 5200005,
+        "target_in_basket": true,
+        "supported_release": false,
+        "returned": false,
+        "timed_out": false,
+        "blocked": false,
+        "still_held": false,
+        "target_lost_outside": false,
+        "wrong_pick": false,
+        "strict_success": false,
+        "first_contact_loss": {
+          "time_s": 35.199999999997054,
+          "skill": "S",
+          "jaw_command_m": 0.014029596447944642,
+          "floor_clearance_mm": 221.59157197318774,
+          "xyz": [
+            -0.07919236840961791,
+            -0.760602623151121,
+            0.7285102761175064
+          ]
+        },
+        "final_arm_error_rad": 1.7957770488477953,
+        "final_jaw_positions_m": [
+          0.014073851124202513,
+          0.014075335345860007
+        ]
+      },
+      {
+        "scene": "L2-A",
+        "target": "Apple_010",
+        "seed": 5200009,
+        "target_in_basket": false,
+        "supported_release": false,
+        "returned": false,
+        "timed_out": true,
+        "blocked": true,
+        "still_held": false,
+        "target_lost_outside": false,
+        "wrong_pick": true,
+        "strict_success": false,
+        "first_contact_loss": null,
+        "final_arm_error_rad": 1.800427979660539,
+        "final_jaw_positions_m": [
+          0.028724353478909535,
+          0.028614707980771602
+        ]
+      }
+    ]
+  },
+  "wide_friction": {
+    "trials": 6,
+    "counts": {
+      "target_in_basket": 4,
+      "supported_release": 2,
+      "returned": 2,
+      "timed_out": 2,
+      "blocked": 2,
+      "still_held": 1,
+      "target_lost_outside": 0,
+      "wrong_pick": 0,
+      "strict_success": 2
+    },
+    "cases": [
+      {
+        "scene": "L1-A",
+        "target": "Apple_001",
+        "seed": 5200000,
+        "target_in_basket": true,
+        "supported_release": true,
+        "returned": true,
+        "timed_out": false,
+        "blocked": false,
+        "still_held": false,
+        "target_lost_outside": false,
+        "wrong_pick": false,
+        "strict_success": true,
+        "first_contact_loss": {
+          "time_s": 26.799999999996025,
+          "skill": "S",
+          "jaw_command_m": 0.023989119529724122,
+          "floor_clearance_mm": -0.14556845823182618,
+          "xyz": [
+            -0.05507039678309146,
+            -0.7535876071576808,
+            0.5007244800350011
+          ]
+        },
+        "final_arm_error_rad": 0.034799807389132464,
+        "final_jaw_positions_m": [
+          0.04000001155795858,
+          0.03999992021222657
+        ]
+      },
+      {
+        "scene": "L1-A",
+        "target": "Apple_005",
+        "seed": 5200004,
+        "target_in_basket": true,
+        "supported_release": false,
+        "returned": false,
+        "timed_out": false,
+        "blocked": false,
+        "still_held": false,
+        "target_lost_outside": false,
+        "wrong_pick": false,
+        "strict_success": false,
+        "first_contact_loss": {
+          "time_s": 25.299999999996857,
+          "skill": "S",
+          "jaw_command_m": 0.013986176252365113,
+          "floor_clearance_mm": 253.8330825167357,
+          "xyz": [
+            -0.0850783486516652,
+            -0.7574750777957714,
+            0.7585683426434453
+          ]
+        },
+        "final_arm_error_rad": 1.7620165535580972,
+        "final_jaw_positions_m": [
+          0.039799666909395154,
+          0.03979591208240025
+        ]
+      },
+      {
+        "scene": "L3-A",
+        "target": "Apple_005",
+        "seed": 5200008,
+        "target_in_basket": true,
+        "supported_release": false,
+        "returned": false,
+        "timed_out": false,
+        "blocked": false,
+        "still_held": false,
+        "target_lost_outside": false,
+        "wrong_pick": false,
+        "strict_success": false,
+        "first_contact_loss": {
+          "time_s": 21.099999999999184,
+          "skill": "S",
+          "jaw_command_m": 0.018835041224956512,
+          "floor_clearance_mm": 228.90933758149473,
+          "xyz": [
+            -0.08766067017823195,
+            -0.7557619777575285,
+            0.7354439163253533
+          ]
+        },
+        "final_arm_error_rad": 0.031598805469897684,
+        "final_jaw_positions_m": [
+          0.015666399982233004,
+          0.0156795130976242
+        ]
+      },
+      {
+        "scene": "L5-A",
+        "target": "Apple_002",
+        "seed": 5200013,
+        "target_in_basket": true,
+        "supported_release": true,
+        "returned": true,
+        "timed_out": false,
+        "blocked": false,
+        "still_held": false,
+        "target_lost_outside": false,
+        "wrong_pick": false,
+        "strict_success": true,
+        "first_contact_loss": {
+          "time_s": 30.39999999999403,
+          "skill": "S",
+          "jaw_command_m": 0.022355403900146485,
+          "floor_clearance_mm": -0.13869385306836124,
+          "xyz": [
+            -0.06002255876077516,
+            -0.7557332198546136,
+            0.5006981645833491
+          ]
+        },
+        "final_arm_error_rad": 0.030033119656445062,
+        "final_jaw_positions_m": [
+          0.03999921580257817,
+          0.040000790860328005
+        ]
+      },
+      {
+        "scene": "L1-A",
+        "target": "Apple_007",
+        "seed": 5200005,
+        "target_in_basket": false,
+        "supported_release": false,
+        "returned": false,
+        "timed_out": true,
+        "blocked": true,
+        "still_held": false,
+        "target_lost_outside": false,
+        "wrong_pick": false,
+        "strict_success": false,
+        "first_contact_loss": null,
+        "final_arm_error_rad": 1.9263519693288456,
+        "final_jaw_positions_m": [
+          0.040104357816153194,
+          0.040200435695096466
+        ]
+      },
+      {
+        "scene": "L2-A",
+        "target": "Apple_010",
+        "seed": 5200009,
+        "target_in_basket": false,
+        "supported_release": false,
+        "returned": false,
+        "timed_out": true,
+        "blocked": true,
+        "still_held": true,
+        "target_lost_outside": false,
+        "wrong_pick": false,
+        "strict_success": false,
+        "first_contact_loss": null,
+        "final_arm_error_rad": 0.8834693905553941,
+        "final_jaw_positions_m": [
+          0.020377501580527316,
+          0.020242137258548197
+        ]
+      }
+    ]
+  }
+}

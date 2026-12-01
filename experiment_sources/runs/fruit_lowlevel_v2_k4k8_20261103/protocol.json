@@ -1,0 +1,163 @@
+{
+  "name": "fruit_lowlevel_v2_k4k8_training_only",
+  "study": "fruit_lowlevel_v2",
+  "formal": true,
+  "created_utc": "2026-11-03T02:56:04.852903+00:00",
+  "protocol_doc": "/media/fulei/fuleivla/ecm_vla/reports/fruit_lowlevel_v2_training_20261103.md",
+  "protocol_doc_sha256": "eaa67f14e7de6563be0acd44a305c0f286e123da50b47762188e63ecf978380f",
+  "dataset": "/media/fulei/fuleivla/ecm_vla/data/finetune_kf/fruit_dart_v2_rm75b_train",
+  "dataset_build_sha256": "ebaf6f9dad43dd8ed00007bcc3c8b642746ea413a7a401ba950436c84c78f10b",
+  "dataset_episodes_sha256": "ba3fda695763e67984cb274adf7fe18df5b5371d5228273658c53e3f8d63b725",
+  "dataset_copy_check": null,
+  "assets_dir": "/media/fulei/fuleivla/ecm_vla/data/finetune_kf/fruit_dart_v2_rm75b_train/assets",
+  "assets_norm_stats_sha256": "6da229fba3c9c2564ddacdc2f7093cb69c672a0ddd651cb6b18665ec57e08568",
+  "init_checkpoint": "/media/fulei/fuleivla/adaptive_evidence_acquisition_20261009/models/perceptual-framesamp-modul/79999",
+  "init_params_manifest_sha256": "8ac872b25385d90801c63c9b4778dddf6a968546c6a057f3f96fa9882091b8d4",
+  "arms": {
+    "k4": {
+      "events": 4,
+      "spec_sha256": "02052e252b6f2b11bd8cb7ecefa609710d1d4a8526e66cb8f6e2167baa9291d0"
+    },
+    "k8": {
+      "events": 8,
+      "spec_sha256": "d0fde6a0720e1c70f07c0c1a355c2e4b03db960ec95732589dfa80003af34eaf"
+    }
+  },
+  "code_identity": [
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/scripts/run_finetune_kf.py",
+      "sha256": "53447e6fb4d514bd2fba9513730f500dd227601b956be4d6f13519673f246398"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/scripts/finetune_event_keyframes.py",
+      "sha256": "cdd569935b424231b6b000fc4425aa2dccc6e7536cbf91fe406c01c507b34d2e"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/scripts/build_finetune_dataset.py",
+      "sha256": "4ed88fbb734c73a1c241819a00bbe9541f43153fe5719b35c2ec5a1334ce5f82"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/scripts/v_a_common.py",
+      "sha256": "2639e429f5023c1c892ce38be50b06f698a49b4d045a77f1825bba75723c771b"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/src/memory_management/event_keyframes.py",
+      "sha256": "d554086f2112a3c443879f4e81164b770e941fa78d8439af7b2a280080c76161"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/event_memory.py",
+      "sha256": "f33b64aa7cc7f7cf552b220637cfabfada9a09c1c9c1ef08d8f6676b92b75109"
+    },
+    {
+      "path": "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/scripts/train.py",
+      "sha256": "574fdf2003d4ed69bcd0d186882955b5002d757509735030cf119a9bb7235fb2"
+    },
+    {
+      "path": "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/training/dataset.py",
+      "sha256": "435df6266d4fbc3c1c8ca1c3e7b72c7f53f398f929a62f7488daa64cdcecfa48"
+    },
+    {
+      "path": "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/training/dataloader.py",
+      "sha256": "c287a0a1389a9ce2e0ef760932d85cc7131da1c2a25e52b412cc44665d5844a0"
+    },
+    {
+      "path": "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/training/config.py",
+      "sha256": "ca95d2df1f53b4145c08f3adef82a354113736f0d09286cbc90ba91bdaf52357"
+    },
+    {
+      "path": "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/shared/mem_buffer.py",
+      "sha256": "ed37406c663cc9be9035cbadb2b961ad2babcc26d7fb8883535aaff1698efef7"
+    },
+    {
+      "path": "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/shared/data_utils.py",
+      "sha256": "dda1583743528403aa97a4bde8c0305deacfb5a618c9c61937703e59ae76d27a"
+    },
+    {
+      "path": "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/models/config/robomme/perceptual-framesamp-modul.yaml",
+      "sha256": "823c3948e75a9335ace3f250d0255e6a8618e8ecf0bb77c65af65077349d199a"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/guard_v2.json",
+      "sha256": "899c15bbd9927396b68cac063ab8b72dd2ef0f654b58bc3a4a7d79efe350a092"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/guard_choice.json",
+      "sha256": "e7ae2ab456885d83fa5030b8065022f0b6c96e0b02b92344f8e50ff1d613466b"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/expert_profile.json",
+      "sha256": "fc6a547c24e89a12c73765022e4365d89d310595288408142bf7f16fd190f56a"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/src/memory_management/fruit_rescue_platform.py",
+      "sha256": "62131ece3a41995f0cd3e4e05c24a549e9dc01e46a4639450bbf294fc05120f3"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/scripts/evaluate_fruit_rescue_episode.py",
+      "sha256": "cbf0cd6887ef97ed70449a24ca19645184c09cddca6eca87510c719d1caa0300"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/scripts/evaluate_fruit_lowlevel_v2_episode.py",
+      "sha256": "57e2d5958c8e2930221614a805685dde04defa0f7cdd4ca947c12217628abd8c"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/scripts/audit_fruit_rescue_memory.py",
+      "sha256": "2b9e3f2e0e8d47669e73934fc60c0d7f18fdd9a38426c803e7080b4aeb0c5a26"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/scripts/run_fruit_diagnosis.py",
+      "sha256": "a412d00e621aa65ca72c9a3131a6ddc01a610007aef9cf3c1841a7093193d585"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/scripts/serve_teacher_policy.py",
+      "sha256": "6d2043b30b3ce5775eef598867dc4bb6fe267e4a0feb97e120bfb6490b305f07"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/src/memory_management/fruit_eval.py",
+      "sha256": "d567b0ec5cc8dd778600c23ed45d3b8ee59616ad5cdbee6c8383297836d886d8"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/src/memory_management/fruit_distance.py",
+      "sha256": "df4af894320d411089ab405e9208156e6e089a51b8a56337a3c24f6ba264d592"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/teacher_oracle.py",
+      "sha256": "5d935f63ccefb06b1bd9be30220806c49621d5f3ce480f1f4af7a9112b881f8a"
+    },
+    {
+      "path": "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/examples/robomme/eval.py",
+      "sha256": "ae6b2d4f451476113c95e5356e75271b8a1db3f3c65b5b0f5a082b200acee349"
+    },
+    {
+      "path": "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/examples/robomme/subgoal_predictor.py",
+      "sha256": "ad982b1434d10558fce1f8acf0a9825ed38bb178dc68693584c0697e323e0ae3"
+    },
+    {
+      "path": "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/scripts/serve_policy.py",
+      "sha256": "8174f5ba7dd8a0e84c0ad39315ec6617c1f30a1911b154c590f5d486a620163f"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/scripts/run_fruit_lowlevel_v2_stage5.py",
+      "sha256": "7046782657673c9220ccfbd626b2b422c1f6f57136c773c95f69c9a587a4fa7b"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/scripts/analyze_fruit_failure_modes.py",
+      "sha256": "b9e4b5229a189ca344ee3e9f5eb2c4bc150ae6811a4ef1fbb8e1fa902c428025"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/scripts/fruit_lowlevel_v2_metrics.py",
+      "sha256": "48c11b7219b686f89c00d15227ba1da91c8c0281a5a283f3e158fdf46a85221c"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/scripts/fruit_lowlevel_v2_delivery.py",
+      "sha256": "9e10715dfa7496939afe7e851f9a23e70dc8da668aa9db1f062a5a54e9ed195b"
+    }
+  ],
+  "ecm_sha_at_prepare": "13f3a2a4bd932c2df7cb11c4d27b8373614b244c",
+  "evaluation_protocol_sealed": false,
+  "training_order": [
+    "k4",
+    "k8"
+  ],
+  "restart_policy": "No automatic retry after a failed training/validity check."
+}

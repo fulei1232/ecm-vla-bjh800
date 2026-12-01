@@ -1,0 +1,302 @@
+{
+  "adapter": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_joint_feedback_20261118/checkpoints/feedback_400.npz",
+  "adapter_sha256": "34c7131b4cd55e3085a05e4bac12710324221e3b1fb212466a38c6a360dc113b",
+  "base_hash": "4ce4e8a80df1897d8257e510a03d3d4b9dad9237e3b5091c46728695d4ccf20c",
+  "pairs": [
+    {
+      "pair_id": 0,
+      "row": {
+        "id": 387,
+        "episode": 73,
+        "t": 1270,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 75039,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 1,
+      "row": {
+        "id": 388,
+        "episode": 73,
+        "t": 1407,
+        "k": 10,
+        "N": 10,
+        "label": "stop",
+        "split": "train",
+        "sample_index": 75176,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 2,
+      "row": {
+        "id": 397,
+        "episode": 75,
+        "t": 1286,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 76794,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "train"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 3,
+      "row": {
+        "id": 398,
+        "episode": 75,
+        "t": 1424,
+        "k": 10,
+        "N": 10,
+        "label": "stop",
+        "split": "train",
+        "sample_index": 76932,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "train"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 4,
+      "row": {
+        "id": 907,
+        "episode": 173,
+        "t": 1266,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 173992,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 5,
+      "row": {
+        "id": 908,
+        "episode": 173,
+        "t": 1404,
+        "k": 10,
+        "N": 10,
+        "label": "stop",
+        "split": "train",
+        "sample_index": 174130,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 6,
+      "row": {
+        "id": 917,
+        "episode": 175,
+        "t": 1286,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 175750,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "train"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 7,
+      "row": {
+        "id": 918,
+        "episode": 175,
+        "t": 1425,
+        "k": 10,
+        "N": 10,
+        "label": "stop",
+        "split": "train",
+        "sample_index": 175889,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "train"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 8,
+      "row": {
+        "id": 387,
+        "episode": 73,
+        "t": 1270,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 75039,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 9,
+      "row": {
+        "id": 388,
+        "episode": 73,
+        "t": 1407,
+        "k": 10,
+        "N": 10,
+        "label": "stop",
+        "split": "train",
+        "sample_index": 75176,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 10,
+      "row": {
+        "id": 397,
+        "episode": 75,
+        "t": 1286,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 76794,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "train"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 11,
+      "row": {
+        "id": 398,
+        "episode": 75,
+        "t": 1424,
+        "k": 10,
+        "N": 10,
+        "label": "stop",
+        "split": "train",
+        "sample_index": 76932,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "train"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 12,
+      "row": {
+        "id": 907,
+        "episode": 173,
+        "t": 1266,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 173992,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 13,
+      "row": {
+        "id": 908,
+        "episode": 173,
+        "t": 1404,
+        "k": 10,
+        "N": 10,
+        "label": "stop",
+        "split": "train",
+        "sample_index": 174130,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 14,
+      "row": {
+        "id": 917,
+        "episode": 175,
+        "t": 1286,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 175750,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "train"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 15,
+      "row": {
+        "id": 918,
+        "episode": 175,
+        "t": 1425,
+        "k": 10,
+        "N": 10,
+        "label": "stop",
+        "split": "train",
+        "sample_index": 175889,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "train"
+      },
+      "noise_seed": 37
+    }
+  ],
+  "seeds": [
+    7,
+    37
+  ],
+  "arm": "feedback",
+  "rest": [
+    -1.7306,
+    -0.5484,
+    -0.0061,
+    2.0666,
+    -0.181,
+    0.0534,
+    -1.3933
+  ],
+  "decision_spec": {
+    "window": 16,
+    "continue_away_m": 0.02,
+    "stop_toward_m": -0.0005,
+    "rest_joint_tolerance_rad": 0.05
+  },
+  "receipt_steps": 2,
+  "workers": 4,
+  "train_gate_pass_before_holdout": true
+}

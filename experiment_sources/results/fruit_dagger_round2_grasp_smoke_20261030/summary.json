@@ -1,0 +1,41 @@
+{
+  "formal": false,
+  "diagnostic": true,
+  "generated_utc": "2026-10-30T13:39:34.900055+00:00",
+  "episodes": [
+    4
+  ],
+  "modes": [
+    "grasp_collect_auto"
+  ],
+  "by_task": {
+    "FruitCount": {
+      "grasp_collect_auto": {
+        "planned": 1,
+        "completed": 1,
+        "errors": 0,
+        "first_pick_success": 1,
+        "target_detached": 1,
+        "target_in_basket": 1,
+        "outcomes": {
+          "first_pick_complete": 1
+        },
+        "reasons": {}
+      }
+    },
+    "FruitOccludedRipe": {
+      "grasp_collect_auto": {
+        "planned": 1,
+        "completed": 1,
+        "errors": 0,
+        "first_pick_success": 1,
+        "target_detached": 1,
+        "target_in_basket": 1,
+        "outcomes": {
+          "first_pick_complete": 1
+        },
+        "reasons": {}
+      }
+    }
+  }
+}

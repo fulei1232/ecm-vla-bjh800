@@ -1,0 +1,179 @@
+{
+  "l2": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_20261118",
+  "l1": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_joint_feedback_20261118",
+  "weights": {
+    "l2": "f4ade75d4d604a87c80c3eba0d723f728827eb745f3ac16b1b92673866212e9b",
+    "l1": "16d80a1a99eee0f273902ac0170db3c849ae1d5839254b02170d19faf61c42da"
+  },
+  "rest": [
+    -1.7306,
+    -0.5484,
+    -0.0061,
+    2.0666,
+    -0.181,
+    0.0534,
+    -1.3933
+  ],
+  "cases": [
+    {
+      "id": "l2_917_7_32",
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_20261118/evals/l2_400_train_gate/cases/pair_006_k10",
+      "sha": "02f4b8b2a1643ce39850b70771e53a86d88de3240d82f8ab2ac57b1aa5aed7fc",
+      "event": 917,
+      "seed": 7,
+      "offset": 32,
+      "joints": [
+        1
+      ],
+      "cross": true,
+      "arm": "l2"
+    },
+    {
+      "id": "l1_917_7_32",
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_joint_feedback_20261118/evals/control_400_train_gate/cases/pair_006_k10",
+      "sha": "a186d1a66628b24e53883b6cce418ccae6978c640b997e46259e3fd880a5b751",
+      "event": 917,
+      "seed": 7,
+      "offset": 32,
+      "joints": [
+        1
+      ],
+      "cross": true,
+      "arm": "l1"
+    },
+    {
+      "id": "l2_917_7_48",
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_20261118/evals/l2_400_train_gate/cases/pair_006_k10",
+      "sha": "02f4b8b2a1643ce39850b70771e53a86d88de3240d82f8ab2ac57b1aa5aed7fc",
+      "event": 917,
+      "seed": 7,
+      "offset": 48,
+      "joints": [
+        6
+      ],
+      "cross": true,
+      "arm": "l2"
+    },
+    {
+      "id": "l1_917_7_48",
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_joint_feedback_20261118/evals/control_400_train_gate/cases/pair_006_k10",
+      "sha": "a186d1a66628b24e53883b6cce418ccae6978c640b997e46259e3fd880a5b751",
+      "event": 917,
+      "seed": 7,
+      "offset": 48,
+      "joints": [
+        6
+      ],
+      "cross": true,
+      "arm": "l1"
+    },
+    {
+      "id": "l2_917_37_74",
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_20261118/evals/l2_400_train_gate/cases/pair_014_k10",
+      "sha": "dcead2ddd4ae6ac32c8aa8ac1791c41b00e0663a33216fc0858a5e1f9f8fc601",
+      "event": 917,
+      "seed": 37,
+      "offset": 74,
+      "joints": [
+        3
+      ],
+      "cross": false,
+      "arm": "l2"
+    },
+    {
+      "id": "l2_917_37_64",
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_20261118/evals/l2_400_train_gate/cases/pair_014_k10",
+      "sha": "dcead2ddd4ae6ac32c8aa8ac1791c41b00e0663a33216fc0858a5e1f9f8fc601",
+      "event": 917,
+      "seed": 37,
+      "offset": 64,
+      "joints": [
+        3
+      ],
+      "cross": false,
+      "arm": "l2"
+    },
+    {
+      "id": "l2_917_7_42",
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_20261118/evals/l2_400_train_gate/cases/pair_006_k10",
+      "sha": "02f4b8b2a1643ce39850b70771e53a86d88de3240d82f8ab2ac57b1aa5aed7fc",
+      "event": 917,
+      "seed": 7,
+      "offset": 42,
+      "joints": [
+        1
+      ],
+      "cross": false,
+      "arm": "l2"
+    },
+    {
+      "id": "l2_917_7_49",
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_20261118/evals/l2_400_train_gate/cases/pair_006_k10",
+      "sha": "02f4b8b2a1643ce39850b70771e53a86d88de3240d82f8ab2ac57b1aa5aed7fc",
+      "event": 917,
+      "seed": 7,
+      "offset": 49,
+      "joints": [
+        6
+      ],
+      "cross": false,
+      "arm": "l2"
+    },
+    {
+      "id": "l2_907_7_67",
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_20261118/evals/l2_400_train_gate/cases/pair_004_k10",
+      "sha": "a735eb1265d4124522009afa554b0f001cf97042d99262b9ebbd6c261494c82c",
+      "event": 907,
+      "seed": 7,
+      "offset": 67,
+      "joints": [
+        6
+      ],
+      "cross": false,
+      "arm": "l2"
+    },
+    {
+      "id": "l2_907_7_42",
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_20261118/evals/l2_400_train_gate/cases/pair_004_k10",
+      "sha": "a735eb1265d4124522009afa554b0f001cf97042d99262b9ebbd6c261494c82c",
+      "event": 907,
+      "seed": 7,
+      "offset": 42,
+      "joints": [
+        1
+      ],
+      "cross": false,
+      "arm": "l2"
+    },
+    {
+      "id": "l2_918_7_11",
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_20261118/evals/l2_400_train_gate/cases/pair_007_k10",
+      "sha": "0ade6984af0c4c2a0a0e07b2a400e67de3828a99581519f0e0435f188756ea79",
+      "event": 918,
+      "seed": 7,
+      "offset": 11,
+      "joints": [
+        1
+      ],
+      "cross": false,
+      "arm": "l2"
+    },
+    {
+      "id": "l2_918_7_16",
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_20261118/evals/l2_400_train_gate/cases/pair_007_k10",
+      "sha": "0ade6984af0c4c2a0a0e07b2a400e67de3828a99581519f0e0435f188756ea79",
+      "event": 918,
+      "seed": 7,
+      "offset": 16,
+      "joints": [
+        1,
+        2
+      ],
+      "cross": false,
+      "arm": "l2"
+    }
+  ],
+  "gate": "native 40, max seven joint position and speed 0.05, both fingers 0.03, ungrasped, green. All forks diagnostic only; no train, no holdout.",
+  "coverage": "For descriptive coverage only: all joints within their native position and velocity band, with max absolute position in [0.04,0.05] or max absolute speed in [0.04,0.05]. Also count accumulated native streak and signed J3/J6.",
+  "interventions": "Original archived model within current query; full expert per original 0.01 rad interpolation; maintain measured position for culprit joints only or all 7; replace culprit only with full expert interpolation. Single-joint branches end at next query. Recompute single-step expert on each model pre-state."
+}

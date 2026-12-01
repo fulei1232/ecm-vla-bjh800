@@ -1,0 +1,72 @@
+{
+  "total": 66,
+  "passed": 66,
+  "distinct_sentences": 33,
+  "failure_checks": {},
+  "coverage": {
+    "stop": {
+      "total": 6,
+      "passed": 6
+    },
+    "one_green": {
+      "total": 4,
+      "passed": 4
+    },
+    "two_exact": {
+      "total": 4,
+      "passed": 4
+    },
+    "ripe_limit": {
+      "total": 4,
+      "passed": 4
+    },
+    "fallback_two": {
+      "total": 4,
+      "passed": 4
+    },
+    "no_fallback": {
+      "total": 4,
+      "passed": 4
+    },
+    "not_ripe": {
+      "total": 4,
+      "passed": 4
+    },
+    "keep_top": {
+      "total": 4,
+      "passed": 4
+    },
+    "keep_ids": {
+      "total": 4,
+      "passed": 4
+    },
+    "reverse_mention": {
+      "total": 4,
+      "passed": 4
+    },
+    "green_big": {
+      "total": 4,
+      "passed": 4
+    },
+    "exclusive_diameter": {
+      "total": 4,
+      "passed": 4
+    },
+    "min_diameter": {
+      "total": 4,
+      "passed": 4
+    },
+    "unknown": {
+      "total": 4,
+      "passed": 4
+    },
+    "update_stop": {
+      "total": 4,
+      "passed": 4
+    },
+    "update_largest": {
+      "total": 4,
+      "passed": 4
+    }
+  }
+}

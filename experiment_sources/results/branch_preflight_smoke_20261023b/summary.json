@@ -1,0 +1,316 @@
+{
+  "formal": false,
+  "analyzed_utc": "2026-10-23T15:13:42.547066+00:00",
+  "overall": {
+    "G0a": true,
+    "G0b": true,
+    "G0c": true,
+    "R_pass": true,
+    "F_pass": false,
+    "S_pass": false,
+    "step1_passed": true,
+    "recommended_method": "R",
+    "stop_reason": null
+  },
+  "per_episode": {
+    "VideoUnmaskSwap_ep16_seed7": {
+      "missing_jobs": [],
+      "G0a": true,
+      "G0b": true,
+      "G0c": true,
+      "G0c_render": true,
+      "control_perturb_detected": true,
+      "control_off_by_one_detected": true,
+      "R_start_equal": true,
+      "R_load_deterministic": true,
+      "R_fresh_process_equal": true,
+      "R_pass": true,
+      "F_parent_unchanged": false,
+      "F_child_start_equal": false,
+      "F_load_deterministic": false,
+      "F_fork_failures": [
+        "error"
+      ],
+      "F_agrees_with_R": false,
+      "F_pass": false,
+      "F_noop_fork_safe": true,
+      "F0_headless_ok": false,
+      "S_L0_restored": false,
+      "S_L0_replay_equal": false,
+      "S_L1_restored": false,
+      "S_L1_replay_equal": false,
+      "control_s_without_python_detected": true,
+      "S_pass": false
+    }
+  },
+  "details": {
+    "VideoUnmaskSwap_ep16_seed7": {
+      "seconds": {
+        "g0_A": 8.92,
+        "g0_B": 8.878,
+        "r": 29.265,
+        "r_proc_t0000": 6.778,
+        "r_proc_t0112": 8.101,
+        "f": 7.474,
+        "f_l0": 9.496,
+        "f0": 5.243,
+        "s_L0": 9.782,
+        "s_L1": 10.647,
+        "s_nopy": 8.105,
+        "perturb": 8.996
+      },
+      "failed_jobs": {},
+      "g0_A": {
+        "frames": 368,
+        "physics_mismatches": 0,
+        "render_mismatches": 0,
+        "first_physics_mismatch": null,
+        "first_render_mismatch": null,
+        "controls": {
+          "mismatches": 0,
+          "first_mismatch": null
+        }
+      },
+      "g0_B": {
+        "frames": 368,
+        "physics_mismatches": 0,
+        "render_mismatches": 0,
+        "first_physics_mismatch": null,
+        "first_render_mismatch": null,
+        "controls": {
+          "mismatches": 0,
+          "first_mismatch": null
+        }
+      },
+      "f": {
+        "frames": 115,
+        "physics_mismatches": 0,
+        "render_mismatches": 0,
+        "first_physics_mismatch": null,
+        "first_render_mismatch": null,
+        "controls": {
+          "mismatches": 0,
+          "first_mismatch": null
+        },
+        "error": "ivla/ecm_vla/src/memory_management/validation/sim_branch.py\", line 600, in advance_to\n    if self.step(actions[self.t]) and self.t < t:\n       ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/sim_branch.py\", line 591, in step\n    _, stop, outcome = self.runner.step(action)\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/acm_copy/diagnostic_logging.py\", line 258, in step\n    result = original_step(action)\n             ^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/examples/robomme/env_runner.py\", line 86, in step\n    img = obs[\"front_rgb_list\"][-1]\n          ~~~^^^^^^^^^^^^^^^^^^\nTypeError: 'NoneType' object is not subscriptable\n",
+        "forks": {
+          "count": 2,
+          "statuses": [
+            "error"
+          ],
+          "max_seconds": 1.061,
+          "first_error": "e \"/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/sim_branch.py\", line 635, in run_load\n    stop = replayer.step(action)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/sim_branch.py\", line 591, in step\n    _, stop, outcome = self.runner.step(action)\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/acm_copy/diagnostic_logging.py\", line 258, in step\n    result = original_step(action)\n             ^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/examples/robomme/env_runner.py\", line 86, in step\n    img = obs[\"front_rgb_list\"][-1]\n          ~~~^^^^^^^^^^^^^^^^^^\nTypeError: 'NoneType' object is not subscriptable\n"
+        }
+      },
+      "f_l0": {
+        "frames": 368,
+        "physics_mismatches": 0,
+        "render_mismatches": 0,
+        "first_physics_mismatch": null,
+        "first_render_mismatch": null,
+        "controls": {
+          "mismatches": 0,
+          "first_mismatch": null
+        },
+        "forks": {
+          "count": 16,
+          "statuses": [
+            "ok"
+          ],
+          "max_seconds": 0.049,
+          "first_error": null
+        }
+      },
+      "s_L0": {
+        "frames": 368,
+        "physics_mismatches": 253,
+        "render_mismatches": 253,
+        "first_physics_mismatch": {
+          "frame_id": 115,
+          "control_step": 1,
+          "keys": [
+            "gt.selected_bins",
+            "gt.spawned_bins",
+            "state_sha256"
+          ]
+        },
+        "first_render_mismatch": {
+          "frame_id": 115,
+          "control_step": 1,
+          "keys": [
+            "front_sha256",
+            "gt.front_visible_pixels",
+            "wrist_sha256"
+          ]
+        },
+        "controls": {
+          "mismatches": 0,
+          "first_mismatch": null
+        },
+        "first_unrestored_event": {
+          "t": 0,
+          "load_steps": 0,
+          "sim_equal": false,
+          "sim_diff": [
+            "articulations/panda_wristcam"
+          ],
+          "python_equal": true,
+          "python_diff": [],
+          "rng_equal": true,
+          "uncaptured": [],
+          "unfingerprinted": []
+        }
+      },
+      "s_L1": {
+        "frames": 368,
+        "physics_mismatches": 253,
+        "render_mismatches": 253,
+        "first_physics_mismatch": {
+          "frame_id": 115,
+          "control_step": 1,
+          "keys": [
+            "gt.selected_bins",
+            "gt.spawned_bins",
+            "state_sha256"
+          ]
+        },
+        "first_render_mismatch": {
+          "frame_id": 115,
+          "control_step": 1,
+          "keys": [
+            "front_sha256",
+            "gt.front_visible_pixels",
+            "wrist_sha256"
+          ]
+        },
+        "controls": {
+          "mismatches": 0,
+          "first_mismatch": null
+        },
+        "first_unrestored_event": {
+          "t": 0,
+          "load_steps": 32,
+          "sim_equal": false,
+          "sim_diff": [
+            "articulations/panda_wristcam"
+          ],
+          "python_equal": true,
+          "python_diff": [],
+          "rng_equal": true,
+          "uncaptured": [],
+          "unfingerprinted": []
+        }
+      },
+      "s_nopy": {
+        "frames": 228,
+        "physics_mismatches": 1,
+        "render_mismatches": 1,
+        "first_physics_mismatch": {
+          "frame_id": 227,
+          "control_step": 113,
+          "keys": [
+            "gt.current_task_index",
+            "gt.current_task_name",
+            "gt.elapsed_steps",
+            "gt.info",
+            "gt.selected_bins",
+            "gt.spawned_bins",
+            "gt.task_phase",
+            "gt.tcp_position",
+            "state_sha256"
+          ]
+        },
+        "first_render_mismatch": {
+          "frame_id": 227,
+          "control_step": 113,
+          "keys": [
+            "front_sha256",
+            "gt.front_visible_pixels",
+            "gt.info.grounded_subgoal_online",
+            "wrist_sha256"
+          ]
+        },
+        "controls": {
+          "mismatches": 1,
+          "first_mismatch": {
+            "control_step": 113,
+            "reference": [
+              false,
+              "ongoing"
+            ],
+            "replay": [
+              true,
+              "fail"
+            ]
+          }
+        },
+        "first_unrestored_event": {
+          "t": 112,
+          "load_steps": 32,
+          "sim_equal": false,
+          "sim_diff": [
+            "articulations/panda_wristcam"
+          ],
+          "python_equal": false,
+          "python_diff": [
+            "controller.arm._start_qpos",
+            "controller.arm._target_qpos",
+            "controller.gripper._start_qpos",
+            "controller.gripper._target_qpos",
+            "env._elapsed_steps",
+            "env._last_obs",
+            "env._last_task_index",
+            "env.current_choice_label",
+            "env.current_segment",
+            "env.current_segment_online",
+            "env.current_subgoal_segment",
+            "env.current_subgoal_segment_online",
+            "env.current_task_index",
+            "env.current_task_name",
+            "env.current_task_name_online",
+            "env.current_task_solve",
+            "env.timestep",
+            "runner.info",
+            "wrapper0:FailAwareWrapper._last_obs",
+            "wrapper1:DemonstrationWrapper._prev_ee_quat_wxyz"
+          ],
+          "rng_equal": true,
+          "uncaptured": [],
+          "unfingerprinted": []
+        }
+      },
+      "perturb": {
+        "frames": 368,
+        "physics_mismatches": 141,
+        "render_mismatches": 141,
+        "first_physics_mismatch": {
+          "frame_id": 227,
+          "control_step": 113,
+          "keys": [
+            "gt.selected_bins",
+            "gt.spawned_bins",
+            "gt.tcp_position",
+            "state_sha256"
+          ]
+        },
+        "first_render_mismatch": {
+          "frame_id": 227,
+          "control_step": 113,
+          "keys": [
+            "front_sha256",
+            "wrist_sha256"
+          ]
+        }
+      },
+      "backend": {
+        "sim_backend": "physx_cpu",
+        "render_backend": "sapien_cuda",
+        "gpu_sim_enabled": false
+      },
+      "f0": {
+        "ok": false,
+        "error": "IndexError: too many indices for tensor of dimension 2"
+      }
+    }
+  }
+}

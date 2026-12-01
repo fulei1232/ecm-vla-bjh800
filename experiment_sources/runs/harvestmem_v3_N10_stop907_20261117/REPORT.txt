@@ -1,0 +1,34 @@
+HarvestMem v3 N=10 停止锚点907：逐步诊断与修正
+Run: /media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_stop907_20261117
+Checkpoint: /media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_stop907_20261117/checkpoints/weighted400_step0400.npz
+验收条件保持原样：16步执行窗口，continue距离增量>=20mm且朝向目标；stop距离增量<=-0.5mm，或7关节均在静止位0.05rad内且距离增量<20mm。
+训练集8锚点、2布局、clean/DART；种子7和37分别8/8后才读取本轮留出集动作。留出集12锚点、3布局。
+
+训练 seed7: 正确翻转8/8; continue召回100.0%; stop召回100.0%; uncertain0.0%; gate=True
+训练 seed37: 正确翻转8/8; continue召回100.0%; stop召回100.0%; uncertain0.0%; gate=True
+训练: 32个窗口，每窗口16步；guard裁剪0步、投影0步，提前结束/截断0步。
+留出 seed7: 正确翻转12/12; continue召回100.0%; stop召回100.0%; uncertain0.0%; gate=True
+留出 seed37: 正确翻转12/12; continue召回100.0%; stop召回100.0%; uncertain0.0%; gate=True
+留出: 48个窗口，每窗口16步；guard裁剪0步、投影0步，提前结束/截断0步。
+
+定位证据：
+1. 模型第5关节回正指令本身不足，实际关节基本跟随指令；原缓存动作重放逐步完全一致。
+   锚点J5误差为-0.068796rad；专家第7步指令已回正，第16步实测误差-0.000174rad。原seed37第16步指令误差-0.057007rad，实测-0.056615rad，整窗跟踪MAE仅0.001232rad。
+2. 只替换专家第5关节指令，原失败即可通过接近静止位条件；替换成功种子的第2或第4关节，则通过距离条件。第5关节偏差与其他关节的噪声变化是两个叠加因素。
+   两个种子的指令差异MAE：J2=0.021743rad，J4=0.019388rad，J5=0.003499rad。原seed7的J5误差比seed37更大，但TCP距离减少11.940mm而通过；seed37仅减少0.014mm，且关节容差也未通过。
+3. 归一化动作回环最大误差1.86e-09，状态对齐误差2.78e-17；10/20/40去噪步数下，冻结模型seed37均未通过，单纯增加积分步数没有解决。
+4. 原flow loss平均32个维度，其中24维不执行。修正继续冻结K0，仅微调原69,024参数分支：真实8维加权flow loss，停止时第5关节权重8，前16步权重1、末4步0.25，每样本归一化。
+5. 从原lr400检查点继续400步，峰值学习率1e-4；没有增加状态输入、替换验收动作、修改噪声种子或放宽门槛。加权与继续训练共同改变，未单独做同预算无加权续训对照，故不把加权声明为唯一训练原因。
+
+907 before seed7: stop, away=-11.940458mm, J5误差=-0.060191rad, 最大关节误差=0.060191rad, near_rest=False
+907 before seed37: uncertain, away=-0.014324mm, J5误差=-0.056615rad, 最大关节误差=0.056615rad, near_rest=False
+907 after seed7: stop, away=-11.076757mm, J5误差=-0.047412rad, 最大关节误差=0.048854rad, near_rest=True
+907 after seed37: stop, away=2.427227mm, J5误差=-0.040060rad, 最大关节误差=0.040060rad, near_rest=True
+
+完整性：{'K0_frozen': True, 'protected_sources_unchanged': True, 'checkpoint_unchanged': True, 'registered_scripts_unchanged': True, 'warm_start_exact': True, 'loss_component_equivalence': True, 'gate_off_fixed_four_inputs_exact': True, 'occupier_kept': True, 'thresholds_unchanged': True, 'holdout_started_after_train_pass': True}
+总体归一化MAE8：原lr400为0.01598312，本轮为0.01620407；总体均值没有改善，关键执行关节及语义翻转改善。
+修正后907的seed37仍未通过TCP距离减少条件，而是所有7关节进入原有0.05rad容差后通过。噪声差异没有消失；当前证据限于固定的两个种子。
+907最终关节容差余量（0.05减最大绝对关节误差）：seed7为0.001146rad，seed37为0.009940rad。seed7同时满足距离条件，但不据此推断其他噪声种子也都能通过。
+去噪对照的新进程/batch4与原batch8预测最大指令差约0.00139rad；10步的语义结果一致。10/20/40步比较在同一探针进程内完成。
+关节替换和去噪步数对照仅用于诊断，不计入验收。验收全部使用模型原始10步去噪输出和原guard。
+范围：只检查N=10、k9/10的固定窗口；未运行完整闭环或混合N/同侧稳定性测试。留出布局曾被K0训练及更早L1评估使用，属于计数分支训练留出，不是全研究盲测。

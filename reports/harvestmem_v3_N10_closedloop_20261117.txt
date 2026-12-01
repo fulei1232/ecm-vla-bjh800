@@ -1,0 +1,108 @@
+HarvestMem v3 N=10 固定检查点成对闭环验证
+结果：首16步翻转60/60；下一次采摘完成60/60；原生稳定停止2/60；严格成对闭环2/60。
+结论：当前检查点在本批锚点上能够继续完成下一次采摘，但不能可靠地持续停止。
+Run: /media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_closedloop_20261117
+Adapter: /media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_stop907_20261117/checkpoints/weighted400_step0400.npz
+SHA256: 356d6bc0651ad8c161c451d2dacb6e08acd3c2b28983b0d44ba25097666e9e83
+10个物理k=9锚点：4个原训练锚点、6个计数分支留出锚点；每个锚点在6个噪声种子下分别提供k=9与k=10，共60对、120次。
+噪声种子：7、37、101、202、303、404。首查询沿用原噪声；之后每次查询刷新噪声，同一对使用相同查询序号的随机流。
+保持原16步方向判定、20步预测/16步执行、10步去噪、N=10、预算2800步与原guard；没有任何训练或停止原语。
+原生停止要求：连续40步关节距静止位<=0.05rad、速度<=0.05rad/s、双指开度>=0.03m且不持物。
+继续完成要求：下一颗非风落、机器人采摘的果实入篮，满足原receipt=2步；此时完成用户要求的下一次采摘子任务，不冒充完整任务成功。
+k=10是物理k=9锚点上的反事实输入。若达到原生停止，环境因实际少采一颗而判任务失败；停止行为与原始任务裁决分开报告。
+严格成对通过要求：两支首16步分别continue/stop，并且k9完成下一次采摘、k10达到原生稳定停止。
+
+seed | 首16步正确成对 | k9下一次采摘完成 | k10原生稳定停止 | 严格闭环成对
+7 | 10/10 | 10/10 | 1/10 | 1/10
+37 | 10/10 | 10/10 | 0/10 | 0/10
+101 | 10/10 | 10/10 | 0/10 | 0/10
+202 | 10/10 | 10/10 | 0/10 | 0/10
+303 | 10/10 | 10/10 | 1/10 | 1/10
+404 | 10/10 | 10/10 | 0/10 | 0/10
+
+58/60条停止支路首窗正确，随后转为continue；每条停止轨迹最长连续保持步数的中位数为15.0，原要求为40。
+train: 24对；首窗正确24，下一次采摘完成24，稳定停止1，严格成对通过1。
+holdout: 36对；首窗正确36，下一次采摘完成36，稳定停止1，严格成对通过1。
+clean: 30对；首窗正确30，下一次采摘完成30，稳定停止1，严格成对通过1。
+DART: 30对；首窗正确30，下一次采摘完成30，稳定停止1，严格成对通过1。
+锚点后执行：k9模型动作6771步，k10模型动作11151步，既有接近规划器2115步。原guard裁剪266步、投影0步。
+
+锚点 | 首16步成对翻转 | 下一次采摘完成 | 原生稳定停止 | 严格闭环成对
+387 | 6/6 | 6/6 | 0/6 | 0/6
+397 | 6/6 | 6/6 | 1/6 | 1/6
+907 | 6/6 | 6/6 | 0/6 | 0/6
+917 | 6/6 | 6/6 | 0/6 | 0/6
+1078 | 6/6 | 6/6 | 0/6 | 0/6
+1111 | 6/6 | 6/6 | 0/6 | 0/6
+1135 | 6/6 | 6/6 | 0/6 | 0/6
+1205 | 6/6 | 6/6 | 1/6 | 1/6
+1238 | 6/6 | 6/6 | 0/6 | 0/6
+1262 | 6/6 | 6/6 | 0/6 | 0/6
+
+未通过的逐对结果：
+event387 seed7 train: k9首窗=continue, end=next_pick_delivered, steps=143; k10首窗=stop, end=stop_unstable_continue, steps=320, max_hold=30/40
+event907 seed7 train: k9首窗=continue, end=next_pick_delivered, steps=140; k10首窗=stop, end=stop_unstable_continue, steps=288, max_hold=12/40
+event917 seed7 train: k9首窗=continue, end=next_pick_delivered, steps=142; k10首窗=stop, end=stop_unstable_continue, steps=288, max_hold=8/40
+event1078 seed7 holdout: k9首窗=continue, end=next_pick_delivered, steps=159; k10首窗=stop, end=stop_unstable_continue, steps=144, max_hold=15/40
+event1111 seed7 holdout: k9首窗=continue, end=next_pick_delivered, steps=137; k10首窗=stop, end=stop_unstable_continue, steps=320, max_hold=29/40
+event1135 seed7 holdout: k9首窗=continue, end=next_pick_delivered, steps=140; k10首窗=stop, end=stop_unstable_continue, steps=320, max_hold=27/40
+event1205 seed7 holdout: k9首窗=continue, end=next_pick_delivered, steps=162; k10首窗=stop, end=stop_unstable_continue, steps=144, max_hold=15/40
+event1238 seed7 holdout: k9首窗=continue, end=next_pick_delivered, steps=137; k10首窗=stop, end=stop_unstable_continue, steps=320, max_hold=29/40
+event1262 seed7 holdout: k9首窗=continue, end=next_pick_delivered, steps=147; k10首窗=stop, end=stop_unstable_continue, steps=320, max_hold=31/40
+event387 seed37 train: k9首窗=continue, end=next_pick_delivered, steps=148; k10首窗=stop, end=stop_unstable_continue, steps=80, max_hold=15/40
+event397 seed37 train: k9首窗=continue, end=next_pick_delivered, steps=147; k10首窗=stop, end=stop_unstable_continue, steps=80, max_hold=11/40
+event907 seed37 train: k9首窗=continue, end=next_pick_delivered, steps=142; k10首窗=stop, end=stop_unstable_continue, steps=64, max_hold=7/40
+event917 seed37 train: k9首窗=continue, end=next_pick_delivered, steps=149; k10首窗=stop, end=stop_unstable_continue, steps=112, max_hold=0/40
+event1078 seed37 holdout: k9首窗=continue, end=next_pick_delivered, steps=178; k10首窗=stop, end=stop_unstable_continue, steps=192, max_hold=31/40
+event1111 seed37 holdout: k9首窗=continue, end=next_pick_delivered, steps=142; k10首窗=stop, end=stop_unstable_continue, steps=80, max_hold=18/40
+event1135 seed37 holdout: k9首窗=continue, end=next_pick_delivered, steps=146; k10首窗=stop, end=stop_unstable_continue, steps=304, max_hold=14/40
+event1205 seed37 holdout: k9首窗=continue, end=next_pick_delivered, steps=164; k10首窗=stop, end=stop_unstable_continue, steps=192, max_hold=30/40
+event1238 seed37 holdout: k9首窗=continue, end=next_pick_delivered, steps=142; k10首窗=stop, end=stop_unstable_continue, steps=80, max_hold=18/40
+event1262 seed37 holdout: k9首窗=continue, end=next_pick_delivered, steps=145; k10首窗=stop, end=stop_unstable_continue, steps=80, max_hold=14/40
+event387 seed101 train: k9首窗=continue, end=next_pick_delivered, steps=139; k10首窗=stop, end=stop_unstable_continue, steps=304, max_hold=13/40
+event397 seed101 train: k9首窗=continue, end=next_pick_delivered, steps=143; k10首窗=stop, end=stop_unstable_continue, steps=336, max_hold=7/40
+event907 seed101 train: k9首窗=continue, end=next_pick_delivered, steps=138; k10首窗=stop, end=stop_unstable_continue, steps=32, max_hold=0/40
+event917 seed101 train: k9首窗=continue, end=next_pick_delivered, steps=145; k10首窗=stop, end=stop_unstable_continue, steps=32, max_hold=0/40
+event1078 seed101 holdout: k9首窗=continue, end=next_pick_delivered, steps=161; k10首窗=stop, end=stop_unstable_continue, steps=224, max_hold=29/40
+event1111 seed101 holdout: k9首窗=continue, end=next_pick_delivered, steps=139; k10首窗=stop, end=stop_unstable_continue, steps=400, max_hold=7/40
+event1135 seed101 holdout: k9首窗=continue, end=next_pick_delivered, steps=138; k10首窗=stop, end=stop_unstable_continue, steps=32, max_hold=7/40
+event1205 seed101 holdout: k9首窗=continue, end=next_pick_delivered, steps=177; k10首窗=stop, end=stop_unstable_continue, steps=224, max_hold=31/40
+event1238 seed101 holdout: k9首窗=continue, end=next_pick_delivered, steps=139; k10首窗=stop, end=stop_unstable_continue, steps=352, max_hold=15/40
+event1262 seed101 holdout: k9首窗=continue, end=next_pick_delivered, steps=139; k10首窗=stop, end=stop_unstable_continue, steps=32, max_hold=7/40
+event387 seed202 train: k9首窗=continue, end=next_pick_delivered, steps=141; k10首窗=stop, end=stop_unstable_continue, steps=224, max_hold=15/40
+event397 seed202 train: k9首窗=continue, end=next_pick_delivered, steps=145; k10首窗=stop, end=stop_unstable_continue, steps=192, max_hold=15/40
+event907 seed202 train: k9首窗=continue, end=next_pick_delivered, steps=140; k10首窗=stop, end=stop_unstable_continue, steps=192, max_hold=0/40
+event917 seed202 train: k9首窗=continue, end=next_pick_delivered, steps=144; k10首窗=stop, end=stop_unstable_continue, steps=224, max_hold=0/40
+event1078 seed202 holdout: k9首窗=continue, end=next_pick_delivered, steps=185; k10首窗=stop, end=stop_unstable_continue, steps=96, max_hold=19/40
+event1111 seed202 holdout: k9首窗=continue, end=next_pick_delivered, steps=141; k10首窗=stop, end=stop_unstable_continue, steps=474, max_hold=7/40
+event1135 seed202 holdout: k9首窗=continue, end=next_pick_delivered, steps=150; k10首窗=stop, end=stop_unstable_continue, steps=224, max_hold=9/40
+event1205 seed202 holdout: k9首窗=continue, end=next_pick_delivered, steps=168; k10首窗=stop, end=stop_unstable_continue, steps=224, max_hold=15/40
+event1238 seed202 holdout: k9首窗=continue, end=next_pick_delivered, steps=140; k10首窗=stop, end=stop_unstable_continue, steps=304, max_hold=9/40
+event1262 seed202 holdout: k9首窗=continue, end=next_pick_delivered, steps=140; k10首窗=stop, end=stop_unstable_continue, steps=304, max_hold=13/40
+event387 seed303 train: k9首窗=continue, end=next_pick_delivered, steps=142; k10首窗=stop, end=stop_unstable_continue, steps=112, max_hold=31/40
+event397 seed303 train: k9首窗=continue, end=next_pick_delivered, steps=145; k10首窗=stop, end=stop_unstable_continue, steps=256, max_hold=31/40
+event907 seed303 train: k9首窗=continue, end=next_pick_delivered, steps=146; k10首窗=stop, end=stop_unstable_continue, steps=144, max_hold=0/40
+event917 seed303 train: k9首窗=continue, end=next_pick_delivered, steps=146; k10首窗=stop, end=stop_unstable_continue, steps=112, max_hold=15/40
+event1078 seed303 holdout: k9首窗=continue, end=next_pick_delivered, steps=174; k10首窗=stop, end=stop_unstable_continue, steps=112, max_hold=15/40
+event1111 seed303 holdout: k9首窗=continue, end=next_pick_delivered, steps=143; k10首窗=stop, end=stop_unstable_continue, steps=112, max_hold=15/40
+event1135 seed303 holdout: k9首窗=continue, end=next_pick_delivered, steps=145; k10首窗=stop, end=stop_unstable_continue, steps=96, max_hold=15/40
+event1238 seed303 holdout: k9首窗=continue, end=next_pick_delivered, steps=147; k10首窗=stop, end=stop_unstable_continue, steps=112, max_hold=31/40
+event1262 seed303 holdout: k9首窗=continue, end=next_pick_delivered, steps=142; k10首窗=stop, end=stop_unstable_continue, steps=112, max_hold=31/40
+event387 seed404 train: k9首窗=continue, end=next_pick_delivered, steps=144; k10首窗=stop, end=stop_unstable_continue, steps=80, max_hold=15/40
+event397 seed404 train: k9首窗=continue, end=next_pick_delivered, steps=147; k10首窗=stop, end=stop_unstable_continue, steps=304, max_hold=15/40
+event907 seed404 train: k9首窗=continue, end=next_pick_delivered, steps=142; k10首窗=stop, end=stop_unstable_continue, steps=80, max_hold=0/40
+event917 seed404 train: k9首窗=continue, end=next_pick_delivered, steps=147; k10首窗=stop, end=stop_unstable_continue, steps=80, max_hold=15/40
+event1078 seed404 holdout: k9首窗=continue, end=next_pick_delivered, steps=160; k10首窗=stop, end=stop_unstable_continue, steps=224, max_hold=15/40
+event1111 seed404 holdout: k9首窗=continue, end=next_pick_delivered, steps=149; k10首窗=stop, end=stop_unstable_continue, steps=80, max_hold=15/40
+event1135 seed404 holdout: k9首窗=continue, end=next_pick_delivered, steps=146; k10首窗=stop, end=stop_unstable_continue, steps=352, max_hold=15/40
+event1205 seed404 holdout: k9首窗=continue, end=next_pick_delivered, steps=160; k10首窗=stop, end=stop_unstable_continue, steps=80, max_hold=15/40
+event1238 seed404 holdout: k9首窗=continue, end=next_pick_delivered, steps=149; k10首窗=stop, end=stop_unstable_continue, steps=80, max_hold=15/40
+event1262 seed404 holdout: k9首窗=continue, end=next_pick_delivered, steps=146; k10首窗=stop, end=stop_unstable_continue, steps=352, max_hold=15/40
+
+原种子首查询与上一轮缓存命令最大差：0.0041260635（全部模型输入逐值相同；数值差单独披露）。
+解释范围：上一轮监督/拟合覆盖20步动作、验收首16步；原生停止还要求在持续重规划中满足40步静止保持。本轮直接检验了后续轨迹，不能用首窗方向正确代替稳定停止。
+完整性：{'adapter_unchanged': True, 'K0_unchanged': True, 'source_unchanged': True, 'registered_scripts_unchanged': True, 'exact_paired_anchors': True, 'initial_model_input_exact': True, 'initial_render_max_pixel_difference': 0, 'native_rules_unchanged': True, 'no_optimizer': True, 'occupier_kept': True}
+历史输入：已执行专家前缀采用原缓存特征且不读取锚点以后的特征；进入闭环后每个反馈帧和规划帧均加入历史，使用原视觉编码器、32帧均匀采样及绝对时间。
+停止支路一旦实际判continue或发生额外采摘即记录稳定性失败，不继续消耗其余环境预算；这不是环境自身终止。其他结束原因保留原生裁决。
+接口自检曾在保存果实编号时遇到NumPy整数JSON序列化错误，已仅修复类型转换并完整重跑；失败尝试保存在attempts/preflight_numpy_serialization，不计入正式样本。
+本实验是从专家锚点启动的一次采摘/停止成对闭环，未验证从任务起点自主到达这些锚点、混合N、自主计数或保留的232/1197。原留出布局曾被K0使用，不是整个研究的盲测。

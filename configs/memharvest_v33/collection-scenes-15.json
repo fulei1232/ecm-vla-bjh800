@@ -1,0 +1,1088 @@
+{
+  "scene_count": 15,
+  "base_layout_count": 5,
+  "variants_per_layout": 3,
+  "layout_source": "runs/memharvest_v33_preflight_20261123/layout-candidates.json",
+  "diameter_mm": [
+    50,
+    58,
+    62
+  ],
+  "ripeness_colors": [
+    "青",
+    "半熟",
+    "熟红"
+  ],
+  "fixed_initial_positions": true,
+  "position_jitter_m": 0.0,
+  "occupancy": "A has all slots present; B and C each have one fixed empty slot",
+  "status": "Fixed nine target positions; maturity distributions validated; maturity rendering assets pending",
+  "scenes": [
+    {
+      "id": "L1-A",
+      "layout": 1,
+      "variant": "A",
+      "present_fruit": 6,
+      "slots": [
+        {
+          "id": "Apple_001",
+          "center_m": [
+            0.06700000166893005,
+            -0.1770000010728836,
+            0.6830000281333923
+          ],
+          "present": true,
+          "diameter_mm": 50,
+          "ripeness_score": 1,
+          "color": "半熟"
+        },
+        {
+          "id": "Apple_002",
+          "center_m": [
+            -0.16300000250339508,
+            -0.12700000405311584,
+            0.5602986216545105
+          ],
+          "present": true,
+          "diameter_mm": 58,
+          "ripeness_score": 1,
+          "color": "半熟"
+        },
+        {
+          "id": "Apple_003",
+          "center_m": [
+            0.1599999964237213,
+            -0.13300000131130219,
+            0.827495276927948
+          ],
+          "present": true,
+          "diameter_mm": 62,
+          "ripeness_score": 1,
+          "color": "半熟"
+        },
+        {
+          "id": "Apple_004",
+          "center_m": [
+            -0.1120000034570694,
+            -0.12700000405311584,
+            0.9032957553863525
+          ],
+          "present": true,
+          "diameter_mm": 50,
+          "ripeness_score": 2,
+          "color": "熟红"
+        },
+        {
+          "id": "Apple_005",
+          "center_m": [
+            -0.041999999433755875,
+            -0.1599999964237213,
+            0.4560000002384186
+          ],
+          "present": true,
+          "diameter_mm": 58,
+          "ripeness_score": 2,
+          "color": "熟红"
+        },
+        {
+          "id": "Apple_007",
+          "center_m": [
+            -0.22499999403953552,
+            -0.032999999821186066,
+            0.7390000224113464
+          ],
+          "present": true,
+          "diameter_mm": 62,
+          "ripeness_score": 2,
+          "color": "熟红"
+        }
+      ]
+    },
+    {
+      "id": "L1-B",
+      "layout": 1,
+      "variant": "B",
+      "present_fruit": 5,
+      "slots": [
+        {
+          "id": "Apple_001",
+          "center_m": [
+            0.06700000166893005,
+            -0.1770000010728836,
+            0.6830000281333923
+          ],
+          "present": true,
+          "diameter_mm": 58,
+          "ripeness_score": 0,
+          "color": "青"
+        },
+        {
+          "id": "Apple_002",
+          "center_m": [
+            -0.16300000250339508,
+            -0.12700000405311584,
+            0.5602986216545105
+          ],
+          "present": false
+        },
+        {
+          "id": "Apple_003",
+          "center_m": [
+            0.1599999964237213,
+            -0.13300000131130219,
+            0.827495276927948
+          ],
+          "present": true,
+          "diameter_mm": 50,
+          "ripeness_score": 0,
+          "color": "青"
+        },
+        {
+          "id": "Apple_004",
+          "center_m": [
+            -0.1120000034570694,
+            -0.12700000405311584,
+            0.9032957553863525
+          ],
+          "present": true,
+          "diameter_mm": 58,
+          "ripeness_score": 1,
+          "color": "半熟"
+        },
+        {
+          "id": "Apple_005",
+          "center_m": [
+            -0.041999999433755875,
+            -0.1599999964237213,
+            0.4560000002384186
+          ],
+          "present": true,
+          "diameter_mm": 62,
+          "ripeness_score": 0,
+          "color": "青"
+        },
+        {
+          "id": "Apple_007",
+          "center_m": [
+            -0.22499999403953552,
+            -0.032999999821186066,
+            0.7390000224113464
+          ],
+          "present": true,
+          "diameter_mm": 50,
+          "ripeness_score": 1,
+          "color": "半熟"
+        }
+      ]
+    },
+    {
+      "id": "L1-C",
+      "layout": 1,
+      "variant": "C",
+      "present_fruit": 5,
+      "slots": [
+        {
+          "id": "Apple_001",
+          "center_m": [
+            0.06700000166893005,
+            -0.1770000010728836,
+            0.6830000281333923
+          ],
+          "present": true,
+          "diameter_mm": 62,
+          "ripeness_score": 1,
+          "color": "半熟"
+        },
+        {
+          "id": "Apple_002",
+          "center_m": [
+            -0.16300000250339508,
+            -0.12700000405311584,
+            0.5602986216545105
+          ],
+          "present": true,
+          "diameter_mm": 50,
+          "ripeness_score": 2,
+          "color": "熟红"
+        },
+        {
+          "id": "Apple_003",
+          "center_m": [
+            0.1599999964237213,
+            -0.13300000131130219,
+            0.827495276927948
+          ],
+          "present": false
+        },
+        {
+          "id": "Apple_004",
+          "center_m": [
+            -0.1120000034570694,
+            -0.12700000405311584,
+            0.9032957553863525
+          ],
+          "present": true,
+          "diameter_mm": 62,
+          "ripeness_score": 2,
+          "color": "熟红"
+        },
+        {
+          "id": "Apple_005",
+          "center_m": [
+            -0.041999999433755875,
+            -0.1599999964237213,
+            0.4560000002384186
+          ],
+          "present": true,
+          "diameter_mm": 50,
+          "ripeness_score": 0,
+          "color": "青"
+        },
+        {
+          "id": "Apple_007",
+          "center_m": [
+            -0.22499999403953552,
+            -0.032999999821186066,
+            0.7390000224113464
+          ],
+          "present": true,
+          "diameter_mm": 58,
+          "ripeness_score": 2,
+          "color": "熟红"
+        }
+      ]
+    },
+    {
+      "id": "L2-A",
+      "layout": 2,
+      "variant": "A",
+      "present_fruit": 5,
+      "slots": [
+        {
+          "id": "Apple_001",
+          "center_m": [
+            0.06700000166893005,
+            -0.1770000010728836,
+            0.6830000281333923
+          ],
+          "present": true,
+          "diameter_mm": 50,
+          "ripeness_score": 2,
+          "color": "熟红"
+        },
+        {
+          "id": "Apple_002",
+          "center_m": [
+            -0.16300000250339508,
+            -0.12700000405311584,
+            0.5602986216545105
+          ],
+          "present": true,
+          "diameter_mm": 58,
+          "ripeness_score": 2,
+          "color": "熟红"
+        },
+        {
+          "id": "Apple_008",
+          "center_m": [
+            0.023000000044703484,
+            -0.0820000022649765,
+            0.9380000233650208
+          ],
+          "present": true,
+          "diameter_mm": 62,
+          "ripeness_score": 2,
+          "color": "熟红"
+        },
+        {
+          "id": "Apple_010",
+          "center_m": [
+            0.20499999821186066,
+            0.0820000022649765,
+            0.7300000190734863
+          ],
+          "present": true,
+          "diameter_mm": 50,
+          "ripeness_score": 0,
+          "color": "青"
+        },
+        {
+          "id": "Apple_015",
+          "center_m": [
+            0.1899999976158142,
+            0.0430000014603138,
+            0.9229999780654907
+          ],
+          "present": true,
+          "diameter_mm": 58,
+          "ripeness_score": 0,
+          "color": "青"
+        }
+      ]
+    },
+    {
+      "id": "L2-B",
+      "layout": 2,
+      "variant": "B",
+      "present_fruit": 4,
+      "slots": [
+        {
+          "id": "Apple_001",
+          "center_m": [
+            0.06700000166893005,
+            -0.1770000010728836,
+            0.6830000281333923
+          ],
+          "present": true,
+          "diameter_mm": 58,
+          "ripeness_score": 1,
+          "color": "半熟"
+        },
+        {
+          "id": "Apple_002",
+          "center_m": [
+            -0.16300000250339508,
+            -0.12700000405311584,
+            0.5602986216545105
+          ],
+          "present": true,
+          "diameter_mm": 62,
+          "ripeness_score": 0,
+          "color": "青"
+        },
+        {
+          "id": "Apple_008",
+          "center_m": [
+            0.023000000044703484,
+            -0.0820000022649765,
+            0.9380000233650208
+          ],
+          "present": true,
+          "diameter_mm": 50,
+          "ripeness_score": 1,
+          "color": "半熟"
+        },
+        {
+          "id": "Apple_010",
+          "center_m": [
+            0.20499999821186066,
+            0.0820000022649765,
+            0.7300000190734863
+          ],
+          "present": false
+        },
+        {
+          "id": "Apple_015",
+          "center_m": [
+            0.1899999976158142,
+            0.0430000014603138,
+            0.9229999780654907
+          ],
+          "present": true,
+          "diameter_mm": 62,
+          "ripeness_score": 1,
+          "color": "半熟"
+        }
+      ]
+    },
+    {
+      "id": "L2-C",
+      "layout": 2,
+      "variant": "C",
+      "present_fruit": 4,
+      "slots": [
+        {
+          "id": "Apple_001",
+          "center_m": [
+            0.06700000166893005,
+            -0.1770000010728836,
+            0.6830000281333923
+          ],
+          "present": true,
+          "diameter_mm": 62,
+          "ripeness_score": 2,
+          "color": "熟红"
+        },
+        {
+          "id": "Apple_002",
+          "center_m": [
+            -0.16300000250339508,
+            -0.12700000405311584,
+            0.5602986216545105
+          ],
+          "present": true,
+          "diameter_mm": 50,
+          "ripeness_score": 2,
+          "color": "熟红"
+        },
+        {
+          "id": "Apple_008",
+          "center_m": [
+            0.023000000044703484,
+            -0.0820000022649765,
+            0.9380000233650208
+          ],
+          "present": true,
+          "diameter_mm": 58,
+          "ripeness_score": 2,
+          "color": "熟红"
+        },
+        {
+          "id": "Apple_010",
+          "center_m": [
+            0.20499999821186066,
+            0.0820000022649765,
+            0.7300000190734863
+          ],
+          "present": true,
+          "diameter_mm": 62,
+          "ripeness_score": 0,
+          "color": "青"
+        },
+        {
+          "id": "Apple_015",
+          "center_m": [
+            0.1899999976158142,
+            0.0430000014603138,
+            0.9229999780654907
+          ],
+          "present": false
+        }
+      ]
+    },
+    {
+      "id": "L3-A",
+      "layout": 3,
+      "variant": "A",
+      "present_fruit": 5,
+      "slots": [
+        {
+          "id": "Apple_003",
+          "center_m": [
+            0.1599999964237213,
+            -0.13300000131130219,
+            0.827495276927948
+          ],
+          "present": true,
+          "diameter_mm": 50,
+          "ripeness_score": 1,
+          "color": "半熟"
+        },
+        {
+          "id": "Apple_004",
+          "center_m": [
+            -0.1120000034570694,
+            -0.12700000405311584,
+            0.9032957553863525
+          ],
+          "present": true,
+          "diameter_mm": 58,
+          "ripeness_score": 1,
+          "color": "半熟"
+        },
+        {
+          "id": "Apple_005",
+          "center_m": [
+            -0.041999999433755875,
+            -0.1599999964237213,
+            0.4560000002384186
+          ],
+          "present": true,
+          "diameter_mm": 62,
+          "ripeness_score": 2,
+          "color": "熟红"
+        },
+        {
+          "id": "Apple_007",
+          "center_m": [
+            -0.22499999403953552,
+            -0.032999999821186066,
+            0.7390000224113464
+          ],
+          "present": true,
+          "diameter_mm": 50,
+          "ripeness_score": 2,
+          "color": "熟红"
+        },
+        {
+          "id": "Apple_010",
+          "center_m": [
+            0.20499999821186066,
+            0.0820000022649765,
+            0.7300000190734863
+          ],
+          "present": true,
+          "diameter_mm": 58,
+          "ripeness_score": 2,
+          "color": "熟红"
+        }
+      ]
+    },
+    {
+      "id": "L3-B",
+      "layout": 3,
+      "variant": "B",
+      "present_fruit": 4,
+      "slots": [
+        {
+          "id": "Apple_003",
+          "center_m": [
+            0.1599999964237213,
+            -0.13300000131130219,
+            0.827495276927948
+          ],
+          "present": true,
+          "diameter_mm": 58,
+          "ripeness_score": 0,
+          "color": "青"
+        },
+        {
+          "id": "Apple_004",
+          "center_m": [
+            -0.1120000034570694,
+            -0.12700000405311584,
+            0.9032957553863525
+          ],
+          "present": true,
+          "diameter_mm": 62,
+          "ripeness_score": 0,
+          "color": "青"
+        },
+        {
+          "id": "Apple_005",
+          "center_m": [
+            -0.041999999433755875,
+            -0.1599999964237213,
+            0.4560000002384186
+          ],
+          "present": true,
+          "diameter_mm": 50,
+          "ripeness_score": 0,
+          "color": "青"
+        },
+        {
+          "id": "Apple_007",
+          "center_m": [
+            -0.22499999403953552,
+            -0.032999999821186066,
+            0.7390000224113464
+          ],
+          "present": true,
+          "diameter_mm": 58,
+          "ripeness_score": 1,
+          "color": "半熟"
+        },
+        {
+          "id": "Apple_010",
+          "center_m": [
+            0.20499999821186066,
+            0.0820000022649765,
+            0.7300000190734863
+          ],
+          "present": false
+        }
+      ]
+    },
+    {
+      "id": "L3-C",
+      "layout": 3,
+      "variant": "C",
+      "present_fruit": 4,
+      "slots": [
+        {
+          "id": "Apple_003",
+          "center_m": [
+            0.1599999964237213,
+            -0.13300000131130219,
+            0.827495276927948
+          ],
+          "present": false
+        },
+        {
+          "id": "Apple_004",
+          "center_m": [
+            -0.1120000034570694,
+            -0.12700000405311584,
+            0.9032957553863525
+          ],
+          "present": true,
+          "diameter_mm": 50,
+          "ripeness_score": 1,
+          "color": "半熟"
+        },
+        {
+          "id": "Apple_005",
+          "center_m": [
+            -0.041999999433755875,
+            -0.1599999964237213,
+            0.4560000002384186
+          ],
+          "present": true,
+          "diameter_mm": 58,
+          "ripeness_score": 2,
+          "color": "熟红"
+        },
+        {
+          "id": "Apple_007",
+          "center_m": [
+            -0.22499999403953552,
+            -0.032999999821186066,
+            0.7390000224113464
+          ],
+          "present": true,
+          "diameter_mm": 62,
+          "ripeness_score": 1,
+          "color": "半熟"
+        },
+        {
+          "id": "Apple_010",
+          "center_m": [
+            0.20499999821186066,
+            0.0820000022649765,
+            0.7300000190734863
+          ],
+          "present": true,
+          "diameter_mm": 50,
+          "ripeness_score": 2,
+          "color": "熟红"
+        }
+      ]
+    },
+    {
+      "id": "L4-A",
+      "layout": 4,
+      "variant": "A",
+      "present_fruit": 5,
+      "slots": [
+        {
+          "id": "Apple_001",
+          "center_m": [
+            0.06700000166893005,
+            -0.1770000010728836,
+            0.6830000281333923
+          ],
+          "present": true,
+          "diameter_mm": 50,
+          "ripeness_score": 0,
+          "color": "青"
+        },
+        {
+          "id": "Apple_003",
+          "center_m": [
+            0.1599999964237213,
+            -0.13300000131130219,
+            0.827495276927948
+          ],
+          "present": true,
+          "diameter_mm": 58,
+          "ripeness_score": 0,
+          "color": "青"
+        },
+        {
+          "id": "Apple_008",
+          "center_m": [
+            0.023000000044703484,
+            -0.0820000022649765,
+            0.9380000233650208
+          ],
+          "present": true,
+          "diameter_mm": 62,
+          "ripeness_score": 2,
+          "color": "熟红"
+        },
+        {
+          "id": "Apple_010",
+          "center_m": [
+            0.20499999821186066,
+            0.0820000022649765,
+            0.7300000190734863
+          ],
+          "present": true,
+          "diameter_mm": 50,
+          "ripeness_score": 1,
+          "color": "半熟"
+        },
+        {
+          "id": "Apple_015",
+          "center_m": [
+            0.1899999976158142,
+            0.0430000014603138,
+            0.9229999780654907
+          ],
+          "present": true,
+          "diameter_mm": 58,
+          "ripeness_score": 1,
+          "color": "半熟"
+        }
+      ]
+    },
+    {
+      "id": "L4-B",
+      "layout": 4,
+      "variant": "B",
+      "present_fruit": 4,
+      "slots": [
+        {
+          "id": "Apple_001",
+          "center_m": [
+            0.06700000166893005,
+            -0.1770000010728836,
+            0.6830000281333923
+          ],
+          "present": false
+        },
+        {
+          "id": "Apple_003",
+          "center_m": [
+            0.1599999964237213,
+            -0.13300000131130219,
+            0.827495276927948
+          ],
+          "present": true,
+          "diameter_mm": 62,
+          "ripeness_score": 0,
+          "color": "青"
+        },
+        {
+          "id": "Apple_008",
+          "center_m": [
+            0.023000000044703484,
+            -0.0820000022649765,
+            0.9380000233650208
+          ],
+          "present": true,
+          "diameter_mm": 50,
+          "ripeness_score": 2,
+          "color": "熟红"
+        },
+        {
+          "id": "Apple_010",
+          "center_m": [
+            0.20499999821186066,
+            0.0820000022649765,
+            0.7300000190734863
+          ],
+          "present": true,
+          "diameter_mm": 58,
+          "ripeness_score": 2,
+          "color": "熟红"
+        },
+        {
+          "id": "Apple_015",
+          "center_m": [
+            0.1899999976158142,
+            0.0430000014603138,
+            0.9229999780654907
+          ],
+          "present": true,
+          "diameter_mm": 62,
+          "ripeness_score": 1,
+          "color": "半熟"
+        }
+      ]
+    },
+    {
+      "id": "L4-C",
+      "layout": 4,
+      "variant": "C",
+      "present_fruit": 4,
+      "slots": [
+        {
+          "id": "Apple_001",
+          "center_m": [
+            0.06700000166893005,
+            -0.1770000010728836,
+            0.6830000281333923
+          ],
+          "present": true,
+          "diameter_mm": 62,
+          "ripeness_score": 2,
+          "color": "熟红"
+        },
+        {
+          "id": "Apple_003",
+          "center_m": [
+            0.1599999964237213,
+            -0.13300000131130219,
+            0.827495276927948
+          ],
+          "present": false
+        },
+        {
+          "id": "Apple_008",
+          "center_m": [
+            0.023000000044703484,
+            -0.0820000022649765,
+            0.9380000233650208
+          ],
+          "present": true,
+          "diameter_mm": 58,
+          "ripeness_score": 0,
+          "color": "青"
+        },
+        {
+          "id": "Apple_010",
+          "center_m": [
+            0.20499999821186066,
+            0.0820000022649765,
+            0.7300000190734863
+          ],
+          "present": true,
+          "diameter_mm": 62,
+          "ripeness_score": 0,
+          "color": "青"
+        },
+        {
+          "id": "Apple_015",
+          "center_m": [
+            0.1899999976158142,
+            0.0430000014603138,
+            0.9229999780654907
+          ],
+          "present": true,
+          "diameter_mm": 50,
+          "ripeness_score": 0,
+          "color": "青"
+        }
+      ]
+    },
+    {
+      "id": "L5-A",
+      "layout": 5,
+      "variant": "A",
+      "present_fruit": 4,
+      "slots": [
+        {
+          "id": "Apple_002",
+          "center_m": [
+            -0.16300000250339508,
+            -0.12700000405311584,
+            0.5602986216545105
+          ],
+          "present": true,
+          "diameter_mm": 50,
+          "ripeness_score": 2,
+          "color": "熟红"
+        },
+        {
+          "id": "Apple_004",
+          "center_m": [
+            -0.1120000034570694,
+            -0.12700000405311584,
+            0.9032957553863525
+          ],
+          "present": true,
+          "diameter_mm": 58,
+          "ripeness_score": 0,
+          "color": "青"
+        },
+        {
+          "id": "Apple_005",
+          "center_m": [
+            -0.041999999433755875,
+            -0.1599999964237213,
+            0.4560000002384186
+          ],
+          "present": true,
+          "diameter_mm": 62,
+          "ripeness_score": 0,
+          "color": "青"
+        },
+        {
+          "id": "Apple_007",
+          "center_m": [
+            -0.22499999403953552,
+            -0.032999999821186066,
+            0.7390000224113464
+          ],
+          "present": true,
+          "diameter_mm": 50,
+          "ripeness_score": 0,
+          "color": "青"
+        }
+      ]
+    },
+    {
+      "id": "L5-B",
+      "layout": 5,
+      "variant": "B",
+      "present_fruit": 3,
+      "slots": [
+        {
+          "id": "Apple_002",
+          "center_m": [
+            -0.16300000250339508,
+            -0.12700000405311584,
+            0.5602986216545105
+          ],
+          "present": true,
+          "diameter_mm": 58,
+          "ripeness_score": 1,
+          "color": "半熟"
+        },
+        {
+          "id": "Apple_004",
+          "center_m": [
+            -0.1120000034570694,
+            -0.12700000405311584,
+            0.9032957553863525
+          ],
+          "present": true,
+          "diameter_mm": 62,
+          "ripeness_score": 1,
+          "color": "半熟"
+        },
+        {
+          "id": "Apple_005",
+          "center_m": [
+            -0.041999999433755875,
+            -0.1599999964237213,
+            0.4560000002384186
+          ],
+          "present": true,
+          "diameter_mm": 50,
+          "ripeness_score": 1,
+          "color": "半熟"
+        },
+        {
+          "id": "Apple_007",
+          "center_m": [
+            -0.22499999403953552,
+            -0.032999999821186066,
+            0.7390000224113464
+          ],
+          "present": false
+        }
+      ]
+    },
+    {
+      "id": "L5-C",
+      "layout": 5,
+      "variant": "C",
+      "present_fruit": 3,
+      "slots": [
+        {
+          "id": "Apple_002",
+          "center_m": [
+            -0.16300000250339508,
+            -0.12700000405311584,
+            0.5602986216545105
+          ],
+          "present": false
+        },
+        {
+          "id": "Apple_004",
+          "center_m": [
+            -0.1120000034570694,
+            -0.12700000405311584,
+            0.9032957553863525
+          ],
+          "present": true,
+          "diameter_mm": 50,
+          "ripeness_score": 2,
+          "color": "熟红"
+        },
+        {
+          "id": "Apple_005",
+          "center_m": [
+            -0.041999999433755875,
+            -0.1599999964237213,
+            0.4560000002384186
+          ],
+          "present": true,
+          "diameter_mm": 58,
+          "ripeness_score": 2,
+          "color": "熟红"
+        },
+        {
+          "id": "Apple_007",
+          "center_m": [
+            -0.22499999403953552,
+            -0.032999999821186066,
+            0.7390000224113464
+          ],
+          "present": true,
+          "diameter_mm": 62,
+          "ripeness_score": 2,
+          "color": "熟红"
+        }
+      ]
+    }
+  ],
+  "trajectory_count": 9,
+  "trajectory_key": "slot.id",
+  "trajectory_targets": [
+    {
+      "id": "Apple_001",
+      "target_center_m": [
+        0.06700000166893005,
+        -0.1770000010728836,
+        0.6830000281333923
+      ]
+    },
+    {
+      "id": "Apple_002",
+      "target_center_m": [
+        -0.16300000250339508,
+        -0.12700000405311584,
+        0.5602986216545105
+      ]
+    },
+    {
+      "id": "Apple_003",
+      "target_center_m": [
+        0.1599999964237213,
+        -0.13300000131130219,
+        0.827495276927948
+      ]
+    },
+    {
+      "id": "Apple_004",
+      "target_center_m": [
+        -0.1120000034570694,
+        -0.12700000405311584,
+        0.9032957553863525
+      ]
+    },
+    {
+      "id": "Apple_005",
+      "target_center_m": [
+        -0.041999999433755875,
+        -0.1599999964237213,
+        0.4560000002384186
+      ]
+    },
+    {
+      "id": "Apple_007",
+      "target_center_m": [
+        -0.22499999403953552,
+        -0.032999999821186066,
+        0.7390000224113464
+      ]
+    },
+    {
+      "id": "Apple_008",
+      "target_center_m": [
+        0.023000000044703484,
+        -0.0820000022649765,
+        0.9380000233650208
+      ]
+    },
+    {
+      "id": "Apple_010",
+      "target_center_m": [
+        0.20499999821186066,
+        0.0820000022649765,
+        0.7300000190734863
+      ]
+    },
+    {
+      "id": "Apple_015",
+      "target_center_m": [
+        0.1899999976158142,
+        0.0430000014603138,
+        0.9229999780654907
+      ]
+    }
+  ]
+}

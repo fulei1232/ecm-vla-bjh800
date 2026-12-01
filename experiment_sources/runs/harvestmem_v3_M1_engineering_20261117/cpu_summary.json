@@ -1,0 +1,226 @@
+{
+  "episodes": 200,
+  "expected_events": 1294,
+  "triggers": 1294,
+  "complete_episodes": 200,
+  "lag_histogram": {
+    "4": 945,
+    "3": 322,
+    "5": 27
+  },
+  "previous_four_misses": {
+    "106": {
+      "episode": 106,
+      "split": "train",
+      "events": 6,
+      "triggers": [
+        192,
+        335,
+        499,
+        664,
+        808,
+        973
+      ],
+      "pairs": [
+        {
+          "entry": 189,
+          "trigger": 192,
+          "lag": 3,
+          "matches": 1
+        },
+        {
+          "entry": 332,
+          "trigger": 335,
+          "lag": 3,
+          "matches": 1
+        },
+        {
+          "entry": 496,
+          "trigger": 499,
+          "lag": 3,
+          "matches": 1
+        },
+        {
+          "entry": 661,
+          "trigger": 664,
+          "lag": 3,
+          "matches": 1
+        },
+        {
+          "entry": 805,
+          "trigger": 808,
+          "lag": 3,
+          "matches": 1
+        },
+        {
+          "entry": 970,
+          "trigger": 973,
+          "lag": 3,
+          "matches": 1
+        }
+      ],
+      "complete": true
+    },
+    "155": {
+      "episode": 155,
+      "split": "train",
+      "events": 8,
+      "triggers": [
+        172,
+        314,
+        457,
+        601,
+        744,
+        887,
+        1030,
+        1173
+      ],
+      "pairs": [
+        {
+          "entry": 167,
+          "trigger": 172,
+          "lag": 5,
+          "matches": 1
+        },
+        {
+          "entry": 311,
+          "trigger": 314,
+          "lag": 3,
+          "matches": 1
+        },
+        {
+          "entry": 454,
+          "trigger": 457,
+          "lag": 3,
+          "matches": 1
+        },
+        {
+          "entry": 598,
+          "trigger": 601,
+          "lag": 3,
+          "matches": 1
+        },
+        {
+          "entry": 741,
+          "trigger": 744,
+          "lag": 3,
+          "matches": 1
+        },
+        {
+          "entry": 884,
+          "trigger": 887,
+          "lag": 3,
+          "matches": 1
+        },
+        {
+          "entry": 1027,
+          "trigger": 1030,
+          "lag": 3,
+          "matches": 1
+        },
+        {
+          "entry": 1170,
+          "trigger": 1173,
+          "lag": 3,
+          "matches": 1
+        }
+      ],
+      "complete": true
+    },
+    "185": {
+      "episode": 185,
+      "split": "train",
+      "events": 3,
+      "triggers": [
+        160,
+        289,
+        423
+      ],
+      "pairs": [
+        {
+          "entry": 156,
+          "trigger": 160,
+          "lag": 4,
+          "matches": 1
+        },
+        {
+          "entry": 286,
+          "trigger": 289,
+          "lag": 3,
+          "matches": 1
+        },
+        {
+          "entry": 420,
+          "trigger": 423,
+          "lag": 3,
+          "matches": 1
+        }
+      ],
+      "complete": true
+    },
+    "191": {
+      "episode": 191,
+      "split": "train",
+      "events": 6,
+      "triggers": [
+        170,
+        313,
+        453,
+        593,
+        735,
+        877
+      ],
+      "pairs": [
+        {
+          "entry": 167,
+          "trigger": 170,
+          "lag": 3,
+          "matches": 1
+        },
+        {
+          "entry": 309,
+          "trigger": 313,
+          "lag": 4,
+          "matches": 1
+        },
+        {
+          "entry": 450,
+          "trigger": 453,
+          "lag": 3,
+          "matches": 1
+        },
+        {
+          "entry": 590,
+          "trigger": 593,
+          "lag": 3,
+          "matches": 1
+        },
+        {
+          "entry": 732,
+          "trigger": 735,
+          "lag": 3,
+          "matches": 1
+        },
+        {
+          "entry": 874,
+          "trigger": 877,
+          "lag": 3,
+          "matches": 1
+        }
+      ],
+      "complete": true
+    }
+  },
+  "by_split": {
+    "train": {
+      "episodes": 160,
+      "events": 1040,
+      "complete": true
+    },
+    "holdout": {
+      "episodes": 40,
+      "events": 254,
+      "complete": true
+    }
+  }
+}

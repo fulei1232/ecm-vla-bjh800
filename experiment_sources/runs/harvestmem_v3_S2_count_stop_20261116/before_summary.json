@@ -1,0 +1,61 @@
+{
+  "rows": [
+    {
+      "stage": "before",
+      "policy_seed": 7,
+      "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_single_balanced_20261116/ckpt/mme_vla_suite/k0_count_balanced/399",
+      "outcome": "success",
+      "reason": "finish_signal",
+      "steps": 330,
+      "n_in_basket": 2,
+      "wall_s": 113.7,
+      "max_finish_streak": 40,
+      "rest_error_at_second_basket": 0.018170441055297637
+    },
+    {
+      "stage": "before",
+      "policy_seed": 17,
+      "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_single_balanced_20261116/ckpt/mme_vla_suite/k0_count_balanced/399",
+      "outcome": "fail",
+      "reason": "overpick",
+      "steps": 469,
+      "n_in_basket": 2,
+      "wall_s": 117.6,
+      "max_finish_streak": 11,
+      "rest_error_at_second_basket": 0.08755195083618172
+    },
+    {
+      "stage": "before",
+      "policy_seed": 37,
+      "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_single_balanced_20261116/ckpt/mme_vla_suite/k0_count_balanced/399",
+      "outcome": "fail",
+      "reason": "overpick",
+      "steps": 436,
+      "n_in_basket": 2,
+      "wall_s": 114.8,
+      "max_finish_streak": 11,
+      "rest_error_at_second_basket": 0.0930024395942688
+    },
+    {
+      "stage": "before",
+      "policy_seed": 47,
+      "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_single_balanced_20261116/ckpt/mme_vla_suite/k0_count_balanced/399",
+      "outcome": "fail",
+      "reason": "overpick",
+      "steps": 565,
+      "n_in_basket": 2,
+      "wall_s": 122.4,
+      "max_finish_streak": 12,
+      "rest_error_at_second_basket": 0.04798650684356698
+    }
+  ],
+  "successes": 1,
+  "trials": 4,
+  "scene_and_termination_unchanged": true,
+  "policy_seeds_predeclared": [
+    7,
+    17,
+    37,
+    47
+  ]
+}

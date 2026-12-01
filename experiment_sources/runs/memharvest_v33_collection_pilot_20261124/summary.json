@@ -1,0 +1,867 @@
+{
+  "server": "bjl20",
+  "run_path": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_collection_pilot_20261124",
+  "scenes": 15,
+  "target_instances": 65,
+  "unique_arm_paths": 9,
+  "identical_arm_commands_verified": true,
+  "trials": 130,
+  "successes": 130,
+  "configurations_passing_both": 65,
+  "reduced_friction_scale": 0.9,
+  "stats": {
+    "color": {
+      "半熟": {
+        "total": 40,
+        "success": 40,
+        "detached_target": 40,
+        "held_at_release": 40,
+        "in_basket": 40,
+        "at_rest": 40
+      },
+      "熟红": {
+        "total": 50,
+        "success": 50,
+        "detached_target": 50,
+        "held_at_release": 50,
+        "in_basket": 50,
+        "at_rest": 50
+      },
+      "青": {
+        "total": 40,
+        "success": 40,
+        "detached_target": 40,
+        "held_at_release": 40,
+        "in_basket": 40,
+        "at_rest": 40
+      }
+    },
+    "color_condition": {
+      "半熟/nominal": {
+        "total": 20,
+        "success": 20,
+        "detached_target": 20,
+        "held_at_release": 20,
+        "in_basket": 20,
+        "at_rest": 20
+      },
+      "半熟/reduced_friction": {
+        "total": 20,
+        "success": 20,
+        "detached_target": 20,
+        "held_at_release": 20,
+        "in_basket": 20,
+        "at_rest": 20
+      },
+      "熟红/nominal": {
+        "total": 25,
+        "success": 25,
+        "detached_target": 25,
+        "held_at_release": 25,
+        "in_basket": 25,
+        "at_rest": 25
+      },
+      "熟红/reduced_friction": {
+        "total": 25,
+        "success": 25,
+        "detached_target": 25,
+        "held_at_release": 25,
+        "in_basket": 25,
+        "at_rest": 25
+      },
+      "青/nominal": {
+        "total": 20,
+        "success": 20,
+        "detached_target": 20,
+        "held_at_release": 20,
+        "in_basket": 20,
+        "at_rest": 20
+      },
+      "青/reduced_friction": {
+        "total": 20,
+        "success": 20,
+        "detached_target": 20,
+        "held_at_release": 20,
+        "in_basket": 20,
+        "at_rest": 20
+      }
+    },
+    "condition": {
+      "nominal": {
+        "total": 65,
+        "success": 65,
+        "detached_target": 65,
+        "held_at_release": 65,
+        "in_basket": 65,
+        "at_rest": 65
+      },
+      "reduced_friction": {
+        "total": 65,
+        "success": 65,
+        "detached_target": 65,
+        "held_at_release": 65,
+        "in_basket": 65,
+        "at_rest": 65
+      }
+    },
+    "diameter_color": {
+      "50/半熟": {
+        "total": 14,
+        "success": 14,
+        "detached_target": 14,
+        "held_at_release": 14,
+        "in_basket": 14,
+        "at_rest": 14
+      },
+      "50/熟红": {
+        "total": 18,
+        "success": 18,
+        "detached_target": 18,
+        "held_at_release": 18,
+        "in_basket": 18,
+        "at_rest": 18
+      },
+      "50/青": {
+        "total": 14,
+        "success": 14,
+        "detached_target": 14,
+        "held_at_release": 14,
+        "in_basket": 14,
+        "at_rest": 14
+      },
+      "58/半熟": {
+        "total": 14,
+        "success": 14,
+        "detached_target": 14,
+        "held_at_release": 14,
+        "in_basket": 14,
+        "at_rest": 14
+      },
+      "58/熟红": {
+        "total": 16,
+        "success": 16,
+        "detached_target": 16,
+        "held_at_release": 16,
+        "in_basket": 16,
+        "at_rest": 16
+      },
+      "58/青": {
+        "total": 12,
+        "success": 12,
+        "detached_target": 12,
+        "held_at_release": 12,
+        "in_basket": 12,
+        "at_rest": 12
+      },
+      "62/半熟": {
+        "total": 12,
+        "success": 12,
+        "detached_target": 12,
+        "held_at_release": 12,
+        "in_basket": 12,
+        "at_rest": 12
+      },
+      "62/熟红": {
+        "total": 16,
+        "success": 16,
+        "detached_target": 16,
+        "held_at_release": 16,
+        "in_basket": 16,
+        "at_rest": 16
+      },
+      "62/青": {
+        "total": 14,
+        "success": 14,
+        "detached_target": 14,
+        "held_at_release": 14,
+        "in_basket": 14,
+        "at_rest": 14
+      }
+    },
+    "diameter_condition": {
+      "50/nominal": {
+        "total": 23,
+        "success": 23,
+        "detached_target": 23,
+        "held_at_release": 23,
+        "in_basket": 23,
+        "at_rest": 23
+      },
+      "50/reduced_friction": {
+        "total": 23,
+        "success": 23,
+        "detached_target": 23,
+        "held_at_release": 23,
+        "in_basket": 23,
+        "at_rest": 23
+      },
+      "58/nominal": {
+        "total": 21,
+        "success": 21,
+        "detached_target": 21,
+        "held_at_release": 21,
+        "in_basket": 21,
+        "at_rest": 21
+      },
+      "58/reduced_friction": {
+        "total": 21,
+        "success": 21,
+        "detached_target": 21,
+        "held_at_release": 21,
+        "in_basket": 21,
+        "at_rest": 21
+      },
+      "62/nominal": {
+        "total": 21,
+        "success": 21,
+        "detached_target": 21,
+        "held_at_release": 21,
+        "in_basket": 21,
+        "at_rest": 21
+      },
+      "62/reduced_friction": {
+        "total": 21,
+        "success": 21,
+        "detached_target": 21,
+        "held_at_release": 21,
+        "in_basket": 21,
+        "at_rest": 21
+      }
+    },
+    "diameter_mm": {
+      "50": {
+        "total": 46,
+        "success": 46,
+        "detached_target": 46,
+        "held_at_release": 46,
+        "in_basket": 46,
+        "at_rest": 46
+      },
+      "58": {
+        "total": 42,
+        "success": 42,
+        "detached_target": 42,
+        "held_at_release": 42,
+        "in_basket": 42,
+        "at_rest": 42
+      },
+      "62": {
+        "total": 42,
+        "success": 42,
+        "detached_target": 42,
+        "held_at_release": 42,
+        "in_basket": 42,
+        "at_rest": 42
+      }
+    },
+    "scene": {
+      "L1-A": {
+        "total": 12,
+        "success": 12,
+        "detached_target": 12,
+        "held_at_release": 12,
+        "in_basket": 12,
+        "at_rest": 12
+      },
+      "L1-B": {
+        "total": 10,
+        "success": 10,
+        "detached_target": 10,
+        "held_at_release": 10,
+        "in_basket": 10,
+        "at_rest": 10
+      },
+      "L1-C": {
+        "total": 10,
+        "success": 10,
+        "detached_target": 10,
+        "held_at_release": 10,
+        "in_basket": 10,
+        "at_rest": 10
+      },
+      "L2-A": {
+        "total": 10,
+        "success": 10,
+        "detached_target": 10,
+        "held_at_release": 10,
+        "in_basket": 10,
+        "at_rest": 10
+      },
+      "L2-B": {
+        "total": 8,
+        "success": 8,
+        "detached_target": 8,
+        "held_at_release": 8,
+        "in_basket": 8,
+        "at_rest": 8
+      },
+      "L2-C": {
+        "total": 8,
+        "success": 8,
+        "detached_target": 8,
+        "held_at_release": 8,
+        "in_basket": 8,
+        "at_rest": 8
+      },
+      "L3-A": {
+        "total": 10,
+        "success": 10,
+        "detached_target": 10,
+        "held_at_release": 10,
+        "in_basket": 10,
+        "at_rest": 10
+      },
+      "L3-B": {
+        "total": 8,
+        "success": 8,
+        "detached_target": 8,
+        "held_at_release": 8,
+        "in_basket": 8,
+        "at_rest": 8
+      },
+      "L3-C": {
+        "total": 8,
+        "success": 8,
+        "detached_target": 8,
+        "held_at_release": 8,
+        "in_basket": 8,
+        "at_rest": 8
+      },
+      "L4-A": {
+        "total": 10,
+        "success": 10,
+        "detached_target": 10,
+        "held_at_release": 10,
+        "in_basket": 10,
+        "at_rest": 10
+      },
+      "L4-B": {
+        "total": 8,
+        "success": 8,
+        "detached_target": 8,
+        "held_at_release": 8,
+        "in_basket": 8,
+        "at_rest": 8
+      },
+      "L4-C": {
+        "total": 8,
+        "success": 8,
+        "detached_target": 8,
+        "held_at_release": 8,
+        "in_basket": 8,
+        "at_rest": 8
+      },
+      "L5-A": {
+        "total": 8,
+        "success": 8,
+        "detached_target": 8,
+        "held_at_release": 8,
+        "in_basket": 8,
+        "at_rest": 8
+      },
+      "L5-B": {
+        "total": 6,
+        "success": 6,
+        "detached_target": 6,
+        "held_at_release": 6,
+        "in_basket": 6,
+        "at_rest": 6
+      },
+      "L5-C": {
+        "total": 6,
+        "success": 6,
+        "detached_target": 6,
+        "held_at_release": 6,
+        "in_basket": 6,
+        "at_rest": 6
+      }
+    },
+    "trajectory": {
+      "Apple_001": {
+        "total": 16,
+        "success": 16,
+        "detached_target": 16,
+        "held_at_release": 16,
+        "in_basket": 16,
+        "at_rest": 16
+      },
+      "Apple_002": {
+        "total": 14,
+        "success": 14,
+        "detached_target": 14,
+        "held_at_release": 14,
+        "in_basket": 14,
+        "at_rest": 14
+      },
+      "Apple_003": {
+        "total": 12,
+        "success": 12,
+        "detached_target": 12,
+        "held_at_release": 12,
+        "in_basket": 12,
+        "at_rest": 12
+      },
+      "Apple_004": {
+        "total": 18,
+        "success": 18,
+        "detached_target": 18,
+        "held_at_release": 18,
+        "in_basket": 18,
+        "at_rest": 18
+      },
+      "Apple_005": {
+        "total": 18,
+        "success": 18,
+        "detached_target": 18,
+        "held_at_release": 18,
+        "in_basket": 18,
+        "at_rest": 18
+      },
+      "Apple_007": {
+        "total": 16,
+        "success": 16,
+        "detached_target": 16,
+        "held_at_release": 16,
+        "in_basket": 16,
+        "at_rest": 16
+      },
+      "Apple_008": {
+        "total": 12,
+        "success": 12,
+        "detached_target": 12,
+        "held_at_release": 12,
+        "in_basket": 12,
+        "at_rest": 12
+      },
+      "Apple_010": {
+        "total": 14,
+        "success": 14,
+        "detached_target": 14,
+        "held_at_release": 14,
+        "in_basket": 14,
+        "at_rest": 14
+      },
+      "Apple_015": {
+        "total": 10,
+        "success": 10,
+        "detached_target": 10,
+        "held_at_release": 10,
+        "in_basket": 10,
+        "at_rest": 10
+      }
+    }
+  },
+  "failure_counts": {},
+  "failures": [],
+  "sensor_examples": 9,
+  "sensor_frames": 1520,
+  "sensor_bytes": 1310180264,
+  "sensor_details": [
+    {
+      "target": "Apple_001",
+      "route": [
+        "rest",
+        "Apple_001"
+      ],
+      "success": true,
+      "detached": [
+        "Apple_001"
+      ],
+      "held_at_release": true,
+      "basket_confirmed_gt": true,
+      "release_normals_n": [
+        11.737565482026236,
+        11.6062793492815
+      ],
+      "release_xyz_m": [
+        -0.060961672446817126,
+        -0.7549317141120773,
+        0.8004368756281098
+      ],
+      "fruit_xyz_m": [
+        -0.05419599150539791,
+        -0.7537175525551517,
+        0.4988109170732342
+      ],
+      "hard_contacts": [],
+      "rest_error_rad": 1.4055423491754482e-13,
+      "simulation_s": 14.13800000000139,
+      "wall_s": 9.194,
+      "scene": "L1-A",
+      "layout": 1,
+      "trajectory_id": "Apple_001",
+      "diameter_mm": 50,
+      "color": "半熟",
+      "ripeness_score": 1,
+      "condition": "nominal",
+      "pad_friction_scale": 1.0,
+      "samples": 143,
+      "sample_hz": 10,
+      "trajectory_file": "trials/L1-A/Apple_001-nominal.npz",
+      "sensor_file": "sensor-examples/L1-A-Apple_001.npz",
+      "sensor_wall_s": 11.401033818721771,
+      "sensor_bytes": 119683212
+    },
+    {
+      "target": "Apple_002",
+      "route": [
+        "rest",
+        "Apple_002"
+      ],
+      "success": true,
+      "detached": [
+        "Apple_002"
+      ],
+      "held_at_release": true,
+      "basket_confirmed_gt": true,
+      "release_normals_n": [
+        11.813946197175474,
+        11.633181571182137
+      ],
+      "release_xyz_m": [
+        -0.059232232495750374,
+        -0.755255336991527,
+        0.8002032096575079
+      ],
+      "fruit_xyz_m": [
+        -0.1062990161245818,
+        -0.7408744683874582,
+        0.5002487280693583
+      ],
+      "hard_contacts": [],
+      "rest_error_rad": 3.9035441545820504e-13,
+      "simulation_s": 14.188000000001407,
+      "wall_s": 9.17,
+      "scene": "L2-A",
+      "layout": 2,
+      "trajectory_id": "Apple_002",
+      "diameter_mm": 58,
+      "color": "熟红",
+      "ripeness_score": 2,
+      "condition": "nominal",
+      "pad_friction_scale": 1.0,
+      "samples": 143,
+      "sample_hz": 10,
+      "trajectory_file": "trials/L2-A/Apple_002-nominal.npz",
+      "sensor_file": "sensor-examples/L2-A-Apple_002.npz",
+      "sensor_wall_s": 10.88430755212903,
+      "sensor_bytes": 123074576
+    },
+    {
+      "target": "Apple_003",
+      "route": [
+        "rest",
+        "Apple_003"
+      ],
+      "success": true,
+      "detached": [
+        "Apple_003"
+      ],
+      "held_at_release": true,
+      "basket_confirmed_gt": true,
+      "release_normals_n": [
+        11.597009383104362,
+        11.364969853879382
+      ],
+      "release_xyz_m": [
+        -0.05704223677363954,
+        -0.7528722156218426,
+        0.8012048512217272
+      ],
+      "fruit_xyz_m": [
+        -0.048111994885716644,
+        -0.7583368334666855,
+        0.5038908116651245
+      ],
+      "hard_contacts": [],
+      "rest_error_rad": 5.790923296444817e-13,
+      "simulation_s": 20.399999999999572,
+      "wall_s": 12.824,
+      "scene": "L4-B",
+      "layout": 4,
+      "trajectory_id": "Apple_003",
+      "diameter_mm": 62,
+      "color": "青",
+      "ripeness_score": 0,
+      "condition": "nominal",
+      "pad_friction_scale": 1.0,
+      "samples": 205,
+      "sample_hz": 10,
+      "trajectory_file": "trials/L4-B/Apple_003-nominal.npz",
+      "sensor_file": "sensor-examples/L4-B-Apple_003.npz",
+      "sensor_wall_s": 14.75605371966958,
+      "sensor_bytes": 183902407
+    },
+    {
+      "target": "Apple_004",
+      "route": [
+        "rest",
+        "Apple_004"
+      ],
+      "success": true,
+      "detached": [
+        "Apple_004"
+      ],
+      "held_at_release": true,
+      "basket_confirmed_gt": true,
+      "release_normals_n": [
+        11.635654824539662,
+        11.525532437196649
+      ],
+      "release_xyz_m": [
+        -0.05535202951517414,
+        -0.7533060630596133,
+        0.8047884338475494
+      ],
+      "fruit_xyz_m": [
+        0.019863978156144515,
+        -0.7009418533380785,
+        0.49676852401336186
+      ],
+      "hard_contacts": [],
+      "rest_error_rad": 1.1612932837579137e-13,
+      "simulation_s": 11.306000000000445,
+      "wall_s": 7.372,
+      "scene": "L1-A",
+      "layout": 1,
+      "trajectory_id": "Apple_004",
+      "diameter_mm": 50,
+      "color": "熟红",
+      "ripeness_score": 2,
+      "condition": "nominal",
+      "pad_friction_scale": 1.0,
+      "samples": 115,
+      "sample_hz": 10,
+      "trajectory_file": "trials/L1-A/Apple_004-nominal.npz",
+      "sensor_file": "sensor-examples/L1-A-Apple_004.npz",
+      "sensor_wall_s": 9.131302643567324,
+      "sensor_bytes": 102922429
+    },
+    {
+      "target": "Apple_005",
+      "route": [
+        "rest",
+        "Apple_005"
+      ],
+      "success": true,
+      "detached": [
+        "Apple_005"
+      ],
+      "held_at_release": true,
+      "basket_confirmed_gt": true,
+      "release_normals_n": [
+        11.84661055952435,
+        11.622104936293558
+      ],
+      "release_xyz_m": [
+        -0.062189083090133435,
+        -0.7556364858177835,
+        0.7976853352753871
+      ],
+      "fruit_xyz_m": [
+        0.019814343989370157,
+        -0.7247229017343372,
+        0.50459333938286
+      ],
+      "hard_contacts": [],
+      "rest_error_rad": 5.015987625256457e-13,
+      "simulation_s": 14.70400000000158,
+      "wall_s": 9.482,
+      "scene": "L1-B",
+      "layout": 1,
+      "trajectory_id": "Apple_005",
+      "diameter_mm": 62,
+      "color": "青",
+      "ripeness_score": 0,
+      "condition": "nominal",
+      "pad_friction_scale": 1.0,
+      "samples": 149,
+      "sample_hz": 10,
+      "trajectory_file": "trials/L1-B/Apple_005-nominal.npz",
+      "sensor_file": "sensor-examples/L1-B-Apple_005.npz",
+      "sensor_wall_s": 11.159554615616798,
+      "sensor_bytes": 126407033
+    },
+    {
+      "target": "Apple_007",
+      "route": [
+        "rest",
+        "Apple_007"
+      ],
+      "success": true,
+      "detached": [
+        "Apple_007"
+      ],
+      "held_at_release": true,
+      "basket_confirmed_gt": true,
+      "release_normals_n": [
+        11.820172326061693,
+        11.631839989850906
+      ],
+      "release_xyz_m": [
+        -0.05964068480630692,
+        -0.7538788177082484,
+        0.7983058265130304
+      ],
+      "fruit_xyz_m": [
+        -0.0455944684443251,
+        -0.7498741393983834,
+        0.5023230099645786
+      ],
+      "hard_contacts": [],
+      "rest_error_rad": 3.1441516057384433e-13,
+      "simulation_s": 13.102000000001045,
+      "wall_s": 8.491,
+      "scene": "L3-B",
+      "layout": 3,
+      "trajectory_id": "Apple_007",
+      "diameter_mm": 58,
+      "color": "半熟",
+      "ripeness_score": 1,
+      "condition": "nominal",
+      "pad_friction_scale": 1.0,
+      "samples": 133,
+      "sample_hz": 10,
+      "trajectory_file": "trials/L3-B/Apple_007-nominal.npz",
+      "sensor_file": "sensor-examples/L3-B-Apple_007.npz",
+      "sensor_wall_s": 9.778233673423529,
+      "sensor_bytes": 107963627
+    },
+    {
+      "target": "Apple_008",
+      "route": [
+        "rest",
+        "Apple_008"
+      ],
+      "success": true,
+      "detached": [
+        "Apple_008"
+      ],
+      "held_at_release": true,
+      "basket_confirmed_gt": true,
+      "release_normals_n": [
+        11.812258118102594,
+        11.572689974912132
+      ],
+      "release_xyz_m": [
+        -0.058245762975647944,
+        -0.7545971505631024,
+        0.8001745499907361
+      ],
+      "fruit_xyz_m": [
+        -0.07782300520603985,
+        -0.7535670549006952,
+        0.5049992231119962
+      ],
+      "hard_contacts": [],
+      "rest_error_rad": 7.347455976969286e-13,
+      "simulation_s": 20.807999999999346,
+      "wall_s": 13.228,
+      "scene": "L2-A",
+      "layout": 2,
+      "trajectory_id": "Apple_008",
+      "diameter_mm": 62,
+      "color": "熟红",
+      "ripeness_score": 2,
+      "condition": "nominal",
+      "pad_friction_scale": 1.0,
+      "samples": 210,
+      "sample_hz": 10,
+      "trajectory_file": "trials/L2-A/Apple_008-nominal.npz",
+      "sensor_file": "sensor-examples/L2-A-Apple_008.npz",
+      "sensor_wall_s": 14.719651002436876,
+      "sensor_bytes": 182019207
+    },
+    {
+      "target": "Apple_010",
+      "route": [
+        "rest",
+        "Apple_003",
+        "Apple_010"
+      ],
+      "success": true,
+      "detached": [
+        "Apple_010"
+      ],
+      "held_at_release": true,
+      "basket_confirmed_gt": true,
+      "release_normals_n": [
+        10.079126693095535,
+        9.824991860119434
+      ],
+      "release_xyz_m": [
+        -0.05641488186792968,
+        -0.7524820972507251,
+        0.7987816095139985
+      ],
+      "fruit_xyz_m": [
+        -0.027293222123796722,
+        -0.7643102648112678,
+        0.49656561350171574
+      ],
+      "hard_contacts": [],
+      "rest_error_rad": 1.4499512701604544e-13,
+      "simulation_s": 22.545999999998383,
+      "wall_s": 14.533,
+      "scene": "L2-A",
+      "layout": 2,
+      "trajectory_id": "Apple_010",
+      "diameter_mm": 50,
+      "color": "青",
+      "ripeness_score": 0,
+      "condition": "nominal",
+      "pad_friction_scale": 1.0,
+      "samples": 227,
+      "sample_hz": 10,
+      "trajectory_file": "trials/L2-A/Apple_010-nominal.npz",
+      "sensor_file": "sensor-examples/L2-A-Apple_010.npz",
+      "sensor_wall_s": 15.921232391148806,
+      "sensor_bytes": 199205126
+    },
+    {
+      "target": "Apple_015",
+      "route": [
+        "rest",
+        "Apple_015"
+      ],
+      "success": true,
+      "detached": [
+        "Apple_015"
+      ],
+      "held_at_release": true,
+      "basket_confirmed_gt": true,
+      "release_normals_n": [
+        5.834787348952029,
+        5.664638700419813
+      ],
+      "release_xyz_m": [
+        -0.06039751714548629,
+        -0.7551278536085262,
+        0.8004015308795631
+      ],
+      "fruit_xyz_m": [
+        -0.061555400911075815,
+        -0.7537725030483042,
+        0.4994309890777777
+      ],
+      "hard_contacts": [],
+      "rest_error_rad": 8.637535131583718e-14,
+      "simulation_s": 19.318000000000172,
+      "wall_s": 12.478,
+      "scene": "L4-A",
+      "layout": 4,
+      "trajectory_id": "Apple_015",
+      "diameter_mm": 58,
+      "color": "半熟",
+      "ripeness_score": 1,
+      "condition": "nominal",
+      "pad_friction_scale": 1.0,
+      "samples": 195,
+      "sample_hz": 10,
+      "trajectory_file": "trials/L4-A/Apple_015-nominal.npz",
+      "sensor_file": "sensor-examples/L4-A-Apple_015.npz",
+      "sensor_wall_s": 13.467958319932222,
+      "sensor_bytes": 165002647
+    }
+  ]
+}

@@ -1,0 +1,745 @@
+{
+  "generated_utc": "2026-11-02T14:24:53.131688+00:00",
+  "report_only": true,
+  "original_d2_replanning_runs": [
+    {
+      "episode": 0,
+      "pairs": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "first_state_difference_exact": {
+            "state_index": 157,
+            "after_control_steps": 157,
+            "next_control_step_1based": 158,
+            "differences": [
+              {
+                "field": "robot_qpos",
+                "object": "robot",
+                "max_abs_difference": 0.0002460479736328125,
+                "max_index": [
+                  6
+                ],
+                "first_value": -1.2487150430679321,
+                "second_value": -1.248961091041565,
+                "units": "rad"
+              },
+              {
+                "field": "robot_tcp_pose",
+                "object": "robot",
+                "max_abs_difference": 7.140636444091797e-05,
+                "max_index": [
+                  6
+                ],
+                "first_value": -0.5380036234855652,
+                "second_value": -0.5380750298500061,
+                "units": "m_and_quaternion_components"
+              }
+            ]
+          },
+          "first_state_difference_above_1e_6": {
+            "state_index": 157,
+            "after_control_steps": 157,
+            "next_control_step_1based": 158,
+            "differences": [
+              {
+                "field": "robot_qpos",
+                "object": "robot",
+                "max_abs_difference": 0.0002460479736328125,
+                "max_index": [
+                  6
+                ],
+                "first_value": -1.2487150430679321,
+                "second_value": -1.248961091041565,
+                "units": "rad"
+              },
+              {
+                "field": "robot_tcp_pose",
+                "object": "robot",
+                "max_abs_difference": 7.140636444091797e-05,
+                "max_index": [
+                  6
+                ],
+                "first_value": -0.5380036234855652,
+                "second_value": -0.5380750298500061,
+                "units": "m_and_quaternion_components"
+              }
+            ]
+          },
+          "first_action_difference_timestep": 156,
+          "first_action_phase": [
+            "reach",
+            "reach"
+          ],
+          "first_action_pick_index": [
+            1,
+            1
+          ],
+          "first_action_difference_rad": 0.0006264726438096613
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "first_state_difference_exact": {
+            "state_index": 157,
+            "after_control_steps": 157,
+            "next_control_step_1based": 158,
+            "differences": [
+              {
+                "field": "robot_qpos",
+                "object": "robot",
+                "max_abs_difference": 0.0015530148521065712,
+                "max_index": [
+                  2
+                ],
+                "first_value": -0.011659393087029457,
+                "second_value": -0.010106378234922886,
+                "units": "rad"
+              },
+              {
+                "field": "robot_tcp_pose",
+                "object": "robot",
+                "max_abs_difference": 0.001303344964981079,
+                "max_index": [
+                  5
+                ],
+                "first_value": 0.45662856101989746,
+                "second_value": 0.45793190598487854,
+                "units": "m_and_quaternion_components"
+              }
+            ]
+          },
+          "first_state_difference_above_1e_6": {
+            "state_index": 157,
+            "after_control_steps": 157,
+            "next_control_step_1based": 158,
+            "differences": [
+              {
+                "field": "robot_qpos",
+                "object": "robot",
+                "max_abs_difference": 0.0015530148521065712,
+                "max_index": [
+                  2
+                ],
+                "first_value": -0.011659393087029457,
+                "second_value": -0.010106378234922886,
+                "units": "rad"
+              },
+              {
+                "field": "robot_tcp_pose",
+                "object": "robot",
+                "max_abs_difference": 0.001303344964981079,
+                "max_index": [
+                  5
+                ],
+                "first_value": 0.45662856101989746,
+                "second_value": 0.45793190598487854,
+                "units": "m_and_quaternion_components"
+              }
+            ]
+          },
+          "first_action_difference_timestep": 156,
+          "first_action_phase": [
+            "reach",
+            "reach"
+          ],
+          "first_action_pick_index": [
+            1,
+            1
+          ],
+          "first_action_difference_rad": 0.00398777819980585
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "first_state_difference_exact": {
+            "state_index": 157,
+            "after_control_steps": 157,
+            "next_control_step_1based": 158,
+            "differences": [
+              {
+                "field": "robot_qpos",
+                "object": "robot",
+                "max_abs_difference": 0.0016287034377455711,
+                "max_index": [
+                  2
+                ],
+                "first_value": -0.011735081672668457,
+                "second_value": -0.010106378234922886,
+                "units": "rad"
+              },
+              {
+                "field": "robot_tcp_pose",
+                "object": "robot",
+                "max_abs_difference": 0.0012980103492736816,
+                "max_index": [
+                  5
+                ],
+                "first_value": 0.45663389563560486,
+                "second_value": 0.45793190598487854,
+                "units": "m_and_quaternion_components"
+              }
+            ]
+          },
+          "first_state_difference_above_1e_6": {
+            "state_index": 157,
+            "after_control_steps": 157,
+            "next_control_step_1based": 158,
+            "differences": [
+              {
+                "field": "robot_qpos",
+                "object": "robot",
+                "max_abs_difference": 0.0016287034377455711,
+                "max_index": [
+                  2
+                ],
+                "first_value": -0.011735081672668457,
+                "second_value": -0.010106378234922886,
+                "units": "rad"
+              },
+              {
+                "field": "robot_tcp_pose",
+                "object": "robot",
+                "max_abs_difference": 0.0012980103492736816,
+                "max_index": [
+                  5
+                ],
+                "first_value": 0.45663389563560486,
+                "second_value": 0.45793190598487854,
+                "units": "m_and_quaternion_components"
+              }
+            ]
+          },
+          "first_action_difference_timestep": 156,
+          "first_action_phase": [
+            "reach",
+            "reach"
+          ],
+          "first_action_pick_index": [
+            1,
+            1
+          ],
+          "first_action_difference_rad": 0.004182758722805574
+        }
+      ],
+      "note": "D2 sidecars have leaf_push but no leaf pose/velocity; replay below records actual poses"
+    },
+    {
+      "episode": 1,
+      "pairs": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "first_state_difference_exact": {
+            "state_index": 188,
+            "after_control_steps": 188,
+            "next_control_step_1based": 189,
+            "differences": [
+              {
+                "field": "robot_qpos",
+                "object": "robot",
+                "max_abs_difference": 0.001056671142578125,
+                "max_index": [
+                  2
+                ],
+                "first_value": 2.930772066116333,
+                "second_value": 2.931828737258911,
+                "units": "rad"
+              },
+              {
+                "field": "robot_tcp_pose",
+                "object": "robot",
+                "max_abs_difference": 0.00036960840225219727,
+                "max_index": [
+                  5
+                ],
+                "first_value": 0.4610866606235504,
+                "second_value": 0.4607170522212982,
+                "units": "m_and_quaternion_components"
+              }
+            ]
+          },
+          "first_state_difference_above_1e_6": {
+            "state_index": 188,
+            "after_control_steps": 188,
+            "next_control_step_1based": 189,
+            "differences": [
+              {
+                "field": "robot_qpos",
+                "object": "robot",
+                "max_abs_difference": 0.001056671142578125,
+                "max_index": [
+                  2
+                ],
+                "first_value": 2.930772066116333,
+                "second_value": 2.931828737258911,
+                "units": "rad"
+              },
+              {
+                "field": "robot_tcp_pose",
+                "object": "robot",
+                "max_abs_difference": 0.00036960840225219727,
+                "max_index": [
+                  5
+                ],
+                "first_value": 0.4610866606235504,
+                "second_value": 0.4607170522212982,
+                "units": "m_and_quaternion_components"
+              }
+            ]
+          },
+          "first_action_difference_timestep": 187,
+          "first_action_phase": [
+            "reach",
+            "reach"
+          ],
+          "first_action_pick_index": [
+            1,
+            1
+          ],
+          "first_action_difference_rad": 0.0027178659274609274
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "first_state_difference_exact": {
+            "state_index": 188,
+            "after_control_steps": 188,
+            "next_control_step_1based": 189,
+            "differences": [
+              {
+                "field": "robot_qpos",
+                "object": "robot",
+                "max_abs_difference": 0.00029140710830688477,
+                "max_index": [
+                  6
+                ],
+                "first_value": -0.8043289184570312,
+                "second_value": -0.8046203255653381,
+                "units": "rad"
+              },
+              {
+                "field": "robot_tcp_pose",
+                "object": "robot",
+                "max_abs_difference": 0.0001316368579864502,
+                "max_index": [
+                  3
+                ],
+                "first_value": 0.462950199842453,
+                "second_value": 0.46281856298446655,
+                "units": "m_and_quaternion_components"
+              }
+            ]
+          },
+          "first_state_difference_above_1e_6": {
+            "state_index": 188,
+            "after_control_steps": 188,
+            "next_control_step_1based": 189,
+            "differences": [
+              {
+                "field": "robot_qpos",
+                "object": "robot",
+                "max_abs_difference": 0.00029140710830688477,
+                "max_index": [
+                  6
+                ],
+                "first_value": -0.8043289184570312,
+                "second_value": -0.8046203255653381,
+                "units": "rad"
+              },
+              {
+                "field": "robot_tcp_pose",
+                "object": "robot",
+                "max_abs_difference": 0.0001316368579864502,
+                "max_index": [
+                  3
+                ],
+                "first_value": 0.462950199842453,
+                "second_value": 0.46281856298446655,
+                "units": "m_and_quaternion_components"
+              }
+            ]
+          },
+          "first_action_difference_timestep": 187,
+          "first_action_phase": [
+            "reach",
+            "reach"
+          ],
+          "first_action_pick_index": [
+            1,
+            1
+          ],
+          "first_action_difference_rad": 0.0007421090091555005
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "first_state_difference_exact": {
+            "state_index": 188,
+            "after_control_steps": 188,
+            "next_control_step_1based": 189,
+            "differences": [
+              {
+                "field": "robot_qpos",
+                "object": "robot",
+                "max_abs_difference": 0.0010676383972167969,
+                "max_index": [
+                  2
+                ],
+                "first_value": 2.931828737258911,
+                "second_value": 2.9307610988616943,
+                "units": "rad"
+              },
+              {
+                "field": "robot_tcp_pose",
+                "object": "robot",
+                "max_abs_difference": 0.00045502185821533203,
+                "max_index": [
+                  5
+                ],
+                "first_value": 0.4607170522212982,
+                "second_value": 0.46117207407951355,
+                "units": "m_and_quaternion_components"
+              }
+            ]
+          },
+          "first_state_difference_above_1e_6": {
+            "state_index": 188,
+            "after_control_steps": 188,
+            "next_control_step_1based": 189,
+            "differences": [
+              {
+                "field": "robot_qpos",
+                "object": "robot",
+                "max_abs_difference": 0.0010676383972167969,
+                "max_index": [
+                  2
+                ],
+                "first_value": 2.931828737258911,
+                "second_value": 2.9307610988616943,
+                "units": "rad"
+              },
+              {
+                "field": "robot_tcp_pose",
+                "object": "robot",
+                "max_abs_difference": 0.00045502185821533203,
+                "max_index": [
+                  5
+                ],
+                "first_value": 0.4607170522212982,
+                "second_value": 0.46117207407951355,
+                "units": "m_and_quaternion_components"
+              }
+            ]
+          },
+          "first_action_difference_timestep": 187,
+          "first_action_phase": [
+            "reach",
+            "reach"
+          ],
+          "first_action_pick_index": [
+            1,
+            1
+          ],
+          "first_action_difference_rad": 0.0027489167693990346
+        }
+      ],
+      "note": "D2 sidecars have leaf_push but no leaf pose/velocity; replay below records actual poses"
+    },
+    {
+      "episode": 3,
+      "pairs": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "first_state_difference_exact": {
+            "state_index": 212,
+            "after_control_steps": 212,
+            "next_control_step_1based": 213,
+            "differences": [
+              {
+                "field": "robot_qpos",
+                "object": "robot",
+                "max_abs_difference": 0.0014371871948242188,
+                "max_index": [
+                  6
+                ],
+                "first_value": -1.6933956146240234,
+                "second_value": -1.6919584274291992,
+                "units": "rad"
+              },
+              {
+                "field": "robot_tcp_pose",
+                "object": "robot",
+                "max_abs_difference": 0.0004559755325317383,
+                "max_index": [
+                  6
+                ],
+                "first_value": -0.5395227670669556,
+                "second_value": -0.5390667915344238,
+                "units": "m_and_quaternion_components"
+              }
+            ]
+          },
+          "first_state_difference_above_1e_6": {
+            "state_index": 212,
+            "after_control_steps": 212,
+            "next_control_step_1based": 213,
+            "differences": [
+              {
+                "field": "robot_qpos",
+                "object": "robot",
+                "max_abs_difference": 0.0014371871948242188,
+                "max_index": [
+                  6
+                ],
+                "first_value": -1.6933956146240234,
+                "second_value": -1.6919584274291992,
+                "units": "rad"
+              },
+              {
+                "field": "robot_tcp_pose",
+                "object": "robot",
+                "max_abs_difference": 0.0004559755325317383,
+                "max_index": [
+                  6
+                ],
+                "first_value": -0.5395227670669556,
+                "second_value": -0.5390667915344238,
+                "units": "m_and_quaternion_components"
+              }
+            ]
+          },
+          "first_action_difference_timestep": 211,
+          "first_action_phase": [
+            "reach",
+            "reach"
+          ],
+          "first_action_pick_index": [
+            1,
+            1
+          ],
+          "first_action_difference_rad": 0.003656536451906778
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "first_state_difference_exact": {
+            "state_index": 212,
+            "after_control_steps": 212,
+            "next_control_step_1based": 213,
+            "differences": [
+              {
+                "field": "robot_qpos",
+                "object": "robot",
+                "max_abs_difference": 0.0014371871948242188,
+                "max_index": [
+                  6
+                ],
+                "first_value": -1.6933956146240234,
+                "second_value": -1.6919584274291992,
+                "units": "rad"
+              },
+              {
+                "field": "robot_tcp_pose",
+                "object": "robot",
+                "max_abs_difference": 0.0004559755325317383,
+                "max_index": [
+                  6
+                ],
+                "first_value": -0.5395227670669556,
+                "second_value": -0.5390667915344238,
+                "units": "m_and_quaternion_components"
+              }
+            ]
+          },
+          "first_state_difference_above_1e_6": {
+            "state_index": 212,
+            "after_control_steps": 212,
+            "next_control_step_1based": 213,
+            "differences": [
+              {
+                "field": "robot_qpos",
+                "object": "robot",
+                "max_abs_difference": 0.0014371871948242188,
+                "max_index": [
+                  6
+                ],
+                "first_value": -1.6933956146240234,
+                "second_value": -1.6919584274291992,
+                "units": "rad"
+              },
+              {
+                "field": "robot_tcp_pose",
+                "object": "robot",
+                "max_abs_difference": 0.0004559755325317383,
+                "max_index": [
+                  6
+                ],
+                "first_value": -0.5395227670669556,
+                "second_value": -0.5390667915344238,
+                "units": "m_and_quaternion_components"
+              }
+            ]
+          },
+          "first_action_difference_timestep": 211,
+          "first_action_phase": [
+            "reach",
+            "reach"
+          ],
+          "first_action_pick_index": [
+            1,
+            1
+          ],
+          "first_action_difference_rad": 0.003656536451906778
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "first_state_difference_exact": null,
+          "first_state_difference_above_1e_6": null,
+          "first_action_difference_timestep": null,
+          "first_action_phase": null,
+          "first_action_pick_index": null,
+          "first_action_difference_rad": null
+        }
+      ],
+      "note": "D2 sidecars have leaf_push but no leaf pose/velocity; replay below records actual poses"
+    }
+  ],
+  "fixed_action_replay": [
+    {
+      "episode": 0,
+      "complete": true,
+      "fixed_actions_sha256": "b6cc2af01e1f621d808daf5da307525efc4aa4757cad0508bafe33954672eca5",
+      "source": "/media/fulei/fuleivla/ecm_vla/results/fruit_expert_v2_audit_20261102/determinism/occluded_ripe/ep0/repeat0/result.json",
+      "steps": 338,
+      "pairs": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "first_exact": null,
+          "first_above_1e_6": null
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "first_exact": null,
+          "first_above_1e_6": null
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "first_exact": null,
+          "first_above_1e_6": null
+        }
+      ],
+      "final_success": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "episode": 1,
+      "complete": true,
+      "fixed_actions_sha256": "e4cc98edd241b443c3ceaacaf06ee0e5bec8fce4c3bc827f6774dad2778f0a5f",
+      "source": "/media/fulei/fuleivla/ecm_vla/results/fruit_expert_v2_audit_20261102/determinism/occluded_ripe/ep1/repeat0/result.json",
+      "steps": 615,
+      "pairs": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "first_exact": null,
+          "first_above_1e_6": null
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "first_exact": null,
+          "first_above_1e_6": null
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "first_exact": null,
+          "first_above_1e_6": null
+        }
+      ],
+      "final_success": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "episode": 3,
+      "complete": true,
+      "fixed_actions_sha256": "78efca3a74824e55831ed6c5a724a820a8c812f651e29b22ded6a3a0f24965fb",
+      "source": "/media/fulei/fuleivla/ecm_vla/results/fruit_expert_v2_audit_20261102/determinism/occluded_ripe/ep3/repeat0/result.json",
+      "steps": 418,
+      "pairs": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "first_exact": null,
+          "first_above_1e_6": null
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "first_exact": null,
+          "first_above_1e_6": null
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "first_exact": null,
+          "first_above_1e_6": null
+        }
+      ],
+      "final_success": [
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "threshold_note": "exact IEEE comparison plus separate >1e-6 field-unit comparison; qvel rad/s, pose translation m and quaternion components; state index k is after k actions"
+}

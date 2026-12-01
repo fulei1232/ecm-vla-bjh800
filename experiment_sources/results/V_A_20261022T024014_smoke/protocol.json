@@ -1,0 +1,236 @@
+{
+  "run_id": "V_A_20261022T024014_smoke",
+  "created_utc": "2026-10-22T02:40:14.213845+00:00",
+  "stage": "V-A",
+  "split": "val",
+  "config": {
+    "split": "val",
+    "tasks": [
+      "BinFill",
+      "VideoUnmaskSwap",
+      "PatternLock"
+    ],
+    "optional_tasks": [
+      "PickHighlight"
+    ],
+    "episode_ids": {
+      "start": 0,
+      "stop": 20
+    },
+    "model_seeds": [
+      7,
+      8,
+      9
+    ],
+    "extension_seeds": [
+      10,
+      11
+    ],
+    "conditions": [
+      "D0a",
+      "D0b",
+      "D4L",
+      "D4B",
+      "RNDB",
+      "RNDC",
+      "JITB"
+    ],
+    "checkpoint": "perceptual-framesamp-modul/79999",
+    "policy_config": "mme_vla_suite",
+    "memory": {
+      "budget_tokens": 512,
+      "slots": 32,
+      "tokens_per_frame": 16,
+      "views": [
+        "front"
+      ]
+    },
+    "protection": {
+      "anchor_slots": 1,
+      "recent_d0_slots": 4
+    },
+    "pins": {
+      "source": "oracle_v2_representative",
+      "kinds": [
+        "event",
+        "retention"
+      ],
+      "max_pins_per_decision": null,
+      "persistent_per_group": true,
+      "on_overflow": "fallback_d0_for_decision"
+    },
+    "phase_balance": {
+      "enabled": true,
+      "allow_borrow": true
+    },
+    "rndb": {
+      "deleted_set": "copy_from_D4B",
+      "new_frame": "same_phase_nearest_legal",
+      "exclude_evidence_window_frames": 4,
+      "fallback_exclude_pin_frames": 2,
+      "persistent_per_pin": true
+    },
+    "rndc": {
+      "random_frames": "same_as_RNDB",
+      "deleted_set": "phase_balanced_fill"
+    },
+    "jitb": {
+      "max_offset": "half_stride",
+      "same_phase": true
+    },
+    "execution_horizon": 16,
+    "max_steps": 1300,
+    "schedule": {
+      "interleave": "by_id_seed_block",
+      "shuffle_seed": 20261022
+    },
+    "runtime": {
+      "servers_per_seed": 2,
+      "gpus": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "base_port": 28411,
+      "episode_wall_timeout_s": 2400,
+      "max_consecutive_errors": 3,
+      "server_load_timeout_s": 900
+    },
+    "stats": {
+      "bootstrap_draws": 20000,
+      "contrasts": {
+        "C1": [
+          "D4B",
+          "D4L"
+        ],
+        "C2": [
+          "D4B",
+          "RNDC"
+        ],
+        "C3": [
+          "JITB",
+          "D0a"
+        ],
+        "C4": [
+          "D4B",
+          "D0a"
+        ]
+      },
+      "secondary_contrasts": {
+        "C2e": [
+          "D4B",
+          "RNDB"
+        ],
+        "COV": [
+          "RNDC",
+          "RNDB"
+        ]
+      },
+      "c2_pooled_tasks": [
+        "BinFill",
+        "VideoUnmaskSwap"
+      ],
+      "aa_contrast": [
+        "D0b",
+        "D0a"
+      ],
+      "multiplicity": "holm",
+      "margin_pp": 12,
+      "noninferiority_ci": 0.9,
+      "equivalence": "tost_90ci",
+      "degradation_ci": 0.95,
+      "validity": {
+        "max_error_rate": 0.02,
+        "max_abs_aa_pp": 6
+      }
+    }
+  },
+  "tasks": [
+    "VideoUnmaskSwap"
+  ],
+  "episode_ids": [
+    0
+  ],
+  "model_seeds": [
+    7
+  ],
+  "conditions": [
+    "D0a",
+    "D0b",
+    "D4L",
+    "D4B",
+    "RNDB",
+    "RNDC",
+    "JITB"
+  ],
+  "planned_episodes": 7,
+  "plan_sha256": "4dc2684cbd34ed721d0fe03a5f76003a48700784121537c12f9bfeb4611dbd34",
+  "config_sha256": "ac2aa42a5a46b71242cfada166b5dcd65ddd24dee1597a5aca0eb2681c5c0361",
+  "code_identity": [
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/scripts/run_v_a_closed_loop.py",
+      "sha256": "93c4ea96b4d36da2d80e25457d63c2c40fd58ee3c4e0ac2acbb459c8c44328da"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/scripts/v_a_common.py",
+      "sha256": "2639e429f5023c1c892ce38be50b06f698a49b4d045a77f1825bba75723c771b"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/scripts/serve_v_a_policy.py",
+      "sha256": "33946df6dd86aa1a02fefe043f432a100a3583990dab83d6284014f6eaf4ac39"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/scripts/eval_v_a_episode.py",
+      "sha256": "134e2bf3aabb65d28f3b0b8b0d69013ba63de25151c8ac6c7064dba05052506c"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/acm_copy/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/acm_copy/diagnostic_annotations.py",
+      "sha256": "a24adf25c84bfb3db0479a2c90e8608b4f0b15c9aba6ec938c1b734a83f33cc4"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/acm_copy/diagnostic_logging.py",
+      "sha256": "53ea502a38497f073c9167edb2f427147fc57fd382fdac7240939400ae6b55b4"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/acm_selection.py",
+      "sha256": "503e1538554f8d19e9bfdd2687b72d63e8088435ed63afa5cca008b101e917a7"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/matched_controls.py",
+      "sha256": "44f3e744083c51fe9a8f9c220ede208d0de491184b2c4d9606850907fee0ab51"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/online_variants.py",
+      "sha256": "183ef51627133df18e83fc686a1c0d95d37ae161f5ce29bb08bb56dacbabb650"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/partition.py",
+      "sha256": "e1d7efe16f713506add09e0f2a6b0f2f63ca7f6a20a221503e69067fecab2e7a"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/phase_balanced_fill.py",
+      "sha256": "f3a215654466e3657d679fcaf1db80d14233e40f7e5e4f9af7fd3473b32b895e"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/v_a_logger.py",
+      "sha256": "d8e0eb42546409ed96657b45e19c3be2f99e992a93472366ce0c55b1084c203d"
+    }
+  ],
+  "server_config_sha256": [
+    "9d6be678107584310d9c5b7425220337cafd49f900cacaef409baccc05514449"
+  ],
+  "policy_sha": "ecf086c3be7c2223167d9bb2f6ef1f0a6e24353b",
+  "sim_sha": "856bc3a189d4172f3f47dbee4424d585f8d78db3",
+  "checkpoint_path": "/media/fulei/fuleivla/adaptive_evidence_acquisition_20261009/models/perceptual-framesamp-modul/79999",
+  "pairing": "conditions of one (task, ID, seed) share env seed and policy RNG reset at every episode",
+  "attempt_policy": "all outcomes, errors and timeouts recorded; no automatic retries"
+}

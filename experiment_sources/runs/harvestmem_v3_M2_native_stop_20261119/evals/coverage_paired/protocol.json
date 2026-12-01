@@ -1,0 +1,622 @@
+{
+  "adapter": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_native_stop_20261119/arms/coverage/checkpoints/scale_2000.npz",
+  "adapter_sha256": "0cbcea3752b66803c5c9567cbb661c5fbd1adb37e88afcd5a0658472c48bc6a1",
+  "base_hash": "4ce4e8a80df1897d8257e510a03d3d4b9dad9237e3b5091c46728695d4ccf20c",
+  "pairs": [
+    {
+      "pair_id": 0,
+      "row": {
+        "id": 387,
+        "episode": 73,
+        "t": 1270,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 75039,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "old_regression"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 1,
+      "row": {
+        "id": 388,
+        "episode": 73,
+        "t": 1407,
+        "k": 10,
+        "N": 10,
+        "label": "stop",
+        "split": "train",
+        "sample_index": 75176,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "old_regression"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 2,
+      "row": {
+        "id": 397,
+        "episode": 75,
+        "t": 1286,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 76794,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "old_regression"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 3,
+      "row": {
+        "id": 398,
+        "episode": 75,
+        "t": 1424,
+        "k": 10,
+        "N": 10,
+        "label": "stop",
+        "split": "train",
+        "sample_index": 76932,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "old_regression"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 4,
+      "row": {
+        "id": 907,
+        "episode": 173,
+        "t": 1266,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 173992,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "old_regression"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 5,
+      "row": {
+        "id": 908,
+        "episode": 173,
+        "t": 1404,
+        "k": 10,
+        "N": 10,
+        "label": "stop",
+        "split": "train",
+        "sample_index": 174130,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "old_regression"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 6,
+      "row": {
+        "id": 917,
+        "episode": 175,
+        "t": 1286,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 175750,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "old_regression"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 7,
+      "row": {
+        "id": 918,
+        "episode": 175,
+        "t": 1425,
+        "k": 10,
+        "N": 10,
+        "label": "stop",
+        "split": "train",
+        "sample_index": 175889,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "old_regression"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 8,
+      "row": {
+        "id": 387,
+        "episode": 73,
+        "t": 1270,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 75039,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "old_regression"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 9,
+      "row": {
+        "id": 388,
+        "episode": 73,
+        "t": 1407,
+        "k": 10,
+        "N": 10,
+        "label": "stop",
+        "split": "train",
+        "sample_index": 75176,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "old_regression"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 10,
+      "row": {
+        "id": 397,
+        "episode": 75,
+        "t": 1286,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 76794,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "old_regression"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 11,
+      "row": {
+        "id": 398,
+        "episode": 75,
+        "t": 1424,
+        "k": 10,
+        "N": 10,
+        "label": "stop",
+        "split": "train",
+        "sample_index": 76932,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "old_regression"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 12,
+      "row": {
+        "id": 907,
+        "episode": 173,
+        "t": 1266,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 173992,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "old_regression"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 13,
+      "row": {
+        "id": 908,
+        "episode": 173,
+        "t": 1404,
+        "k": 10,
+        "N": 10,
+        "label": "stop",
+        "split": "train",
+        "sample_index": 174130,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "old_regression"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 14,
+      "row": {
+        "id": 917,
+        "episode": 175,
+        "t": 1286,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 175750,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "old_regression"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 15,
+      "row": {
+        "id": 918,
+        "episode": 175,
+        "t": 1425,
+        "k": 10,
+        "N": 10,
+        "label": "stop",
+        "split": "train",
+        "sample_index": 175889,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "old_regression"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 16,
+      "row": {
+        "id": 30000,
+        "episode": 7000,
+        "t": 976,
+        "k": 7,
+        "N": 8,
+        "label": "continue",
+        "split": "fresh_holdout",
+        "seed": 6200000,
+        "layout_sha256": "7fb5af5fcf603d2e1983e2fe00903e48c11b8e134c00da51254f297dda0e1447",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_00",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_00/raw_k7.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_00/features",
+        "branch_split": "prior_fresh_regression"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 17,
+      "row": {
+        "id": 30002,
+        "episode": 7001,
+        "t": 714,
+        "k": 5,
+        "N": 6,
+        "label": "continue",
+        "split": "fresh_holdout",
+        "seed": 6200001,
+        "layout_sha256": "5a1c8036edc59c1e555b52e05602a47127e2627d2d72069f9e1bf4c68bb939fc",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_01",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_01/raw_k5.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_01/features",
+        "branch_split": "prior_fresh_regression"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 18,
+      "row": {
+        "id": 30004,
+        "episode": 7002,
+        "t": 177,
+        "k": 1,
+        "N": 2,
+        "label": "continue",
+        "split": "fresh_holdout",
+        "seed": 6200002,
+        "layout_sha256": "298249e5c96e011a2970931414d0c70dfa250eb6caf8276516df052f032c25c6",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_02",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_02/raw_k1.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_02/features",
+        "branch_split": "prior_fresh_regression"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 19,
+      "row": {
+        "id": 30006,
+        "episode": 7003,
+        "t": 1517,
+        "k": 8,
+        "N": 9,
+        "label": "continue",
+        "split": "fresh_holdout",
+        "seed": 6200003,
+        "layout_sha256": "d0d98d633fdd868cb95a98e6219aa7b0985b734e092fb106097a2a1a6c169428",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_03",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_03/raw_k8.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_03/features",
+        "branch_split": "prior_fresh_regression"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 20,
+      "row": {
+        "id": 30008,
+        "episode": 7004,
+        "t": 1533,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "fresh_holdout",
+        "seed": 6200004,
+        "layout_sha256": "f2981e12dfbceb920f3fbb4c188f2f62d72a5b56200087208d72cb0dbe79a862",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_04",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_04/raw_k9.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_04/features",
+        "branch_split": "prior_fresh_regression"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 21,
+      "row": {
+        "id": 30010,
+        "episode": 7005,
+        "t": 1408,
+        "k": 7,
+        "N": 8,
+        "label": "continue",
+        "split": "fresh_holdout",
+        "seed": 6200005,
+        "layout_sha256": "dfbdc60542afae23be38462b673ed55f6f63ed37edb8f182075a3bed3e977c7a",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_05",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_05/raw_k7.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_05/features",
+        "branch_split": "prior_fresh_regression"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 22,
+      "row": {
+        "id": 30012,
+        "episode": 7006,
+        "t": 421,
+        "k": 3,
+        "N": 4,
+        "label": "continue",
+        "split": "fresh_holdout",
+        "seed": 6200006,
+        "layout_sha256": "a2846de1bda1fc360cb322c046fc9d097c149ac30b582e27c369c97f5e834fb4",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_06",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_06/raw_k3.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_06/features",
+        "branch_split": "prior_fresh_regression"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 23,
+      "row": {
+        "id": 30014,
+        "episode": 7007,
+        "t": 448,
+        "k": 3,
+        "N": 4,
+        "label": "continue",
+        "split": "fresh_holdout",
+        "seed": 6200007,
+        "layout_sha256": "10617639bc1a4665e7086404d99564acc388d633a58ba85b8ad7ef9d6a5264a9",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_07",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_07/raw_k3.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_07/features",
+        "branch_split": "prior_fresh_regression"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 24,
+      "row": {
+        "id": 30016,
+        "episode": 7008,
+        "t": 584,
+        "k": 4,
+        "N": 5,
+        "label": "continue",
+        "split": "fresh_holdout",
+        "seed": 6200008,
+        "layout_sha256": "eb310e8503c342db63973022fdb3e06bfb3123e7b369ca69f2860d68e10329c1",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_08",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_08/raw_k4.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_08/features",
+        "branch_split": "prior_fresh_regression"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 25,
+      "row": {
+        "id": 30018,
+        "episode": 7009,
+        "t": 897,
+        "k": 6,
+        "N": 7,
+        "label": "continue",
+        "split": "fresh_holdout",
+        "seed": 6200011,
+        "layout_sha256": "f792cb192c4643e1988dd2ee25e09880db540cad9269bba51fc47417e0acb9c5",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_09",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_09/raw_k6.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_09/features",
+        "branch_split": "prior_fresh_regression"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 26,
+      "row": {
+        "id": 30022,
+        "episode": 7011,
+        "t": 703,
+        "k": 4,
+        "N": 5,
+        "label": "continue",
+        "split": "fresh_holdout",
+        "seed": 6200014,
+        "layout_sha256": "bdc1dbe4f0355d53635f72e5a2f3f7ed5752d8b5d6204693a54e8a2784026cdb",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_11",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_11/raw_k4.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_11/features",
+        "branch_split": "prior_fresh_regression"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 27,
+      "row": {
+        "id": 30024,
+        "episode": 7012,
+        "t": 735,
+        "k": 5,
+        "N": 6,
+        "label": "continue",
+        "split": "fresh_holdout",
+        "seed": 6200015,
+        "layout_sha256": "d2bbfbbc213d5a53f5535c5826b977d44b8c905fda6c98ab27ae3ebb802013ed",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_12",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_12/raw_k5.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_12/features",
+        "branch_split": "prior_fresh_regression"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 28,
+      "row": {
+        "id": 30028,
+        "episode": 7014,
+        "t": 1260,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "fresh_holdout",
+        "seed": 6200019,
+        "layout_sha256": "0b4864e4b4aeb1f9a670ea6d32869d8f2b0ecb8f98bf869908c3c586a20a2cde",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_14",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_14/raw_k9.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_14/features",
+        "branch_split": "prior_fresh_regression"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 29,
+      "row": {
+        "id": 30030,
+        "episode": 7015,
+        "t": 1130,
+        "k": 8,
+        "N": 9,
+        "label": "continue",
+        "split": "fresh_holdout",
+        "seed": 6200021,
+        "layout_sha256": "974f35075fa7ac6cc0347b49f683722391a5ecf9de7ad2ddbd242469d37728fe",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_15",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_15/raw_k8.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_15/features",
+        "branch_split": "prior_fresh_regression"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 30,
+      "row": {
+        "id": 30032,
+        "episode": 7016,
+        "t": 304,
+        "k": 2,
+        "N": 3,
+        "label": "continue",
+        "split": "fresh_holdout",
+        "seed": 6200031,
+        "layout_sha256": "bd9b846b578d325d03b1409dcbb4abe7eef7c289c672399802479a6a2e38055f",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_16",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_16/raw_k2.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_16/features",
+        "branch_split": "prior_fresh_regression"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 31,
+      "row": {
+        "id": 30034,
+        "episode": 7017,
+        "t": 868,
+        "k": 6,
+        "N": 7,
+        "label": "continue",
+        "split": "fresh_holdout",
+        "seed": 6200038,
+        "layout_sha256": "53e584184d0a78024a2a27ddd7d43a40988c8b75782b2e091f66401463f2f047",
+        "fresh": true,
+        "fresh_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_17",
+        "raw_path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_17/raw_k6.pkl",
+        "feature_root": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/fresh/layout_17/features",
+        "branch_split": "prior_fresh_regression"
+      },
+      "noise_seed": 7
+    }
+  ],
+  "seeds": [
+    7,
+    37
+  ],
+  "rest": [
+    -1.7306,
+    -0.5484,
+    -0.0061,
+    2.0666,
+    -0.181,
+    0.0534,
+    -1.3933
+  ],
+  "decision_spec": {
+    "window": 16,
+    "continue_away_m": 0.02,
+    "stop_toward_m": -0.0005,
+    "rest_joint_tolerance_rad": 0.05
+  },
+  "receipt_steps": 2,
+  "workers": 4,
+  "whole_episode": false,
+  "memory_calibration": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_native_stop_20261119/memory/calibration.json"
+}

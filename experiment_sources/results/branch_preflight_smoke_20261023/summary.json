@@ -1,0 +1,156 @@
+{
+  "formal": false,
+  "analyzed_utc": "2026-10-23T15:07:13.792150+00:00",
+  "overall": {
+    "G0a": true,
+    "G0b": true,
+    "G0c": true,
+    "R_pass": true,
+    "F_pass": false,
+    "S_pass": false,
+    "step1_passed": true,
+    "recommended_method": "R",
+    "stop_reason": null
+  },
+  "per_episode": {
+    "VideoUnmaskSwap_ep16_seed7": {
+      "missing_jobs": [
+        "f"
+      ],
+      "G0a": true,
+      "G0b": true,
+      "G0c": true,
+      "G0c_render": true,
+      "control_perturb_detected": true,
+      "control_off_by_one_detected": true,
+      "R_start_equal": true,
+      "R_load_deterministic": true,
+      "R_fresh_process_equal": true,
+      "R_pass": true,
+      "F_parent_unchanged": false,
+      "F_child_start_equal": false,
+      "F_load_deterministic": false,
+      "F_fork_failures": [],
+      "F_agrees_with_R": false,
+      "F_pass": false,
+      "F0_headless_ok": false,
+      "S_L0_restored": false,
+      "S_L0_replay_equal": false,
+      "S_L1_restored": false,
+      "S_L1_replay_equal": false,
+      "control_s_without_python_detected": false,
+      "S_pass": false
+    }
+  },
+  "details": {
+    "VideoUnmaskSwap_ep16_seed7": {
+      "seconds": {
+        "g0_A": 8.843,
+        "g0_B": 8.928,
+        "r": 29.45,
+        "r_proc_t0000": 6.669,
+        "r_proc_t0112": 7.747,
+        "f": null,
+        "f0": 5.098,
+        "s_L0": 6.425,
+        "s_L1": 6.596,
+        "s_nopy": 7.508,
+        "perturb": 8.782
+      },
+      "failed_jobs": {
+        "f": {
+          "exit": -6,
+          "log_tail": ") and self.t < t:\n       ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/sim_branch.py\", line 561, in step\n    _, stop, outcome = self.runner.step(action)\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/acm_copy/diagnostic_logging.py\", line 258, in step\n    result = original_step(action)\n             ^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/examples/robomme/env_runner.py\", line 86, in step\n    img = obs[\"front_rgb_list\"][-1]\n          ~~~^^^^^^^^^^^^^^^^^^\nTypeError: 'NoneType' object is not subscriptable\nterminate called after throwing an instance of 'vk::DeviceLostError'\n  what():  vk::Device::waitIdle: ErrorDeviceLost\n"
+        }
+      },
+      "g0_A": {
+        "frames": 368,
+        "physics_mismatches": 0,
+        "render_mismatches": 0,
+        "first_physics_mismatch": null,
+        "first_render_mismatch": null,
+        "controls": {
+          "mismatches": 0,
+          "first_mismatch": null
+        }
+      },
+      "g0_B": {
+        "frames": 368,
+        "physics_mismatches": 0,
+        "render_mismatches": 0,
+        "first_physics_mismatch": null,
+        "first_render_mismatch": null,
+        "controls": {
+          "mismatches": 0,
+          "first_mismatch": null
+        }
+      },
+      "s_L0": {
+        "frames": 115,
+        "physics_mismatches": 0,
+        "render_mismatches": 0,
+        "first_physics_mismatch": null,
+        "first_render_mismatch": null,
+        "controls": {
+          "mismatches": 0,
+          "first_mismatch": null
+        },
+        "error": " return {k: value_digest(v) for k, v in vars(owner).items()}\n               ^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/sim_branch.py\", line 298, in value_digest\n    _fingerprint(value, h)\n  File \"/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/sim_branch.py\", line 271, in _fingerprint\n    _fingerprint(value.get_state(), h, depth + 1)\n                 ^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mani_skill/envs/utils/randomization/batched_rng.py\", line 61, in method\n    return np.array(\n           ^^^^^^^^^\nValueError: setting an array element with a sequence. The requested array has an inhomogeneous shape after 2 dimensions. The detected shape was (1, 5) + inhomogeneous part.\n",
+        "first_unrestored_event": null
+      },
+      "s_L1": {
+        "frames": 115,
+        "physics_mismatches": 0,
+        "render_mismatches": 0,
+        "first_physics_mismatch": null,
+        "first_render_mismatch": null,
+        "controls": {
+          "mismatches": 0,
+          "first_mismatch": null
+        },
+        "error": " return {k: value_digest(v) for k, v in vars(owner).items()}\n               ^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/sim_branch.py\", line 298, in value_digest\n    _fingerprint(value, h)\n  File \"/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/sim_branch.py\", line 271, in _fingerprint\n    _fingerprint(value.get_state(), h, depth + 1)\n                 ^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mani_skill/envs/utils/randomization/batched_rng.py\", line 61, in method\n    return np.array(\n           ^^^^^^^^^\nValueError: setting an array element with a sequence. The requested array has an inhomogeneous shape after 2 dimensions. The detected shape was (1, 5) + inhomogeneous part.\n",
+        "first_unrestored_event": null
+      },
+      "s_nopy": {
+        "frames": 227,
+        "physics_mismatches": 0,
+        "render_mismatches": 0,
+        "first_physics_mismatch": null,
+        "first_render_mismatch": null,
+        "controls": {
+          "mismatches": 0,
+          "first_mismatch": null
+        },
+        "error": " return {k: value_digest(v) for k, v in vars(owner).items()}\n               ^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/sim_branch.py\", line 298, in value_digest\n    _fingerprint(value, h)\n  File \"/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/sim_branch.py\", line 271, in _fingerprint\n    _fingerprint(value.get_state(), h, depth + 1)\n                 ^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mani_skill/envs/utils/randomization/batched_rng.py\", line 61, in method\n    return np.array(\n           ^^^^^^^^^\nValueError: setting an array element with a sequence. The requested array has an inhomogeneous shape after 2 dimensions. The detected shape was (1, 5) + inhomogeneous part.\n",
+        "first_unrestored_event": null
+      },
+      "perturb": {
+        "frames": 368,
+        "physics_mismatches": 141,
+        "render_mismatches": 141,
+        "first_physics_mismatch": {
+          "frame_id": 227,
+          "control_step": 113,
+          "keys": [
+            "gt.selected_bins",
+            "gt.spawned_bins",
+            "gt.tcp_position",
+            "state_sha256"
+          ]
+        },
+        "first_render_mismatch": {
+          "frame_id": 227,
+          "control_step": 113,
+          "keys": [
+            "front_sha256",
+            "wrist_sha256"
+          ]
+        }
+      },
+      "f0": {
+        "ok": false,
+        "error": "IndexError: too many indices for tensor of dimension 2"
+      }
+    }
+  }
+}

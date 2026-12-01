@@ -1,0 +1,51 @@
+{
+  "formal": false,
+  "diagnostic": true,
+  "generated_utc": "2026-10-31T08:16:22.848437+00:00",
+  "episodes": [
+    0
+  ],
+  "modes": [
+    "full_collect"
+  ],
+  "by_task": {
+    "FruitCount": {
+      "full_collect": {
+        "planned": 1,
+        "completed": 1,
+        "errors": 0,
+        "first_pick_success": 1,
+        "target_detached": 1,
+        "target_in_basket": 1,
+        "task_success": 1,
+        "correct_fruits_in_basket": 3,
+        "wrong_fruits_in_basket": 0,
+        "outcomes": {
+          "success": 1
+        },
+        "reasons": {
+          "environment stopped": 1
+        }
+      }
+    },
+    "FruitOccludedRipe": {
+      "full_collect": {
+        "planned": 1,
+        "completed": 1,
+        "errors": 0,
+        "first_pick_success": 1,
+        "target_detached": 1,
+        "target_in_basket": 1,
+        "task_success": 1,
+        "correct_fruits_in_basket": 2,
+        "wrong_fruits_in_basket": 0,
+        "outcomes": {
+          "success": 1
+        },
+        "reasons": {
+          "environment stopped": 1
+        }
+      }
+    }
+  }
+}

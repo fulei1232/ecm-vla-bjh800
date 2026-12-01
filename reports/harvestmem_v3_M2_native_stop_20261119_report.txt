@@ -1,0 +1,23 @@
+HarvestMem M2：专家锚点与完整执行差距诊断、实际停止状态同预算对照
+
+固定同一起点 scale_6000，各2000次更新；8继续/8停止；继续样本、N和计数输入逐更新相同。
+保持原生40步、0.05rad、0.05rad/s门槛；无逐点修复和100%成功关卡。
+既有留出仅用于诊断/回归，新补样仅来自训练布局；主要完整任务评估采用预登记未触碰布局。
+
+初始状态差距：{"full_episodes": 18, "target_reached": 15, "matched": 15, "paired_pass_but_full_fail": 10, "expert_max_error": {"n": 15, "min": 0.009780765151977455, "median": 0.016323328590392983, "max": 0.01728904304504386}, "model_max_error": {"n": 15, "min": 0.05204042282104471, "median": 0.10532226655483246, "max": 0.24865857269763947}, "expert_max_speed": {"n": 15, "min": 1.8878886294260155e-06, "median": 1.9630642782431096e-06, "max": 0.000148403225466609}, "model_max_speed": {"n": 15, "min": 0.008410999551415443, "median": 0.016753723844885826, "max": 0.030898859724402428}, "max_joint_shift": {"n": 15, "min": 0.055420637130737305, "median": 0.10026652365922928, "max": 0.24891528487205505}, "tcp_shift_m": {"n": 15, "min": 0.007076342658469417, "median": 0.02081053183494613, "max": 0.0438863892098925}, "expert_time": {"n": 15, "min": 325, "median": 851.0, "max": 1703}, "model_time": {"n": 15, "min": 330, "median": 890.0, "max": 1576}, "remaining_budget": {"n": 15, "min": 1224, "median": 1910.0, "max": 2470}, "post_target_position": {"J5": 12731, "J7": 10952, "J1": 10836, "J6": 13564, "J3": 9957, "J4": 13296, "J2": 3819}, "post_target_velocity": {"J1": 285, "J7": 136, "J3": 174, "J6": 264, "J5": 180, "J2": 230, "J4": 118}}
+
+补样覆盖：{"total": 92, "native40": 92, "usable_Ns": [2, 3, 4, 5, 6, 7, 8, 9, 10], "layouts": 18, "invalid": []}
+{"old_samples": 2414, "new_samples": 278, "new_Ns": [2, 3, 4, 5, 6, 7, 8, 9, 10], "new_layouts": 18, "new_stop_exposures": 8000, "continue_and_count_inputs_exact": true}
+
+control / oracle：完整任务 3/18；结局 {'native_finish_signal': 3, 'native_budget': 6, 'native_overpick': 9}
+control / memory：完整任务 3/18；结局 {'native_finish_signal': 3, 'native_budget': 6, 'native_overpick': 9}
+control / old_regression：{'pairs': 16, 'strict': 13, 'next_basket': 8, 'next_basket_total': 8}
+control / prior_fresh_regression：{'pairs': 16, 'strict': 12, 'next_basket': 15, 'next_basket_total': 16}
+
+coverage / oracle：完整任务 1/18；结局 {'native_overpick': 15, 'native_finish_signal': 1, 'native_budget': 1, 'native_robot_drop': 1}
+coverage / memory：完整任务 1/18；结局 {'native_overpick': 15, 'native_finish_signal': 1, 'native_budget': 1, 'native_robot_drop': 1}
+coverage / old_regression：{'pairs': 16, 'strict': 12, 'next_basket': 8, 'next_basket_total': 8}
+coverage / prior_fresh_regression：{'pairs': 16, 'strict': 14, 'next_basket': 16, 'next_basket_total': 16}
+
+计数审计仅限本次实际观察事件；本轮未修改事件关键帧、网络架构、记忆写入器或规划器。
+状态分布差异及同预算补样结果支持覆盖诊断；没有单独做图像历史/噪声/关节状态的因果拆分。

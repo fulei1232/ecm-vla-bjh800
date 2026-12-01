@@ -1,0 +1,1523 @@
+{
+  "formal": true,
+  "analyzed_utc": "2026-10-23T17:28:27.476452+00:00",
+  "overall": {
+    "usable_tasks": [
+      "BinFill",
+      "VideoUnmaskSwap"
+    ],
+    "per_task_usable": {
+      "BinFill": true,
+      "VideoUnmaskSwap": true
+    }
+  },
+  "per_task": {
+    "BinFill": {
+      "gates": {
+        "P0_branch_start": true,
+        "P1_chunk_available": true,
+        "P2_full_competent": true,
+        "P3_rh_competent": true,
+        "P4_deterministic": true
+      },
+      "rates": {
+        "P1_chunk_available": 1.0,
+        "P2_full_success_on_success_episodes": 1.0,
+        "P3_rh_success_on_success_episodes": 1.0
+      },
+      "usable": true,
+      "counts": {
+        "decisions": 270,
+        "success_episode_decisions": 115,
+        "branches": 588,
+        "expected_branches": 588,
+        "missing_jobs": [],
+        "repeat_pairs": 48,
+        "comparable_pairs": 47
+      },
+      "diagnostics": {
+        "phase": {
+          "degenerate_moves": 0,
+          "retargets": 1280,
+          "fallbacks": 0,
+          "primitive_limit": 0,
+          "primitives": {
+            "pickup_cube:reach": 1753,
+            "pickup_cube:descend": 1489,
+            "pickup_cube:lift": 1059,
+            "drop_bin:release": 2459,
+            "button:approach": 1197,
+            "button:close_press": 386,
+            "button:press": 446,
+            "pickup_cube:finish_close": 29,
+            "drop_bin:retreat": 140,
+            "pickup_cube:open": 40
+          }
+        },
+        "outcomes": {
+          "success_episode/full": {
+            "success": 115
+          },
+          "success_episode/rh": {
+            "success": 115
+          },
+          "fail_episode/full": {
+            "success": 80,
+            "fail": 75
+          },
+          "fail_episode/rh": {
+            "success": 80,
+            "fail": 75
+          }
+        },
+        "chunk_metrics": {
+          "fail/fresh": {
+            "l2_expert_policy": {
+              "median": 0.14861926727596192,
+              "n": 23
+            },
+            "l2_hold_policy": {
+              "median": 0.1963797482228387,
+              "n": 23
+            },
+            "l2_hold_expert": {
+              "median": 0.19547503567178254,
+              "n": 23
+            },
+            "direction_cosine": {
+              "median": 0.9011442811188195,
+              "n": 23
+            },
+            "start_speed_expert": {
+              "median": 0.0036330173058075183,
+              "n": 23
+            },
+            "start_speed_policy": {
+              "median": 0.011145123853165417,
+              "n": 23
+            },
+            "start_speed_ratio": {
+              "median": 0.33122594571132496,
+              "n": 23
+            },
+            "hold_steps": {
+              "median": 0,
+              "n": 23
+            },
+            "gripper_agreement": {
+              "median": 1.0,
+              "n": 23
+            }
+          },
+          "fail/mid": {
+            "l2_expert_policy": {
+              "median": 0.19994992330383404,
+              "n": 132
+            },
+            "l2_hold_policy": {
+              "median": 0.19570356769527025,
+              "n": 132
+            },
+            "l2_hold_expert": {
+              "median": 0.18704596670770485,
+              "n": 132
+            },
+            "direction_cosine": {
+              "median": 0.6569708535749301,
+              "n": 132
+            },
+            "start_speed_expert": {
+              "median": 0.00379165306841474,
+              "n": 132
+            },
+            "start_speed_policy": {
+              "median": 0.02107576165158711,
+              "n": 132
+            },
+            "start_speed_ratio": {
+              "median": 0.15959719163673425,
+              "n": 132
+            },
+            "hold_steps": {
+              "median": 0.0,
+              "n": 132
+            },
+            "gripper_agreement": {
+              "median": 1.0,
+              "n": 132
+            }
+          },
+          "success/fresh": {
+            "l2_expert_policy": {
+              "median": 0.13784469454814818,
+              "n": 20
+            },
+            "l2_hold_policy": {
+              "median": 0.18805246189210434,
+              "n": 20
+            },
+            "l2_hold_expert": {
+              "median": 0.1916467991858923,
+              "n": 20
+            },
+            "direction_cosine": {
+              "median": 0.9679262764993821,
+              "n": 20
+            },
+            "start_speed_expert": {
+              "median": 0.0037219133516903334,
+              "n": 20
+            },
+            "start_speed_policy": {
+              "median": 0.0111797938978189,
+              "n": 20
+            },
+            "start_speed_ratio": {
+              "median": 0.3957814380471947,
+              "n": 20
+            },
+            "hold_steps": {
+              "median": 0.0,
+              "n": 20
+            },
+            "gripper_agreement": {
+              "median": 1.0,
+              "n": 20
+            }
+          },
+          "success/mid": {
+            "l2_expert_policy": {
+              "median": 0.11327863719350548,
+              "n": 95
+            },
+            "l2_hold_policy": {
+              "median": 0.19148603919719973,
+              "n": 95
+            },
+            "l2_hold_expert": {
+              "median": 0.1754650578417658,
+              "n": 95
+            },
+            "direction_cosine": {
+              "median": 0.9700427010899488,
+              "n": 95
+            },
+            "start_speed_expert": {
+              "median": 0.0039277898305178985,
+              "n": 95
+            },
+            "start_speed_policy": {
+              "median": 0.01922846221941798,
+              "n": 95
+            },
+            "start_speed_ratio": {
+              "median": 0.20186325759242696,
+              "n": 95
+            },
+            "hold_steps": {
+              "median": 0,
+              "n": 95
+            },
+            "gripper_agreement": {
+              "median": 1.0,
+              "n": 95
+            }
+          }
+        },
+        "recoverability": {
+          "BinFill_ep00_seed7": {
+            "n_steps": 516,
+            "points": [
+              [
+                0,
+                "success",
+                "success"
+              ],
+              [
+                16,
+                "success",
+                "success"
+              ],
+              [
+                32,
+                "success",
+                "success"
+              ],
+              [
+                48,
+                "success",
+                "success"
+              ],
+              [
+                64,
+                "success",
+                "success"
+              ],
+              [
+                80,
+                "success",
+                "success"
+              ],
+              [
+                96,
+                "success",
+                "success"
+              ],
+              [
+                112,
+                "success",
+                "success"
+              ],
+              [
+                128,
+                "success",
+                "success"
+              ],
+              [
+                144,
+                "success",
+                "success"
+              ],
+              [
+                160,
+                "success",
+                "success"
+              ],
+              [
+                176,
+                "success",
+                "success"
+              ],
+              [
+                192,
+                "success",
+                "success"
+              ],
+              [
+                208,
+                "success",
+                "success"
+              ],
+              [
+                224,
+                "success",
+                "success"
+              ],
+              [
+                240,
+                "success",
+                "success"
+              ],
+              [
+                256,
+                "success",
+                "success"
+              ],
+              [
+                272,
+                "success",
+                "success"
+              ],
+              [
+                288,
+                "success",
+                "success"
+              ],
+              [
+                304,
+                "success",
+                "success"
+              ],
+              [
+                320,
+                "success",
+                "success"
+              ],
+              [
+                336,
+                "success",
+                "success"
+              ],
+              [
+                352,
+                "success",
+                "success"
+              ],
+              [
+                368,
+                "success",
+                "success"
+              ],
+              [
+                384,
+                "success",
+                "success"
+              ],
+              [
+                400,
+                "success",
+                "success"
+              ],
+              [
+                416,
+                "success",
+                "success"
+              ],
+              [
+                432,
+                "success",
+                "success"
+              ],
+              [
+                448,
+                "success",
+                "success"
+              ],
+              [
+                464,
+                "success",
+                "success"
+              ],
+              [
+                480,
+                "success",
+                "success"
+              ],
+              [
+                496,
+                "success",
+                "success"
+              ],
+              [
+                512,
+                "fail",
+                "fail"
+              ]
+            ],
+            "full_recoverable": 0.9696969696969697,
+            "full_last_recoverable_t": 496,
+            "rh_recoverable": 0.9696969696969697,
+            "rh_last_recoverable_t": 496
+          },
+          "BinFill_ep02_seed7": {
+            "n_steps": 834,
+            "points": [
+              [
+                0,
+                "success",
+                "success"
+              ],
+              [
+                16,
+                "success",
+                "success"
+              ],
+              [
+                32,
+                "success",
+                "success"
+              ],
+              [
+                48,
+                "success",
+                "success"
+              ],
+              [
+                64,
+                "success",
+                "success"
+              ],
+              [
+                80,
+                "success",
+                "success"
+              ],
+              [
+                96,
+                "success",
+                "success"
+              ],
+              [
+                112,
+                "success",
+                "success"
+              ],
+              [
+                128,
+                "fail",
+                "fail"
+              ],
+              [
+                144,
+                "fail",
+                "fail"
+              ],
+              [
+                160,
+                "fail",
+                "fail"
+              ],
+              [
+                176,
+                "fail",
+                "fail"
+              ],
+              [
+                192,
+                "fail",
+                "fail"
+              ],
+              [
+                208,
+                "fail",
+                "fail"
+              ],
+              [
+                224,
+                "fail",
+                "fail"
+              ],
+              [
+                240,
+                "fail",
+                "fail"
+              ],
+              [
+                256,
+                "fail",
+                "fail"
+              ],
+              [
+                272,
+                "fail",
+                "fail"
+              ],
+              [
+                288,
+                "fail",
+                "fail"
+              ],
+              [
+                304,
+                "fail",
+                "fail"
+              ],
+              [
+                320,
+                "fail",
+                "fail"
+              ],
+              [
+                336,
+                "fail",
+                "fail"
+              ],
+              [
+                352,
+                "fail",
+                "fail"
+              ],
+              [
+                368,
+                "fail",
+                "fail"
+              ],
+              [
+                384,
+                "fail",
+                "fail"
+              ],
+              [
+                400,
+                "fail",
+                "fail"
+              ],
+              [
+                416,
+                "success",
+                "success"
+              ],
+              [
+                432,
+                "success",
+                "success"
+              ],
+              [
+                448,
+                "success",
+                "success"
+              ],
+              [
+                464,
+                "success",
+                "success"
+              ],
+              [
+                480,
+                "success",
+                "success"
+              ],
+              [
+                496,
+                "success",
+                "success"
+              ],
+              [
+                512,
+                "success",
+                "success"
+              ],
+              [
+                528,
+                "success",
+                "success"
+              ],
+              [
+                544,
+                "success",
+                "success"
+              ],
+              [
+                560,
+                "success",
+                "success"
+              ],
+              [
+                576,
+                "success",
+                "success"
+              ],
+              [
+                592,
+                "success",
+                "success"
+              ],
+              [
+                608,
+                "success",
+                "success"
+              ],
+              [
+                624,
+                "success",
+                "success"
+              ],
+              [
+                640,
+                "success",
+                "success"
+              ],
+              [
+                656,
+                "success",
+                "success"
+              ],
+              [
+                672,
+                "success",
+                "success"
+              ],
+              [
+                688,
+                "success",
+                "success"
+              ],
+              [
+                704,
+                "success",
+                "success"
+              ],
+              [
+                720,
+                "success",
+                "success"
+              ],
+              [
+                736,
+                "success",
+                "success"
+              ],
+              [
+                752,
+                "success",
+                "success"
+              ],
+              [
+                768,
+                "success",
+                "success"
+              ],
+              [
+                784,
+                "success",
+                "success"
+              ],
+              [
+                800,
+                "success",
+                "success"
+              ],
+              [
+                816,
+                "success",
+                "success"
+              ],
+              [
+                832,
+                "fail",
+                "fail"
+              ]
+            ],
+            "full_recoverable": 0.6415094339622641,
+            "full_last_recoverable_t": 816,
+            "rh_recoverable": 0.6415094339622641,
+            "rh_last_recoverable_t": 816
+          },
+          "BinFill_ep03_seed7": {
+            "n_steps": 559,
+            "points": [
+              [
+                0,
+                "success",
+                "success"
+              ],
+              [
+                16,
+                "success",
+                "success"
+              ],
+              [
+                32,
+                "success",
+                "success"
+              ],
+              [
+                48,
+                "success",
+                "success"
+              ],
+              [
+                64,
+                "success",
+                "success"
+              ],
+              [
+                80,
+                "success",
+                "success"
+              ],
+              [
+                96,
+                "success",
+                "success"
+              ],
+              [
+                112,
+                "fail",
+                "fail"
+              ],
+              [
+                128,
+                "fail",
+                "fail"
+              ],
+              [
+                144,
+                "fail",
+                "fail"
+              ],
+              [
+                160,
+                "fail",
+                "fail"
+              ],
+              [
+                176,
+                "fail",
+                "fail"
+              ],
+              [
+                192,
+                "fail",
+                "fail"
+              ],
+              [
+                208,
+                "fail",
+                "fail"
+              ],
+              [
+                224,
+                "fail",
+                "fail"
+              ],
+              [
+                240,
+                "fail",
+                "fail"
+              ],
+              [
+                256,
+                "fail",
+                "fail"
+              ],
+              [
+                272,
+                "fail",
+                "fail"
+              ],
+              [
+                288,
+                "fail",
+                "fail"
+              ],
+              [
+                304,
+                "fail",
+                "fail"
+              ],
+              [
+                320,
+                "fail",
+                "fail"
+              ],
+              [
+                336,
+                "fail",
+                "fail"
+              ],
+              [
+                352,
+                "fail",
+                "fail"
+              ],
+              [
+                368,
+                "fail",
+                "fail"
+              ],
+              [
+                384,
+                "fail",
+                "fail"
+              ],
+              [
+                400,
+                "fail",
+                "fail"
+              ],
+              [
+                416,
+                "fail",
+                "fail"
+              ],
+              [
+                432,
+                "fail",
+                "fail"
+              ],
+              [
+                448,
+                "fail",
+                "fail"
+              ],
+              [
+                464,
+                "fail",
+                "fail"
+              ],
+              [
+                480,
+                "fail",
+                "fail"
+              ],
+              [
+                496,
+                "fail",
+                "fail"
+              ],
+              [
+                512,
+                "fail",
+                "fail"
+              ],
+              [
+                528,
+                "fail",
+                "fail"
+              ],
+              [
+                544,
+                "fail",
+                "fail"
+              ]
+            ],
+            "full_recoverable": 0.2,
+            "full_last_recoverable_t": 96,
+            "rh_recoverable": 0.2,
+            "rh_last_recoverable_t": 96
+          },
+          "BinFill_ep06_seed7": {
+            "n_steps": 531,
+            "points": [
+              [
+                0,
+                "success",
+                "success"
+              ],
+              [
+                16,
+                "success",
+                "success"
+              ],
+              [
+                32,
+                "success",
+                "success"
+              ],
+              [
+                48,
+                "success",
+                "success"
+              ],
+              [
+                64,
+                "success",
+                "success"
+              ],
+              [
+                80,
+                "success",
+                "success"
+              ],
+              [
+                96,
+                "success",
+                "success"
+              ],
+              [
+                112,
+                "fail",
+                "fail"
+              ],
+              [
+                128,
+                "fail",
+                "fail"
+              ],
+              [
+                144,
+                "fail",
+                "fail"
+              ],
+              [
+                160,
+                "fail",
+                "fail"
+              ],
+              [
+                176,
+                "fail",
+                "fail"
+              ],
+              [
+                192,
+                "fail",
+                "fail"
+              ],
+              [
+                208,
+                "fail",
+                "fail"
+              ],
+              [
+                224,
+                "fail",
+                "fail"
+              ],
+              [
+                240,
+                "fail",
+                "fail"
+              ],
+              [
+                256,
+                "fail",
+                "fail"
+              ],
+              [
+                272,
+                "fail",
+                "fail"
+              ],
+              [
+                288,
+                "fail",
+                "fail"
+              ],
+              [
+                304,
+                "fail",
+                "fail"
+              ],
+              [
+                320,
+                "fail",
+                "fail"
+              ],
+              [
+                336,
+                "fail",
+                "fail"
+              ],
+              [
+                352,
+                "fail",
+                "fail"
+              ],
+              [
+                368,
+                "fail",
+                "fail"
+              ],
+              [
+                384,
+                "fail",
+                "fail"
+              ],
+              [
+                400,
+                "fail",
+                "fail"
+              ],
+              [
+                416,
+                "fail",
+                "fail"
+              ],
+              [
+                432,
+                "fail",
+                "fail"
+              ],
+              [
+                448,
+                "fail",
+                "fail"
+              ],
+              [
+                464,
+                "fail",
+                "fail"
+              ],
+              [
+                480,
+                "fail",
+                "fail"
+              ],
+              [
+                496,
+                "fail",
+                "fail"
+              ],
+              [
+                512,
+                "fail",
+                "fail"
+              ],
+              [
+                528,
+                "fail",
+                "fail"
+              ]
+            ],
+            "full_recoverable": 0.20588235294117646,
+            "full_last_recoverable_t": 96,
+            "rh_recoverable": 0.20588235294117646,
+            "rh_last_recoverable_t": 96
+          }
+        },
+        "planner": {
+          "branches_with_rrt": 0.06802721088435375,
+          "chunks_with_rrt": 0.0,
+          "branches_with_exhausted": 0.0,
+          "plan_seconds_per_move": 0.014613469216221897,
+          "expert_seconds_mean": 9.842996598639456
+        },
+        "targets_removed": 35,
+        "gripper_init_mismatches": 0,
+        "gripper_inits": 6785,
+        "determinism": {
+          "mismatched_pairs": [],
+          "rrt_pairs": 1,
+          "rrt_pairs_equal": 1
+        },
+        "errors": [],
+        "exceptions": []
+      }
+    },
+    "VideoUnmaskSwap": {
+      "gates": {
+        "P0_branch_start": true,
+        "P1_chunk_available": true,
+        "P2_full_competent": true,
+        "P3_rh_competent": true,
+        "P4_deterministic": true
+      },
+      "rates": {
+        "P1_chunk_available": 1.0,
+        "P2_full_success_on_success_episodes": 1.0,
+        "P3_rh_success_on_success_episodes": 1.0
+      },
+      "usable": true,
+      "counts": {
+        "decisions": 69,
+        "success_episode_decisions": 29,
+        "branches": 186,
+        "expected_branches": 186,
+        "missing_jobs": [],
+        "repeat_pairs": 48,
+        "comparable_pairs": 47
+      },
+      "diagnostics": {
+        "phase": {
+          "degenerate_moves": 0,
+          "retargets": 0,
+          "fallbacks": 0,
+          "primitive_limit": 0,
+          "primitives": {
+            "pickup_bin:reach": 332,
+            "pickup_bin:descend": 363,
+            "pickup_bin:lift": 294,
+            "pickup_bin:open": 20,
+            "putdown:release": 75,
+            "pickup_bin:finish_close": 1
+          }
+        },
+        "outcomes": {
+          "success_episode/full": {
+            "success": 29
+          },
+          "success_episode/rh": {
+            "success": 29
+          },
+          "fail_episode/full": {
+            "success": 40
+          },
+          "fail_episode/rh": {
+            "success": 40
+          }
+        },
+        "chunk_metrics": {
+          "fail/fresh": {
+            "l2_expert_policy": {
+              "median": 0.16304597771273022,
+              "n": 6
+            },
+            "l2_hold_policy": {
+              "median": 0.07490490843478993,
+              "n": 6
+            },
+            "l2_hold_expert": {
+              "median": 0.21875367973972856,
+              "n": 6
+            },
+            "direction_cosine": {
+              "median": 0.9279206339355899,
+              "n": 6
+            },
+            "start_speed_expert": {
+              "median": 0.004218837535954541,
+              "n": 6
+            },
+            "start_speed_policy": {
+              "median": 0.0012236289934435779,
+              "n": 6
+            },
+            "start_speed_ratio": {
+              "median": 3.3691176625104333,
+              "n": 6
+            },
+            "hold_steps": {
+              "median": 0.0,
+              "n": 6
+            },
+            "gripper_agreement": {
+              "median": 1.0,
+              "n": 6
+            }
+          },
+          "fail/mid": {
+            "l2_expert_policy": {
+              "median": 0.23376916758181518,
+              "n": 34
+            },
+            "l2_hold_policy": {
+              "median": 0.20582715390461795,
+              "n": 34
+            },
+            "l2_hold_expert": {
+              "median": 0.19648179007644312,
+              "n": 34
+            },
+            "direction_cosine": {
+              "median": 0.4357689641852594,
+              "n": 34
+            },
+            "start_speed_expert": {
+              "median": 0.00412272381977398,
+              "n": 34
+            },
+            "start_speed_policy": {
+              "median": 0.02161611985343618,
+              "n": 34
+            },
+            "start_speed_ratio": {
+              "median": 0.17396265259580812,
+              "n": 34
+            },
+            "hold_steps": {
+              "median": 0.0,
+              "n": 34
+            },
+            "gripper_agreement": {
+              "median": 1.0,
+              "n": 34
+            }
+          },
+          "success/fresh": {
+            "l2_expert_policy": {
+              "median": 0.1466848387309181,
+              "n": 4
+            },
+            "l2_hold_policy": {
+              "median": 0.05408903885939094,
+              "n": 4
+            },
+            "l2_hold_expert": {
+              "median": 0.20173500197281397,
+              "n": 4
+            },
+            "direction_cosine": {
+              "median": 0.9943797702088868,
+              "n": 4
+            },
+            "start_speed_expert": {
+              "median": 0.0037392600681439756,
+              "n": 4
+            },
+            "start_speed_policy": {
+              "median": 0.0011500705539909885,
+              "n": 4
+            },
+            "start_speed_ratio": {
+              "median": 3.0449565290951677,
+              "n": 4
+            },
+            "hold_steps": {
+              "median": 0.0,
+              "n": 4
+            },
+            "gripper_agreement": {
+              "median": 1.0,
+              "n": 4
+            }
+          },
+          "success/mid": {
+            "l2_expert_policy": {
+              "median": 0.10082562691620536,
+              "n": 25
+            },
+            "l2_hold_policy": {
+              "median": 0.21474166410282006,
+              "n": 25
+            },
+            "l2_hold_expert": {
+              "median": 0.16323064083115274,
+              "n": 25
+            },
+            "direction_cosine": {
+              "median": 0.9952119878350739,
+              "n": 25
+            },
+            "start_speed_expert": {
+              "median": 0.0038148426213097434,
+              "n": 25
+            },
+            "start_speed_policy": {
+              "median": 0.021988759064066634,
+              "n": 25
+            },
+            "start_speed_ratio": {
+              "median": 0.16352284245431672,
+              "n": 25
+            },
+            "hold_steps": {
+              "median": 0,
+              "n": 25
+            },
+            "gripper_agreement": {
+              "median": 1.0,
+              "n": 25
+            }
+          }
+        },
+        "recoverability": {
+          "VideoUnmaskSwap_ep00_seed7": {
+            "n_steps": 105,
+            "points": [
+              [
+                0,
+                "success",
+                "success"
+              ],
+              [
+                16,
+                "success",
+                "success"
+              ],
+              [
+                32,
+                "success",
+                "success"
+              ],
+              [
+                48,
+                "success",
+                "success"
+              ],
+              [
+                64,
+                "success",
+                "success"
+              ],
+              [
+                80,
+                "success",
+                "success"
+              ],
+              [
+                96,
+                "success",
+                "success"
+              ]
+            ],
+            "full_recoverable": 1.0,
+            "full_last_recoverable_t": 96,
+            "rh_recoverable": 1.0,
+            "rh_last_recoverable_t": 96
+          },
+          "VideoUnmaskSwap_ep01_seed7": {
+            "n_steps": 115,
+            "points": [
+              [
+                0,
+                "success",
+                "success"
+              ],
+              [
+                16,
+                "success",
+                "success"
+              ],
+              [
+                32,
+                "success",
+                "success"
+              ],
+              [
+                48,
+                "success",
+                "success"
+              ],
+              [
+                64,
+                "success",
+                "success"
+              ],
+              [
+                80,
+                "success",
+                "success"
+              ],
+              [
+                96,
+                "success",
+                "success"
+              ],
+              [
+                112,
+                "success",
+                "success"
+              ]
+            ],
+            "full_recoverable": 1.0,
+            "full_last_recoverable_t": 112,
+            "rh_recoverable": 1.0,
+            "rh_last_recoverable_t": 112
+          },
+          "VideoUnmaskSwap_ep02_seed7": {
+            "n_steps": 108,
+            "points": [
+              [
+                0,
+                "success",
+                "success"
+              ],
+              [
+                16,
+                "success",
+                "success"
+              ],
+              [
+                32,
+                "success",
+                "success"
+              ],
+              [
+                48,
+                "success",
+                "success"
+              ],
+              [
+                64,
+                "success",
+                "success"
+              ],
+              [
+                80,
+                "success",
+                "success"
+              ],
+              [
+                96,
+                "success",
+                "success"
+              ]
+            ],
+            "full_recoverable": 1.0,
+            "full_last_recoverable_t": 96,
+            "rh_recoverable": 1.0,
+            "rh_last_recoverable_t": 96
+          },
+          "VideoUnmaskSwap_ep03_seed7": {
+            "n_steps": 276,
+            "points": [
+              [
+                0,
+                "success",
+                "success"
+              ],
+              [
+                16,
+                "success",
+                "success"
+              ],
+              [
+                32,
+                "success",
+                "success"
+              ],
+              [
+                48,
+                "success",
+                "success"
+              ],
+              [
+                64,
+                "success",
+                "success"
+              ],
+              [
+                80,
+                "success",
+                "success"
+              ],
+              [
+                96,
+                "success",
+                "success"
+              ],
+              [
+                112,
+                "success",
+                "success"
+              ],
+              [
+                128,
+                "success",
+                "success"
+              ],
+              [
+                144,
+                "success",
+                "success"
+              ],
+              [
+                160,
+                "success",
+                "success"
+              ],
+              [
+                176,
+                "success",
+                "success"
+              ],
+              [
+                192,
+                "success",
+                "success"
+              ],
+              [
+                208,
+                "success",
+                "success"
+              ],
+              [
+                224,
+                "success",
+                "success"
+              ],
+              [
+                240,
+                "success",
+                "success"
+              ],
+              [
+                256,
+                "success",
+                "success"
+              ],
+              [
+                272,
+                "success",
+                "success"
+              ]
+            ],
+            "full_recoverable": 1.0,
+            "full_last_recoverable_t": 272,
+            "rh_recoverable": 1.0,
+            "rh_last_recoverable_t": 272
+          }
+        },
+        "planner": {
+          "branches_with_rrt": 0.03225806451612903,
+          "chunks_with_rrt": 0.014492753623188406,
+          "branches_with_exhausted": 0.0,
+          "plan_seconds_per_move": 0.01335208711433757,
+          "expert_seconds_mean": 2.0563924731182794
+        },
+        "targets_removed": 0,
+        "gripper_init_mismatches": 0,
+        "gripper_inits": 754,
+        "determinism": {
+          "mismatched_pairs": [],
+          "rrt_pairs": 1,
+          "rrt_pairs_equal": 1
+        },
+        "errors": [],
+        "exceptions": []
+      }
+    }
+  }
+}

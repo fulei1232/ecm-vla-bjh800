@@ -1,0 +1,54 @@
+{
+  "status": "ALL_PASSED",
+  "unit_tests": 73,
+  "real_jax_tests": 13,
+  "total_passed": 86,
+  "plans": {
+    "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_harness_recovery_20261126/physttt-20k-ood18-v31/plan.json": {
+      "cases": 18,
+      "sha256": "d7c3acbf20a817ada8ff413150c479b57d9b32f2296edc8a841b8bb3c5d00e6f"
+    },
+    "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_dagger_ft20k_20261126/interim-6000-20261126/plan.json": {
+      "cases": 18,
+      "sha256": "d7c3acbf20a817ada8ff413150c479b57d9b32f2296edc8a841b8bb3c5d00e6f"
+    },
+    "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_harness_recovery_20261126/plans/plan_ood_54.json": {
+      "cases": 54,
+      "sha256": "94ca09bf95d683f0e3dfd999aff310a865f63217237da248a6f6410c3d07eb74"
+    }
+  },
+  "validation": "CPU-only real SeqMemory/A5 adapters, L=4 sessions, lightweight model.sample_actions; no full v2 checkpoint load",
+  "protected_pids": [
+    1810525,
+    683427,
+    683428,
+    829611
+  ],
+  "candidate_gpus": [
+    3,
+    5,
+    6
+  ],
+  "results_root": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_harness_recovery_20261126/source-v3/m1-batch1",
+  "queue_pid": 1963841,
+  "launch": {
+    "status": "EVALUATING",
+    "time": "2026-11-29T05:52:08.758136+00:00",
+    "vlm_gpu": 3,
+    "policy_gpu": 6,
+    "completed": 0,
+    "success": 0,
+    "target_detached": 0,
+    "target_in_basket": 0
+  },
+  "first_case_log": [
+    "{\"case\": \"Apple_001-050mm\", \"event\": \"CASE_STARTED\", \"pure_vla\": false}",
+    "{\"case\": \"Apple_001-050mm\", \"event\": \"SPEC_ACCEPTED\", \"cycle\": null, \"target\": null, \"verdict\": null, \"report\": null}",
+    "{\"case\": \"Apple_001-050mm\", \"event\": \"PICK_DISPATCHED\", \"cycle\": 1, \"target\": \"6\", \"verdict\": null, \"report\": null}"
+  ],
+  "startup_errors_resolved": [
+    "Missing isolated SAM3 import path",
+    "Unexpected pure_vla constructor keyword"
+  ],
+  "current_runtime_errors": []
+}

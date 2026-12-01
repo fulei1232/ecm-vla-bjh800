@@ -1,0 +1,551 @@
+{
+  "checked_at_beijing": "2026-11-30T10:14:49.312767",
+  "fixed_input_test": {
+    "time": "2026-11-30T10:13:31.158553",
+    "cases": [
+      {
+        "case": "Apple_001-050mm",
+        "identical_input_sha256": "f23ca3c79192f5a9225694765ab227cd3bd3449fc6b52261600f803f419b9e10",
+        "action_shape": [
+          20,
+          8
+        ],
+        "actions_bitwise_equal": false,
+        "max_arm_delta_rad_all20": 0.008186101913452148,
+        "max_arm_delta_deg_first4": 0.3878727825866841,
+        "mean_arm_delta_rad_all20": 0.0016010516456195286,
+        "max_gripper_normalized_delta": 0.001867532730102539,
+        "h800_repeat_equal": true,
+        "l20_repeat_equal": true
+      },
+      {
+        "case": "Apple_004-050mm",
+        "identical_input_sha256": "f201e779bcccc6af0ea81fb60aa2af4061d310c2eb52f19ee881df2e5626ad51",
+        "action_shape": [
+          20,
+          8
+        ],
+        "actions_bitwise_equal": false,
+        "max_arm_delta_rad_all20": 0.012893915176391602,
+        "max_arm_delta_deg_first4": 0.3822447067105936,
+        "mean_arm_delta_rad_all20": 0.0027325602514403206,
+        "max_gripper_normalized_delta": 0.0035316944122314453,
+        "h800_repeat_equal": true,
+        "l20_repeat_equal": true
+      },
+      {
+        "case": "Apple_002-100mm",
+        "identical_input_sha256": "a42f11fc0480e517777545718f81d5342893132a4b43a505a4d8f32f37506202",
+        "action_shape": [
+          20,
+          8
+        ],
+        "actions_bitwise_equal": false,
+        "max_arm_delta_rad_all20": 0.0066678524017333984,
+        "max_arm_delta_deg_first4": 0.37055142285153175,
+        "mean_arm_delta_rad_all20": 0.0017105894429343088,
+        "max_gripper_normalized_delta": 0.002813279628753662,
+        "h800_repeat_equal": true,
+        "l20_repeat_equal": true
+      }
+    ],
+    "latency": {
+      "h800": {
+        "n": 30,
+        "warmup_calls_excluded_per_case": 5,
+        "mean_ms": 51.091,
+        "median_ms": 51.055,
+        "p95_ms": 51.3375
+      },
+      "l20": {
+        "n": 30,
+        "warmup_calls_excluded_per_case": 5,
+        "mean_ms": 172.90266666666668,
+        "median_ms": 172.88,
+        "p95_ms": 173.28199999999998
+      }
+    },
+    "speedup_median": 3.386152188815983,
+    "sam_fixed_input": [
+      {
+        "case": "Apple_001-050mm",
+        "masks": 12,
+        "h800_repeat_equal": true,
+        "l20_repeat_equal": true,
+        "cross_hardware_changed_mask_pixels": 4,
+        "min_iou": 0.9877300613496932,
+        "max_score_delta": 0.00390625
+      },
+      {
+        "case": "Apple_004-050mm",
+        "masks": 12,
+        "h800_repeat_equal": true,
+        "l20_repeat_equal": true,
+        "cross_hardware_changed_mask_pixels": 8,
+        "min_iou": 0.9411764705882353,
+        "max_score_delta": 0.00390625
+      },
+      {
+        "case": "Apple_002-100mm",
+        "masks": 12,
+        "h800_repeat_equal": true,
+        "l20_repeat_equal": true,
+        "cross_hardware_changed_mask_pixels": 2,
+        "min_iou": 0.9833333333333333,
+        "max_score_delta": 0.0078125
+      }
+    ],
+    "interpretation": "Identical inputs, checkpoint, seeds, and code yielded stable within-host outputs but different cross-hardware outputs. This supports hardware/runtime numerical differences; exact kernel-level cause is not yet isolated. Timing is fixed-input single-request inference, not full evaluation throughput."
+  },
+  "initial_image_and_anchor_audit": [
+    {
+      "id": "Apple_001-050mm",
+      "initial-environment.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-wrist.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-isolated.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "max_anchor_delta_mm": 0.15860236727155802
+    },
+    {
+      "id": "Apple_001-100mm",
+      "initial-environment.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-wrist.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-isolated.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "max_anchor_delta_mm": 0.015553328415849286
+    },
+    {
+      "id": "Apple_002-050mm",
+      "initial-environment.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-wrist.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-isolated.png": {
+        "equal": false,
+        "different_values": 738,
+        "max_delta": 2,
+        "mean_delta": 0.0008029513888888889
+      },
+      "max_anchor_delta_mm": 0.06533884419810669
+    },
+    {
+      "id": "Apple_002-100mm",
+      "initial-environment.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-wrist.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-isolated.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "max_anchor_delta_mm": 0.0
+    },
+    {
+      "id": "Apple_003-050mm",
+      "initial-environment.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-wrist.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-isolated.png": {
+        "equal": false,
+        "different_values": 288,
+        "max_delta": 3,
+        "mean_delta": 0.0003483072916666667
+      },
+      "max_anchor_delta_mm": 0.052173225355404286
+    },
+    {
+      "id": "Apple_003-100mm",
+      "initial-environment.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-wrist.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-isolated.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "max_anchor_delta_mm": 0.0
+    },
+    {
+      "id": "Apple_004-050mm",
+      "initial-environment.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-wrist.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-isolated.png": {
+        "equal": false,
+        "different_values": 853,
+        "max_delta": 2,
+        "mean_delta": 0.000927734375
+      },
+      "max_anchor_delta_mm": 0.06533884419810669
+    },
+    {
+      "id": "Apple_004-100mm",
+      "initial-environment.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-wrist.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-isolated.png": {
+        "equal": false,
+        "different_values": 17,
+        "max_delta": 1,
+        "mean_delta": 1.8446180555555556e-05
+      },
+      "max_anchor_delta_mm": 0.004357072534399044
+    },
+    {
+      "id": "Apple_005-050mm",
+      "initial-environment.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-wrist.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-isolated.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "max_anchor_delta_mm": 0.0
+    },
+    {
+      "id": "Apple_005-100mm",
+      "initial-environment.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-wrist.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-isolated.png": {
+        "equal": false,
+        "different_values": 1374,
+        "max_delta": 3,
+        "mean_delta": 0.0015397135416666667
+      },
+      "max_anchor_delta_mm": 0.05800891067841906
+    },
+    {
+      "id": "Apple_007-050mm",
+      "initial-environment.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-wrist.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-isolated.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "max_anchor_delta_mm": 0.0
+    },
+    {
+      "id": "Apple_007-100mm",
+      "initial-environment.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-wrist.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-isolated.png": {
+        "equal": false,
+        "different_values": 738,
+        "max_delta": 2,
+        "mean_delta": 0.0008029513888888889
+      },
+      "max_anchor_delta_mm": 0.06533884419810669
+    },
+    {
+      "id": "Apple_008-050mm",
+      "initial-environment.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-wrist.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-isolated.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "max_anchor_delta_mm": 0.0
+    },
+    {
+      "id": "Apple_008-100mm",
+      "initial-environment.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-wrist.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-isolated.png": {
+        "equal": false,
+        "different_values": 1,
+        "max_delta": 1,
+        "mean_delta": 1.0850694444444444e-06
+      },
+      "max_anchor_delta_mm": 0.00387655205354184
+    },
+    {
+      "id": "Apple_010-050mm",
+      "max_anchor_delta_mm": 0.0
+    },
+    {
+      "id": "Apple_010-100mm",
+      "max_anchor_delta_mm": 0.0
+    },
+    {
+      "id": "Apple_015-050mm",
+      "max_anchor_delta_mm": 0.0
+    },
+    {
+      "id": "Apple_015-100mm",
+      "initial-environment.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-wrist.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "initial-isolated.png": {
+        "equal": true,
+        "different_values": 0,
+        "max_delta": 0,
+        "mean_delta": 0.0
+      },
+      "max_anchor_delta_mm": 0.0
+    }
+  ],
+  "end_to_end_diagnostic": {
+    "checked_at": "2026-11-30T10:06:10.060664",
+    "completed_rollouts": 18,
+    "h800": {
+      "n": 18,
+      "strict_success": 4,
+      "first_attempt_success": 4,
+      "saved_by_retry": 1,
+      "target_detached": 8,
+      "target_in_basket": 6,
+      "wrong_pick": 0,
+      "collateral_detachment": 0,
+      "returned_open": 17,
+      "false_success_reports": 0,
+      "attempts": 24,
+      "S_steps": 5068,
+      "R_steps": 1532,
+      "vlm_diagnoses": 18,
+      "refreshes": 11,
+      "detach_confirmations": 4,
+      "stagnation_events": 16,
+      "by_shift": {
+        "50": {
+          "n": 9,
+          "success": 2
+        },
+        "100": {
+          "n": 9,
+          "success": 2
+        }
+      }
+    },
+    "l20": {
+      "n": 18,
+      "strict_success": 7,
+      "first_attempt_success": 4,
+      "saved_by_retry": 3,
+      "target_detached": 8,
+      "target_in_basket": 7,
+      "wrong_pick": 0,
+      "collateral_detachment": 0,
+      "returned_open": 17,
+      "false_success_reports": 0,
+      "attempts": 24,
+      "S_steps": 4887,
+      "R_steps": 1430,
+      "vlm_diagnoses": 17,
+      "refreshes": 10,
+      "detach_confirmations": 7,
+      "stagnation_events": 16,
+      "by_shift": {
+        "50": {
+          "n": 9,
+          "success": 3
+        },
+        "100": {
+          "n": 9,
+          "success": 4
+        }
+      }
+    },
+    "identical_initial_anchors": 9,
+    "identical_first_dispatch": 11,
+    "timing": {
+      "exit_code": 1,
+      "total_s": 426.464,
+      "finished_at_beijing": "2026-11-30T10:04:32.355621",
+      "events": [
+        {
+          "event": "GPU_SELECTED vlm=1 policy=0",
+          "elapsed_s": 0.111,
+          "time": "2026-11-30T09:57:26.002358"
+        },
+        {
+          "event": "SERVICES_READY vlm=23858 policy=23857 sam=23859",
+          "elapsed_s": 95.267,
+          "time": "2026-11-30T09:59:01.158008"
+        },
+        {
+          "event": "EVALUATING workers started",
+          "elapsed_s": 95.277,
+          "time": "2026-11-30T09:59:01.168090"
+        }
+      ]
+    },
+    "l20_total_s": 456,
+    "warning": "All rollouts completed, but original summarizer correctly rejected unequal initial inputs. Timing comparison is end-to-end, not an isolated GPU speedup."
+  },
+  "formal_evaluation_disposition": {
+    "l20_original_queue": "resumed and continuing",
+    "h800_parallel": "held; no H800 reports merged into canonical L20 results",
+    "h800_partial_phonly": "canceled and archived outside canonical results",
+    "paired_input_assertion": "original strict check restored in isolated H800 copy; canonical L20 source unchanged",
+    "migration_requirement": "Rerun all compared models, baselines and ablations on one pinned H800 hardware/software protocol; do not compare an H800 method against L20 baselines as if hardware were controlled."
+  },
+  "limits": [
+    "The exact CUDA/JAX kernel responsible for cross-hardware numerical differences was not isolated.",
+    "Fixed-input policy tests used three recorded inputs, 15 calls each; first five per input excluded from timing. Timing is single-request inference, not end-to-end evaluation throughput.",
+    "The 7/18 to 4/18 outcome change cannot be attributed wholly to the measured initial mask differences.",
+    "Raw depth equality was not separately verified; raw saved RGB equality and fixed-RGB segmentation differences were verified."
+  ],
+  "sources": {
+    "fixed_input": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_harness_recovery_20261126/hardware-fairness-20261130/fixed-input-fairness-audit.json",
+    "images": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_harness_recovery_20261126/h800-speed-20261130-1000/image-anchor-audit.json",
+    "benchmark": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_harness_recovery_20261126/h800-speed-20261130-1000/hardware-audit.json",
+    "handoff": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_harness_recovery_20261126/h800-parallel-20261130/handoff.json"
+  }
+}

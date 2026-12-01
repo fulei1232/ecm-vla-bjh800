@@ -1,0 +1,291 @@
+{
+  "created_unix": 1794907555.840021,
+  "authorization": "User authorized mixed-N L1, single-N=10 diagnosis, then paired closed-loop under the registered gates.",
+  "base_checkpoint": "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/runs/harvestmem_v3_S2_20261111/k0/ckpt/mme_vla_suite/k0/11999",
+  "arms": [
+    "mixed_N",
+    "single_N10"
+  ],
+  "seed": 42,
+  "steps_per_arm": 400,
+  "global_batch": 16,
+  "devices": 4,
+  "per_device_batch": 4,
+  "sampling": {
+    "stop": 0.5,
+    "continue": 0.5,
+    "within_class": "uniform event with replacement"
+  },
+  "optimizer": {
+    "name": "AdamW",
+    "b1": 0.9,
+    "b2": 0.95,
+    "eps": 1e-08,
+    "weight_decay": 1e-10,
+    "clip_gradient_norm": 1.0,
+    "warmup_steps": 20,
+    "peak_lr": 5e-05,
+    "end_lr": 5e-06,
+    "source": "same short-run schedule as prior 400-update experiment; fixed before training; no search"
+  },
+  "loss": "unchanged original K0 flow loss; decision-trigger samples only; no counterfactual action relabeling",
+  "trainable": "count_condition only, 69024 parameters; all K0 frozen; no EMA",
+  "checkpoint_rule": "save 0/100/200/300/400; evaluate final step400 only; no holdout checkpoint selection",
+  "input_contract": {
+    "frames": 32,
+    "temporal": "absolute",
+    "action": "delta_joint",
+    "noise": "per_query",
+    "predict": 20,
+    "execute_max": 16,
+    "discrete_state_input": false
+  },
+  "release_spec": {
+    "release_threshold": 0.0392,
+    "open_frames": 3,
+    "decision_spec": {
+      "window": 16,
+      "continue_away_m": 0.02,
+      "stop_toward_m": -0.0005,
+      "rest_joint_tolerance_rad": 0.05
+    },
+    "source": "existing proposal; decision separation chosen from M0 train-only measurements",
+    "holdout_used_for_tuning": false,
+    "reserved_read": false,
+    "units": {
+      "causal_previous_command": true,
+      "close_above_003": true,
+      "duplicates_idempotent": true,
+      "outside_open_clears": true,
+      "reset": true,
+      "invalid_count_rejected": true,
+      "count_blind_control": true,
+      "no_count_write": true,
+      "stop_gate_stays_on": true
+    },
+    "single_N": 10,
+    "train_events_by_N": {
+      "2": 28,
+      "7": 70,
+      "8": 160,
+      "6": 132,
+      "5": 140,
+      "10": 260,
+      "9": 180,
+      "3": 30,
+      "4": 40
+    },
+    "class_counts": {
+      "continue": 880,
+      "stop": 160
+    },
+    "proposed_future_sampling": {
+      "decision_continue": 0.5,
+      "decision_stop": 0.5,
+      "status": "pre-registered candidate, no training authorized"
+    },
+    "proposed_future_thresholds": {
+      "stop_recall_min": 0.9,
+      "continue_recall_min": 0.9,
+      "uncertain_rate_max": 0.1,
+      "boundary_flip_min": 0.8,
+      "same_side_stability_min": 0.9,
+      "per_N_k": "report all strata and counts; no aggregation to hide failure",
+      "status": "train-only preregistration for later budget discussion"
+    }
+  },
+  "offline": {
+    "natural_all_holdout_events": true,
+    "single_N10_scope": "N10 holdout only",
+    "policy_noise_seed": 7,
+    "intervention_event_ids": [
+      1042,
+      1043,
+      1051,
+      1052,
+      1056,
+      1057,
+      1065,
+      1066,
+      1068,
+      1069,
+      1078,
+      1079,
+      1084,
+      1085,
+      1091,
+      1092,
+      1093,
+      1094,
+      1101,
+      1102,
+      1111,
+      1112,
+      1117,
+      1118,
+      1125,
+      1126,
+      1135,
+      1136,
+      1144,
+      1145,
+      1146,
+      1147,
+      1151,
+      1152,
+      1154,
+      1155,
+      1160,
+      1161,
+      1165,
+      1166,
+      1169,
+      1170,
+      1178,
+      1179,
+      1183,
+      1184,
+      1192,
+      1193,
+      1195,
+      1196,
+      1205,
+      1206,
+      1211,
+      1212,
+      1218,
+      1219,
+      1220,
+      1221,
+      1228,
+      1229,
+      1238,
+      1239,
+      1244,
+      1245,
+      1252,
+      1253,
+      1262,
+      1263,
+      1271,
+      1272,
+      1273,
+      1274,
+      1278,
+      1279,
+      1281,
+      1282,
+      1287,
+      1288,
+      1292,
+      1293
+    ],
+    "interventions": [
+      "fixed N: k=N-1 versus N",
+      "continue side: k=N-2 versus N-1",
+      "stop side: k=N versus N+1 when N<10",
+      "fixed k=2: prompt N=2 versus N=3 (mixed-N arm)"
+    ],
+    "N10_stop_same_side_limitation": "Count embedding supports 0..10; no second stop-side value exists for N10. Report as unavailable, never fabricate k=11 or clip it.",
+    "decision_measurement": "execute at most 16 predicted commands from matched restored expert anchors; original guard and environment termination remain active; report actual executed length",
+    "boundary_flip": "both k=N-1 continue and k=N stop on the same anchor/noise",
+    "same_side_stability": "both members produce the correct same-side label; report continue and stop sides separately with unavailable strata",
+    "thresholds": {
+      "stop_recall_min": 0.9,
+      "continue_recall_min": 0.9,
+      "uncertain_rate_max": 0.1,
+      "boundary_flip_min": 0.8,
+      "same_side_stability_min": 0.9
+    },
+    "report_strata": [
+      "N",
+      "k",
+      "clean/DART",
+      "layout"
+    ],
+    "holdout_retuning": false
+  },
+  "paired_closed_loop": {
+    "mixed_pass_required": true,
+    "layouts": [
+      {
+        "global_episode": 37,
+        "N": 2,
+        "actual_layout_seed": 4100592,
+        "layout_sha256": "00213d375331c5f10a8af4332e53bcba4145d16c91d1bc93e9db6eb2a1c04272"
+      },
+      {
+        "global_episode": 25,
+        "N": 3,
+        "actual_layout_seed": 4100400,
+        "layout_sha256": "0151366dda6bb985abd59164d57b24ca120bb590270e0f67d0e9452c84f18dc7"
+      },
+      {
+        "global_episode": 2,
+        "N": 4,
+        "actual_layout_seed": 4100032,
+        "layout_sha256": "7e11ac002f5dabb0c4da492762136a4eb75d78c9e76dcf9a5320c23eae4371e4"
+      },
+      {
+        "global_episode": 98,
+        "N": 5,
+        "actual_layout_seed": 4101568,
+        "layout_sha256": "01de3f2ef3b5797037d03e04ddfe2e96f7370526a68d78e3b0da7d311ec35162"
+      },
+      {
+        "global_episode": 27,
+        "N": 6,
+        "actual_layout_seed": 4100432,
+        "layout_sha256": "039ac0cdba896056760f79066b417182022283b7d000fb6fac0c2b39679dfb39"
+      },
+      {
+        "global_episode": 28,
+        "N": 7,
+        "actual_layout_seed": 4100448,
+        "layout_sha256": "8bef8e662453928b9486323c8d6c7d43d5b4faa4ca0dbd25b915b2b0ed5910f4"
+      },
+      {
+        "global_episode": 51,
+        "N": 8,
+        "actual_layout_seed": 4100816,
+        "layout_sha256": "37319bfe1cac1748de553bfe7830d4ff2fa7be8e88863f7a0d56880c212b4bc1"
+      },
+      {
+        "global_episode": 63,
+        "N": 9,
+        "actual_layout_seed": 4101008,
+        "layout_sha256": "37a12455292ef354875ccbedcf56712562f4828a527cc69de09b73474d5f9b49"
+      },
+      {
+        "global_episode": 61,
+        "N": 10,
+        "actual_layout_seed": 4100976,
+        "layout_sha256": "3e887e986a5d68950970d737553c107933096a50733d4e3bdff80444d5cb08d6"
+      }
+    ],
+    "policy_seeds": [
+      7,
+      37
+    ],
+    "arms": [
+      "K0_same_new_protocol",
+      "mixed_N_L1_oracle_k"
+    ],
+    "single_N10": "if single-N passes, add its N10 comparisons; diagnostic only",
+    "max_steps": 2800,
+    "planner": "existing shared geometry; initial startup common; later only after model motion indicates continue",
+    "metrics": [
+      "local grasp and release",
+      "start failure",
+      "early stop",
+      "overpick",
+      "native stop success",
+      "guard interventions"
+    ],
+    "no_retries_for_policy_failures": true
+  },
+  "no_automatic_L2_L3": true,
+  "reserved_232_1197": "do not open trajectories, images, actions or predictions",
+  "occupier": "keep running throughout",
+  "changes": "new run scripts/artifacts only; original source, scene, endings, datasets and K0 checkpoint unchanged"
+}

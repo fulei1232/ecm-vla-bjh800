@@ -1,0 +1,64 @@
+{
+  "budget": {
+    "arms": [
+      "control",
+      "count_aux"
+    ],
+    "optimizer_updates_each": 400,
+    "devices": "4 A100",
+    "global_batch": 64,
+    "seed": 42
+  },
+  "split": {
+    "train": [
+      0,
+      11,
+      20,
+      100,
+      111,
+      120
+    ],
+    "validation": [
+      214
+    ],
+    "test": [
+      221,
+      232
+    ]
+  },
+  "pair_exclusion": {
+    "train": [
+      0,
+      11,
+      20
+    ],
+    "validation": [
+      214
+    ],
+    "test": [
+      232
+    ]
+  },
+  "normalization": "identical to current absolute-joint checkpoint; no recomputation",
+  "checkpoints": "retain official step indices 100,200,300,399; choose on validation only, report all",
+  "gates": {
+    "heldout_balanced_count_accuracy": 0.95,
+    "bidirectional_paired_action_accuracy": 0.9,
+    "time_variant_decision_agreement": 0.9,
+    "time_variant_count_accuracy": 0.95,
+    "native_action_mae_relative_to_control_max_ratio": 1.1
+  },
+  "action_gate_definition": "At verified matched boundaries, first16 raw joint-target max distance to native rest: stop<=0.05rad, continue>=0.10rad; ambiguous fails. Also retain first4 used targets and 20-step expert MAE.",
+  "count_eval": "balanced critical checkpoints at count0/1/2; native and stationary-repeat histories; heldout validation214, test221/232; invalid pair221 excluded from pair accuracy only",
+  "validation_selection": "highest minimum(normal/time-augmented count accuracy, paired action accuracy); tie lowest native action MAE; no test selection",
+  "closed_loop": "only if all offline gates pass on validation and final test; three models x 6 policy seeds x normal/history-delay =36 main-layout trials; no physical pauses; native end rules",
+  "fixed_execution": {
+    "joint_action": "absolute",
+    "chunk": 4,
+    "joint_alpha": 0.5,
+    "noise": "per_episode",
+    "denoise_steps": 10,
+    "load_dtype": "native_bfloat16"
+  },
+  "forbidden": "no new scene, end-rule, forced-stop, GT policy inputs, large collection, or automatic extra training beyond 400 steps per arm"
+}

@@ -1,0 +1,7 @@
+{
+  "status": "COMPLETED",
+  "time": "2026-11-29T16:27:55.312252+00:00",
+  "vlm_gpu": 3,
+  "policy_gpu": 6,
+  "report": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_harness_recovery_20261126/source-v3/journal-closure/nogate-20k-0mm-v31/comparison.json"
+}

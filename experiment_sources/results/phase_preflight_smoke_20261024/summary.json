@@ -1,0 +1,306 @@
+{
+  "formal": false,
+  "analyzed_utc": "2026-10-23T16:53:07.648696+00:00",
+  "overall": {
+    "usable_tasks": [
+      "BinFill",
+      "VideoUnmaskSwap"
+    ],
+    "per_task_usable": {
+      "BinFill": true,
+      "VideoUnmaskSwap": true
+    }
+  },
+  "per_task": {
+    "BinFill": {
+      "gates": {
+        "P0_branch_start": true,
+        "P1_chunk_available": true,
+        "P2_full_competent": true,
+        "P3_rh_competent": true,
+        "P4_deterministic": true
+      },
+      "rates": {
+        "P1_chunk_available": 1.0,
+        "P2_full_success_on_success_episodes": 1.0,
+        "P3_rh_success_on_success_episodes": 1.0
+      },
+      "usable": true,
+      "counts": {
+        "decisions": 3,
+        "success_episode_decisions": 3,
+        "branches": 12,
+        "expected_branches": 12,
+        "missing_jobs": [],
+        "repeat_pairs": 6,
+        "comparable_pairs": 5
+      },
+      "diagnostics": {
+        "phase": {
+          "degenerate_moves": 0,
+          "retargets": 0,
+          "fallbacks": 0,
+          "primitive_limit": 0,
+          "primitives": {
+            "pickup_cube:reach": 26,
+            "pickup_cube:descend": 22,
+            "pickup_cube:lift": 12,
+            "drop_bin:release": 24,
+            "button:approach": 36,
+            "button:close_press": 12,
+            "button:press": 12
+          }
+        },
+        "outcomes": {
+          "success_episode/full": {
+            "success": 3
+          },
+          "success_episode/rh": {
+            "success": 3
+          },
+          "fail_episode/full": {},
+          "fail_episode/rh": {}
+        },
+        "chunk_metrics": {
+          "success/fresh": {
+            "l2_expert_policy": {
+              "median": 0.13836805376248132,
+              "n": 1
+            },
+            "l2_hold_policy": {
+              "median": 0.06269098662991533,
+              "n": 1
+            },
+            "l2_hold_expert": {
+              "median": 0.19971828417637652,
+              "n": 1
+            },
+            "direction_cosine": {
+              "median": 0.9871003556199107,
+              "n": 1
+            },
+            "start_speed_expert": {
+              "median": 0.003736654815328987,
+              "n": 1
+            },
+            "start_speed_policy": {
+              "median": 0.0010812332323270834,
+              "n": 1
+            },
+            "start_speed_ratio": {
+              "median": 3.4559193184312087,
+              "n": 1
+            },
+            "hold_steps": {
+              "median": 0,
+              "n": 1
+            },
+            "gripper_agreement": {
+              "median": 1.0,
+              "n": 1
+            }
+          },
+          "success/mid": {
+            "l2_expert_policy": {
+              "median": 0.21860992492628908,
+              "n": 2
+            },
+            "l2_hold_policy": {
+              "median": 0.39540367385476566,
+              "n": 2
+            },
+            "l2_hold_expert": {
+              "median": 0.18671763239863448,
+              "n": 2
+            },
+            "direction_cosine": {
+              "median": 0.9791763576516392,
+              "n": 2
+            },
+            "start_speed_expert": {
+              "median": 0.003703349392845231,
+              "n": 2
+            },
+            "start_speed_policy": {
+              "median": 0.04232886544386906,
+              "n": 2
+            },
+            "start_speed_ratio": {
+              "median": 0.09424184641430836,
+              "n": 2
+            },
+            "hold_steps": {
+              "median": 0.0,
+              "n": 2
+            },
+            "gripper_agreement": {
+              "median": 1.0,
+              "n": 2
+            }
+          }
+        },
+        "recoverability": {},
+        "planner": {
+          "branches_with_rrt": 0.16666666666666666,
+          "chunks_with_rrt": 0.0,
+          "branches_with_exhausted": 0.0,
+          "plan_seconds_per_move": 0.021038461538461537,
+          "expert_seconds_mean": 3.8678333333333335
+        },
+        "targets_removed": 0,
+        "gripper_init_mismatches": 0,
+        "gripper_inits": 110,
+        "determinism": {
+          "mismatched_pairs": [],
+          "rrt_pairs": 1,
+          "rrt_pairs_equal": 1
+        },
+        "errors": [],
+        "exceptions": []
+      }
+    },
+    "VideoUnmaskSwap": {
+      "gates": {
+        "P0_branch_start": true,
+        "P1_chunk_available": true,
+        "P2_full_competent": true,
+        "P3_rh_competent": true,
+        "P4_deterministic": true
+      },
+      "rates": {
+        "P1_chunk_available": 1.0,
+        "P2_full_success_on_success_episodes": 1.0,
+        "P3_rh_success_on_success_episodes": 1.0
+      },
+      "usable": true,
+      "counts": {
+        "decisions": 3,
+        "success_episode_decisions": 3,
+        "branches": 12,
+        "expected_branches": 12,
+        "missing_jobs": [],
+        "repeat_pairs": 6,
+        "comparable_pairs": 6
+      },
+      "diagnostics": {
+        "phase": {
+          "degenerate_moves": 0,
+          "retargets": 0,
+          "fallbacks": 0,
+          "primitive_limit": 0,
+          "primitives": {
+            "pickup_bin:reach": 32,
+            "pickup_bin:descend": 26,
+            "pickup_bin:lift": 24
+          }
+        },
+        "outcomes": {
+          "success_episode/full": {
+            "success": 3
+          },
+          "success_episode/rh": {
+            "success": 3
+          },
+          "fail_episode/full": {},
+          "fail_episode/rh": {}
+        },
+        "chunk_metrics": {
+          "success/fresh": {
+            "l2_expert_policy": {
+              "median": 0.1302867921751099,
+              "n": 1
+            },
+            "l2_hold_policy": {
+              "median": 0.05919193195083498,
+              "n": 1
+            },
+            "l2_hold_expert": {
+              "median": 0.18807748278481,
+              "n": 1
+            },
+            "direction_cosine": {
+              "median": 0.9987548852176644,
+              "n": 1
+            },
+            "start_speed_expert": {
+              "median": 0.0033928927564046227,
+              "n": 1
+            },
+            "start_speed_policy": {
+              "median": 0.001148012412936085,
+              "n": 1
+            },
+            "start_speed_ratio": {
+              "median": 2.955449538848776,
+              "n": 1
+            },
+            "hold_steps": {
+              "median": 0,
+              "n": 1
+            },
+            "gripper_agreement": {
+              "median": 1.0,
+              "n": 1
+            }
+          },
+          "success/mid": {
+            "l2_expert_policy": {
+              "median": 0.28375883612897246,
+              "n": 2
+            },
+            "l2_hold_policy": {
+              "median": 0.474653656476112,
+              "n": 2
+            },
+            "l2_hold_expert": {
+              "median": 0.1941939930450542,
+              "n": 2
+            },
+            "direction_cosine": {
+              "median": 0.993859618782142,
+              "n": 2
+            },
+            "start_speed_expert": {
+              "median": 0.0035624117337184785,
+              "n": 2
+            },
+            "start_speed_policy": {
+              "median": 0.047334087283386075,
+              "n": 2
+            },
+            "start_speed_ratio": {
+              "median": 0.0848049588194121,
+              "n": 2
+            },
+            "hold_steps": {
+              "median": 0.0,
+              "n": 2
+            },
+            "gripper_agreement": {
+              "median": 1.0,
+              "n": 2
+            }
+          }
+        },
+        "recoverability": {},
+        "planner": {
+          "branches_with_rrt": 0.0,
+          "chunks_with_rrt": 0.0,
+          "branches_with_exhausted": 0.0,
+          "plan_seconds_per_move": 0.007768292682926829,
+          "expert_seconds_mean": 1.6311666666666667
+        },
+        "targets_removed": 0,
+        "gripper_init_mismatches": 0,
+        "gripper_inits": 62,
+        "determinism": {
+          "mismatched_pairs": [],
+          "rrt_pairs": 0,
+          "rrt_pairs_equal": 0
+        },
+        "errors": [],
+        "exceptions": []
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "formal": false,
+  "diagnostic": true,
+  "generated_utc": "2026-10-30T03:48:21.678545+00:00",
+  "episodes": [
+    200,
+    201
+  ],
+  "modes": [
+    "carry_guard",
+    "carry_repair"
+  ],
+  "by_task": {
+    "FruitCount": {
+      "carry_guard": {
+        "planned": 2,
+        "completed": 2,
+        "errors": 0,
+        "first_pick_success": 0,
+        "target_detached": 2,
+        "target_in_basket": 0,
+        "outcomes": {
+          "planning_failure": 2
+        },
+        "reasons": {
+          "carry goal not reached before release": 2
+        }
+      },
+      "carry_repair": {
+        "planned": 2,
+        "completed": 2,
+        "errors": 0,
+        "first_pick_success": 2,
+        "target_detached": 2,
+        "target_in_basket": 2,
+        "outcomes": {
+          "first_pick_complete": 2
+        },
+        "reasons": {}
+      }
+    },
+    "FruitOccludedRipe": {
+      "carry_guard": {
+        "planned": 2,
+        "completed": 2,
+        "errors": 0,
+        "first_pick_success": 2,
+        "target_detached": 2,
+        "target_in_basket": 2,
+        "outcomes": {
+          "first_pick_complete": 2
+        },
+        "reasons": {}
+      },
+      "carry_repair": {
+        "planned": 2,
+        "completed": 2,
+        "errors": 0,
+        "first_pick_success": 2,
+        "target_detached": 2,
+        "target_in_basket": 2,
+        "outcomes": {
+          "first_pick_complete": 2
+        },
+        "reasons": {}
+      }
+    }
+  }
+}

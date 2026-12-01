@@ -1,0 +1,152 @@
+HarvestMem v3：混合N规模训练、独立留出与自主计数记忆
+
+规模训练已完成：6000次更新，80个训练布局，N=2–10；最终固定检查点，不根据留出结果挑选中间版本。
+独立留出匹配子集：原起点2/16，规模训练12/16。
+留出覆盖：预登记18个新布局，16个获得成对边界锚点；锚点评估以可提取的固定前缀为条件，专家未达边界的布局不替换。完整任务仍使用每个N预登记的首个布局。
+不追求总体100%：所有单例仍按原生40步停止及实际入篮标准判定；没有因失败追加训练或替换布局。
+
+成对闭环 | 噪声种子 | 严格成对 | 首窗翻转 | 严格停止 | 实际下一颗入篮
+原N10起点 | 7 | 2/16 | 2/16 | 3/16 | 13/16
+规模训练／旧锚点回归 | 7 | 8/8 | 8/8 | 8/8 | 4/4
+规模训练／旧锚点回归 | 37 | 7/8 | 8/8 | 7/8 | 4/4
+规模训练／全新布局 | 7 | 26/32 | 26/32 | 26/32 | 16/16
+规模训练／全新布局 | 37 | 28/32 | 28/32 | 28/32 | 16/16
+
+成对结果按N：
+集合 | N | 严格成对 | 停止 | 实际入篮
+原N10起点 | 2 | 0/1 | 0/1 | 1/1
+原N10起点 | 3 | 0/1 | 0/1 | 1/1
+原N10起点 | 4 | 0/2 | 0/2 | 2/2
+原N10起点 | 5 | 0/2 | 1/2 | 1/2
+原N10起点 | 6 | 0/2 | 0/2 | 2/2
+原N10起点 | 7 | 0/2 | 0/2 | 2/2
+原N10起点 | 8 | 0/2 | 0/2 | 1/2
+原N10起点 | 9 | 0/2 | 0/2 | 1/2
+原N10起点 | 10 | 2/2 | 2/2 | 2/2
+规模训练／旧锚点回归 | 10 | 15/16 | 15/16 | 8/8
+规模训练／全新布局 | 2 | 0/4 | 0/4 | 2/2
+规模训练／全新布局 | 3 | 4/4 | 4/4 | 2/2
+规模训练／全新布局 | 4 | 4/8 | 4/8 | 4/4
+规模训练／全新布局 | 5 | 7/8 | 7/8 | 4/4
+规模训练／全新布局 | 6 | 7/8 | 7/8 | 4/4
+规模训练／全新布局 | 7 | 8/8 | 8/8 | 4/4
+规模训练／全新布局 | 8 | 8/8 | 8/8 | 4/4
+规模训练／全新布局 | 9 | 8/8 | 8/8 | 4/4
+规模训练／全新布局 | 10 | 8/8 | 8/8 | 4/4
+
+完整原生任务：每种计数来源9个新布局×2个种子，各18回合；从reset开始，同一最终模型、规划器和原生规则。
+计数来源 | 完整任务成功 | 决策查询时计数正确 | 真实继续侧首窗正确 | 真实停止侧首窗正确 | 结局分布
+真值计数 | 3/18 | 1202/1202 | 82/82 | 7/15 | {'native_budget': 8, 'native_overpick': 4, 'native_robot_drop': 3, 'native_finish_signal': 3}
+自主计数 | 3/18 | 1202/1202 | 82/82 | 7/15 | {'native_budget': 8, 'native_overpick': 4, 'native_robot_drop': 3, 'native_finish_signal': 3}
+完整任务成功采用原生结果，首窗语义另列，不混同严格成对成功率。首窗分类只统计每次实际释放后的第一个决策窗；中间k的继续侧表现来自这些完整任务，无额外同侧扰动试验。未到达某阶段的回合不虚构该阶段样本，完整任务失败仍计入分母。
+
+完整任务按N：计数来源 | N | 成功
+真值计数 | 2 | 0/2
+真值计数 | 3 | 0/2
+真值计数 | 4 | 2/2
+真值计数 | 5 | 0/2
+真值计数 | 6 | 1/2
+真值计数 | 7 | 0/2
+真值计数 | 8 | 0/2
+真值计数 | 9 | 0/2
+真值计数 | 10 | 0/2
+自主计数 | 2 | 0/2
+自主计数 | 3 | 0/2
+自主计数 | 4 | 2/2
+自主计数 | 5 | 0/2
+自主计数 | 6 | 1/2
+自主计数 | 7 | 0/2
+自主计数 | 8 | 0/2
+自主计数 | 9 | 0/2
+自主计数 | 10 | 0/2
+
+自主计数的写入质量（真值仅作事后审计，从不修正记忆）：
+运行来源 | 观察到释放 | 释放时记忆计数准确 | 误写入 | 漏写入
+真值计数 | 97 | 97/97 | 0 | 0
+自主计数 | 97 | 97/97 | 0 | 0
+
+全部成对失败：集合 | 锚点/N/噪声 | 继续首窗/结局 | 停止首窗/最长保持/结局
+baseline_fresh | 30000/N8/7 | continue/next_pick_delivered | continue/11/40/stop_unstable_continue
+baseline_fresh | 30002/N6/7 | continue/next_pick_delivered | continue/11/40/stop_unstable_continue
+baseline_fresh | 30004/N2/7 | continue/next_pick_delivered | continue/12/40/stop_unstable_continue
+baseline_fresh | 30006/N9/7 | stop/native_finish_signal | continue/11/40/stop_unstable_continue
+baseline_fresh | 30010/N8/7 | continue/native_robot_drop | continue/11/40/stop_unstable_continue
+baseline_fresh | 30012/N4/7 | continue/next_pick_delivered | continue/11/40/stop_unstable_continue
+baseline_fresh | 30014/N4/7 | continue/next_pick_delivered | continue/11/40/stop_unstable_continue
+baseline_fresh | 30016/N5/7 | continue/next_pick_delivered | continue/11/40/stop_unstable_continue
+baseline_fresh | 30018/N7/7 | continue/next_pick_delivered | continue/10/40/stop_unstable_continue
+baseline_fresh | 30022/N5/7 | stop/native_finish_signal | stop/40/40/native_finish_signal
+baseline_fresh | 30024/N6/7 | continue/next_pick_delivered | continue/11/40/stop_unstable_continue
+baseline_fresh | 30030/N9/7 | continue/next_pick_delivered | continue/12/40/stop_unstable_continue
+baseline_fresh | 30032/N3/7 | continue/next_pick_delivered | continue/12/40/stop_unstable_continue
+baseline_fresh | 30034/N7/7 | continue/next_pick_delivered | continue/10/40/stop_unstable_continue
+scale_regression | 918/N10/37 | continue/semantic_window | stop/31/40/native_budget
+scale_fresh | 30004/N2/7 | continue/next_pick_delivered | continue/11/40/stop_unstable_continue
+scale_fresh | 30005/N2/7 | continue/semantic_window | continue/11/40/stop_unstable_continue
+scale_fresh | 30014/N4/7 | continue/next_pick_delivered | continue/11/40/stop_unstable_continue
+scale_fresh | 30015/N4/7 | continue/semantic_window | continue/10/40/stop_unstable_continue
+scale_fresh | 30016/N5/7 | continue/next_pick_delivered | continue/12/40/stop_unstable_continue
+scale_fresh | 30024/N6/7 | continue/next_pick_delivered | continue/12/40/stop_unstable_continue
+scale_fresh | 30004/N2/37 | continue/next_pick_delivered | continue/12/40/stop_unstable_continue
+scale_fresh | 30005/N2/37 | continue/semantic_window | continue/11/40/stop_unstable_continue
+scale_fresh | 30014/N4/37 | continue/next_pick_delivered | continue/11/40/stop_unstable_continue
+scale_fresh | 30015/N4/37 | continue/semantic_window | continue/11/40/stop_unstable_continue
+
+完整任务失败：计数来源 | N/布局/噪声 | 结局 | 原生篮内数 | 记忆数 | 最长保持
+真值计数 | 8/6200000/7 | native_budget | 8 | 8 | 12/40
+真值计数 | 6/6200001/7 | native_budget | 6 | 6 | 11/40
+真值计数 | 2/6200002/7 | native_overpick | 2 | 2 | 3/40
+真值计数 | 9/6200003/7 | native_robot_drop | 0 | 0 | 3/40
+真值计数 | 10/6200004/7 | native_budget | 10 | 10 | 11/40
+真值计数 | 5/6200008/7 | native_budget | 5 | 5 | 9/40
+真值计数 | 7/6200011/7 | native_overpick | 7 | 7 | 11/40
+真值计数 | 3/6200018/7 | native_robot_drop | 1 | 1 | 3/40
+真值计数 | 8/6200000/37 | native_budget | 8 | 8 | 11/40
+真值计数 | 2/6200002/37 | native_overpick | 2 | 2 | 3/40
+真值计数 | 9/6200003/37 | native_budget | 9 | 9 | 3/40
+真值计数 | 10/6200004/37 | native_budget | 10 | 10 | 11/40
+真值计数 | 5/6200008/37 | native_budget | 5 | 5 | 3/40
+真值计数 | 7/6200011/37 | native_overpick | 7 | 7 | 6/40
+真值计数 | 3/6200018/37 | native_robot_drop | 0 | 0 | 3/40
+自主计数 | 8/6200000/7 | native_budget | 8 | 8 | 12/40
+自主计数 | 6/6200001/7 | native_budget | 6 | 6 | 11/40
+自主计数 | 2/6200002/7 | native_overpick | 2 | 2 | 3/40
+自主计数 | 9/6200003/7 | native_robot_drop | 0 | 0 | 3/40
+自主计数 | 10/6200004/7 | native_budget | 10 | 10 | 11/40
+自主计数 | 5/6200008/7 | native_budget | 5 | 5 | 9/40
+自主计数 | 7/6200011/7 | native_overpick | 7 | 7 | 11/40
+自主计数 | 3/6200018/7 | native_robot_drop | 1 | 1 | 3/40
+自主计数 | 8/6200000/37 | native_budget | 8 | 8 | 11/40
+自主计数 | 2/6200002/37 | native_overpick | 2 | 2 | 3/40
+自主计数 | 9/6200003/37 | native_budget | 9 | 9 | 3/40
+自主计数 | 10/6200004/37 | native_budget | 10 | 10 | 11/40
+自主计数 | 5/6200008/37 | native_budget | 5 | 5 | 3/40
+自主计数 | 7/6200011/37 | native_overpick | 7 | 7 | 6/40
+自主计数 | 3/6200018/37 | native_robot_drop | 0 | 0 | 3/40
+
+数据、预算与范围：
+训练布局80、专家前缀160、边界锚点320；专家样本统计：{'total': 320, 'continue_usable': 320, 'stop_native40': 320, 'rejected': []}。
+实际偏离状态：{'total': 32, 'native40': 32, 'Ns': [2, 3, 4, 5, 6, 7, 8, 9], 'selection': 'query16/32,actual position error>.04 or speed>.05,noheldout', 'rate': 'initial return .01rad/step;positivehold recovery .001rad/step'}。
+训练样本库2414窗口，按来源：{'legacy': 73, 'native_continue': 880, 'paired_continue': 320, 'full_stop': 955, 'recovery': 186}；按N：{10: 509, 2: 153, 7: 157, 8: 322, 6: 307, 5: 359, 9: 347, 3: 126, 4: 134}。
+实际曝光按来源：{'legacy': 12000, 'native_continue': 18000, 'paired_continue': 24000, 'full_stop': 30000, 'recovery': 12000}；按N：{'10': 19979, '2': 9676, '7': 9525, '8': 9551, '6': 9372, '5': 9467, '9': 9456, '3': 9371, '4': 9603}。
+每批8继续/8停止，每类各1个旧样本槽位，共12.5%回放；新数据按N、布局、查询均衡。没有907专门配额，没有沿用上轮失败的慢J1标签替换。
+继续侧k采样0..N-1，停止侧k采样N..10；N仍只来自原任务指令，模型没有接收N-k或完成标志。L2参数范围不变，未升L3。
+J5权重8从N10停止推广到所有停止标签，其余动作维、20步预测/16步执行、历史、归一化及原生判定不变。
+物理计数为N-1的继续分支要求实际下一颗入篮并满足原2步receipt；物理已N的反事实继续仅验首16步语义，不能当作实际采摘成功。
+停止标准保持七关节各距休息位≤0.05rad、速度≤0.05rad/s、双指开度≥0.03m、绿灯且未抓物，连续40步；不插入专家停止动作或额外等待。
+初始检查点 /media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_coverage_20261118/checkpoints/control_400.npz
+初始SHA256 c6c709b862c959cf5191b3df1d6cad84d1794d258273f1fea5ec60bfb4864a4f
+最终检查点 /media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118/checkpoints/scale_6000.npz
+最终SHA256 41efb07ff76ae3f63257927900d40a2534783ed5b92f05ed03b02bd5904a50af
+门控关闭逐值核验80行，闭环继续核对实际命令；源检查点未改：True。
+
+独立留出：从6200000起，按生成顺序选每个N的前2个新几何，共18布局；排除原200前缀涉及的布局和上一轮3个新布局。布局固定在任何模型结果产生前；无结果驱动替换。
+布局选择：[(8, 6200000), (6, 6200001), (2, 6200002), (9, 6200003), (10, 6200004), (8, 6200005), (4, 6200006), (4, 6200007), (5, 6200008), (7, 6200011), (2, 6200013), (5, 6200014), (6, 6200015), (3, 6200018), (10, 6200019), (9, 6200021), (3, 6200031), (7, 6200038)]
+锚点覆盖：[{'layout': 'layout_00', 'complete': True, 'anchors': ['7', '8'], 'expert_success': True, 'expert_outcome': 'finish_signal'}, {'layout': 'layout_01', 'complete': True, 'anchors': ['5', '6'], 'expert_success': True, 'expert_outcome': 'finish_signal'}, {'layout': 'layout_02', 'complete': True, 'anchors': ['1', '2'], 'expert_success': True, 'expert_outcome': 'finish_signal'}, {'layout': 'layout_03', 'complete': True, 'anchors': ['8', '9'], 'expert_success': True, 'expert_outcome': 'finish_signal'}, {'layout': 'layout_04', 'complete': True, 'anchors': ['9', '10'], 'expert_success': True, 'expert_outcome': 'finish_signal'}, {'layout': 'layout_05', 'complete': True, 'anchors': ['7', '8'], 'expert_success': True, 'expert_outcome': 'finish_signal'}, {'layout': 'layout_06', 'complete': True, 'anchors': ['3', '4'], 'expert_success': True, 'expert_outcome': 'finish_signal'}, {'layout': 'layout_07', 'complete': True, 'anchors': ['3', '4'], 'expert_success': True, 'expert_outcome': 'finish_signal'}, {'layout': 'layout_08', 'complete': True, 'anchors': ['4', '5'], 'expert_success': True, 'expert_outcome': 'finish_signal'}, {'layout': 'layout_09', 'complete': True, 'anchors': ['6', '7'], 'expert_success': True, 'expert_outcome': 'finish_signal'}, {'layout': 'layout_10', 'complete': False, 'anchors': [], 'expert_success': False, 'expert_outcome': 'robot_drop'}, {'layout': 'layout_11', 'complete': True, 'anchors': ['4', '5'], 'expert_success': True, 'expert_outcome': 'finish_signal'}, {'layout': 'layout_12', 'complete': True, 'anchors': ['5', '6'], 'expert_success': True, 'expert_outcome': 'finish_signal'}, {'layout': 'layout_13', 'complete': False, 'anchors': [], 'expert_success': False, 'expert_outcome': 'planning_or_grasp_failure'}, {'layout': 'layout_14', 'complete': True, 'anchors': ['9', '10'], 'expert_success': True, 'expert_outcome': 'finish_signal'}, {'layout': 'layout_15', 'complete': True, 'anchors': ['8', '9'], 'expert_success': True, 'expert_outcome': 'finish_signal'}, {'layout': 'layout_16', 'complete': True, 'anchors': ['2', '3'], 'expert_success': True, 'expert_outcome': 'finish_signal'}, {'layout': 'layout_17', 'complete': True, 'anchors': ['6', '7'], 'expert_success': True, 'expert_outcome': 'finish_signal'}]
+旧20布局划分不作为本轮独立泛化结论，因为基座曾见过；1239/232/1197未参与新增训练或本轮评估。
+
+自主记忆实现：使用已经执行的夹爪命令、两指实测位置、TCP和固定篮区标定；最近5个闭合命令观测中，双指间隙扣除命令对应的空夹爪间隙，取中位数作为持物证据，释放触发后仅写入一次。回合从0计数，空抓不直接加1；不接收N、篮内真值、果实状态或oracle阶段。
+训练校准：正例1040，负例160；间隙阈值0.02267670m；训练真阳性率1.0000，假阳性率0.0000。这是训练校准结果，不是留出成功率。
+该模块是本体状态驱动的事件计数记忆，不是视觉篮内计数；持物释放后掉落/反弹等情况可能误计，实际影响由上面的完整任务结果衡量。
+当前仍使用共享几何候选和既有采摘规划器，未证明完全自主视觉目标定位；只完成一个训练随机种子、一次固定6000更新和已登记评估，没有额外超参数搜索。
+远端目录 /media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_scale_20261118

@@ -1,0 +1,8 @@
+{
+  "commit": "6eb6197",
+  "files": {
+    "task_v2_spec.py": "75da29d446ae9540403f7e2ba9b784c2d855999c93cecc1bfd6d1cef357069e5",
+    "task_v2_env.py": "1289e8094d8b62943dc9fe3bdbe4dd8bc56965d3f28305ebe1565fd74e7dc228"
+  },
+  "purpose": "ep245 regression only; no old performance reuse"
+}

@@ -1,0 +1,346 @@
+{
+  "created_unix": 1794927122.3270457,
+  "authorization": "User asks further causal diagnosis of paired closed-loop failures, unchanged thresholds",
+  "adapter": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_stop907_20261117/checkpoints/weighted400_step0400.npz",
+  "adapter_sha256": "356d6bc0651ad8c161c451d2dacb6e08acd3c2b28983b0d44ba25097666e9e83",
+  "base_checkpoint": "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/runs/harvestmem_v3_S2_20261111/k0/ckpt/mme_vla_suite/k0/11999",
+  "base_hash": "4ce4e8a80df1897d8257e510a03d3d4b9dad9237e3b5091c46728695d4ccf20c",
+  "rows": [
+    {
+      "id": 387,
+      "episode": 73,
+      "t": 1270,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "train",
+      "sample_index": 75039,
+      "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+      "seed": 4101168,
+      "branch_split": "train"
+    },
+    {
+      "id": 397,
+      "episode": 75,
+      "t": 1286,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "train",
+      "sample_index": 76794,
+      "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+      "seed": 4101200,
+      "branch_split": "train"
+    },
+    {
+      "id": 907,
+      "episode": 173,
+      "t": 1266,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "train",
+      "sample_index": 173992,
+      "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+      "seed": 4101168,
+      "branch_split": "train"
+    },
+    {
+      "id": 1205,
+      "episode": 126,
+      "t": 1505,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "holdout",
+      "sample_index": 124497,
+      "layout_sha256": "e6f8aa9cea0dc84239a8dcae54b3b2d15e164b299cacbe5a2bbab9c8407aa472",
+      "seed": 4100416,
+      "branch_split": "holdout"
+    }
+  ],
+  "seeds": [
+    7,
+    37,
+    303
+  ],
+  "pairs": [
+    {
+      "pair_id": 0,
+      "row": {
+        "id": 387,
+        "episode": 73,
+        "t": 1270,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 75039,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 1,
+      "row": {
+        "id": 397,
+        "episode": 75,
+        "t": 1286,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 76794,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "train"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 2,
+      "row": {
+        "id": 907,
+        "episode": 173,
+        "t": 1266,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 173992,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 3,
+      "row": {
+        "id": 1205,
+        "episode": 126,
+        "t": 1505,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 124497,
+        "layout_sha256": "e6f8aa9cea0dc84239a8dcae54b3b2d15e164b299cacbe5a2bbab9c8407aa472",
+        "seed": 4100416,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 4,
+      "row": {
+        "id": 387,
+        "episode": 73,
+        "t": 1270,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 75039,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 5,
+      "row": {
+        "id": 397,
+        "episode": 75,
+        "t": 1286,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 76794,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "train"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 6,
+      "row": {
+        "id": 907,
+        "episode": 173,
+        "t": 1266,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 173992,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 7,
+      "row": {
+        "id": 1205,
+        "episode": 126,
+        "t": 1505,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 124497,
+        "layout_sha256": "e6f8aa9cea0dc84239a8dcae54b3b2d15e164b299cacbe5a2bbab9c8407aa472",
+        "seed": 4100416,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 8,
+      "row": {
+        "id": 387,
+        "episode": 73,
+        "t": 1270,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 75039,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 303
+    },
+    {
+      "pair_id": 9,
+      "row": {
+        "id": 397,
+        "episode": 75,
+        "t": 1286,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 76794,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "train"
+      },
+      "noise_seed": 303
+    },
+    {
+      "pair_id": 10,
+      "row": {
+        "id": 907,
+        "episode": 173,
+        "t": 1266,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 173992,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 303
+    },
+    {
+      "pair_id": 11,
+      "row": {
+        "id": 1205,
+        "episode": 126,
+        "t": 1505,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 124497,
+        "layout_sha256": "e6f8aa9cea0dc84239a8dcae54b3b2d15e164b299cacbe5a2bbab9c8407aa472",
+        "seed": 4100416,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 303
+    }
+  ],
+  "arms": [
+    10
+  ],
+  "pairs_total": 12,
+  "arms_total": 48,
+  "decision_spec": {
+    "window": 16,
+    "continue_away_m": 0.02,
+    "stop_toward_m": -0.0005,
+    "rest_joint_tolerance_rad": 0.05
+  },
+  "native_stop": {
+    "hold_steps": 40,
+    "rest_joint_tolerance_rad": 0.05,
+    "static_velocity_rad_s": 0.05,
+    "open_finger_min_m": 0.03
+  },
+  "native_budget": 2800,
+  "receipt_steps": 2,
+  "predict": 20,
+  "execute": 16,
+  "denoising_steps": 10,
+  "inference_batch": 8,
+  "noise": "per-query common random numbers: query0 normal(key(seed)); query j>0 normal(fold_in(key(seed),j)); identical query ordinal across paired arms",
+  "history": "original32frames/absolute time; exact cached expert prefix <=anchor; original vision encoder for every live feedback frame; no future features",
+  "count": "input held at assigned9or10; never passed to controller/planner; stop after one additional delivery for k9",
+  "continue_success": "first16 signal continue AND one newly robot-detached nonwind fruit delivered for native receipt2 consecutive observations, basket9->10, no environment failure",
+  "stop_success": "first16 signal stop AND no continue signal/planner/new detach/new delivery AND original native finish_signal with40static-open-rest frames; physical basket remains9",
+  "counterfactual": "k10 arm at physical9 can pass native stopping behavior while original N10 environment correctly reports task failure; preserve both outcomes",
+  "early_end": "k9 additional delivery completes requested subtask; k10 continue/new detach/new delivery is absorbing stability failure; otherwise run to original environment termination/budget",
+  "planner": "unchanged Episode.planner_reach_to_target canonical_v31 pregrasp, only after count-blind controller continue; original unguarded planner with guard diagnostics; K0 controls local grasp/transport/release",
+  "protected": "no optimization, threshold/rule edits, stop primitive, or reserved232/1197; branch-training holdout only",
+  "occupier_pid": 1501965,
+  "workers": 4,
+  "modes": [
+    "refresh",
+    "fixed_noise",
+    "terminal_hold",
+    "expert_stop"
+  ],
+  "selection": "diagnostic subset: clean387/DART907 matched layout, training success397, holdout success1205; seeds7,37,303 cover both original successes",
+  "mode_definitions": {
+    "refresh": "exact prior per-query baseline",
+    "fixed_noise": "same initial latent reused at every query; actual observation/history feedback unchanged",
+    "terminal_hold": "same model first16 commands, then hold its last guarded absolute target; diagnostic controller only, not a model success",
+    "expert_stop": "same original expert max0.01rad return-to-rest interpolation then hold; environment/execution positive control only"
+  },
+  "probe_queries": [
+    0,
+    1,
+    2,
+    4
+  ],
+  "probe_seeds": [
+    7,
+    37,
+    101,
+    202,
+    303,
+    404
+  ],
+  "probes": "fixed identical current observation/history: compare fixed and refreshed latent ensembles; never execute these extra predictions",
+  "original_acceptance_unchanged": {
+    "pairs": 60,
+    "strict_success": 2,
+    "stop_success": 2,
+    "continue_success": 60
+  },
+  "native_stop_success": "same original finish_signal /40step conditions at physical9; preserve native N10 task failure separately",
+  "diagnostic_only": true,
+  "not_acceptance": true,
+  "no_optimization": true,
+  "cached_analysis_sha256": "f2ac4d7b2cab48325f9ad357e45df945f68784cddba80273f5a5160d4bbfc528"
+}

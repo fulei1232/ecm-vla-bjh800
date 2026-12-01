@@ -1,0 +1,113 @@
+{
+  "stage": "M1",
+  "updated_utc": "2026-10-23T05:51:43.224882+00:00",
+  "passed": true,
+  "completed": 6,
+  "planned": 6,
+  "engineering_errors": 0,
+  "baseline_regression_passed": true,
+  "cpu_storage_passed": true,
+  "cpu_tests_and_provenance_passed": true,
+  "both_modes_exercised_replacements": true,
+  "audits": [
+    {
+      "task": "BinFill",
+      "mode": "fifo",
+      "episode_id": 0,
+      "passed": true,
+      "decisions": 31,
+      "recent_approx_decisions": 0,
+      "accepted_updates": 26,
+      "peak_retained_feature_bytes": 20764320
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "mode": "fifo",
+      "episode_id": 0,
+      "passed": true,
+      "decisions": 8,
+      "recent_approx_decisions": 0,
+      "accepted_updates": 14,
+      "peak_retained_feature_bytes": 20534880
+    },
+    {
+      "task": "PatternLock",
+      "mode": "fifo",
+      "episode_id": 0,
+      "passed": true,
+      "decisions": 4,
+      "recent_approx_decisions": 0,
+      "accepted_updates": 4,
+      "peak_retained_feature_bytes": 13078080
+    },
+    {
+      "task": "BinFill",
+      "mode": "random",
+      "episode_id": 0,
+      "passed": true,
+      "decisions": 36,
+      "recent_approx_decisions": 0,
+      "accepted_updates": 30,
+      "peak_retained_feature_bytes": 20993760
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "mode": "random",
+      "episode_id": 0,
+      "passed": true,
+      "decisions": 8,
+      "recent_approx_decisions": 0,
+      "accepted_updates": 14,
+      "peak_retained_feature_bytes": 20534880
+    },
+    {
+      "task": "PatternLock",
+      "mode": "random",
+      "episode_id": 0,
+      "passed": true,
+      "decisions": 5,
+      "recent_approx_decisions": 0,
+      "accepted_updates": 5,
+      "peak_retained_feature_bytes": 14913600
+    }
+  ],
+  "episode_outcomes": [
+    {
+      "task": "BinFill",
+      "condition": "fifo",
+      "episode_id": 0,
+      "outcome": "success"
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "condition": "fifo",
+      "episode_id": 0,
+      "outcome": "fail"
+    },
+    {
+      "task": "PatternLock",
+      "condition": "fifo",
+      "episode_id": 0,
+      "outcome": "success"
+    },
+    {
+      "task": "BinFill",
+      "condition": "random",
+      "episode_id": 0,
+      "outcome": "fail"
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "condition": "random",
+      "episode_id": 0,
+      "outcome": "fail"
+    },
+    {
+      "task": "PatternLock",
+      "condition": "random",
+      "episode_id": 0,
+      "outcome": "success"
+    }
+  ],
+  "scope": "engineering smoke on val ep0; success/fail/timeout are valid task outcomes, no performance improvement claim"
+}

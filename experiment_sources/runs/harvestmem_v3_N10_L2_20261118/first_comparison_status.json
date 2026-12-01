@@ -1,0 +1,11 @@
+{
+  "phase": "failed",
+  "error": "AssertionError()",
+  "history": [
+    {
+      "name": "train_l2_400",
+      "exit": 0
+    }
+  ],
+  "time": 1794980660.7370577
+}

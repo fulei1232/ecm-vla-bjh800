@@ -1,0 +1,74 @@
+[
+  {
+    "mode": "tile_current",
+    "seed": 7,
+    "outcome": "success",
+    "reason": "finish_signal",
+    "steps": 381,
+    "n_in_basket": 2,
+    "wall_s": 104.9,
+    "max_finish_streak": 40,
+    "first_basket_step": 177,
+    "second_basket_step": 341
+  },
+  {
+    "mode": "tile_current",
+    "seed": 37,
+    "outcome": "success",
+    "reason": "finish_signal",
+    "steps": 368,
+    "n_in_basket": 2,
+    "wall_s": 30.8,
+    "max_finish_streak": 40,
+    "first_basket_step": 178,
+    "second_basket_step": 329
+  },
+  {
+    "mode": "tile_current",
+    "seed": 87,
+    "outcome": "fail",
+    "reason": "finish_signal",
+    "steps": 976,
+    "n_in_basket": 1,
+    "wall_s": 65.6,
+    "max_finish_streak": 40,
+    "first_basket_step": 938,
+    "second_basket_step": null
+  },
+  {
+    "mode": "tile_current",
+    "seed": 207,
+    "outcome": "fail",
+    "reason": "finish_signal",
+    "steps": 605,
+    "n_in_basket": 1,
+    "wall_s": 46.4,
+    "max_finish_streak": 40,
+    "first_basket_step": 569,
+    "second_basket_step": null
+  },
+  {
+    "mode": "tile_current",
+    "seed": 1007,
+    "outcome": "fail",
+    "reason": "finish_signal",
+    "steps": 309,
+    "n_in_basket": 1,
+    "wall_s": 28.2,
+    "max_finish_streak": 40,
+    "first_basket_step": 221,
+    "second_basket_step": null
+  },
+  {
+    "mode": "tile_current",
+    "seed": 1197,
+    "outcome": "success",
+    "reason": "finish_signal",
+    "steps": 473,
+    "n_in_basket": 2,
+    "wall_s": 32.6,
+    "max_finish_streak": 40,
+    "first_basket_step": 222,
+    "second_basket_step": 434
+  }
+]

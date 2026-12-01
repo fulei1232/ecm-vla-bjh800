@@ -1,0 +1,12 @@
+{
+  "mode": "clear",
+  "seed": 1007,
+  "outcome": "fail",
+  "reason": "overpick",
+  "steps": 1139,
+  "n_in_basket": 2,
+  "wall_s": 72.7,
+  "max_finish_streak": 2,
+  "first_basket_step": 364,
+  "second_basket_step": 1037
+}

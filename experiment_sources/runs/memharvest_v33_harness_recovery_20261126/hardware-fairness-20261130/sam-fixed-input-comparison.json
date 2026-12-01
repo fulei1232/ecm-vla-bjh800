@@ -1,0 +1,29 @@
+[
+  {
+    "case": "Apple_001-050mm",
+    "masks": 12,
+    "h800_repeat_equal": true,
+    "l20_repeat_equal": true,
+    "cross_hardware_changed_mask_pixels": 4,
+    "min_iou": 0.9877300613496932,
+    "max_score_delta": 0.00390625
+  },
+  {
+    "case": "Apple_004-050mm",
+    "masks": 12,
+    "h800_repeat_equal": true,
+    "l20_repeat_equal": true,
+    "cross_hardware_changed_mask_pixels": 8,
+    "min_iou": 0.9411764705882353,
+    "max_score_delta": 0.00390625
+  },
+  {
+    "case": "Apple_002-100mm",
+    "masks": 12,
+    "h800_repeat_equal": true,
+    "l20_repeat_equal": true,
+    "cross_hardware_changed_mask_pixels": 2,
+    "min_iou": 0.9833333333333333,
+    "max_score_delta": 0.0078125
+  }
+]

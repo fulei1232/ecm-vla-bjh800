@@ -1,0 +1,32 @@
+ == You are using None, changing to perceptual-framesamp-modul.yaml ==
+Traceback (most recent call last):
+  File "/media/fulei/fuleivla/ecm_vla/scripts/check_fruit_r9_memory_tensors.py", line 147, in <module>
+    if __name__ == '__main__':main()
+                              ^^^^^^
+  File "/media/fulei/fuleivla/ecm_vla/scripts/check_fruit_r9_memory_tensors.py", line 70, in main
+    policy = create_trained_policy(config.get_config('mme_vla_suite'), checkpoint, seed=7)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/policies/policy_config.py", line 47, in create_trained_policy
+    model = train_config.model.load(_model.restore_params(checkpoint_dir / "params", dtype=jnp.bfloat16))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/openpi/models/model.py", line 235, in load
+    model = nnx.eval_shape(self.create, jax.random.key(0))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/media/fulei/fuleivla/adaptive_evidence_acquisition_20261009/vendor/robomme_policy_learning/.venv/lib/python3.11/site-packages/flax/nnx/transforms/transforms.py", line 143, in eval_shape
+    out = jax.eval_shape(_eval_shape_fn, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/media/fulei/fuleivla/adaptive_evidence_acquisition_20261009/vendor/robomme_policy_learning/.venv/lib/python3.11/site-packages/flax/nnx/transforms/transforms.py", line 140, in _eval_shape_fn
+    out = f(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^
+  File "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/models/integration/history_pi0.py", line 89, in create
+    loaded_config = get_history_config(self.history_config)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/models/config/utils.py", line 10, in get_history_config
+    history_config = omegaconf.OmegaConf.load(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/media/fulei/fuleivla/adaptive_evidence_acquisition_20261009/vendor/robomme_policy_learning/.venv/lib/python3.11/site-packages/omegaconf/omegaconf.py", line 189, in load
+    with io.open(os.path.abspath(file_), "r", encoding="utf-8") as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/media/fulei/fuleivla/ecm_vla/src/mme_vla_suite/models/config/robomme/perceptual-framesamp-modul.yaml'
+--------------------
+For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.

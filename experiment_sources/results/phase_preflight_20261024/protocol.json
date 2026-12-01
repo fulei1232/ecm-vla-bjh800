@@ -1,0 +1,2025 @@
+{
+  "name": "phase_expert_preflight",
+  "formal": true,
+  "created_utc": "2026-10-23T16:53:32.829577+00:00",
+  "protocol_doc": "/media/fulei/fuleivla/ecm_vla/reports/phase_expert_preflight_protocol_20261024.md",
+  "protocol_doc_sha256": "6631d7043cf8064b997cb45123fbbe33d7fbc4e22ff39158127ff32df3851259",
+  "reference_run": "/media/fulei/fuleivla/ecm_vla/results/V_A_formal_20261023",
+  "condition": "D0a",
+  "split": "val",
+  "params": {
+    "model_seed": 7,
+    "per_outcome": 4,
+    "smoke_points": 3,
+    "points_per_job": 6,
+    "chunk_len": 20,
+    "replan_every": 16,
+    "max_steps": 1300,
+    "stall_steps": 400,
+    "stall_solves": 3,
+    "start_steps": 4,
+    "p1_min": 0.9,
+    "p2_min": 0.9,
+    "p3_min": 0.9,
+    "job_timeout_s": 5400,
+    "expert": "phase"
+  },
+  "episodes": {
+    "BinFill_ep01_seed7": {
+      "task": "BinFill",
+      "episode_id": 1,
+      "model_seed": 7,
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/V_A_formal_20261023/episodes/D0a/BinFill/ep01_seed7",
+      "server": 1,
+      "sim_gpu": 3,
+      "environment_seed": 1040100,
+      "outcome": "success",
+      "executed_steps": 253,
+      "exec_start_idx": 0,
+      "points": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96,
+        112,
+        128,
+        144,
+        160,
+        176,
+        192,
+        208,
+        224,
+        240
+      ],
+      "fresh_points": [
+        0,
+        112,
+        160
+      ],
+      "jobs": {
+        "main_00": {
+          "kind": "points",
+          "points": [
+            0,
+            16,
+            32,
+            48,
+            64,
+            80
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_01": {
+          "kind": "points",
+          "points": [
+            96,
+            112,
+            128,
+            144,
+            160,
+            176
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_02": {
+          "kind": "points",
+          "points": [
+            192,
+            208,
+            224,
+            240
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "repeat": {
+          "kind": "points",
+          "points": [
+            0,
+            128,
+            240
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": true
+        }
+      },
+      "reference_sha256": {
+        "result.json": "3f449611fda37bbe12376ef14e1abc80bbf806c34e73ba27809cfbd9e35aeede",
+        "control_actions.jsonl": "0b96e41b19ce1e48e4e4ffa6f7adee5601c4d67de06980c6954cfe2275983ef1",
+        "raw_frames.jsonl": "c6323ab69b41bcb9d19f6444cdbd767f42b83670b5f1e1dd69e138c6c2ecca39"
+      },
+      "actions_sha256": "88f86d71d748aac16da96076494735d2f0238b97efab422e27b32ad0c7c1cea1"
+    },
+    "BinFill_ep04_seed7": {
+      "task": "BinFill",
+      "episode_id": 4,
+      "model_seed": 7,
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/V_A_formal_20261023/episodes/D0a/BinFill/ep04_seed7",
+      "server": 1,
+      "sim_gpu": 3,
+      "environment_seed": 1040400,
+      "outcome": "success",
+      "executed_steps": 453,
+      "exec_start_idx": 0,
+      "points": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96,
+        112,
+        128,
+        144,
+        160,
+        176,
+        192,
+        208,
+        224,
+        240,
+        256,
+        272,
+        288,
+        304,
+        320,
+        336,
+        352,
+        368,
+        384,
+        400,
+        416,
+        432,
+        448
+      ],
+      "fresh_points": [
+        0,
+        112,
+        192,
+        304,
+        352
+      ],
+      "jobs": {
+        "main_00": {
+          "kind": "points",
+          "points": [
+            0,
+            16,
+            32,
+            48,
+            64,
+            80
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_01": {
+          "kind": "points",
+          "points": [
+            96,
+            112,
+            128,
+            144,
+            160,
+            176
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_02": {
+          "kind": "points",
+          "points": [
+            192,
+            208,
+            224,
+            240,
+            256,
+            272
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_03": {
+          "kind": "points",
+          "points": [
+            288,
+            304,
+            320,
+            336,
+            352,
+            368
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_04": {
+          "kind": "points",
+          "points": [
+            384,
+            400,
+            416,
+            432,
+            448
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "repeat": {
+          "kind": "points",
+          "points": [
+            0,
+            224,
+            448
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": true
+        }
+      },
+      "reference_sha256": {
+        "result.json": "6d71a2e6f2189715672a6be94e0535908722310faca16fb6d0ac5abec4c3d378",
+        "control_actions.jsonl": "efa5eaf585c8cf365d3cc7994a6c60452827bfc5d1c6096db21e951892b2a67e",
+        "raw_frames.jsonl": "03acbef7fc7583dfd3983a05b0bd1d021ac4d75d5caf95a97eadc6b04cddb978"
+      },
+      "actions_sha256": "afdda1a2d2426332674e8aab246840cfda61b3f5222208bae959ec5aeb345455"
+    },
+    "BinFill_ep05_seed7": {
+      "task": "BinFill",
+      "episode_id": 5,
+      "model_seed": 7,
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/V_A_formal_20261023/episodes/D0a/BinFill/ep05_seed7",
+      "server": 1,
+      "sim_gpu": 3,
+      "environment_seed": 1040500,
+      "outcome": "success",
+      "executed_steps": 701,
+      "exec_start_idx": 0,
+      "points": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96,
+        112,
+        128,
+        144,
+        160,
+        176,
+        192,
+        208,
+        224,
+        240,
+        256,
+        272,
+        288,
+        304,
+        320,
+        336,
+        352,
+        368,
+        384,
+        400,
+        416,
+        432,
+        448,
+        464,
+        480,
+        496,
+        512,
+        528,
+        544,
+        560,
+        576,
+        592,
+        608,
+        624,
+        640,
+        656,
+        672,
+        688
+      ],
+      "fresh_points": [
+        0,
+        112,
+        176,
+        288,
+        336,
+        560,
+        608
+      ],
+      "jobs": {
+        "main_00": {
+          "kind": "points",
+          "points": [
+            0,
+            16,
+            32,
+            48,
+            64,
+            80
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_01": {
+          "kind": "points",
+          "points": [
+            96,
+            112,
+            128,
+            144,
+            160,
+            176
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_02": {
+          "kind": "points",
+          "points": [
+            192,
+            208,
+            224,
+            240,
+            256,
+            272
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_03": {
+          "kind": "points",
+          "points": [
+            288,
+            304,
+            320,
+            336,
+            352,
+            368
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_04": {
+          "kind": "points",
+          "points": [
+            384,
+            400,
+            416,
+            432,
+            448,
+            464
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_05": {
+          "kind": "points",
+          "points": [
+            480,
+            496,
+            512,
+            528,
+            544,
+            560
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_06": {
+          "kind": "points",
+          "points": [
+            576,
+            592,
+            608,
+            624,
+            640,
+            656
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_07": {
+          "kind": "points",
+          "points": [
+            672,
+            688
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "repeat": {
+          "kind": "points",
+          "points": [
+            0,
+            352,
+            688
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": true
+        }
+      },
+      "reference_sha256": {
+        "result.json": "4d0333bdb529f2c7912b6e2206ac38f98baee61007166302c3c88262df277694",
+        "control_actions.jsonl": "25a963145f4ae5f9c464fb4c8c719eecd7149f5327a962489c7ab7ae0f9bdfc9",
+        "raw_frames.jsonl": "7e34b95f4647ea8f5d214e5c279bd1feb0a444f24ce1fc66c89b54366c017bb5"
+      },
+      "actions_sha256": "a768d35c6773801f3b7a1491495660dd35126e1dec18db353a63f7d95b3765b3"
+    },
+    "BinFill_ep08_seed7": {
+      "task": "BinFill",
+      "episode_id": 8,
+      "model_seed": 7,
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/V_A_formal_20261023/episodes/D0a/BinFill/ep08_seed7",
+      "server": 0,
+      "sim_gpu": 2,
+      "environment_seed": 1040800,
+      "outcome": "success",
+      "executed_steps": 405,
+      "exec_start_idx": 0,
+      "points": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96,
+        112,
+        128,
+        144,
+        160,
+        176,
+        192,
+        208,
+        224,
+        240,
+        256,
+        272,
+        288,
+        304,
+        320,
+        336,
+        352,
+        368,
+        384,
+        400
+      ],
+      "fresh_points": [
+        0,
+        112,
+        160,
+        272,
+        320
+      ],
+      "jobs": {
+        "main_00": {
+          "kind": "points",
+          "points": [
+            0,
+            16,
+            32,
+            48,
+            64,
+            80
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_01": {
+          "kind": "points",
+          "points": [
+            96,
+            112,
+            128,
+            144,
+            160,
+            176
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_02": {
+          "kind": "points",
+          "points": [
+            192,
+            208,
+            224,
+            240,
+            256,
+            272
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_03": {
+          "kind": "points",
+          "points": [
+            288,
+            304,
+            320,
+            336,
+            352,
+            368
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_04": {
+          "kind": "points",
+          "points": [
+            384,
+            400
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "repeat": {
+          "kind": "points",
+          "points": [
+            0,
+            208,
+            400
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": true
+        }
+      },
+      "reference_sha256": {
+        "result.json": "eb7b6333fe975a140b8ebb80ece557b57ea7fadbd9e0d60c4685c4d4fba872f0",
+        "control_actions.jsonl": "99121137f7fef9bd94f59ad85c94791a3958f73799c3fd69d847a0372c231be5",
+        "raw_frames.jsonl": "3c093e1acb7f5edf4fea56ec6c1e67e0bf129e474714e42f3bbcdc31f0b42ee1"
+      },
+      "actions_sha256": "ef070585efa0f2bc87583339003e08f5645e7b01f3e573557d91f411de9a404c"
+    },
+    "BinFill_ep00_seed7": {
+      "task": "BinFill",
+      "episode_id": 0,
+      "model_seed": 7,
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/V_A_formal_20261023/episodes/D0a/BinFill/ep00_seed7",
+      "server": 1,
+      "sim_gpu": 3,
+      "environment_seed": 1040000,
+      "outcome": "fail",
+      "executed_steps": 516,
+      "exec_start_idx": 0,
+      "points": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96,
+        112,
+        128,
+        144,
+        160,
+        176,
+        192,
+        208,
+        224,
+        240,
+        256,
+        272,
+        288,
+        304,
+        320,
+        336,
+        352,
+        368,
+        384,
+        400,
+        416,
+        432,
+        448,
+        464,
+        480,
+        496,
+        512
+      ],
+      "fresh_points": [
+        0,
+        112,
+        176,
+        304,
+        352
+      ],
+      "jobs": {
+        "main_00": {
+          "kind": "points",
+          "points": [
+            0,
+            16,
+            32,
+            48,
+            64,
+            80
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_01": {
+          "kind": "points",
+          "points": [
+            96,
+            112,
+            128,
+            144,
+            160,
+            176
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_02": {
+          "kind": "points",
+          "points": [
+            192,
+            208,
+            224,
+            240,
+            256,
+            272
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_03": {
+          "kind": "points",
+          "points": [
+            288,
+            304,
+            320,
+            336,
+            352,
+            368
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_04": {
+          "kind": "points",
+          "points": [
+            384,
+            400,
+            416,
+            432,
+            448,
+            464
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_05": {
+          "kind": "points",
+          "points": [
+            480,
+            496,
+            512
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "repeat": {
+          "kind": "points",
+          "points": [
+            0,
+            256,
+            512
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": true
+        }
+      },
+      "reference_sha256": {
+        "result.json": "b603c6f166ce659d974433f703d91930e91f41d6d469f3bdfb6f0d0255dd2a67",
+        "control_actions.jsonl": "40ad5ceb4cd399e555905970774b84db79c4e7f1c3f0c8071c4f61580410ac2a",
+        "raw_frames.jsonl": "b571611cdba0c7bf92b828a2087f2453b1c45a08e6679e44cbf6a9228782467c"
+      },
+      "actions_sha256": "ceffe52dfe9d731268c5713b9b1e661ca863cb629a2f21feb348ba6c6a286d72"
+    },
+    "BinFill_ep02_seed7": {
+      "task": "BinFill",
+      "episode_id": 2,
+      "model_seed": 7,
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/V_A_formal_20261023/episodes/D0a/BinFill/ep02_seed7",
+      "server": 1,
+      "sim_gpu": 3,
+      "environment_seed": 1040200,
+      "outcome": "fail",
+      "executed_steps": 834,
+      "exec_start_idx": 0,
+      "points": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96,
+        112,
+        128,
+        144,
+        160,
+        176,
+        192,
+        208,
+        224,
+        240,
+        256,
+        272,
+        288,
+        304,
+        320,
+        336,
+        352,
+        368,
+        384,
+        400,
+        416,
+        432,
+        448,
+        464,
+        480,
+        496,
+        512,
+        528,
+        544,
+        560,
+        576,
+        592,
+        608,
+        624,
+        640,
+        656,
+        672,
+        688,
+        704,
+        720,
+        736,
+        752,
+        768,
+        784,
+        800,
+        816,
+        832
+      ],
+      "fresh_points": [
+        0,
+        128,
+        192,
+        416,
+        464,
+        592,
+        656
+      ],
+      "jobs": {
+        "main_00": {
+          "kind": "points",
+          "points": [
+            0,
+            16,
+            32,
+            48,
+            64,
+            80
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_01": {
+          "kind": "points",
+          "points": [
+            96,
+            112,
+            128,
+            144,
+            160,
+            176
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_02": {
+          "kind": "points",
+          "points": [
+            192,
+            208,
+            224,
+            240,
+            256,
+            272
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_03": {
+          "kind": "points",
+          "points": [
+            288,
+            304,
+            320,
+            336,
+            352,
+            368
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_04": {
+          "kind": "points",
+          "points": [
+            384,
+            400,
+            416,
+            432,
+            448,
+            464
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_05": {
+          "kind": "points",
+          "points": [
+            480,
+            496,
+            512,
+            528,
+            544,
+            560
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_06": {
+          "kind": "points",
+          "points": [
+            576,
+            592,
+            608,
+            624,
+            640,
+            656
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_07": {
+          "kind": "points",
+          "points": [
+            672,
+            688,
+            704,
+            720,
+            736,
+            752
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_08": {
+          "kind": "points",
+          "points": [
+            768,
+            784,
+            800,
+            816,
+            832
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "repeat": {
+          "kind": "points",
+          "points": [
+            0,
+            416,
+            832
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": true
+        }
+      },
+      "reference_sha256": {
+        "result.json": "644997a909d7416b40accf1c60b02f0183b92ffa46628092f991671996d790d5",
+        "control_actions.jsonl": "7412ea8339884b647f646ac838f8bde3a87ab0af204ae0c3ef7394c159de5f03",
+        "raw_frames.jsonl": "3e691b3c2e0d033aa888f69f878357c6f787211b28aa367f0b50443981919bbc"
+      },
+      "actions_sha256": "350fb4459ff4a8eaca0b323ce38cf5abb3bebe5a3846c9abcb33bf4cc801757e"
+    },
+    "BinFill_ep03_seed7": {
+      "task": "BinFill",
+      "episode_id": 3,
+      "model_seed": 7,
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/V_A_formal_20261023/episodes/D0a/BinFill/ep03_seed7",
+      "server": 1,
+      "sim_gpu": 3,
+      "environment_seed": 1040300,
+      "outcome": "fail",
+      "executed_steps": 559,
+      "exec_start_idx": 0,
+      "points": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96,
+        112,
+        128,
+        144,
+        160,
+        176,
+        192,
+        208,
+        224,
+        240,
+        256,
+        272,
+        288,
+        304,
+        320,
+        336,
+        352,
+        368,
+        384,
+        400,
+        416,
+        432,
+        448,
+        464,
+        480,
+        496,
+        512,
+        528,
+        544
+      ],
+      "fresh_points": [
+        0,
+        112,
+        176,
+        400,
+        448
+      ],
+      "jobs": {
+        "main_00": {
+          "kind": "points",
+          "points": [
+            0,
+            16,
+            32,
+            48,
+            64,
+            80
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_01": {
+          "kind": "points",
+          "points": [
+            96,
+            112,
+            128,
+            144,
+            160,
+            176
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_02": {
+          "kind": "points",
+          "points": [
+            192,
+            208,
+            224,
+            240,
+            256,
+            272
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_03": {
+          "kind": "points",
+          "points": [
+            288,
+            304,
+            320,
+            336,
+            352,
+            368
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_04": {
+          "kind": "points",
+          "points": [
+            384,
+            400,
+            416,
+            432,
+            448,
+            464
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_05": {
+          "kind": "points",
+          "points": [
+            480,
+            496,
+            512,
+            528,
+            544
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "repeat": {
+          "kind": "points",
+          "points": [
+            0,
+            272,
+            544
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": true
+        }
+      },
+      "reference_sha256": {
+        "result.json": "50d0fbd76b6c88f9341ef9e563bd79a1174250d29ff7135208e72b81529a4b51",
+        "control_actions.jsonl": "39892203678d55f0ab2762f73b9b258acddf3b824b2bacdadad2b1bdef693cce",
+        "raw_frames.jsonl": "81acf4d86477bffb0957648bf89a64fd052c8673bbf436c5b4ed005dd6641731"
+      },
+      "actions_sha256": "305aa767861d9c283166e8456d64fee8a4a3aefc285c942c665f6ab785882b37"
+    },
+    "BinFill_ep06_seed7": {
+      "task": "BinFill",
+      "episode_id": 6,
+      "model_seed": 7,
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/V_A_formal_20261023/episodes/D0a/BinFill/ep06_seed7",
+      "server": 0,
+      "sim_gpu": 2,
+      "environment_seed": 1040601,
+      "outcome": "fail",
+      "executed_steps": 531,
+      "exec_start_idx": 0,
+      "points": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96,
+        112,
+        128,
+        144,
+        160,
+        176,
+        192,
+        208,
+        224,
+        240,
+        256,
+        272,
+        288,
+        304,
+        320,
+        336,
+        352,
+        368,
+        384,
+        400,
+        416,
+        432,
+        448,
+        464,
+        480,
+        496,
+        512,
+        528
+      ],
+      "fresh_points": [
+        0,
+        112,
+        176,
+        288,
+        336,
+        464
+      ],
+      "jobs": {
+        "main_00": {
+          "kind": "points",
+          "points": [
+            0,
+            16,
+            32,
+            48,
+            64,
+            80
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_01": {
+          "kind": "points",
+          "points": [
+            96,
+            112,
+            128,
+            144,
+            160,
+            176
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_02": {
+          "kind": "points",
+          "points": [
+            192,
+            208,
+            224,
+            240,
+            256,
+            272
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_03": {
+          "kind": "points",
+          "points": [
+            288,
+            304,
+            320,
+            336,
+            352,
+            368
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_04": {
+          "kind": "points",
+          "points": [
+            384,
+            400,
+            416,
+            432,
+            448,
+            464
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_05": {
+          "kind": "points",
+          "points": [
+            480,
+            496,
+            512,
+            528
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "repeat": {
+          "kind": "points",
+          "points": [
+            0,
+            272,
+            528
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": true
+        }
+      },
+      "reference_sha256": {
+        "result.json": "a13a683529037d0204b114d9f3fe1d2b4c0f34e918f77b825d3976ce4932ccc0",
+        "control_actions.jsonl": "9ca969c8fccb6e24e9e7869df1bc8887da4d4d5876506fa675bd756e3ab5a745",
+        "raw_frames.jsonl": "33c05cee56ceeda9614a7609a511f20f6b0e4a96a746cff3b5b8a2438e680bc4"
+      },
+      "actions_sha256": "3ff611b37bef5274004e64e9871eb0654cd63d9b2fa99a23f6cf03431b9a5a1e"
+    },
+    "VideoUnmaskSwap_ep05_seed7": {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 5,
+      "model_seed": 7,
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/V_A_formal_20261023/episodes/D0a/VideoUnmaskSwap/ep05_seed7",
+      "server": 1,
+      "sim_gpu": 3,
+      "environment_seed": 1050501,
+      "outcome": "success",
+      "executed_steps": 121,
+      "exec_start_idx": 168,
+      "points": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96,
+        112
+      ],
+      "fresh_points": [
+        0
+      ],
+      "jobs": {
+        "main_00": {
+          "kind": "points",
+          "points": [
+            0,
+            16,
+            32,
+            48,
+            64,
+            80
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_01": {
+          "kind": "points",
+          "points": [
+            96,
+            112
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "repeat": {
+          "kind": "points",
+          "points": [
+            0,
+            64,
+            112
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": true
+        }
+      },
+      "reference_sha256": {
+        "result.json": "e579085c0ce8078dbe66c3090bc80f5e5e351db5f90b25e156e5345fd93b5494",
+        "control_actions.jsonl": "98487c424213eb27bc19af46f55f075cb4223f88e1bdbe15dbf2ab31b6ba6a18",
+        "raw_frames.jsonl": "36f78c4382f1c78a4b23956db41b05de9d11f5da66e6ca83497fd578261be2af"
+      },
+      "actions_sha256": "7951902ed7ce7135c7ca12093a4bfe5655bd7f0ef67a4bc65757f67459227f51"
+    },
+    "VideoUnmaskSwap_ep12_seed7": {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 12,
+      "model_seed": 7,
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/V_A_formal_20261023/episodes/D0a/VideoUnmaskSwap/ep12_seed7",
+      "server": 0,
+      "sim_gpu": 2,
+      "environment_seed": 1051200,
+      "outcome": "success",
+      "executed_steps": 104,
+      "exec_start_idx": 168,
+      "points": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96
+      ],
+      "fresh_points": [
+        0
+      ],
+      "jobs": {
+        "main_00": {
+          "kind": "points",
+          "points": [
+            0,
+            16,
+            32,
+            48,
+            64,
+            80
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_01": {
+          "kind": "points",
+          "points": [
+            96
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "repeat": {
+          "kind": "points",
+          "points": [
+            0,
+            48,
+            96
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": true
+        }
+      },
+      "reference_sha256": {
+        "result.json": "c56bab2dd79933c9a4347eb43d98091352e92bfa0e372fb5d7e3eb4efd8dfed1",
+        "control_actions.jsonl": "e4f48b0fbf0562643e40a276a6aac3eeded29ba32aa43c8443e2d71cf26d5b0d",
+        "raw_frames.jsonl": "62eeca123227545520ee75a03942387d74563ca88b54970f62d3527d9db77c1a"
+      },
+      "actions_sha256": "587bb62de799bc61e00b31391675630dff6ebadd8a59bb08d16a1591f468928b"
+    },
+    "VideoUnmaskSwap_ep13_seed7": {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 13,
+      "model_seed": 7,
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/V_A_formal_20261023/episodes/D0a/VideoUnmaskSwap/ep13_seed7",
+      "server": 0,
+      "sim_gpu": 2,
+      "environment_seed": 1051300,
+      "outcome": "success",
+      "executed_steps": 109,
+      "exec_start_idx": 114,
+      "points": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96
+      ],
+      "fresh_points": [
+        0
+      ],
+      "jobs": {
+        "main_00": {
+          "kind": "points",
+          "points": [
+            0,
+            16,
+            32,
+            48,
+            64,
+            80
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_01": {
+          "kind": "points",
+          "points": [
+            96
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "repeat": {
+          "kind": "points",
+          "points": [
+            0,
+            48,
+            96
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": true
+        }
+      },
+      "reference_sha256": {
+        "result.json": "c42a34c35334ed6b487f6e430e4192fb4da4494dcf1377544165e5bf52e7e50a",
+        "control_actions.jsonl": "10590a190213f905345b1e0459917a179b21419535dee47b043de21fb840930c",
+        "raw_frames.jsonl": "b276d620f84787f6c65a49486061f16c3f9a5cd0e69af9defbf6eb58fc1fcb7e"
+      },
+      "actions_sha256": "27a68115b5da538f9b5d404739437e99cf96e7389612b66c34f0115c1c7a7fe4"
+    },
+    "VideoUnmaskSwap_ep14_seed7": {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 14,
+      "model_seed": 7,
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/V_A_formal_20261023/episodes/D0a/VideoUnmaskSwap/ep14_seed7",
+      "server": 1,
+      "sim_gpu": 3,
+      "environment_seed": 1051400,
+      "outcome": "success",
+      "executed_steps": 109,
+      "exec_start_idx": 168,
+      "points": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96
+      ],
+      "fresh_points": [
+        0
+      ],
+      "jobs": {
+        "main_00": {
+          "kind": "points",
+          "points": [
+            0,
+            16,
+            32,
+            48,
+            64,
+            80
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_01": {
+          "kind": "points",
+          "points": [
+            96
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "repeat": {
+          "kind": "points",
+          "points": [
+            0,
+            48,
+            96
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": true
+        }
+      },
+      "reference_sha256": {
+        "result.json": "e6123ff9f1ad2179c92926d94f41c4ce36413980d12593f7d778ec3e79ecfba7",
+        "control_actions.jsonl": "5c0a371e8021552ddd1ea3feeadf412b235c397529c3a11523ed0eafe509403e",
+        "raw_frames.jsonl": "0c45d5eb3f1f1813b5ca5cb0bbc980c539faf9da4adce158ba591bce43f1b390"
+      },
+      "actions_sha256": "2ef6e82de18e317af783cd49409783d5715f7c71bdbee5f98291039f0655b106"
+    },
+    "VideoUnmaskSwap_ep00_seed7": {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 0,
+      "model_seed": 7,
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/V_A_formal_20261023/episodes/D0a/VideoUnmaskSwap/ep00_seed7",
+      "server": 1,
+      "sim_gpu": 3,
+      "environment_seed": 1050000,
+      "outcome": "fail",
+      "executed_steps": 105,
+      "exec_start_idx": 168,
+      "points": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96
+      ],
+      "fresh_points": [
+        0
+      ],
+      "jobs": {
+        "main_00": {
+          "kind": "points",
+          "points": [
+            0,
+            16,
+            32,
+            48,
+            64,
+            80
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_01": {
+          "kind": "points",
+          "points": [
+            96
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "repeat": {
+          "kind": "points",
+          "points": [
+            0,
+            48,
+            96
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": true
+        }
+      },
+      "reference_sha256": {
+        "result.json": "eb2a45931bec81bf0fdda4105d109596987ed32202a856b08da74101846538b2",
+        "control_actions.jsonl": "a9e93b0cb04d74b2f6d217eba444dde5a52c86834d9636139ff93048ae437981",
+        "raw_frames.jsonl": "297b4f065d8b44cf48ae187f2f0d3836e4fc40cb852306318c4cb625e5642115"
+      },
+      "actions_sha256": "6a4019413406510255cd6a47dce72a0aedf5a99ae7d17f9f41cb06571e80e085"
+    },
+    "VideoUnmaskSwap_ep01_seed7": {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 1,
+      "model_seed": 7,
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/V_A_formal_20261023/episodes/D0a/VideoUnmaskSwap/ep01_seed7",
+      "server": 0,
+      "sim_gpu": 2,
+      "environment_seed": 1050100,
+      "outcome": "fail",
+      "executed_steps": 115,
+      "exec_start_idx": 168,
+      "points": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96,
+        112
+      ],
+      "fresh_points": [
+        0
+      ],
+      "jobs": {
+        "main_00": {
+          "kind": "points",
+          "points": [
+            0,
+            16,
+            32,
+            48,
+            64,
+            80
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_01": {
+          "kind": "points",
+          "points": [
+            96,
+            112
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "repeat": {
+          "kind": "points",
+          "points": [
+            0,
+            64,
+            112
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": true
+        }
+      },
+      "reference_sha256": {
+        "result.json": "6b34cd018aaddd85108f323a7395a30325c66c9561b3735430f5b495e745ac77",
+        "control_actions.jsonl": "f966a883eef82252f723e33be412159f1e716136283d4caf3371489a927a5110",
+        "raw_frames.jsonl": "408d563883deb73481263d21d0fede7c24bc925739248aabaf2bb03a57df088e"
+      },
+      "actions_sha256": "18fd79b25c2c912290c492d696232a0c9e8cd0b2559c03f117d642d0575d682a"
+    },
+    "VideoUnmaskSwap_ep02_seed7": {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 2,
+      "model_seed": 7,
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/V_A_formal_20261023/episodes/D0a/VideoUnmaskSwap/ep02_seed7",
+      "server": 0,
+      "sim_gpu": 2,
+      "environment_seed": 1050200,
+      "outcome": "fail",
+      "executed_steps": 108,
+      "exec_start_idx": 114,
+      "points": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96
+      ],
+      "fresh_points": [
+        0
+      ],
+      "jobs": {
+        "main_00": {
+          "kind": "points",
+          "points": [
+            0,
+            16,
+            32,
+            48,
+            64,
+            80
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_01": {
+          "kind": "points",
+          "points": [
+            96
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "repeat": {
+          "kind": "points",
+          "points": [
+            0,
+            48,
+            96
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": true
+        }
+      },
+      "reference_sha256": {
+        "result.json": "c65b4ab0cb32900649f57e47bebe9db8189ffad83eb836229877ce4e605c8234",
+        "control_actions.jsonl": "955f0ee3aeda7c043b75e973cf69da5bf04f14b09d613d0d3ce8817805a9f3a4",
+        "raw_frames.jsonl": "b3e4771746435947170902ab5ca7315d46e8649abc72f247acbe4e4ef776537a"
+      },
+      "actions_sha256": "ff2cedfbcc754de8030d540f45d6b35483d7ea657da1872a853ddbbdba09adb3"
+    },
+    "VideoUnmaskSwap_ep03_seed7": {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 3,
+      "model_seed": 7,
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/V_A_formal_20261023/episodes/D0a/VideoUnmaskSwap/ep03_seed7",
+      "server": 0,
+      "sim_gpu": 2,
+      "environment_seed": 1050300,
+      "outcome": "fail",
+      "executed_steps": 276,
+      "exec_start_idx": 216,
+      "points": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96,
+        112,
+        128,
+        144,
+        160,
+        176,
+        192,
+        208,
+        224,
+        240,
+        256,
+        272
+      ],
+      "fresh_points": [
+        0,
+        112,
+        144
+      ],
+      "jobs": {
+        "main_00": {
+          "kind": "points",
+          "points": [
+            0,
+            16,
+            32,
+            48,
+            64,
+            80
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_01": {
+          "kind": "points",
+          "points": [
+            96,
+            112,
+            128,
+            144,
+            160,
+            176
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "main_02": {
+          "kind": "points",
+          "points": [
+            192,
+            208,
+            224,
+            240,
+            256,
+            272
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "repeat": {
+          "kind": "points",
+          "points": [
+            0,
+            144,
+            272
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": true
+        }
+      },
+      "reference_sha256": {
+        "result.json": "cefae08f2dc6123656efadd6ed3ec879a5d76af06aa3e85b429b78b501425ff2",
+        "control_actions.jsonl": "3ea525085fc042391e527db7dd6b74a912c83795554ca81e5554993635477dbe",
+        "raw_frames.jsonl": "1af59c6a046806180bbcb205e5ee2ac41face7320cc1e1fbfd672c2a0fa2ec48"
+      },
+      "actions_sha256": "10a9bb868c6718fdda22fe9b39a137cee5daee20f73a2427ad4860f3e8fc777b"
+    }
+  },
+  "python": "/media/fulei/fuleivla/robomme_benchmark/.venv/bin/python",
+  "code_sha256": {
+    "/media/fulei/fuleivla/ecm_vla/scripts/run_planner_preflight.py": "cbc62e916d5d4af465f7adbd72643c108a6cae1114d41fc256ce0872365e5753",
+    "/media/fulei/fuleivla/ecm_vla/scripts/run_branch_preflight.py": "efb1fe2132fd2f043c2aea9f487b72fd39009de1bff534901b88d2fa84612296",
+    "/media/fulei/fuleivla/ecm_vla/scripts/v_a_common.py": "2639e429f5023c1c892ce38be50b06f698a49b4d045a77f1825bba75723c771b",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/sim_branch.py": "da7399bfcda1ebd4373b7b9c30d3635e810a5aef4167fb5a7a56b38c63a0ee98",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/planner_branch.py": "dc850d29376cfd462fd4ff4c50be9703a2985ac3398073bb4d8908b825545705",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/phase_expert.py": "de074bf24c1bc6acda16661a1299847f8e73093a4d1f87d75a38b6cf8eeec3d8",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/acm_copy/diagnostic_logging.py": "53ea502a38497f073c9167edb2f427147fc57fd382fdac7240939400ae6b55b4",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/examples/robomme/env_runner.py": "d4ec914d7090cd33a34a861ef3c521ba4f88add7ea020309c7cc989822bfba6b",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_record_wrapper/DemonstrationWrapper.py": "1355727502a56a79d19e5dfd40519bcbbc7ddce48f9a823408db4c6a4760c9d1",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_record_wrapper/episode_config_resolver.py": "f4db3e64bbbd3607eb6c28a9ba9f9fbfe90789cf18c2dcb1c570f8890f08ce33",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/subgoal_planner_func.py": "9001aeb9c679d5e71f334fbc87d73b40a1ed03d1a3297f4811213b4c874a0c0f",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/subgoal_evaluate_func.py": "ff2e77e913f038752e26b23900a09ad7ec85a0513b1969eddb0e3efa7fa76989",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/planner_fail_safe.py": "444c52bc2ec3b7f119804b810eaafcc6251142dcc37116f0bedfddc744246451",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/BinFill.py": "8aea134ab670d23703bf01662df0a95a578a3b415918492b02522bc28a72cbb9",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/VideoUnmaskSwap.py": "dee98c4f048b4c3f3f7eb7ff1956a24efac41ee65d26140b872926bcf38fd34d",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/PatternLock.py": "a207187ce72aa01a2a9ed1cd43ee3c3317a11aa009d6e86dd3a825245fe18023",
+    "/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mani_skill/examples/motionplanning/base_motionplanner/motionplanner.py": "e0ca3ebdde9901e9a7699873941f4c72e9293fcb54f106fdde147201a6d03bfb",
+    "/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mani_skill/examples/motionplanning/two_finger_gripper/motionplanner.py": "a4797dfe3f52103c5700b3a006672aa789cb96dfb6f414fd8b7b799c84f47667",
+    "/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mani_skill/examples/motionplanning/panda/motionplanner.py": "9e9fa6b968e3cf555a9c87c4b6d518a000ff3bd8f2203ccae2d86a0d1873d531",
+    "/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mani_skill/examples/motionplanning/panda/motionplanner_stick.py": "b712a5f3f202069892c984646685e51328dc37ba3f783a24075bcb936e95089c"
+  }
+}

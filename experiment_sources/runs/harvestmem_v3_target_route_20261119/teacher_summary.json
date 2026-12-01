@@ -1,0 +1,97 @@
+{
+  "total": 650,
+  "usable": 650,
+  "per_slot": [
+    {
+      "layout": 0,
+      "number": 1,
+      "attempts": 50,
+      "usable": 50,
+      "failures": []
+    },
+    {
+      "layout": 0,
+      "number": 2,
+      "attempts": 50,
+      "usable": 50,
+      "failures": []
+    },
+    {
+      "layout": 0,
+      "number": 3,
+      "attempts": 50,
+      "usable": 50,
+      "failures": []
+    },
+    {
+      "layout": 0,
+      "number": 4,
+      "attempts": 50,
+      "usable": 50,
+      "failures": []
+    },
+    {
+      "layout": 1,
+      "number": 1,
+      "attempts": 50,
+      "usable": 50,
+      "failures": []
+    },
+    {
+      "layout": 1,
+      "number": 2,
+      "attempts": 50,
+      "usable": 50,
+      "failures": []
+    },
+    {
+      "layout": 1,
+      "number": 3,
+      "attempts": 50,
+      "usable": 50,
+      "failures": []
+    },
+    {
+      "layout": 1,
+      "number": 4,
+      "attempts": 50,
+      "usable": 50,
+      "failures": []
+    },
+    {
+      "layout": 1,
+      "number": 5,
+      "attempts": 50,
+      "usable": 50,
+      "failures": []
+    },
+    {
+      "layout": 2,
+      "number": 1,
+      "attempts": 50,
+      "usable": 50,
+      "failures": []
+    },
+    {
+      "layout": 2,
+      "number": 2,
+      "attempts": 50,
+      "usable": 50,
+      "failures": []
+    },
+    {
+      "layout": 2,
+      "number": 3,
+      "attempts": 50,
+      "usable": 50,
+      "failures": []
+    },
+    {
+      "layout": 2,
+      "number": 4,
+      "attempts": 50,
+      "usable": 50,
+      "failures": []
+    }
+  ]
+}

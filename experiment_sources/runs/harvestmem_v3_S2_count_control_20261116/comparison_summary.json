@@ -1,0 +1,170 @@
+{
+  "fixed_chunk4": {
+    "trials": 6,
+    "successes": 6,
+    "rows": [
+      {
+        "action_chunk": 4,
+        "stage": "fixed_chunk4",
+        "policy_seed": 7,
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_absolute_20261116/ckpt/mme_vla_suite/k0_count_absolute/399",
+        "outcome": "success",
+        "reason": "finish_signal",
+        "steps": 387,
+        "n_in_basket": 2,
+        "wall_s": 108.1,
+        "max_finish_streak": 40,
+        "rest_error_at_second_basket": 0.014622831583023077
+      },
+      {
+        "action_chunk": 4,
+        "stage": "fixed_chunk4",
+        "policy_seed": 87,
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_absolute_20261116/ckpt/mme_vla_suite/k0_count_absolute/399",
+        "outcome": "success",
+        "reason": "finish_signal",
+        "steps": 332,
+        "n_in_basket": 2,
+        "wall_s": 29.2,
+        "max_finish_streak": 40,
+        "rest_error_at_second_basket": 0.009803237950801846
+      },
+      {
+        "action_chunk": 4,
+        "stage": "fixed_chunk4",
+        "policy_seed": 137,
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_absolute_20261116/ckpt/mme_vla_suite/k0_count_absolute/399",
+        "outcome": "success",
+        "reason": "finish_signal",
+        "steps": 391,
+        "n_in_basket": 2,
+        "wall_s": 27.2,
+        "max_finish_streak": 40,
+        "rest_error_at_second_basket": 0.013433099365234291
+      },
+      {
+        "action_chunk": 4,
+        "stage": "fixed_chunk4",
+        "policy_seed": 37,
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_absolute_20261116/ckpt/mme_vla_suite/k0_count_absolute/399",
+        "outcome": "success",
+        "reason": "finish_signal",
+        "steps": 330,
+        "n_in_basket": 2,
+        "wall_s": 95.4,
+        "max_finish_streak": 40,
+        "rest_error_at_second_basket": 0.00613482165932655
+      },
+      {
+        "action_chunk": 4,
+        "stage": "fixed_chunk4",
+        "policy_seed": 117,
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_absolute_20261116/ckpt/mme_vla_suite/k0_count_absolute/399",
+        "outcome": "success",
+        "reason": "finish_signal",
+        "steps": 336,
+        "n_in_basket": 2,
+        "wall_s": 32.3,
+        "max_finish_streak": 40,
+        "rest_error_at_second_basket": 0.021520996332168585
+      },
+      {
+        "action_chunk": 4,
+        "stage": "fixed_chunk4",
+        "policy_seed": 147,
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_absolute_20261116/ckpt/mme_vla_suite/k0_count_absolute/399",
+        "outcome": "success",
+        "reason": "finish_signal",
+        "steps": 407,
+        "n_in_basket": 2,
+        "wall_s": 29.8,
+        "max_finish_streak": 40,
+        "rest_error_at_second_basket": 0.014023781394958412
+      }
+    ]
+  },
+  "fixed_chunk8_smooth025": {
+    "trials": 6,
+    "successes": 6,
+    "rows": [
+      {
+        "action_chunk": 8,
+        "stage": "fixed_chunk8_smooth025",
+        "policy_seed": 7,
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_absolute_20261116/ckpt/mme_vla_suite/k0_count_absolute/399",
+        "outcome": "success",
+        "reason": "finish_signal",
+        "steps": 361,
+        "n_in_basket": 2,
+        "wall_s": 94.7,
+        "max_finish_streak": 40,
+        "rest_error_at_second_basket": 0.01592882895469666
+      },
+      {
+        "action_chunk": 8,
+        "stage": "fixed_chunk8_smooth025",
+        "policy_seed": 87,
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_absolute_20261116/ckpt/mme_vla_suite/k0_count_absolute/399",
+        "outcome": "success",
+        "reason": "finish_signal",
+        "steps": 362,
+        "n_in_basket": 2,
+        "wall_s": 25.5,
+        "max_finish_streak": 40,
+        "rest_error_at_second_basket": 0.015074492073058998
+      },
+      {
+        "action_chunk": 8,
+        "stage": "fixed_chunk8_smooth025",
+        "policy_seed": 137,
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_absolute_20261116/ckpt/mme_vla_suite/k0_count_absolute/399",
+        "outcome": "success",
+        "reason": "finish_signal",
+        "steps": 362,
+        "n_in_basket": 2,
+        "wall_s": 24.1,
+        "max_finish_streak": 40,
+        "rest_error_at_second_basket": 0.020867467498779213
+      },
+      {
+        "action_chunk": 8,
+        "stage": "fixed_chunk8_smooth025",
+        "policy_seed": 37,
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_absolute_20261116/ckpt/mme_vla_suite/k0_count_absolute/399",
+        "outcome": "success",
+        "reason": "finish_signal",
+        "steps": 363,
+        "n_in_basket": 2,
+        "wall_s": 94.4,
+        "max_finish_streak": 40,
+        "rest_error_at_second_basket": 0.009593549537658674
+      },
+      {
+        "action_chunk": 8,
+        "stage": "fixed_chunk8_smooth025",
+        "policy_seed": 117,
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_absolute_20261116/ckpt/mme_vla_suite/k0_count_absolute/399",
+        "outcome": "success",
+        "reason": "finish_signal",
+        "steps": 359,
+        "n_in_basket": 2,
+        "wall_s": 24.4,
+        "max_finish_streak": 40,
+        "rest_error_at_second_basket": 0.020221868395805365
+      },
+      {
+        "action_chunk": 8,
+        "stage": "fixed_chunk8_smooth025",
+        "policy_seed": 147,
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_absolute_20261116/ckpt/mme_vla_suite/k0_count_absolute/399",
+        "outcome": "success",
+        "reason": "finish_signal",
+        "steps": 369,
+        "n_in_basket": 2,
+        "wall_s": 25.7,
+        "max_finish_streak": 40,
+        "rest_error_at_second_basket": 0.010886999404430386
+      }
+    ]
+  }
+}

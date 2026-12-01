@@ -1,0 +1,36 @@
+{
+  "comparisons": [
+    {
+      "process": 0,
+      "observation_equal_to_process0": true,
+      "rng_equal_to_process0": true,
+      "history_inputs_equal_to_process0": true,
+      "actions_equal_to_process0": true,
+      "within_process_repeat_equal": true,
+      "first_action_max_delta_rad": 0.0,
+      "chunk_max_delta_rad": 0.0
+    },
+    {
+      "process": 1,
+      "observation_equal_to_process0": true,
+      "rng_equal_to_process0": true,
+      "history_inputs_equal_to_process0": true,
+      "actions_equal_to_process0": false,
+      "within_process_repeat_equal": true,
+      "first_action_max_delta_rad": 0.00034383862340181537,
+      "chunk_max_delta_rad": 0.0013753544936077056
+    },
+    {
+      "process": 2,
+      "observation_equal_to_process0": true,
+      "rng_equal_to_process0": true,
+      "history_inputs_equal_to_process0": true,
+      "actions_equal_to_process0": true,
+      "within_process_repeat_equal": true,
+      "first_action_max_delta_rad": 0.0,
+      "chunk_max_delta_rad": 0.0
+    }
+  ],
+  "preflight_gate": "failed; unchanged",
+  "input_source": "fixed expert Count ep210 attempt0 prefix frames 0\u201330; not a live episode"
+}

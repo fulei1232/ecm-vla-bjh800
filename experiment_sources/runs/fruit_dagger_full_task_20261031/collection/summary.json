@@ -1,0 +1,124 @@
+{
+  "formal": false,
+  "diagnostic": true,
+  "generated_utc": "2026-10-31T11:08:22.168904+00:00",
+  "episodes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
+  ],
+  "modes": [
+    "full_collect"
+  ],
+  "by_task": {
+    "FruitCount": {
+      "full_collect": {
+        "planned": 64,
+        "completed": 64,
+        "errors": 0,
+        "first_pick_success": 63,
+        "target_detached": 60,
+        "target_in_basket": 60,
+        "task_success": 60,
+        "correct_fruits_in_basket": 178,
+        "wrong_fruits_in_basket": 0,
+        "outcomes": {
+          "success": 60,
+          "planning_failure": 4
+        },
+        "reasons": {
+          "environment stopped": 60,
+          "fruit 1 did not detach": 1,
+          "fruit 2 did not detach": 1,
+          "fruit 0 did not detach": 2
+        }
+      }
+    },
+    "FruitOccludedRipe": {
+      "full_collect": {
+        "planned": 64,
+        "completed": 64,
+        "errors": 0,
+        "first_pick_success": 63,
+        "target_detached": 56,
+        "target_in_basket": 56,
+        "task_success": 56,
+        "correct_fruits_in_basket": 150,
+        "wrong_fruits_in_basket": 0,
+        "outcomes": {
+          "success": 56,
+          "planning_failure": 7,
+          "fail": 1
+        },
+        "reasons": {
+          "environment stopped": 57,
+          "fruit 5 did not detach": 1,
+          "fruit 2 did not detach": 1,
+          "fruit 4 did not detach": 2,
+          "fruit 3 did not detach": 3
+        }
+      }
+    }
+  }
+}

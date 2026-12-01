@@ -1,0 +1,160 @@
+{
+  "name": "phase_expert_preflight",
+  "formal": false,
+  "created_utc": "2026-10-23T16:52:26.544240+00:00",
+  "protocol_doc": "/media/fulei/fuleivla/ecm_vla/reports/phase_expert_preflight_protocol_20261024.md",
+  "protocol_doc_sha256": "b9a152d2b0576a1b0e90780d54a5db4a3edbbea254e41bc0e57fb877021ecb42",
+  "reference_run": "/media/fulei/fuleivla/ecm_vla/results/V_A_formal_20261023",
+  "condition": "D0a",
+  "split": "val",
+  "params": {
+    "model_seed": 7,
+    "per_outcome": 4,
+    "smoke_points": 3,
+    "points_per_job": 6,
+    "chunk_len": 20,
+    "replan_every": 16,
+    "max_steps": 1300,
+    "stall_steps": 400,
+    "stall_solves": 3,
+    "start_steps": 4,
+    "p1_min": 0.9,
+    "p2_min": 0.9,
+    "p3_min": 0.9,
+    "job_timeout_s": 5400,
+    "expert": "phase"
+  },
+  "episodes": {
+    "BinFill_ep01_seed7": {
+      "task": "BinFill",
+      "episode_id": 1,
+      "model_seed": 7,
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/V_A_formal_20261023/episodes/D0a/BinFill/ep01_seed7",
+      "server": 1,
+      "sim_gpu": 3,
+      "environment_seed": 1040100,
+      "outcome": "success",
+      "executed_steps": 253,
+      "exec_start_idx": 0,
+      "points": [
+        0,
+        16,
+        32
+      ],
+      "fresh_points": [
+        0
+      ],
+      "jobs": {
+        "main_00": {
+          "kind": "points",
+          "points": [
+            0,
+            16,
+            32
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "repeat": {
+          "kind": "points",
+          "points": [
+            0,
+            16,
+            32
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": true
+        }
+      },
+      "reference_sha256": {
+        "result.json": "3f449611fda37bbe12376ef14e1abc80bbf806c34e73ba27809cfbd9e35aeede",
+        "control_actions.jsonl": "0b96e41b19ce1e48e4e4ffa6f7adee5601c4d67de06980c6954cfe2275983ef1",
+        "raw_frames.jsonl": "c6323ab69b41bcb9d19f6444cdbd767f42b83670b5f1e1dd69e138c6c2ecca39"
+      },
+      "actions_sha256": "88f86d71d748aac16da96076494735d2f0238b97efab422e27b32ad0c7c1cea1"
+    },
+    "VideoUnmaskSwap_ep05_seed7": {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 5,
+      "model_seed": 7,
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/V_A_formal_20261023/episodes/D0a/VideoUnmaskSwap/ep05_seed7",
+      "server": 1,
+      "sim_gpu": 3,
+      "environment_seed": 1050501,
+      "outcome": "success",
+      "executed_steps": 121,
+      "exec_start_idx": 168,
+      "points": [
+        0,
+        16,
+        32
+      ],
+      "fresh_points": [
+        0
+      ],
+      "jobs": {
+        "main_00": {
+          "kind": "points",
+          "points": [
+            0,
+            16,
+            32
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": false
+        },
+        "repeat": {
+          "kind": "points",
+          "points": [
+            0,
+            16,
+            32
+          ],
+          "modes": [
+            "full",
+            "rh"
+          ],
+          "repeat": true
+        }
+      },
+      "reference_sha256": {
+        "result.json": "e579085c0ce8078dbe66c3090bc80f5e5e351db5f90b25e156e5345fd93b5494",
+        "control_actions.jsonl": "98487c424213eb27bc19af46f55f075cb4223f88e1bdbe15dbf2ab31b6ba6a18",
+        "raw_frames.jsonl": "36f78c4382f1c78a4b23956db41b05de9d11f5da66e6ca83497fd578261be2af"
+      },
+      "actions_sha256": "7951902ed7ce7135c7ca12093a4bfe5655bd7f0ef67a4bc65757f67459227f51"
+    }
+  },
+  "python": "/media/fulei/fuleivla/robomme_benchmark/.venv/bin/python",
+  "code_sha256": {
+    "/media/fulei/fuleivla/ecm_vla/scripts/run_planner_preflight.py": "cbc62e916d5d4af465f7adbd72643c108a6cae1114d41fc256ce0872365e5753",
+    "/media/fulei/fuleivla/ecm_vla/scripts/run_branch_preflight.py": "efb1fe2132fd2f043c2aea9f487b72fd39009de1bff534901b88d2fa84612296",
+    "/media/fulei/fuleivla/ecm_vla/scripts/v_a_common.py": "2639e429f5023c1c892ce38be50b06f698a49b4d045a77f1825bba75723c771b",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/sim_branch.py": "da7399bfcda1ebd4373b7b9c30d3635e810a5aef4167fb5a7a56b38c63a0ee98",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/planner_branch.py": "dc850d29376cfd462fd4ff4c50be9703a2985ac3398073bb4d8908b825545705",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/phase_expert.py": "de074bf24c1bc6acda16661a1299847f8e73093a4d1f87d75a38b6cf8eeec3d8",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/acm_copy/diagnostic_logging.py": "53ea502a38497f073c9167edb2f427147fc57fd382fdac7240939400ae6b55b4",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/examples/robomme/env_runner.py": "d4ec914d7090cd33a34a861ef3c521ba4f88add7ea020309c7cc989822bfba6b",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_record_wrapper/DemonstrationWrapper.py": "1355727502a56a79d19e5dfd40519bcbbc7ddce48f9a823408db4c6a4760c9d1",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/env_record_wrapper/episode_config_resolver.py": "f4db3e64bbbd3607eb6c28a9ba9f9fbfe90789cf18c2dcb1c570f8890f08ce33",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/subgoal_planner_func.py": "9001aeb9c679d5e71f334fbc87d73b40a1ed03d1a3297f4811213b4c874a0c0f",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/subgoal_evaluate_func.py": "ff2e77e913f038752e26b23900a09ad7ec85a0513b1969eddb0e3efa7fa76989",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/utils/planner_fail_safe.py": "444c52bc2ec3b7f119804b810eaafcc6251142dcc37116f0bedfddc744246451",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/BinFill.py": "8aea134ab670d23703bf01662df0a95a578a3b415918492b02522bc28a72cbb9",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/VideoUnmaskSwap.py": "dee98c4f048b4c3f3f7eb7ff1956a24efac41ee65d26140b872926bcf38fd34d",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/robomme_env/PatternLock.py": "a207187ce72aa01a2a9ed1cd43ee3c3317a11aa009d6e86dd3a825245fe18023",
+    "/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mani_skill/examples/motionplanning/base_motionplanner/motionplanner.py": "e0ca3ebdde9901e9a7699873941f4c72e9293fcb54f106fdde147201a6d03bfb",
+    "/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mani_skill/examples/motionplanning/two_finger_gripper/motionplanner.py": "a4797dfe3f52103c5700b3a006672aa789cb96dfb6f414fd8b7b799c84f47667",
+    "/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mani_skill/examples/motionplanning/panda/motionplanner.py": "9e9fa6b968e3cf555a9c87c4b6d518a000ff3bd8f2203ccae2d86a0d1873d531",
+    "/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mani_skill/examples/motionplanning/panda/motionplanner_stick.py": "b712a5f3f202069892c984646685e51328dc37ba3f783a24075bcb936e95089c"
+  }
+}

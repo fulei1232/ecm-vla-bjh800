@@ -1,0 +1,475 @@
+{
+  "rows": [
+    {
+      "label": "trained_seed7",
+      "policy_seed": 7,
+      "gpu": 0,
+      "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_single_balanced_20261116/ckpt/mme_vla_suite/k0_count_balanced/399",
+      "outcome": "fail",
+      "steps": 69,
+      "N": 2,
+      "n_in_basket": 0,
+      "reason": "finish_signal",
+      "wall_s": 22.5,
+      "result": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_single_balanced_20261116/evaluation/trained_seed7/closed_loop/result.json",
+      "expert_prefix_diagnostics": [
+        {
+          "task": "count",
+          "episode": 0,
+          "intervention": "expert_prefix",
+          "point": "approach",
+          "policy_start_step": 85,
+          "outcome": "fail",
+          "error": "",
+          "prefix_joint_max_error_rad": 0.0,
+          "prefix_tcp_error_m": 0.0,
+          "n_at_handoff": 0,
+          "N": 2,
+          "steps": 442,
+          "n_in_basket": 2,
+          "reason": "overpick",
+          "diagnostic_limit": 2800,
+          "planner_calls": 0,
+          "enforce_stop": false,
+          "wall_s": 14.851536647416651,
+          "first_basket_step": 157,
+          "second_basket_step": 287,
+          "max_robot_picked": 3
+        },
+        {
+          "task": "count",
+          "episode": 0,
+          "intervention": "expert_prefix",
+          "point": "continue",
+          "policy_start_step": 164,
+          "outcome": "fail",
+          "error": "",
+          "prefix_joint_max_error_rad": 0.0,
+          "prefix_tcp_error_m": 0.0,
+          "n_at_handoff": 1,
+          "N": 2,
+          "steps": 195,
+          "n_in_basket": 1,
+          "reason": "finish_signal",
+          "diagnostic_limit": 2800,
+          "planner_calls": 0,
+          "enforce_stop": false,
+          "wall_s": 6.800034750252962,
+          "first_basket_step": 159,
+          "second_basket_step": null,
+          "max_robot_picked": 1
+        },
+        {
+          "task": "count",
+          "episode": 0,
+          "intervention": "expert_prefix",
+          "point": "stop",
+          "policy_start_step": 297,
+          "outcome": "success",
+          "error": "",
+          "prefix_joint_max_error_rad": 0.0,
+          "prefix_tcp_error_m": 0.0,
+          "n_at_handoff": 2,
+          "N": 2,
+          "steps": 328,
+          "n_in_basket": 2,
+          "reason": "finish_signal",
+          "diagnostic_limit": 2800,
+          "planner_calls": 0,
+          "enforce_stop": false,
+          "wall_s": 9.328848053701222,
+          "first_basket_step": 159,
+          "second_basket_step": 292,
+          "max_robot_picked": 2
+        }
+      ],
+      "first_departure_5cm_step": null,
+      "first_basket_step": null,
+      "second_basket_step": null,
+      "max_robot_picked": 0,
+      "max_tcp_displacement_m": 0.0026855804998938138,
+      "premature_finish": true,
+      "phase_metrics": [
+        {
+          "phase": "start",
+          "timestep": 30,
+          "history_frames": 31,
+          "model_mae_rad": 0.06389366743653643,
+          "expert_motion_rad": 0.06413105875253677,
+          "predicted_motion_rad": 0.000982568058315866,
+          "model_over_idle": 0.99629834091908,
+          "motion_ratio": 0.01532125116017985,
+          "gripper_mae": 0.0013329657582976245
+        },
+        {
+          "phase": "approach",
+          "timestep": 85,
+          "history_frames": 86,
+          "model_mae_rad": 0.0030432435530263757,
+          "expert_motion_rad": 0.006721112877130508,
+          "predicted_motion_rad": 0.005003257193429612,
+          "model_over_idle": 0.45278863912275924,
+          "motion_ratio": 0.7444090413142544,
+          "gripper_mae": 0.0031310310056805735
+        },
+        {
+          "phase": "continue",
+          "timestep": 164,
+          "history_frames": 165,
+          "model_mae_rad": 0.0641460832856297,
+          "expert_motion_rad": 0.06375587731599808,
+          "predicted_motion_rad": 0.0009747997822075882,
+          "model_over_idle": 1.0061203137037487,
+          "motion_ratio": 0.015289567381782143,
+          "gripper_mae": 0.0022546223309114766
+        },
+        {
+          "phase": "stop",
+          "timestep": 297,
+          "history_frames": 298,
+          "model_mae_rad": 0.0012744473342089515,
+          "expert_motion_rad": 0.0012612964492291212,
+          "predicted_motion_rad": 0.0009352909727184416,
+          "model_over_idle": 1.010426482202394,
+          "motion_ratio": 0.7415314403604898,
+          "gripper_mae": 0.001965929370664074
+        },
+        {
+          "phase": "hold",
+          "timestep": 324,
+          "history_frames": 325,
+          "model_mae_rad": 0.0009451432321449575,
+          "expert_motion_rad": 0.00012471081572584808,
+          "predicted_motion_rad": 0.0008836985847049975,
+          "model_over_idle": 7.57867893529513,
+          "motion_ratio": 7.085981913931451,
+          "gripper_mae": 0.0021548681961074956
+        }
+      ]
+    },
+    {
+      "label": "trained_seed17",
+      "policy_seed": 17,
+      "gpu": 1,
+      "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_single_balanced_20261116/ckpt/mme_vla_suite/k0_count_balanced/399",
+      "outcome": "fail",
+      "steps": 69,
+      "N": 2,
+      "n_in_basket": 0,
+      "reason": "finish_signal",
+      "wall_s": 105.2,
+      "result": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_single_balanced_20261116/evaluation/trained_seed17/closed_loop/result.json",
+      "first_departure_5cm_step": null,
+      "first_basket_step": null,
+      "second_basket_step": null,
+      "max_robot_picked": 0,
+      "max_tcp_displacement_m": 0.006769302906385653,
+      "premature_finish": true
+    },
+    {
+      "label": "trained_seed37",
+      "policy_seed": 37,
+      "gpu": 2,
+      "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_single_balanced_20261116/ckpt/mme_vla_suite/k0_count_balanced/399",
+      "outcome": "fail",
+      "steps": 69,
+      "N": 2,
+      "n_in_basket": 0,
+      "reason": "finish_signal",
+      "wall_s": 103.5,
+      "result": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_single_balanced_20261116/evaluation/trained_seed37/closed_loop/result.json",
+      "first_departure_5cm_step": null,
+      "first_basket_step": null,
+      "second_basket_step": null,
+      "max_robot_picked": 0,
+      "max_tcp_displacement_m": 0.0033835900247165874,
+      "premature_finish": true
+    },
+    {
+      "label": "baseline_seed7",
+      "policy_seed": 7,
+      "gpu": 3,
+      "checkpoint": "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/runs/harvestmem_v3_S2_20261111/k0/ckpt/mme_vla_suite/k0/11999",
+      "outcome": "fail",
+      "steps": 69,
+      "N": 2,
+      "n_in_basket": 0,
+      "reason": "finish_signal",
+      "wall_s": 21.8,
+      "result": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_single_balanced_20261116/evaluation/baseline_seed7/closed_loop/result.json",
+      "first_departure_5cm_step": null,
+      "first_basket_step": null,
+      "second_basket_step": null,
+      "max_robot_picked": 0,
+      "max_tcp_displacement_m": 0.002896043860210657,
+      "premature_finish": true,
+      "phase_metrics": [
+        {
+          "phase": "start",
+          "timestep": 30,
+          "history_frames": 31,
+          "model_mae_rad": 0.06351939929561515,
+          "expert_motion_rad": 0.06413105875253677,
+          "predicted_motion_rad": 0.0007993443910812162,
+          "model_over_idle": 0.9904623521142565,
+          "motion_ratio": 0.012464231943614954,
+          "gripper_mae": 0.0016638462210893795
+        },
+        {
+          "phase": "approach",
+          "timestep": 85,
+          "history_frames": 86,
+          "model_mae_rad": 0.003525770545278658,
+          "expert_motion_rad": 0.006721112877130508,
+          "predicted_motion_rad": 0.007265971395839167,
+          "model_over_idle": 0.5245813617080539,
+          "motion_ratio": 1.0810667115207384,
+          "gripper_mae": 0.1261739102050327
+        },
+        {
+          "phase": "continue",
+          "timestep": 164,
+          "history_frames": 165,
+          "model_mae_rad": 0.06422979915940516,
+          "expert_motion_rad": 0.06375587731599808,
+          "predicted_motion_rad": 0.0008157226721398407,
+          "model_over_idle": 1.007433382824585,
+          "motion_ratio": 0.012794470196007384,
+          "gripper_mae": 0.0017214922996088705
+        },
+        {
+          "phase": "stop",
+          "timestep": 297,
+          "history_frames": 298,
+          "model_mae_rad": 0.0011552132783036303,
+          "expert_motion_rad": 0.0012612964492291212,
+          "predicted_motion_rad": 0.0008239335544534256,
+          "model_over_idle": 0.9158935466833933,
+          "motion_ratio": 0.6532433790303596,
+          "gripper_mae": 0.001527935035757766
+        },
+        {
+          "phase": "hold",
+          "timestep": 324,
+          "history_frames": 325,
+          "model_mae_rad": 0.0007270544945054691,
+          "expert_motion_rad": 0.00012471081572584808,
+          "predicted_motion_rad": 0.000642105051514902,
+          "model_over_idle": 5.82992333322359,
+          "motion_ratio": 5.148751916806015,
+          "gripper_mae": 0.0019507331862486654
+        }
+      ]
+    }
+  ],
+  "trained_successes": 0,
+  "trained_trials": 3,
+  "scene_and_termination_hashes_unchanged": true,
+  "spec": {
+    "arm": "k0_count_balanced",
+    "sampler": {
+      "frames": 16,
+      "events": 0,
+      "radius": 0.03,
+      "tol": 0.005
+    },
+    "temporal_index": "order",
+    "dataset": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_single_balanced_20261116/dataset",
+    "assets_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_single_balanced_20261116/dataset/assets",
+    "init_checkpoint": "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/runs/harvestmem_v3_S2_20261111/k0/ckpt/mme_vla_suite/k0/11999",
+    "checkpoint_base_dir": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_single_balanced_20261116/ckpt",
+    "train": {
+      "steps": 400,
+      "warmup_steps": 20,
+      "peak_lr": 2.5e-05,
+      "decay_lr": 2.5e-06,
+      "batch_size": 64,
+      "fsdp_devices": 4,
+      "num_workers": 8,
+      "seed": 42,
+      "ema_decay": null,
+      "log_interval": 20,
+      "save_interval": 400
+    },
+    "notes": "Same Count N=2 layout; full clean+DART trajectories; four equally sampled phase groups; no scene, end-rule, planner or forced-stop changes. Fresh optimizer, EMA disabled for short fitting."
+  },
+  "sampling": {
+    "layout_seed": 4100000,
+    "N": 2,
+    "raw_unique_samples": 624,
+    "original_category_counts": {
+      "start": 76,
+      "manipulation": 380,
+      "continue": 75,
+      "stop": 93
+    },
+    "weighted_category_counts": {
+      "continue": 380,
+      "manipulation": 380,
+      "stop": 380,
+      "start": 380
+    },
+    "all_original_execution_samples_retained": true,
+    "scene_and_termination_changed": false
+  },
+  "runtime": {
+    "started_utc": "2026-11-16T07:11:45.111368+00:00",
+    "training_returncode": 0,
+    "validation_returncode": 0,
+    "nvml_host_pids": [
+      521877
+    ],
+    "paused_occupier_pids": [
+      3901012
+    ],
+    "training_pid": 3901576,
+    "validation_pid": 47727,
+    "completed": true,
+    "restored_occupier_pids": [
+      58514
+    ],
+    "ended_utc": "2026-11-16T07:49:30.306056+00:00"
+  },
+  "scene_parity": [
+    {
+      "split": "train",
+      "episode": 0,
+      "seed": 4100000,
+      "max_abs": {
+        "front": 0.0,
+        "wrist": 0.0,
+        "state": 0.0
+      },
+      "frames": 31
+    }
+  ],
+  "paired_probe_input_audit": [
+    {
+      "probe_index": 0,
+      "timestep": 30,
+      "mismatched_input_fields": []
+    },
+    {
+      "probe_index": 1,
+      "timestep": 85,
+      "mismatched_input_fields": []
+    },
+    {
+      "probe_index": 2,
+      "timestep": 164,
+      "mismatched_input_fields": []
+    },
+    {
+      "probe_index": 3,
+      "timestep": 297,
+      "mismatched_input_fields": []
+    },
+    {
+      "probe_index": 4,
+      "timestep": 324,
+      "mismatched_input_fields": []
+    }
+  ],
+  "losses": [
+    {
+      "step": 0,
+      "loss": 0.0024
+    },
+    {
+      "step": 20,
+      "loss": 0.0021
+    },
+    {
+      "step": 40,
+      "loss": 0.0019
+    },
+    {
+      "step": 60,
+      "loss": 0.0023
+    },
+    {
+      "step": 80,
+      "loss": 0.0021
+    },
+    {
+      "step": 100,
+      "loss": 0.0015
+    },
+    {
+      "step": 120,
+      "loss": 0.0016
+    },
+    {
+      "step": 140,
+      "loss": 0.0013
+    },
+    {
+      "step": 160,
+      "loss": 0.0013
+    },
+    {
+      "step": 180,
+      "loss": 0.0012
+    },
+    {
+      "step": 200,
+      "loss": 0.0011
+    },
+    {
+      "step": 220,
+      "loss": 0.001
+    },
+    {
+      "step": 240,
+      "loss": 0.0012
+    },
+    {
+      "step": 260,
+      "loss": 0.001
+    },
+    {
+      "step": 280,
+      "loss": 0.0009
+    },
+    {
+      "step": 300,
+      "loss": 0.0008
+    },
+    {
+      "step": 320,
+      "loss": 0.0007
+    },
+    {
+      "step": 340,
+      "loss": 0.0007
+    },
+    {
+      "step": 360,
+      "loss": 0.0006
+    },
+    {
+      "step": 380,
+      "loss": 0.0006
+    }
+  ],
+  "label_audit": {
+    "rows_checked": 624,
+    "max_abs_error": {
+      "image": 0.0,
+      "wrist_image": 0.0,
+      "state": 0.0,
+      "actions": 1.1888310957886006e-07
+    },
+    "prompt_mismatches": [],
+    "comparison": "All real future actions, excluding end padding",
+    "passed": true
+  },
+  "source_hashes_verified_after_validation": true,
+  "gpu_restoration_check": {
+    "utc": "2026-11-16T08:02:49.527441+00:00",
+    "gpu_status": "0, NVIDIA A100 80GB PCIe, 557 MiB, 93 %\n1, NVIDIA A100 80GB PCIe, 557 MiB, 92 %\n2, NVIDIA A100 80GB PCIe, 557 MiB, 93 %\n3, NVIDIA A100 80GB PCIe, 557 MiB, 95 %\n",
+    "occupier_cmdlines": {
+      "58514": "/root/SpatialMemoryVLA/.venv/bin/python -u /workspace/gpu_occupy.py "
+    }
+  }
+}

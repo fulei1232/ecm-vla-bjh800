@@ -1,0 +1,64 @@
+{
+  "regression": {
+    "tests": 44,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "physttt_integration": {
+    "tests": 9,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "encoding": {
+    "training_encoder_exact_match": true,
+    "cases": 6,
+    "server_history_isolation": true,
+    "vanilla_padding_unchanged": true
+  },
+  "real_checkpoint_smoke": {
+    "health": {
+      "status": "ok",
+      "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/checkpoints/20000",
+      "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/assets",
+      "action_horizon": 20,
+      "num_steps": 10,
+      "arch": "PhysTTT-Rel-pi0.5",
+      "use_physttt": true,
+      "use_rel_prefix": true,
+      "use_ph_fm": true
+    },
+    "action_shape": [
+      20,
+      8
+    ],
+    "all_finite": true,
+    "latency_ms": 175.63,
+    "roundtrip_ms": 178.442,
+    "python": "/media/fulei/fuleivla/adaptive_evidence_acquisition_20261009/vendor/robomme_policy_learning/.venv/bin/python",
+    "gpu": 5,
+    "port": 23859,
+    "production_client_matches": true
+  },
+  "cleanup": {
+    "temporary_exited": true,
+    "gpu5_memory_mib": 1,
+    "interactive_pid": 1810525,
+    "interactive_http": 200,
+    "base_status": "ok"
+  },
+  "reference_source_unchanged": true,
+  "reference_sha256": {
+    "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/source/train_supervisor.py": "0a9211e31a7ad1909d46a7c32f561e0e270b199522f2f63fb35b9c10342143ed",
+    "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/source/pi05_physttt_policy.py": "186d1145bf77575e1b6fb9488208ee7ad7b682392e8ca4c520d61a389c41c6fb",
+    "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/source/train_physttt_rel_pi05.py": "9db69eab1ffacd1bc7455a73b332ba1eb574545452e9767a7e59f19a599d188b",
+    "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/source/phys_ttt_pi0.py": "9fc442b79fb66b1bbbcacb7797e148dcae57a0b2fb9e4b9680e5bade30d412d8"
+  },
+  "changed_code_sha256": {
+    "run.py": "518184b60832e5f47123642a47d60c4c4acc08da1f348cd1776079a1063effbc",
+    "runtime/pi05_policy.py": "5fc77fd0e3231eb4e471cfa84d44a1dfb26d82a95abb5115d991332feb02f815",
+    "runtime/vla_executor.py": "8f0f6f5e25e22ef92e48cb62761d0b0262bd4baeee2043f5f34e2797ece5c7bf",
+    "tests/test_physttt.py": "dcfa3eeb85c3d6954c136effe99e740a5f79cbcbd89535792c620cb7d4f704ee"
+  }
+}

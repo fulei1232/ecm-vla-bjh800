@@ -1,0 +1,553 @@
+{
+  "schema": "fruit-failure-modes-v2",
+  "generated_utc": "2026-11-03T02:36:05.570515+00:00",
+  "input": {
+    "root": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/G1",
+    "pattern": "ep{e}",
+    "episodes": "220-259",
+    "seeds": null
+  },
+  "definitions": {
+    "q7_center": -1.5764960646629333,
+    "wrist_limit": 6.28,
+    "wrist_deviation": 3,
+    "motion_threshold": 0.005,
+    "freeze_after_step": 60,
+    "freeze_strictly_over": 200,
+    "start_idle_index": "one-based control_step of first moving action; no motion = null",
+    "context": "post-action snapshot at max(0,onset_control_step-32); gripper from command",
+    "leave_home_step": "first control step with TCP >0.05m from frame0; null and never-left count if absent",
+    "post_release_resume_steps": "per basket-entry transition, first subsequent TCP >0.05m from entry position; simultaneous fruit entries one event, re-entries included, unresumed entries right-censored",
+    "legacy_proposed_action": "falls back to executed action",
+    "physical_observe_prefix": "explicit observe_hold_steps=30 keeps physical frames0..30 and hold actions in the1300-step clock; history-only flags do not remove physical time; legacy pre-execution video frames remain excluded",
+    "open_before_first_detach": "fourth residual class; includes open after detached loss",
+    "missing_metric": "null; excluded only from its own metric denominator"
+  },
+  "script_sha256": "b9e4b5229a189ca344ee3e9f5eb2c4bc150ae6811a4ef1fbb8e1fa902c428025",
+  "missing_expected_episodes": [],
+  "all": {
+    "episodes": 80,
+    "success": {
+      "numerator": 41,
+      "denominator": 80,
+      "fraction": 0.5125
+    },
+    "fail": {
+      "numerator": 24,
+      "denominator": 80,
+      "fraction": 0.3
+    },
+    "timeout": {
+      "numerator": 15,
+      "denominator": 80,
+      "fraction": 0.1875
+    },
+    "engineering_error": {
+      "numerator": 0,
+      "denominator": 80,
+      "fraction": 0.0
+    },
+    "first_target_in_basket": {
+      "numerator": 61,
+      "denominator": 80,
+      "fraction": 0.7625
+    },
+    "never_detached": {
+      "numerator": 3,
+      "denominator": 80,
+      "fraction": 0.0375
+    },
+    "near_miss": {
+      "numerator": 2,
+      "denominator": 80,
+      "fraction": 0.025
+    },
+    "wrist_over_limit": {
+      "numerator": 0,
+      "denominator": 80,
+      "fraction": 0.0
+    },
+    "wrist_deviation_executed": {
+      "numerator": 0,
+      "denominator": 80,
+      "fraction": 0.0
+    },
+    "wrist_deviation_proposed": {
+      "numerator": 0,
+      "denominator": 80,
+      "fraction": 0.0
+    },
+    "freeze_200": {
+      "numerator": 0,
+      "denominator": 80,
+      "fraction": 0.0
+    },
+    "count_exact": {
+      "numerator": 29,
+      "denominator": 40,
+      "fraction": 0.725
+    },
+    "correct_in_basket": {
+      "total_fruits": 139,
+      "episodes_with_data": 80
+    },
+    "wrong_in_basket": {
+      "total_fruits": 4,
+      "episodes_with_data": 80
+    },
+    "freeze_200_basket_unsuccessful": {
+      "numerator": 0,
+      "denominator": 27,
+      "fraction": 0.0
+    },
+    "start_idle": {
+      "median": 31.0,
+      "observed": 80,
+      "right_censored": 0
+    },
+    "leave_home_step": {
+      "median": 36.0,
+      "observed": 80,
+      "episodes_with_data": 80,
+      "never_left_home": {
+        "numerator": 0,
+        "denominator": 80,
+        "fraction": 0.0
+      },
+      "median_convention": "observed crossings only; never-left episodes counted separately"
+    },
+    "post_release_resume_steps": {
+      "median": 16.0,
+      "events": 143,
+      "observed_resumptions": 98,
+      "unresumed_at_end": {
+        "numerator": 45,
+        "denominator": 143,
+        "fraction": 0.3146853146853147
+      },
+      "episodes_with_entries": {
+        "numerator": 68,
+        "denominator": 80,
+        "fraction": 0.85
+      },
+      "median_convention": "observed resumptions only; right-censored events counted separately"
+    },
+    "deviation_onset_context": {
+      "carrying_fruit": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "closed_empty": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "open_after_basket": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "open_before_first_detach": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      }
+    },
+    "guard_clip_rate": {
+      "any_joint": {
+        "numerator": 11185,
+        "denominator": 49470,
+        "fraction": 0.226096624216697
+      },
+      "per_joint": [
+        {
+          "numerator": 6658,
+          "denominator": 49470,
+          "fraction": 0.1345866181524156
+        },
+        {
+          "numerator": 4894,
+          "denominator": 49470,
+          "fraction": 0.09892864362239741
+        },
+        {
+          "numerator": 2574,
+          "denominator": 49470,
+          "fraction": 0.052031534263189815
+        },
+        {
+          "numerator": 5702,
+          "denominator": 49470,
+          "fraction": 0.115261774813018
+        },
+        {
+          "numerator": 6854,
+          "denominator": 49470,
+          "fraction": 0.13854861532241763
+        },
+        {
+          "numerator": 6617,
+          "denominator": 49470,
+          "fraction": 0.13375783303011926
+        },
+        {
+          "numerator": 4926,
+          "denominator": 49470,
+          "fraction": 0.09957550030321406
+        }
+      ]
+    }
+  },
+  "by_task": {
+    "FruitCount": {
+      "episodes": 40,
+      "success": {
+        "numerator": 29,
+        "denominator": 40,
+        "fraction": 0.725
+      },
+      "fail": {
+        "numerator": 10,
+        "denominator": 40,
+        "fraction": 0.25
+      },
+      "timeout": {
+        "numerator": 1,
+        "denominator": 40,
+        "fraction": 0.025
+      },
+      "engineering_error": {
+        "numerator": 0,
+        "denominator": 40,
+        "fraction": 0.0
+      },
+      "first_target_in_basket": {
+        "numerator": 37,
+        "denominator": 40,
+        "fraction": 0.925
+      },
+      "never_detached": {
+        "numerator": 0,
+        "denominator": 40,
+        "fraction": 0.0
+      },
+      "near_miss": {
+        "numerator": 0,
+        "denominator": 40,
+        "fraction": 0.0
+      },
+      "wrist_over_limit": {
+        "numerator": 0,
+        "denominator": 40,
+        "fraction": 0.0
+      },
+      "wrist_deviation_executed": {
+        "numerator": 0,
+        "denominator": 40,
+        "fraction": 0.0
+      },
+      "wrist_deviation_proposed": {
+        "numerator": 0,
+        "denominator": 40,
+        "fraction": 0.0
+      },
+      "freeze_200": {
+        "numerator": 0,
+        "denominator": 40,
+        "fraction": 0.0
+      },
+      "count_exact": {
+        "numerator": 29,
+        "denominator": 40,
+        "fraction": 0.725
+      },
+      "correct_in_basket": {
+        "total_fruits": 86,
+        "episodes_with_data": 40
+      },
+      "wrong_in_basket": {
+        "total_fruits": 0,
+        "episodes_with_data": 40
+      },
+      "freeze_200_basket_unsuccessful": {
+        "numerator": 0,
+        "denominator": 8,
+        "fraction": 0.0
+      },
+      "start_idle": {
+        "median": 31.0,
+        "observed": 40,
+        "right_censored": 0
+      },
+      "leave_home_step": {
+        "median": 36.0,
+        "observed": 40,
+        "episodes_with_data": 40,
+        "never_left_home": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0
+        },
+        "median_convention": "observed crossings only; never-left episodes counted separately"
+      },
+      "post_release_resume_steps": {
+        "median": 15,
+        "events": 86,
+        "observed_resumptions": 57,
+        "unresumed_at_end": {
+          "numerator": 29,
+          "denominator": 86,
+          "fraction": 0.3372093023255814
+        },
+        "episodes_with_entries": {
+          "numerator": 37,
+          "denominator": 40,
+          "fraction": 0.925
+        },
+        "median_convention": "observed resumptions only; right-censored events counted separately"
+      },
+      "deviation_onset_context": {
+        "carrying_fruit": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "closed_empty": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "open_after_basket": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "open_before_first_detach": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        }
+      },
+      "guard_clip_rate": {
+        "any_joint": {
+          "numerator": 1534,
+          "denominator": 19189,
+          "fraction": 0.07994163322736984
+        },
+        "per_joint": [
+          {
+            "numerator": 483,
+            "denominator": 19189,
+            "fraction": 0.02517067069675335
+          },
+          {
+            "numerator": 603,
+            "denominator": 19189,
+            "fraction": 0.031424253478555424
+          },
+          {
+            "numerator": 514,
+            "denominator": 19189,
+            "fraction": 0.026786179582052216
+          },
+          {
+            "numerator": 757,
+            "denominator": 19189,
+            "fraction": 0.03944968471520142
+          },
+          {
+            "numerator": 766,
+            "denominator": 19189,
+            "fraction": 0.03991870342383657
+          },
+          {
+            "numerator": 814,
+            "denominator": 19189,
+            "fraction": 0.0424201365365574
+          },
+          {
+            "numerator": 922,
+            "denominator": 19189,
+            "fraction": 0.04804836104017927
+          }
+        ]
+      }
+    },
+    "FruitOccludedRipe": {
+      "episodes": 40,
+      "success": {
+        "numerator": 12,
+        "denominator": 40,
+        "fraction": 0.3
+      },
+      "fail": {
+        "numerator": 14,
+        "denominator": 40,
+        "fraction": 0.35
+      },
+      "timeout": {
+        "numerator": 14,
+        "denominator": 40,
+        "fraction": 0.35
+      },
+      "engineering_error": {
+        "numerator": 0,
+        "denominator": 40,
+        "fraction": 0.0
+      },
+      "first_target_in_basket": {
+        "numerator": 24,
+        "denominator": 40,
+        "fraction": 0.6
+      },
+      "never_detached": {
+        "numerator": 3,
+        "denominator": 40,
+        "fraction": 0.075
+      },
+      "near_miss": {
+        "numerator": 2,
+        "denominator": 40,
+        "fraction": 0.05
+      },
+      "wrist_over_limit": {
+        "numerator": 0,
+        "denominator": 40,
+        "fraction": 0.0
+      },
+      "wrist_deviation_executed": {
+        "numerator": 0,
+        "denominator": 40,
+        "fraction": 0.0
+      },
+      "wrist_deviation_proposed": {
+        "numerator": 0,
+        "denominator": 40,
+        "fraction": 0.0
+      },
+      "freeze_200": {
+        "numerator": 0,
+        "denominator": 40,
+        "fraction": 0.0
+      },
+      "count_exact": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "correct_in_basket": {
+        "total_fruits": 53,
+        "episodes_with_data": 40
+      },
+      "wrong_in_basket": {
+        "total_fruits": 4,
+        "episodes_with_data": 40
+      },
+      "freeze_200_basket_unsuccessful": {
+        "numerator": 0,
+        "denominator": 19,
+        "fraction": 0.0
+      },
+      "start_idle": {
+        "median": 31.0,
+        "observed": 40,
+        "right_censored": 0
+      },
+      "leave_home_step": {
+        "median": 36.0,
+        "observed": 40,
+        "episodes_with_data": 40,
+        "never_left_home": {
+          "numerator": 0,
+          "denominator": 40,
+          "fraction": 0.0
+        },
+        "median_convention": "observed crossings only; never-left episodes counted separately"
+      },
+      "post_release_resume_steps": {
+        "median": 19,
+        "events": 57,
+        "observed_resumptions": 41,
+        "unresumed_at_end": {
+          "numerator": 16,
+          "denominator": 57,
+          "fraction": 0.2807017543859649
+        },
+        "episodes_with_entries": {
+          "numerator": 31,
+          "denominator": 40,
+          "fraction": 0.775
+        },
+        "median_convention": "observed resumptions only; right-censored events counted separately"
+      },
+      "deviation_onset_context": {
+        "carrying_fruit": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "closed_empty": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "open_after_basket": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "open_before_first_detach": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        }
+      },
+      "guard_clip_rate": {
+        "any_joint": {
+          "numerator": 9651,
+          "denominator": 30281,
+          "fraction": 0.31871470559096465
+        },
+        "per_joint": [
+          {
+            "numerator": 6175,
+            "denominator": 30281,
+            "fraction": 0.20392325220435256
+          },
+          {
+            "numerator": 4291,
+            "denominator": 30281,
+            "fraction": 0.1417060202767412
+          },
+          {
+            "numerator": 2060,
+            "denominator": 30281,
+            "fraction": 0.0680294574155411
+          },
+          {
+            "numerator": 4945,
+            "denominator": 30281,
+            "fraction": 0.16330372180575278
+          },
+          {
+            "numerator": 6088,
+            "denominator": 30281,
+            "fraction": 0.20105016346884186
+          },
+          {
+            "numerator": 5803,
+            "denominator": 30281,
+            "fraction": 0.1916383210594102
+          },
+          {
+            "numerator": 4004,
+            "denominator": 30281,
+            "fraction": 0.13222812985040125
+          }
+        ]
+      }
+    }
+  },
+  "failed_runs": []
+}

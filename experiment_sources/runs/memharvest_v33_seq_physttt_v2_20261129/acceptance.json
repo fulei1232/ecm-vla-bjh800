@@ -1,0 +1,63 @@
+{
+  "status": "PASSED",
+  "pid": 28018,
+  "validation_step": 165,
+  "latest": {
+    "d_pred": 0.5811934471130371,
+    "gamma_vis": 0.444169282913208,
+    "grad_gate": 0.026346702128648758,
+    "grad_norm": 3.1392385959625244,
+    "grad_pk": 0.0018555333372205496,
+    "grad_pv": 0.016244472935795784,
+    "loss": 0.10715046525001526,
+    "loss_dist": 0.024219390004873276,
+    "loss_ph_fm": 0.030612092465162277,
+    "loss_phase": 0.5687559247016907,
+    "loss_safe": 0.548809826374054,
+    "loss_vis": 0.6164847016334534,
+    "p_phase": 0.479861855506897,
+    "p_safe_close": 0.46435654163360596,
+    "step": 190,
+    "elapsed_s": 308.05,
+    "s_per_step": 1.1107
+  },
+  "window_means": {
+    "loss": {
+      "first50": 0.3003781133890152,
+      "last50": 0.12052192524075508
+    },
+    "loss_ph_fm": {
+      "first50": 0.21930399492383004,
+      "last50": 0.04194944750517607
+    },
+    "loss_vis": {
+      "first50": 0.6656843400001526,
+      "last50": 0.6384950661659241
+    },
+    "loss_safe": {
+      "first50": 0.5843969535827637,
+      "last50": 0.5649999606609345
+    },
+    "loss_phase": {
+      "first50": 0.5820469689369202,
+      "last50": 0.5772197282314301
+    },
+    "loss_dist": {
+      "first50": 0.02217285230755806,
+      "last50": 0.021622664257884026
+    },
+    "grad_norm": {
+      "first50": 8.003750162124634,
+      "last50": 4.221540503501892
+    }
+  },
+  "all_metrics_finite": true,
+  "all_pk_pv_gate_gradients_nonzero": true,
+  "hashes_verified": {
+    "reference-sha256.json": 14,
+    "training-source-sha256.json": 7
+  },
+  "tests_passed": 12,
+  "training_continues": true,
+  "ood_evaluation_performed": false
+}

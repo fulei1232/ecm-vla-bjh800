@@ -1,0 +1,19 @@
+{
+  "purpose": "dev_expert",
+  "episodes": 100,
+  "by_task": {
+    "count": {
+      "episodes": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "failed_attempts": 3
+    },
+    "occluded_ripe": {
+      "episodes": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "failed_attempts": 2
+    }
+  },
+  "passed_45_of_50_each_task": true
+}

@@ -1,0 +1,73 @@
+{
+  "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_edge_train_20261118",
+  "weights": {
+    "control": {
+      "path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_edge_train_20261118/checkpoints/control_400.npz",
+      "sha256": "bd4f0ec51fb760c38f16f50c13d4f23083ce13688234959e3ad77a28a296b8dc"
+    },
+    "edge": {
+      "path": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_edge_train_20261118/checkpoints/edge_400.npz",
+      "sha256": "8535a288bb7752db40d6a81d13a61c0d71dea6de69e0d37b2c2cadffb403f9e5"
+    }
+  },
+  "rest": [
+    -1.7306,
+    -0.5484,
+    -0.0061,
+    2.0666,
+    -0.181,
+    0.0534,
+    -1.3933
+  ],
+  "cases": [
+    {
+      "id": "edge_907_7_0",
+      "arm": "edge",
+      "seed": 7,
+      "offset": 0,
+      "joint": 1,
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_edge_train_20261118/evals/edge_400_train_gate/cases/pair_004_k10",
+      "sha256": "c4c17a0a133b02a6726c43b907805bcf23d2a3cd0fb692fd3a7aa65de9f437bb"
+    },
+    {
+      "id": "edge_907_37_0",
+      "arm": "edge",
+      "seed": 37,
+      "offset": 0,
+      "joint": 5,
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_edge_train_20261118/evals/edge_400_train_gate/cases/pair_012_k10",
+      "sha256": "be4719ab47eb48be07c94924208d973532085d58ba9aee4979f8b6c08fd3b21d"
+    },
+    {
+      "id": "edge_907_37_32",
+      "arm": "edge",
+      "seed": 37,
+      "offset": 32,
+      "joint": 5,
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_edge_train_20261118/evals/edge_400_train_gate/cases/pair_012_k10",
+      "sha256": "be4719ab47eb48be07c94924208d973532085d58ba9aee4979f8b6c08fd3b21d"
+    },
+    {
+      "id": "control_907_37_32",
+      "arm": "control",
+      "seed": 37,
+      "offset": 32,
+      "joint": 5,
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_edge_train_20261118/evals/control_400_train_gate/cases/pair_012_k10",
+      "sha256": "abf097e991e4fe77c1eb519d6cca870836b96cadb68235df303373d247ef9349"
+    },
+    {
+      "id": "edge_907_37_37",
+      "arm": "edge",
+      "seed": 37,
+      "offset": 37,
+      "joint": 5,
+      "source": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_edge_train_20261118/evals/edge_400_train_gate/cases/pair_012_k10",
+      "sha256": "be4719ab47eb48be07c94924208d973532085d58ba9aee4979f8b6c08fd3b21d"
+    }
+  ],
+  "mode": "Frozen diagnostic only. No optimizer, no quota change, no holdout.",
+  "fork": "Query-aligned model comparisons preserve identical camera history, state, count=10, and noise key. Offset37 keeps the query32 action chunk and compares its remaining commands from identical physical state; it is not a new policy query.",
+  "expert": "Original 0.01 rad/step interpolation, gentle 0.001 rad/step interpolation, hold eligible measured position. Diagnostic joint substitutions only; never count as model acceptance.",
+  "gate": "Native40, every joint position and speed <=0.05, fingers>=0.03, green and ungrasped. Strict initial16-step stop and k9 actual basket delivery unchanged."
+}

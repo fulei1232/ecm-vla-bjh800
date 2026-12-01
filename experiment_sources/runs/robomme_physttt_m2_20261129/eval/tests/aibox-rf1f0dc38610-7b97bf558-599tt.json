@@ -1,0 +1,171 @@
+{
+  "cpu_only_devices": [
+    "TFRT_CPU_0"
+  ],
+  "environment_and_dry_run": {
+    "native_robomme": "/media/fulei/fuleivla/robomme_benchmark/src/robomme/__init__.py",
+    "official": {
+      "robomme": "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/third_party/robomme_benchmark/src/robomme/__init__.py",
+      "runner": "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/examples/robomme/eval.py",
+      "test_episodes": {
+        "VideoUnmask": 50,
+        "ButtonUnmask": 50,
+        "VideoUnmaskSwap": 50,
+        "BinFill": 50,
+        "PickHighlight": 50,
+        "MoveCube": 50
+      }
+    },
+    "render_overrides": {
+      "eval_baseline_subset.py": {
+        "VK_ICD_FILENAMES": "/etc/vulkan/icd.d/nvidia_icd.json"
+      },
+      "run_official_server.py": {},
+      "run_baseline_800.py": {
+        "VK_ICD_FILENAMES": "/etc/vulkan/icd.d/nvidia_icd.json"
+      }
+    },
+    "explicit_EGL_overrides": "none in official scripts",
+    "bash_n": "PASS",
+    "readiness": "WAITING: requires PID exit + committed 20000 + GPU0/1 <500MiB",
+    "gpu_backend_disabled": true
+  },
+  "resume_rejects_invalid_partial_or_foreign_results": true,
+  "queue_fail_closed_gates": {
+    "alive_training": "blocked",
+    "uncommitted_checkpoint": "blocked",
+    "step_19999": "blocked",
+    "memory_499": "allowed",
+    "memory_500": "blocked",
+    "missing_gpu_or_telemetry_error": "blocked"
+  },
+  "real_hdf5_VideoUnmask": {
+    "task": "VideoUnmask",
+    "episode": "episode_61",
+    "frames": 163,
+    "demo_frames": 66,
+    "max_error": {
+      "state": 0.0,
+      "delta_state": 0.0,
+      "t_norm": 0.0,
+      "visual": 0.0,
+      "current_rgb": 0.0,
+      "action_denorm": 0.0
+    },
+    "all_prompt_tokens_equal": true,
+    "all_action_denormalization_equal": true
+  },
+  "real_hdf5_BinFill": {
+    "task": "BinFill",
+    "episode": "episode_64",
+    "frames": 266,
+    "demo_frames": 0,
+    "max_error": {
+      "state": 0.0,
+      "delta_state": 0.0,
+      "t_norm": 0.0,
+      "visual": 0.0,
+      "current_rgb": 0.0,
+      "action_denorm": 0.0
+    },
+    "all_prompt_tokens_equal": true,
+    "all_action_denormalization_equal": true
+  },
+  "training_online_parity": {
+    "max_error": 0.0,
+    "trajectories": [
+      {
+        "task": "VideoUnmask",
+        "episode": "episode_61",
+        "frames": 163,
+        "demo_frames": 66,
+        "max_error": {
+          "state": 0.0,
+          "delta_state": 0.0,
+          "t_norm": 0.0,
+          "visual": 0.0,
+          "current_rgb": 0.0,
+          "action_denorm": 0.0
+        },
+        "all_prompt_tokens_equal": true,
+        "all_action_denormalization_equal": true
+      },
+      {
+        "task": "BinFill",
+        "episode": "episode_64",
+        "frames": 266,
+        "demo_frames": 0,
+        "max_error": {
+          "state": 0.0,
+          "delta_state": 0.0,
+          "t_norm": 0.0,
+          "visual": 0.0,
+          "current_rgb": 0.0,
+          "action_denorm": 0.0
+        },
+        "all_prompt_tokens_equal": true,
+        "all_action_denormalization_equal": true
+      }
+    ]
+  },
+  "paired_pixel_exact_occlusion": {
+    "episodes": 120,
+    "frames_per_episode": 1302,
+    "cohort_schedule_sha256": "cd192fb05835faf6184bb855a75b6d19e689b4e648b34a3dedcfd443a8dcec5c",
+    "burst_lengths": [
+      2,
+      3,
+      4
+    ],
+    "demo_unchanged": true,
+    "physical_state_untouched": true
+  },
+  "actual_checkpoint_restore": {
+    "max_error": 0.0,
+    "reduced_network": true
+  },
+  "real_small_model_forward_and_counterfactuals": {
+    "uncached_source_forward_max_error": 0.0,
+    "physttt": {
+      "gamma_vis_last": 0.7310585975646973,
+      "freeze_fraction": 0.0,
+      "delta_w_norm": 0.3934065103530884
+    },
+    "eta_zero": {
+      "gamma_vis_last": 0.7310585975646973,
+      "freeze_fraction": 0.0,
+      "delta_w_norm": 0.0
+    },
+    "force_write": {
+      "gamma_vis_last": 1.0,
+      "freeze_fraction": 0.0,
+      "delta_w_norm": 0.5006278157234192
+    },
+    "shuffle_w": {
+      "gamma_vis_last": 0.7310585975646973,
+      "freeze_fraction": 0.0,
+      "delta_w_norm": 1.85305917263031
+    },
+    "nogate": {
+      "gamma_vis_last": 1.0,
+      "freeze_fraction": 0.0,
+      "delta_w_norm": 0.5006278157234192
+    },
+    "vanilla": {
+      "gamma_vis_last": 1.0,
+      "freeze_fraction": 0.0,
+      "delta_w_norm": 0.0
+    }
+  },
+  "learned_exact_freeze_and_episode_reset": true,
+  "all_passed": true,
+  "host": "aibox-rf1f0dc38610-7b97bf558-599tt",
+  "code_sha256": {
+    "auto_eval_after_train.sh": "3114d8cd42cd19ae793a55d008be0a91a721278caf8512dfc53e800dff10b004",
+    "eval_common.py": "31d90493c165933e57acb0ab8a009208534186d40f07a7e10ff8d23907cd6dcd",
+    "eval_env.sh": "5bac005e712a4d59e2019a21b69374df5db32442aedd91d1f403b4e79a2f7b5f",
+    "eval_robomme_suite.py": "4fe6fe6a8d1ca8a8e467c76ce1bcb521f014cad2b9e370137c7a5bf2f1473cf6",
+    "serve_robomme_physttt.py": "e8e345d8f499526da7430dbc369cfcd9ef528e6ca9af33e672a94681d4e15be0",
+    "test_robomme_eval_parity.py": "fd7db2c800fd6214ca93bfa528612555aeeb1278bd43ea56d008dc7e5c1f3fc5"
+  }
+}

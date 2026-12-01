@@ -1,0 +1,31 @@
+{
+  "host": "bjh800-2",
+  "variant": "noiseaug",
+  "devices": 2,
+  "steps": 8000,
+  "batch_size": 64,
+  "physical_batch": 64,
+  "micro_batch": 32,
+  "sampling_per_batch": {
+    "D": 32,
+    "S": 23,
+    "R": 9
+  },
+  "first_checkpoint": 1000,
+  "checkpoint_interval": 2000,
+  "seed": 20261127,
+  "use_physttt": true,
+  "use_rel_prefix": true,
+  "use_ph_fm": true,
+  "disable_vis_gate": false,
+  "center_jitter_m": 0.005,
+  "initialization": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/checkpoints/20000/params",
+  "reference_sha256": {
+    "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/source/phys_ttt_pi0.py": "9fc442b79fb66b1bbbcacb7797e148dcae57a0b2fb9e4b9680e5bade30d412d8",
+    "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/source/train_physttt_rel_pi05.py": "9db69eab1ffacd1bc7455a73b332ba1eb574545452e9767a7e59f19a599d188b",
+    "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/source/start_h800.sh": "e46b4c9a8acdec94b6a7b2a2a6d05b63efbb961786dee403754e14b170168d99",
+    "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/source/train_supervisor.py": "0a9211e31a7ad1909d46a7c32f561e0e270b199522f2f63fb35b9c10342143ed",
+    "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/physttt_anchors.json": "7b918e0a5d7fdc4e57cd525623bcabc15904dea04b7ddf32aa90790b48cb449b",
+    "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/assets/geo_stats.json": "04714ea555d40cc32823192fc1768c706b1f95b584d8c03337dda163681a225f"
+  }
+}

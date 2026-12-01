@@ -1,0 +1,183 @@
+{
+  "schema": "v-b-protocol-v1",
+  "created": "2026-10-22T10:30:51.562055+00:00",
+  "smoke": true,
+  "config": {
+    "demo_source": "val_planner",
+    "tasks": [
+      "BinFill",
+      "VideoUnmaskSwap",
+      "PatternLock",
+      "PickHighlight"
+    ],
+    "episodes_per_task": 10,
+    "episode_ids": {
+      "start": 20,
+      "stop": 30
+    },
+    "boundaries_per_episode": 3,
+    "min_cutoff_frame": 64,
+    "decision_stride_frames": 16,
+    "partition": {
+      "anchor_slots": 1,
+      "recent_d0_slots": 4
+    },
+    "candidates": {
+      "kemo_peaks": 2,
+      "planner_keyframe": 1,
+      "random": 3,
+      "kemo": {
+        "joint_dims": 7,
+        "window": 16,
+        "peak_left": 8,
+        "peak_right": 4,
+        "min_event_gap_frames": 8
+      }
+    },
+    "interventions": {
+      "k1": "exhaustive",
+      "k2": {
+        "random_sets": 12,
+        "greedy_sets": 2
+      },
+      "k4": {
+        "random_sets": 12,
+        "greedy_sets": 2
+      }
+    },
+    "future": {
+      "offsets": [
+        0
+      ],
+      "memory": "freeze_history_refresh_recent",
+      "discount_primary": 0.7,
+      "discount_sensitivity": [
+        0.5,
+        0.85,
+        1.0
+      ]
+    },
+    "loss": {
+      "target": "expert_demo",
+      "action_dims": 8,
+      "store_padded_dims": true,
+      "mc_samples": 16,
+      "tau": "beta_1.5_1_stratified_quantiles",
+      "split_halves": "even_odd",
+      "prefix_kv_cache": true,
+      "compute_dtype": "float32",
+      "checkpoint_restore_dtype": "bfloat16",
+      "matmul_precision": "highest"
+    },
+    "runtime": {
+      "batch_size": 4,
+      "encode_batch_size": 8,
+      "g0b_report": "results/V_B_cached_loss_g0b_fp32.json",
+      "feature_cache": "cache/v_b_features",
+      "model_seed": 7
+    },
+    "references": [
+      "D0_u",
+      "base_u",
+      "hist_off_u"
+    ],
+    "gates": {
+      "identity_gain_abs_max": 0.0,
+      "cached_vs_full_rel_err_max": 0.001
+    },
+    "reliability_thresholds": {
+      "min_tasks": 2,
+      "spearman_brown_median": 0.5,
+      "snr": 1.0,
+      "top1_agreement": {
+        "k1": 0.111,
+        "k2": 0.214,
+        "k4": 0.214
+      },
+      "memory_sensitive_fraction": 0.3,
+      "additivity_slope": [
+        0.5,
+        1.5
+      ]
+    },
+    "positive_gain_thresholds": {
+      "min_tasks": 2,
+      "xfit_rel_mean_ci95_lower": 0.0,
+      "frac_boundaries_xfit_gt_2se": 0.2,
+      "xfit_o0_mean_ci95_lower": 0.0,
+      "bootstrap_cluster": "episode",
+      "bh_q": 0.1
+    },
+    "rerun_on_fail": {
+      "boundaries": 20,
+      "mc_samples": 64
+    }
+  },
+  "checkpoint_path": "/media/fulei/fuleivla/adaptive_evidence_acquisition_20261009/models/perceptual-framesamp-modul/79999",
+  "policy_config": "mme_vla_suite",
+  "openpi_data_home": "/media/fulei/fuleivla/acm_vla/cache/openpi",
+  "g0b_report": "/media/fulei/fuleivla/ecm_vla/results/V_B_cached_loss_g0b_fp32.json",
+  "g0b_sha256": "50795b12f29c54bb9f974fe0868b7aebe649a95afe43f1cadea0cb2fcfff6407",
+  "analysis_python": "/usr/bin/python3.12",
+  "code_sha256": {
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/acm_copy/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/acm_copy/diagnostic_annotations.py": "a24adf25c84bfb3db0479a2c90e8608b4f0b15c9aba6ec938c1b734a83f33cc4",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/acm_copy/diagnostic_logging.py": "53ea502a38497f073c9167edb2f427147fc57fd382fdac7240939400ae6b55b4",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/acm_selection.py": "503e1538554f8d19e9bfdd2687b72d63e8088435ed63afa5cca008b101e917a7",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/cached_flow_loss.py": "93ce9cf15d15ee66cb11a3c30a85b3f9b777451b3cca97ca271bfc0e2aac6847",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/demo_source.py": "434f53af81c71436b000aa8231e43004eb9a515b034682ab37636f86c36d948c",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/matched_controls.py": "44f3e744083c51fe9a8f9c220ede208d0de491184b2c4d9606850907fee0ab51",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/online_variants.py": "54f37cc2ad43339a90fb7f729eda24cbc953561bdc3b4ef0bbb610bc5643bc3c",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/partition.py": "e1d7efe16f713506add09e0f2a6b0f2f63ca7f6a20a221503e69067fecab2e7a",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/phase_balanced_fill.py": "f3a215654466e3657d679fcaf1db80d14233e40f7e5e4f9af7fd3473b32b895e",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/probe_analysis.py": "b066fbee65ce9b3a22b3c717969755ba01be6fe7030f26563334d34f6af185b5",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/probe_design.py": "13d362509b828b67548f00a50279348119f118287cfb58606592519a1a059e2f",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/teacher_probe.py": "46dccffb026cbcb98fe0f706d5f6624205f36f2e07c31153387fc72501bb426b",
+    "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/v_a_logger.py": "d8e0eb42546409ed96657b45e19c3be2f99e992a93472366ce0c55b1084c203d",
+    "/media/fulei/fuleivla/ecm_vla/scripts/run_v_b_teacher_probe.py": "737e7d51b5e0a983fc13237b589c3e0c6289c8e12e57a158da6f97ab4397422a",
+    "/media/fulei/fuleivla/ecm_vla/scripts/v_b_table_io.py": "2841f56552c61eda5f466a8ecd6a1e515f67fd982b55ca45999c29c7b34516e2",
+    "/media/fulei/fuleivla/ecm_vla/scripts/analyze_v_b.py": "a3215b29834f55a3c0e26c326a79f77115d441b5c04a4f1652d66fd43d0519eb",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/shared/mem_buffer.py": "ed37406c663cc9be9035cbadb2b961ad2babcc26d7fb8883535aaff1698efef7",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/models/integration/history_pi0.py": "a48dbfd412268a4ee689e10e6a6fd26c044eaa2b03cea8c075e2a34de49c4e57",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/models/integration/history_gemma.py": "a4882087a74b52b08a7a002a2a8bf7d64324af3ff05daf99c15a17f30bab60d1"
+  },
+  "manifest_provenance": {
+    "VideoUnmaskSwap/20": {
+      "manifest_sha256": "feb04f76ca51a45ca60f99e83a0343c438afdb304fe1b39f5fd05adcf022ef7a",
+      "h5_path": "/media/fulei/fuleivla/ecm_vla/data/val_demos/VideoUnmaskSwap/hdf5_files/VideoUnmaskSwap_ep20_seed1052000.h5",
+      "h5_sha256": "c3e2c78782407895c4744b98b8d9508f23d2e8585d30e37d1cd471cb05661953"
+    }
+  },
+  "plan": [
+    {
+      "task": "VideoUnmaskSwap",
+      "episode_id": 20,
+      "cutoff": 184,
+      "candidates": [
+        {
+          "frame_id": 9,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 34,
+          "kind": "random",
+          "saliency": 1.0
+        },
+        {
+          "frame_id": 107,
+          "kind": "random",
+          "saliency": 1.0
+        }
+      ],
+      "candidate_shortfall": 3
+    }
+  ],
+  "excluded_episodes": [],
+  "greedy_analysis": "selected on even seeds, evaluated on odd only; excluded from fixed-pool reliability and symmetric xfit",
+  "candidate_shortfalls": "use available confirmed events; report shortages; never invent event peaks",
+  "primary_dtype": "float32",
+  "checkpoint_restore_dtype": "bfloat16",
+  "matmul_precision": "highest"
+}

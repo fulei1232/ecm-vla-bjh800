@@ -1,0 +1,26 @@
+{
+  "checkpoints": {
+    "frozen": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_absolute_20261116/ckpt/mme_vla_suite/k0_count_absolute/399",
+    "control": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_semantic_20261116/ckpt/mme_vla_suite/control/399",
+    "count_aux": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_semantic_20261116/ckpt/mme_vla_suite/count_aux/399"
+  },
+  "policy_seeds": [
+    7,
+    37,
+    87,
+    207,
+    1007,
+    1197
+  ],
+  "conditions": [
+    "normal",
+    "density"
+  ],
+  "trials": 36,
+  "layout_seed": 4100000,
+  "N": 2,
+  "history_variant": 11,
+  "online_stationary_detector": "front camera MAE <0.5/255 and proprio difference <0.002; wrist history unavailable online; no oracle",
+  "interpretation": "history sampling density/redundant stationary observations only; no physical pauses, changed scene, changed end rule or count-based hard stop",
+  "same_seed_two_conditions_share_server": true
+}

@@ -1,0 +1,12 @@
+{
+  "mode": "replace_zero",
+  "seed": 87,
+  "outcome": "fail",
+  "reason": "finish_signal",
+  "steps": 342,
+  "n_in_basket": 1,
+  "wall_s": 29.1,
+  "max_finish_streak": 40,
+  "first_basket_step": 306,
+  "second_basket_step": null
+}

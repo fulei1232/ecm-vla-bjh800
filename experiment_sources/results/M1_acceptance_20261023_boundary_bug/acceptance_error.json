@@ -1,0 +1,4 @@
+{
+  "error": "Traceback (most recent call last):\n  File \"/media/fulei/fuleivla/ecm_vla/scripts/run_milestone1_acceptance.py\", line 381, in main\n    return run_acceptance(run)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/ecm_vla/scripts/run_milestone1_acceptance.py\", line 349, in run_acceptance\n    raise RuntimeError(f\"engineering error: {row['attempt_directory']}\")\nRuntimeError: engineering error: /media/fulei/fuleivla/ecm_vla/results/M1_acceptance_20261023/episodes/fifo/VideoUnmaskSwap/ep00_seed7\n",
+  "updated_utc": "2026-10-23T05:27:53.586514+00:00"
+}

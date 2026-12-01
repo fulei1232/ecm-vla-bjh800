@@ -1,0 +1,172 @@
+--- a/scripts/finetune_event_keyframes.py
++++ b/scripts/finetune_event_keyframes.py
+@@ -47,9 +47,14 @@
+ 
+ 
+ def save_sampling_config(config, sampler, temporal_index):
++    from memory_management import action_representation
++    action_representation.save(config)
+     path = Path(config.checkpoint_dir) / "memory_sampling.json"
+     path.write_text(json.dumps({"frames": sampler.frames, "temporal_index": temporal_index,
+                                 "sampler": sampler.to_dict()}, indent=2))
++    (path.parent / "model_input_config.json").write_text(json.dumps({
++        "discrete_state_input": config.model.discrete_state_input,
++        "max_token_len": config.model.max_token_len}, indent=2))
+ 
+ 
+ def install_sampling_config(train_module, sampler, temporal_index):
+@@ -89,15 +94,24 @@
+     from openpi.training import optimizer as _optimizer
+     from openpi.training import weight_loaders
+     from mme_vla_suite.training import config as _config
++    from memory_management import action_representation
+     t = spec["train"]
+     base = _config.get_config("mme_vla_suite")
+     checkpoint = Path(spec["init_checkpoint"])
+     assets = spec.get("assets_dir") or str(checkpoint / "assets")
++    model_input = spec.get("model_input", {})
++    if set(model_input) - {"discrete_state_input", "max_token_len"}:
++        raise ValueError(f"Unknown model input settings: {model_input}")
++    if "discrete_state_input" in model_input and type(model_input["discrete_state_input"]) is not bool:
++        raise ValueError("discrete_state_input must be a boolean")
++    if "max_token_len" in model_input and (type(model_input["max_token_len"]) is not int or model_input["max_token_len"] <= 0):
++        raise ValueError("max_token_len must be a positive integer")
+     return dataclasses.replace(
+         base,
+         exp_name=spec["arm"],
+-        model=dataclasses.replace(base.model, use_history=True, history_config=HISTORY_CONFIG),
+-        data=dataclasses.replace(base.data, assets=_config.AssetsConfig(assets_dir=assets, asset_id="robomme")),
++        model=dataclasses.replace(base.model, use_history=True, history_config=HISTORY_CONFIG, **model_input),
++        data=action_representation.configure(dataclasses.replace(base.data, assets=_config.AssetsConfig(assets_dir=assets, asset_id="robomme")),
++                                             spec.get("action_representation", "delta_joint")),
+         weight_loader=weight_loaders.CheckpointWeightLoader(str(checkpoint / "params")),
+         lr_schedule=_optimizer.CosineDecaySchedule(warmup_steps=t["warmup_steps"], peak_lr=t["peak_lr"],
+                                                    decay_steps=t["steps"], decay_lr=t["decay_lr"]),
+--- a/scripts/overnight_r12/serve.py
++++ b/scripts/overnight_r12/serve.py
+@@ -10,6 +10,7 @@
+ Usage: serve.py --checkpoint <dir> --port <p> --context <file>
+ """
+ import argparse
++import dataclasses
+ import json
+ import os
+ from pathlib import Path
+@@ -37,6 +38,30 @@
+     return settings
+ 
+ 
++def model_input_settings(checkpoint):
++    path = Path(checkpoint).parent / 'model_input_config.json'
++    if not path.exists():
++        return None  # Legacy checkpoints retain their original state-blind input contract.
++    settings = json.loads(path.read_text())
++    if set(settings) != {'discrete_state_input', 'max_token_len'}:
++        raise ValueError(f'Invalid model input settings: {settings}')
++    if type(settings['discrete_state_input']) is not bool:
++        raise ValueError('discrete_state_input must be a boolean')
++    if type(settings['max_token_len']) is not int or settings['max_token_len'] <= 0:
++        raise ValueError('max_token_len must be a positive integer')
++    return settings
++
++
++
++def action_sampling_settings(checkpoint):
++    path = Path(checkpoint).parent / 'action_sampling.json'
++    if not path.exists():
++        return {'noise': 'per_query'}
++    settings = json.loads(path.read_text())
++    if set(settings) != {'noise'} or settings['noise'] not in ('per_query', 'per_episode'):
++        raise ValueError(f'Invalid action sampling settings: {settings}')
++    return settings
++
+ def main():
+     p = argparse.ArgumentParser()
+     p.add_argument('--checkpoint', required=True)
+@@ -44,7 +69,14 @@
+     p.add_argument('--context', type=Path, required=True)
+     a = p.parse_args()
+     sampling = sampling_settings(a.checkpoint)
++    model_input = model_input_settings(a.checkpoint)
++    action_sampling = action_sampling_settings(a.checkpoint)
++    print('Checkpoint action sampling:', action_sampling, flush=True)
++    from memory_management import action_representation
++    action_mode = action_representation.load(a.checkpoint)
++    print("Checkpoint action representation:", action_mode, flush=True)
+     print('Checkpoint memory sampling:', sampling, flush=True)
++    print('Checkpoint model input:', model_input, flush=True)
+     spec = importlib.util.spec_from_file_location('official_server_entry', POLICY / 'scripts/serve_policy.py')
+     entry = importlib.util.module_from_spec(spec)
+     sys.modules[spec.name] = entry
+@@ -52,7 +84,22 @@
+     factory = entry.create_policy
+ 
+     def instrument(args):
+-        policy = factory(args)
++        if model_input is None and action_mode == 'delta_joint':
++            policy = factory(args)
++        else:
++            config = entry._config.get_config(args.policy.config)
++            config = dataclasses.replace(config, model=dataclasses.replace(config.model, **(model_input or {})),
++                                         data=action_representation.configure(config.data, action_mode))
++            policy = entry._policy_config.create_trained_policy(
++                config, args.policy.dir, default_prompt=args.default_prompt, seed=args.seed)
++        if action_sampling['noise'] == 'per_episode':
++            import jax
++            original_infer = policy.infer
++            def infer(obs):
++                # Keep one sampling latent per episode; observations and history still update.
++                policy._rng = jax.random.key(policy._seed)
++                return original_infer(obs)
++            policy.infer = infer
+         state = {'memory': 'uniform', 'trace': None}
+         original_reset = policy.reset
+ 
+--- /dev/null
++++ b/src/memory_management/action_representation.py
+@@ -0,0 +1,45 @@
++"""Explicit joint-action representation, shared by training and checkpoint serving."""
++import dataclasses
++import json
++from pathlib import Path
++
++from openpi import transforms
++from mme_vla_suite.training.config import RoboMMEDataConfig
++
++
++@dataclasses.dataclass(frozen=True)
++class AbsoluteJointDataConfig(RoboMMEDataConfig):
++    def create(self, assets_dirs, model_config):
++        config = super().create(assets_dirs, model_config)
++        inputs = config.data_transforms.inputs
++        outputs = config.data_transforms.outputs
++        assert sum(isinstance(t, transforms.DeltaActions) for t in inputs) == 1
++        assert sum(isinstance(t, transforms.AbsoluteActions) for t in outputs) == 1
++        return dataclasses.replace(config, data_transforms=transforms.Group(
++            inputs=[t for t in inputs if not isinstance(t, transforms.DeltaActions)],
++            outputs=[t for t in outputs if not isinstance(t, transforms.AbsoluteActions)]))
++
++
++def configure(factory, mode):
++    if mode == 'delta_joint':
++        return factory
++    if mode != 'absolute_joint':
++        raise ValueError(f'Unsupported action representation: {mode}')
++    if type(factory) is not RoboMMEDataConfig:
++        raise TypeError(f'Expected RoboMMEDataConfig, got {type(factory)}')
++    return AbsoluteJointDataConfig(**{f.name: getattr(factory, f.name) for f in dataclasses.fields(factory)})
++
++
++def save(config):
++    mode = 'absolute_joint' if isinstance(config.data, AbsoluteJointDataConfig) else 'delta_joint'
++    (Path(config.checkpoint_dir) / 'action_representation.json').write_text(json.dumps({'mode': mode}, indent=2))
++
++
++def load(checkpoint):
++    path = Path(checkpoint).parent / 'action_representation.json'
++    if not path.exists():
++        return 'delta_joint'
++    value = json.loads(path.read_text())
++    if set(value) != {'mode'} or value['mode'] not in ('delta_joint', 'absolute_joint'):
++        raise ValueError(f'Invalid action representation: {value}')
++    return value['mode']

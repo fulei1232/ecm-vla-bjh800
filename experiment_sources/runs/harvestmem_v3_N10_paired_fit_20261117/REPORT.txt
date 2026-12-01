@@ -1,0 +1,44 @@
+HarvestMem v3 N=10 小样本成对拟合诊断
+Run: /media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_paired_fit_20261117
+结果：四个预定方案均未达到两个噪声种子各自通过的训练门槛，未进入留出集评估。
+零分支基线：0/8、0/8；原位置400步：1/8、2/8；原位置1600步：8/8、7/8；原位置10倍峰值学习率400步：8/8、7/8；动作token注入400步：0/8、1/8。
+解释：成对监督配合更强训练已使原L1接口在15/16个锚点-噪声组合上正确翻转；不能再把失败概括成k通路完全无效。
+原位置两个强训练方案的唯一失败均为event907、noise37、k10的不确定停止；既未达到向静止位移动0.5mm的条件，也未满足7个机械臂关节距离静止位均不超过0.05rad。
+替换为动作token注入在本次相同400步高学习率预算下更差；这不是对所有注入位置或训练预算的穷尽结论。
+训练：2个布局，clean/DART各取真实k9和k10，共8个锚点、16个成对动作样本。
+每对图像、历史、指令和物理起点相同；只改模型输入k及监督动作。N和环境计数均不改。
+继续标签来自现有canonical_v31规划器，停止标签来自返回静止位插值；均执行原guard验证20步。
+训练集两个噪声种子7、37分别验收；每种子8/8正确翻转才通过。留出集仅在训练通过后评估。
+全部K0权重冻结，仅训练69,024参数；每个诊断臂从相同零输出分支初始化。
+
+long1600_train: passed=False; normalized_action_MAE8=0.016999595
+  seed7: 正确翻转8/8; continue召回100.0%; stop召回100.0%; uncertain0.0%; transitions={"('continue', 'stop')": 8}
+  seed37: 正确翻转7/8; continue召回100.0%; stop召回87.5%; uncertain6.2%; transitions={"('continue', 'stop')": 7, "('continue', 'uncertain')": 1}
+  uncertain细节：{'event_id': 907, 'noise_seed': 37, 'input_k': 10, 'away_m': -0.0002849139246533794, 'near_rest': False, 'max_rest_joint_error_rad': 0.06471026861667634, 'max_error_joint': 5}
+lr400_train: passed=False; normalized_action_MAE8=0.015983125
+  seed7: 正确翻转8/8; continue召回100.0%; stop召回100.0%; uncertain0.0%; transitions={"('continue', 'stop')": 8}
+  seed37: 正确翻转7/8; continue召回100.0%; stop召回87.5%; uncertain6.2%; transitions={"('continue', 'stop')": 7, "('continue', 'uncertain')": 1}
+  uncertain细节：{'event_id': 907, 'noise_seed': 37, 'input_k': 10, 'away_m': -1.432379689041488e-05, 'near_rest': False, 'max_rest_joint_error_rad': 0.0566149594783783, 'max_error_joint': 5}
+paired400_train: passed=False; normalized_action_MAE8=0.063229675
+  seed7: 正确翻转1/8; continue召回50.0%; stop召回62.5%; uncertain0.0%; transitions={"('continue', 'continue')": 3, "('stop', 'stop')": 4, "('continue', 'stop')": 1}
+  seed37: 正确翻转2/8; continue召回50.0%; stop召回75.0%; uncertain0.0%; transitions={"('continue', 'continue')": 2, "('stop', 'stop')": 4, "('continue', 'stop')": 2}
+token400_train: passed=False; normalized_action_MAE8=0.062764652
+  seed7: 正确翻转0/8; continue召回50.0%; stop召回50.0%; uncertain6.2%; transitions={"('continue', 'continue')": 4, "('stop', 'stop')": 3, "('uncertain', 'stop')": 1}
+  seed37: 正确翻转1/8; continue召回50.0%; stop召回62.5%; uncertain12.5%; transitions={"('continue', 'continue')": 3, "('stop', 'stop')": 2, "('continue', 'stop')": 1, "('uncertain', 'stop')": 2}
+  uncertain细节：{'event_id': 398, 'noise_seed': 7, 'input_k': 9, 'away_m': 0.012868196624566636, 'near_rest': False, 'max_rest_joint_error_rad': 0.05256664810180656, 'max_error_joint': 1}
+  uncertain细节：{'event_id': 398, 'noise_seed': 37, 'input_k': 9, 'away_m': 0.012146073880629368, 'near_rest': False, 'max_rest_joint_error_rad': 0.05076634941101066, 'max_error_joint': 1}
+  uncertain细节：{'event_id': 918, 'noise_seed': 37, 'input_k': 9, 'away_m': 0.0009301241341580779, 'near_rest': False, 'max_rest_joint_error_rad': 0.06148152027130127, 'max_error_joint': 2}
+zero_train: passed=False; normalized_action_MAE8=0.070965445
+  seed7: 正确翻转0/8; continue召回50.0%; stop召回50.0%; uncertain0.0%; transitions={"('continue', 'continue')": 4, "('stop', 'stop')": 4}
+  seed37: 正确翻转0/8; continue召回50.0%; stop召回50.0%; uncertain0.0%; transitions={"('continue', 'continue')": 4, "('stop', 'stop')": 4}
+paired400: steps=400, peak_lr=5e-05, position=adarms, residual_norms=[0.759419858455658, 0.8104785084724426], delta_residual=1.4681867; frozen_hash=4ce4e8a80df1897d8257e510a03d3d4b9dad9237e3b5091c46728695d4ccf20c; gate_off_exact=True
+long1600: steps=1600, peak_lr=5e-05, position=adarms, residual_norms=[3.1684484481811523, 2.4240007400512695], delta_residual=5.4292684; frozen_hash=4ce4e8a80df1897d8257e510a03d3d4b9dad9237e3b5091c46728695d4ccf20c; gate_off_exact=True
+lr400: steps=400, peak_lr=0.0005, position=adarms, residual_norms=[3.6268630027770996, 3.318666696548462], delta_residual=6.5412965; frozen_hash=4ce4e8a80df1897d8257e510a03d3d4b9dad9237e3b5091c46728695d4ccf20c; gate_off_exact=True
+token400: steps=400, peak_lr=0.0005, position=action_tokens, residual_norms=[8.552528381347656, 7.772749423980713], delta_residual=16.178173; frozen_hash=4ce4e8a80df1897d8257e510a03d3d4b9dad9237e3b5091c46728695d4ccf20c; gate_off_exact=True
+
+首个训练通过的方案：无；全部预定诊断臂已执行，未打开留出集动作/图像。
+专家标签审计：{'anchors': 8, 'correct': 16, 'guard_clipped_steps': 0, 'shortened': False}
+完整性：{'protected_sources_unchanged': True, 'K0_checkpoint_unchanged': True, 'registered_scripts_unchanged': True, 'occupier_kept': True, 'all_arms_same_initial_parameters': True, 'gate_off_scope': 'same process, fixed four train inputs (two anchors x two k), same noise seed7, before and after training; token arm additionally compared to original injection before patch'}
+局限：这是固定16步动作窗口；没有完整闭环成功率。只有2个训练布局，不能证明混合N或跨N比较能力。
+留出布局此前被K0训练及上一轮L1评估使用，仅是本分支训练的留出集，不是全研究盲测。
+没有k=11停止侧测试；没有解冻主干；没有读取保留的232/1197轨迹。

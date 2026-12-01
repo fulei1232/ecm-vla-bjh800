@@ -1,0 +1,241 @@
+{
+  "formal": false,
+  "diagnostic": true,
+  "generated_utc": "2026-10-30T03:00:12.662857+00:00",
+  "episodes": [
+    200,
+    201,
+    202,
+    203
+  ],
+  "modes": [
+    "expert",
+    "reach",
+    "approach",
+    "grasp",
+    "pull",
+    "carry",
+    "release",
+    "all"
+  ],
+  "by_task": {
+    "FruitCount": {
+      "expert": {
+        "planned": 4,
+        "completed": 4,
+        "errors": 0,
+        "first_pick_success": 4,
+        "target_detached": 4,
+        "target_in_basket": 4,
+        "outcomes": {
+          "first_pick_complete": 4
+        },
+        "reasons": {}
+      },
+      "reach": {
+        "planned": 4,
+        "completed": 4,
+        "errors": 0,
+        "first_pick_success": 0,
+        "target_detached": 0,
+        "target_in_basket": 0,
+        "outcomes": {
+          "planning_failure": 4
+        },
+        "reasons": {
+          "fruit 0 did not detach": 2,
+          "fruit 1 did not detach": 2
+        }
+      },
+      "approach": {
+        "planned": 4,
+        "completed": 4,
+        "errors": 0,
+        "first_pick_success": 4,
+        "target_detached": 4,
+        "target_in_basket": 4,
+        "outcomes": {
+          "first_pick_complete": 4
+        },
+        "reasons": {}
+      },
+      "grasp": {
+        "planned": 4,
+        "completed": 4,
+        "errors": 0,
+        "first_pick_success": 4,
+        "target_detached": 4,
+        "target_in_basket": 4,
+        "outcomes": {
+          "first_pick_complete": 4
+        },
+        "reasons": {}
+      },
+      "pull": {
+        "planned": 4,
+        "completed": 4,
+        "errors": 0,
+        "first_pick_success": 4,
+        "target_detached": 4,
+        "target_in_basket": 4,
+        "outcomes": {
+          "first_pick_complete": 4
+        },
+        "reasons": {}
+      },
+      "carry": {
+        "planned": 4,
+        "completed": 4,
+        "errors": 0,
+        "first_pick_success": 1,
+        "target_detached": 4,
+        "target_in_basket": 1,
+        "outcomes": {
+          "planning_failure": 1,
+          "fail": 2,
+          "first_pick_complete": 1
+        },
+        "reasons": {
+          "fruit 0 missed the basket": 1,
+          "environment stopped": 2
+        }
+      },
+      "release": {
+        "planned": 4,
+        "completed": 4,
+        "errors": 0,
+        "first_pick_success": 4,
+        "target_detached": 4,
+        "target_in_basket": 4,
+        "outcomes": {
+          "first_pick_complete": 4
+        },
+        "reasons": {}
+      },
+      "all": {
+        "planned": 4,
+        "completed": 4,
+        "errors": 0,
+        "first_pick_success": 0,
+        "target_detached": 0,
+        "target_in_basket": 0,
+        "outcomes": {
+          "planning_failure": 4
+        },
+        "reasons": {
+          "fruit 0 did not detach": 2,
+          "fruit 1 did not detach": 2
+        }
+      }
+    },
+    "FruitOccludedRipe": {
+      "expert": {
+        "planned": 4,
+        "completed": 4,
+        "errors": 0,
+        "first_pick_success": 4,
+        "target_detached": 4,
+        "target_in_basket": 4,
+        "outcomes": {
+          "first_pick_complete": 4
+        },
+        "reasons": {}
+      },
+      "reach": {
+        "planned": 4,
+        "completed": 4,
+        "errors": 0,
+        "first_pick_success": 2,
+        "target_detached": 2,
+        "target_in_basket": 2,
+        "outcomes": {
+          "first_pick_complete": 2,
+          "planning_failure": 2
+        },
+        "reasons": {
+          "fruit 5 did not detach": 1,
+          "fruit 0 did not detach": 1
+        }
+      },
+      "approach": {
+        "planned": 4,
+        "completed": 4,
+        "errors": 0,
+        "first_pick_success": 4,
+        "target_detached": 4,
+        "target_in_basket": 4,
+        "outcomes": {
+          "first_pick_complete": 4
+        },
+        "reasons": {}
+      },
+      "grasp": {
+        "planned": 4,
+        "completed": 4,
+        "errors": 0,
+        "first_pick_success": 4,
+        "target_detached": 4,
+        "target_in_basket": 4,
+        "outcomes": {
+          "first_pick_complete": 4
+        },
+        "reasons": {}
+      },
+      "pull": {
+        "planned": 4,
+        "completed": 4,
+        "errors": 0,
+        "first_pick_success": 4,
+        "target_detached": 4,
+        "target_in_basket": 4,
+        "outcomes": {
+          "first_pick_complete": 4
+        },
+        "reasons": {}
+      },
+      "carry": {
+        "planned": 4,
+        "completed": 4,
+        "errors": 0,
+        "first_pick_success": 3,
+        "target_detached": 4,
+        "target_in_basket": 3,
+        "outcomes": {
+          "fail": 1,
+          "first_pick_complete": 3
+        },
+        "reasons": {
+          "environment stopped": 1
+        }
+      },
+      "release": {
+        "planned": 4,
+        "completed": 4,
+        "errors": 0,
+        "first_pick_success": 4,
+        "target_detached": 4,
+        "target_in_basket": 4,
+        "outcomes": {
+          "first_pick_complete": 4
+        },
+        "reasons": {}
+      },
+      "all": {
+        "planned": 4,
+        "completed": 4,
+        "errors": 0,
+        "first_pick_success": 0,
+        "target_detached": 0,
+        "target_in_basket": 0,
+        "outcomes": {
+          "planning_failure": 4
+        },
+        "reasons": {
+          "fruit 5 did not detach": 2,
+          "fruit 0 did not detach": 1,
+          "fruit 2 did not detach": 1
+        }
+      }
+    }
+  }
+}

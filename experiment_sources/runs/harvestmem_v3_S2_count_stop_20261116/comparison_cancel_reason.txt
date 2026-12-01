@@ -1,0 +1,1 @@
+Deliberately stop remaining baseline trials after both chunk controls finished and old_chunk8 achieved 6/6. Preserve completed results; unfinished baseline trial is not counted. Continue with a predeclared 20-seed fresh-process old_chunk8 validation.

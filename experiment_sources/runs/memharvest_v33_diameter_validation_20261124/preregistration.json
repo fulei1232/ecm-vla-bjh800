@@ -1,0 +1,59 @@
+{
+  "stage": "Diameter validation and I0 regression",
+  "scene_count": 400,
+  "seed_start": 5220000,
+  "seed_end": 5220399,
+  "layouts": 5,
+  "per_layout": 80,
+  "resolution": [
+    640,
+    480
+  ],
+  "poses": [
+    "rest",
+    "target approach"
+  ],
+  "normal_dim_gray_approach_probability": [
+    0.8,
+    0.1,
+    0.1
+  ],
+  "diameter_mm": [
+    50,
+    58,
+    62
+  ],
+  "jitter_cap_mm": 25,
+  "distractor_present_probability": 0.7,
+  "sam3_prompt": "apple",
+  "sam3_confidence_threshold": 0.5,
+  "rest_scan_anchors_reused_in_approach": true,
+  "sam3_meta_revision": "31cb7e624e4fe95301b1be1d4e809111593d2e45",
+  "sam3_sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e",
+  "radius_scale": 1.15,
+  "stem_extension_mm": 12,
+  "primary_padding_mm": 0,
+  "sensitivity_padding_mm": 4,
+  "missed_nominal_slot_radius_mm": 56,
+  "retained_opacity_below": 0.99,
+  "aggregation": "sum error pixels / sum eligible pixels across both frames of each scene",
+  "thresholds": [
+    0.02,
+    0.02,
+    0.01
+  ],
+  "offscreen_multisamples": 0,
+  "diameter_limit_mm": 4.0,
+  "calibration": {
+    "scale": 1.043,
+    "estimator": "median reference-to-raw diameter ratio",
+    "development_seed_range": [
+      5210000,
+      5210399
+    ],
+    "subsample": "((seed - 5210000) // 5) % 4 != 0",
+    "development_calibration_observations": 1072,
+    "development_check_observations": 361
+  },
+  "comparison": "Paired raw and calibrated continuous estimates of the same RGB-D fits and same slot associations"
+}

@@ -1,0 +1,44 @@
+{
+  "references": {
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/openpi/training/config.py": "3a108c09860afa60806b568af904ef830305caa643e1182ee87099ffa5cc3823",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/examples/robomme/eval.py": "ae6b2d4f451476113c95e5356e75271b8a1db3f3c65b5b0f5a082b200acee349",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/scripts/serve_policy.py": "8174f5ba7dd8a0e84c0ad39315ec6617c1f30a1911b154c590f5d486a620163f",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/training/config.py": "ca95d2df1f53b4145c08f3adef82a354113736f0d09286cbc90ba91bdaf52357",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/training/dataset.py": "435df6266d4fbc3c1c8ca1c3e7b72c7f53f398f929a62f7488daa64cdcecfa48",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/dataset_builder/build_robomme_dataset.py": "61825d6f6587e41514cadd8167806302344f4588cc2c5289740d437fec43b37e",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/policies/robomme_policy.py": "d7cf6136d18148507f0edfdc4838b210a925f0b8533b1f7b46abfafbc125917c",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/openpi/models/pi0.py": "24b32d7c6ed5e409459afa8ca5af96a4dae09c2dcdf48e828907e411f4f12342",
+    "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/openpi/transforms.py": "a1b94e9e72849a18834778f229c6bb389a495eb7fbe0aa800edea728b9424ff4"
+  },
+  "source_image_shape": [
+    256,
+    256,
+    3
+  ],
+  "model_image_shape": [
+    224,
+    224,
+    3
+  ],
+  "channel_order": "RGB HWC",
+  "state": "joint_state[0:7] + gripper_state[0:1]",
+  "state_dim": 8,
+  "action_dim": 8,
+  "model_action_dim": 32,
+  "action_chunk": "joint_action[t:t+20], repeat final episode action when needed",
+  "action_transform": "subtract state[t,:7] from all 20 joint targets; gripper remains absolute; q01/q99 with epsilon=1e-6; zero pad to 32",
+  "state_transform": "official q01/q99 epsilon=1e-6; zero pad to 32",
+  "action_horizon": 20,
+  "execution_horizon": 16,
+  "training_stride": 1,
+  "history": "raw frame indices including preceding demo",
+  "prompt": "setup/task_goal lower() as official builder; strip/_/newline cleaning; encode BOS then encode newline; no discrete state or subgoal",
+  "token_length": 200,
+  "normalization_file": "/media/fulei/jlu/SpatialMemoryVLA/datasets/robomme_preprocessed_data/meta/norm_stats.json",
+  "feature": "8 normalized state + 8 consecutive normalized delta_state + causal min(t/1300,1) + 2 views * 4x4 grid * 3 RGB * mean/std = 209",
+  "learned_gate": "p=sigmoid(logit); effective gamma=0 if p<0.5 else p, straight-through sigmoid derivative; labels only used by BCE",
+  "strict_ablation": "identical trainable parameter tree, BCE, cutouts, seed, batch and FM loss; only effective gamma overridden to one",
+  "zero_init": "Two prefix slots exist but are masked at initialization; first forward uses original matrix shapes for exact bfloat16 base equivalence while adaRMS projection receives FM gradients. Both prefix slots activate after first projection update.",
+  "meta_gradient_test": "FM-only, after one real output-projection SGD update; upstream FM gradient at step zero must be zero",
+  "vanilla": "standard Pi0 pi05 loss and model, no seq parameters; same data and occlusion pipeline"
+}

@@ -1,0 +1,89 @@
+{
+  "name": "finetune_kf",
+  "formal": false,
+  "created_utc": "2026-10-25T03:54:53.170332+00:00",
+  "protocol_doc": "/media/fulei/fuleivla/ecm_vla/reports/finetune_kf_protocol_20261025.md",
+  "protocol_doc_sha256": "6b829616a49f192802b76f29ba911b9bc953426d844ae09e79e3cb245a184025",
+  "dataset": "/media/fulei/fuleivla/ecm_vla/data/finetune_kf/robomme3_train_gt",
+  "dataset_build_sha256": "3b65186973bf7b3a985756eef70b44e7611881076c2a4c3691c880459c202768",
+  "dataset_episodes_sha256": "75c56a8da371845cdde2687351a4876d155e855cd5644092f039cd3d8a1c39c0",
+  "init_checkpoint": "/media/fulei/fuleivla/adaptive_evidence_acquisition_20261009/models/perceptual-framesamp-modul/79999",
+  "init_params_manifest_sha256": "8ac872b25385d90801c63c9b4778dddf6a968546c6a057f3f96fa9882091b8d4",
+  "init_norm_stats_sha256": "0c3abe8facfb35309b86737ca13f5dbdd16c039611498b305f33b9f3d0ed2175",
+  "arms": {
+    "k0": {
+      "spec_sha256": "57cb90a5a20f39c1cc2bf7706fce19fffb3f47d1802ec90c3ba633e6bbcffd8a",
+      "events": 0
+    },
+    "k4": {
+      "spec_sha256": "fd895b0934eed265cb1768e6f5f57bac1e7d3aa3b70d9ea0a98e6659f8642648",
+      "events": 4
+    },
+    "k8": {
+      "spec_sha256": "673d24a9e7e566b9a73c96cb3da553f51d984eb4728335706e392cfe24c5ea1c",
+      "events": 8
+    },
+    "k12": {
+      "spec_sha256": "683aaa591df46b0920294e623faca40a7dcab62a08bc16aa44af45ebb8f75c30",
+      "events": 12
+    }
+  },
+  "code_identity": [
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/scripts/run_finetune_kf.py",
+      "sha256": "735cbb1d63c6f82ace7736d2af28d196a4de529609d7cfe8db14b4066c19bedd"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/scripts/finetune_event_keyframes.py",
+      "sha256": "6379cc4d3e0d382f4e577221939654c91daf3afd4e6e0da988836446b22a765a"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/scripts/build_finetune_dataset.py",
+      "sha256": "4ed88fbb734c73a1c241819a00bbe9541f43153fe5719b35c2ec5a1334ce5f82"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/scripts/v_a_common.py",
+      "sha256": "2639e429f5023c1c892ce38be50b06f698a49b4d045a77f1825bba75723c771b"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/src/memory_management/event_keyframes.py",
+      "sha256": "d554086f2112a3c443879f4e81164b770e941fa78d8439af7b2a280080c76161"
+    },
+    {
+      "path": "/media/fulei/fuleivla/ecm_vla/src/memory_management/validation/event_memory.py",
+      "sha256": "f33b64aa7cc7f7cf552b220637cfabfada9a09c1c9c1ef08d8f6676b92b75109"
+    },
+    {
+      "path": "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/scripts/train.py",
+      "sha256": "574fdf2003d4ed69bcd0d186882955b5002d757509735030cf119a9bb7235fb2"
+    },
+    {
+      "path": "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/training/dataset.py",
+      "sha256": "435df6266d4fbc3c1c8ca1c3e7b72c7f53f398f929a62f7488daa64cdcecfa48"
+    },
+    {
+      "path": "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/training/dataloader.py",
+      "sha256": "c287a0a1389a9ce2e0ef760932d85cc7131da1c2a25e52b412cc44665d5844a0"
+    },
+    {
+      "path": "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/training/config.py",
+      "sha256": "ca95d2df1f53b4145c08f3adef82a354113736f0d09286cbc90ba91bdaf52357"
+    },
+    {
+      "path": "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/shared/mem_buffer.py",
+      "sha256": "ed37406c663cc9be9035cbadb2b961ad2babcc26d7fb8883535aaff1698efef7"
+    },
+    {
+      "path": "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/shared/data_utils.py",
+      "sha256": "dda1583743528403aa97a4bde8c0305deacfb5a618c9c61937703e59ae76d27a"
+    },
+    {
+      "path": "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/models/config/robomme/perceptual-framesamp-modul.yaml",
+      "sha256": "823c3948e75a9335ace3f250d0255e6a8618e8ecf0bb77c65af65077349d199a"
+    }
+  ],
+  "policy_sha": "ecf086c3be7c2223167d9bb2f6ef1f0a6e24353b",
+  "ecm_sha": "a5a680e664e64e8f38828182b306350423c8037f",
+  "pairing": "arms share initialisation, data order (loader seed), flow-matching noise (train seed) and schedule",
+  "restart_policy": "an arm without its final checkpoint is superseded and retrained from step 0"
+}

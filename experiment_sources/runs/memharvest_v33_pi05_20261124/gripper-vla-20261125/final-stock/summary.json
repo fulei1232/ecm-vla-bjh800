@@ -1,0 +1,118 @@
+{
+  "total_trials": 6,
+  "single_pick_basket_rate": 0.3333,
+  "single_pick_basket_ci95": [
+    0.0968,
+    0.7
+  ],
+  "wrong_pick_rate": 0.1667,
+  "wrong_pick_ci95": [
+    0.0301,
+    0.5635
+  ],
+  "collateral_drop_rate": 0.1667,
+  "timeout_rate": 0.3333,
+  "worst_slot": "L1-A:Apple_005",
+  "worst_slot_basket_rate": 0.0,
+  "replay_basket_rate": null,
+  "margin_vs_replay": null,
+  "checks": {
+    "wrong_pick_ok": false,
+    "basket_rate_ok": false,
+    "worst_slot_ok": false,
+    "replay_margin_ok": null
+  },
+  "gate_g0_passed": false,
+  "by_slot": {
+    "L1-A:Apple_001": {
+      "trials": 1,
+      "basket_rate": 1.0,
+      "basket_ci95": [
+        0.2065,
+        1.0
+      ],
+      "wrong_pick_rate": 0.0
+    },
+    "L1-A:Apple_005": {
+      "trials": 1,
+      "basket_rate": 0.0,
+      "basket_ci95": [
+        0.0,
+        0.7935
+      ],
+      "wrong_pick_rate": 0.0
+    },
+    "L1-A:Apple_007": {
+      "trials": 1,
+      "basket_rate": 1.0,
+      "basket_ci95": [
+        0.2065,
+        1.0
+      ],
+      "wrong_pick_rate": 0.0
+    },
+    "L2-A:Apple_010": {
+      "trials": 1,
+      "basket_rate": 0.0,
+      "basket_ci95": [
+        0.0,
+        0.7935
+      ],
+      "wrong_pick_rate": 1.0
+    },
+    "L3-A:Apple_005": {
+      "trials": 1,
+      "basket_rate": 0.0,
+      "basket_ci95": [
+        0.0,
+        0.7935
+      ],
+      "wrong_pick_rate": 0.0
+    },
+    "L5-A:Apple_002": {
+      "trials": 1,
+      "basket_rate": 0.0,
+      "basket_ci95": [
+        0.0,
+        0.7935
+      ],
+      "wrong_pick_rate": 0.0
+    }
+  },
+  "by_color": {
+    "半熟": {
+      "trials": 1,
+      "basket_rate": 1.0,
+      "basket_ci95": [
+        0.2065,
+        1.0
+      ]
+    },
+    "熟红": {
+      "trials": 4,
+      "basket_rate": 0.25,
+      "basket_ci95": [
+        0.0456,
+        0.6994
+      ]
+    },
+    "青": {
+      "trials": 1,
+      "basket_rate": 0.0,
+      "basket_ci95": [
+        0.0,
+        0.7935
+      ]
+    }
+  },
+  "mode": "vla",
+  "anchor_source": "perception",
+  "position_jitter_m": 0.0,
+  "policy": {
+    "status": "ok",
+    "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_pi05_20261124/formal-h800/checkpoints/30000",
+    "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_pi05_20261124/formal-h800/assets",
+    "action_horizon": 20,
+    "num_steps": 10
+  }
+}

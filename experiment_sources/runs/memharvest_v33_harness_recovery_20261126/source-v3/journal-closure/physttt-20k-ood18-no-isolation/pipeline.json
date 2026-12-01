@@ -1,0 +1,7 @@
+{
+  "status": "FAILED",
+  "time": "2026-11-29T16:38:11.296233+00:00",
+  "vlm_gpu": 3,
+  "policy_gpu": 6,
+  "error": "CalledProcessError(1, ['/usr/bin/python3', '/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_harness_recovery_20261126/source-v3/summarize.py', '/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_harness_recovery_20261126/source-v3/journal-closure/physttt-20k-ood18-no-isolation'])"
+}

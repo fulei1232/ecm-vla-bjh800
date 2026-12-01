@@ -1,0 +1,17 @@
+{
+  "task": "FruitCount",
+  "episode_id": 206,
+  "intervention": "A1",
+  "overall_best": "A0",
+  "selection_rule": "largest task-success gain, then first-target gain; input order breaks ties",
+  "paths": {
+    "A0": {
+      "video": "results/fruit_exec_guard_dev_20261102_v2/A0/FruitCount/ep206/FruitCount_ep206_fail_pick two fruits from the tree and put them into the basket_easy.mp4",
+      "frames": "results/fruit_exec_guard_dev_20261102_v2/frames/A0_vs_A1_baseline.png"
+    },
+    "A1": {
+      "video": "results/fruit_exec_guard_dev_20261102_v2/A1/FruitCount/ep206/FruitCount_ep206_timeout_pick two fruits from the tree and put them into the basket_easy.mp4",
+      "frames": "results/fruit_exec_guard_dev_20261102_v2/frames/A0_vs_A1_intervention.png"
+    }
+  }
+}

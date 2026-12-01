@@ -1,0 +1,15 @@
+{
+  "stage": "M1",
+  "updated_utc": "2026-10-23T05:24:08.233501+00:00",
+  "passed": false,
+  "completed": 0,
+  "planned": 6,
+  "engineering_errors": 0,
+  "baseline_regression_passed": false,
+  "cpu_storage_passed": true,
+  "cpu_tests_and_provenance_passed": true,
+  "both_modes_exercised_replacements": false,
+  "audits": [],
+  "episode_outcomes": [],
+  "scope": "engineering smoke on val ep0; success/fail/timeout are valid task outcomes, no performance improvement claim"
+}

@@ -1,0 +1,25 @@
+/cache/
+/data/
+/logs/
+/results/
+/runs/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+/paper/logs/
+/paper/results/sam_segmentation_raw/
+/paper/results/*.pkl
+/paper/manuscript/build/
+
+# Credentials and local environments must remain outside the public snapshot.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.netrc
+.aws/
+.ssh/

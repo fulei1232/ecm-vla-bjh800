@@ -1,0 +1,6 @@
+{
+  "recorded_before_any_offline_evaluation_utc": "2026-11-16T16:05:43.615602+00:00",
+  "numeric_thresholds_unchanged": true,
+  "pair_success_unit": "A matched pair succeeds only when BOTH history=1 -> continue and history=2 -> stop are correct at the SAME current observation, seed, and history-density variant. Single-branch accuracy is reported separately and does not satisfy the bidirectional gate.",
+  "original_protocol_sha256": "4a60aab52f294a3c3c210d894cf8a716401c4024a32c61c662c5440ed13f9fdc"
+}

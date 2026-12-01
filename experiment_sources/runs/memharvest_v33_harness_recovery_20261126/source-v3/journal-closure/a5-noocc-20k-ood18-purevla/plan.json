@@ -1,0 +1,462 @@
+[
+  {
+    "id": "Apple_001-050mm",
+    "target": "Apple_001",
+    "scene": "L1-A",
+    "seed": 6200000,
+    "shift_mm": 50,
+    "gripper": "cradle",
+    "center_m": [
+      0.0490507006580873,
+      -0.18926561728381427,
+      0.7280264342989783
+    ],
+    "delta_m": [
+      -0.01794930101084275,
+      -0.01226561621093066,
+      0.04502640616558593
+    ],
+    "nearest_training_mm": 50.00000000000002,
+    "ik_approach_waypoints": 5,
+    "baseline_contacts": [],
+    "rejected_candidates": {},
+    "reference_dynamic_id": "6",
+    "instruction": "请只摘画面中的 6 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+    "reference_source": "previous observed number"
+  },
+  {
+    "id": "Apple_001-100mm",
+    "target": "Apple_001",
+    "scene": "L1-A",
+    "seed": 6200000,
+    "shift_mm": 100,
+    "gripper": "cradle",
+    "center_m": [
+      0.03110139964724455,
+      -0.20153123349474492,
+      0.7730528404645642
+    ],
+    "delta_m": [
+      -0.0358986020216855,
+      -0.02453123242186132,
+      0.09005281233117186
+    ],
+    "nearest_training_mm": 100.00000000000004,
+    "ik_approach_waypoints": 5,
+    "baseline_contacts": [],
+    "rejected_candidates": {},
+    "reference_dynamic_id": "6",
+    "instruction": "请只摘画面中的 6 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+    "reference_source": "previous observed number"
+  },
+  {
+    "id": "Apple_002-050mm",
+    "target": "Apple_002",
+    "scene": "L1-A",
+    "seed": 6200001,
+    "shift_mm": 50,
+    "gripper": "cradle",
+    "center_m": [
+      -0.20697333197702744,
+      -0.14344394156515092,
+      0.5430956215061741
+    ],
+    "delta_m": [
+      -0.04397332947363235,
+      -0.01644393751203507,
+      -0.01720300014833642
+    ],
+    "nearest_training_mm": 50.000000000000014,
+    "ik_approach_waypoints": 5,
+    "baseline_contacts": [],
+    "rejected_candidates": {},
+    "reference_dynamic_id": "3",
+    "instruction": "请只摘画面中的 3 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+    "reference_source": "previous observed number"
+  },
+  {
+    "id": "Apple_002-100mm",
+    "target": "Apple_002",
+    "scene": "L1-A",
+    "seed": 6200001,
+    "shift_mm": 100,
+    "gripper": "cradle",
+    "center_m": [
+      -0.2509466614506598,
+      -0.159887879077186,
+      0.5258926213578377
+    ],
+    "delta_m": [
+      -0.0879466589472647,
+      -0.03288787502407014,
+      -0.03440600029667284
+    ],
+    "nearest_training_mm": 100.00000000000003,
+    "ik_approach_waypoints": 5,
+    "baseline_contacts": [],
+    "rejected_candidates": {},
+    "reference_dynamic_id": "2",
+    "instruction": "请只摘画面中的 2 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+    "reference_source": "previous observed number"
+  },
+  {
+    "id": "Apple_003-050mm",
+    "target": "Apple_003",
+    "scene": "L1-A",
+    "seed": 6200002,
+    "shift_mm": 50,
+    "gripper": "cradle",
+    "center_m": [
+      0.19190122556567019,
+      -0.16029999168155787,
+      0.8003471258856243
+    ],
+    "delta_m": [
+      0.03190122914194887,
+      -0.027299990370255673,
+      -0.027148151042323668
+    ],
+    "nearest_training_mm": 50.00000000000003,
+    "ik_approach_waypoints": 5,
+    "baseline_contacts": [],
+    "rejected_candidates": {},
+    "reference_dynamic_id": "6",
+    "instruction": "请只摘画面中的 6 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+    "reference_source": "previous observed number"
+  },
+  {
+    "id": "Apple_003-100mm",
+    "target": "Apple_003",
+    "scene": "L1-A",
+    "seed": 6200002,
+    "shift_mm": 100,
+    "gripper": "cradle",
+    "center_m": [
+      0.22380245470761906,
+      -0.18759998205181352,
+      0.7731989748433007
+    ],
+    "delta_m": [
+      0.06380245828389774,
+      -0.054599980740511346,
+      -0.054296302084647335
+    ],
+    "nearest_training_mm": 99.99999999999997,
+    "ik_approach_waypoints": 5,
+    "baseline_contacts": [],
+    "rejected_candidates": {},
+    "reference_dynamic_id": "6",
+    "instruction": "请只摘画面中的 6 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+    "reference_source": "previous observed number"
+  },
+  {
+    "id": "Apple_004-050mm",
+    "target": "Apple_004",
+    "scene": "L1-A",
+    "seed": 6200003,
+    "shift_mm": 50,
+    "gripper": "cradle",
+    "center_m": [
+      -0.15021765220783767,
+      -0.15381645213585549,
+      0.921192387365265
+    ],
+    "delta_m": [
+      -0.03821764875076826,
+      -0.02681644808273964,
+      0.017896631978912416
+    ],
+    "nearest_training_mm": 50.00000000000002,
+    "ik_approach_waypoints": 5,
+    "baseline_contacts": [],
+    "rejected_candidates": {},
+    "reference_dynamic_id": "2",
+    "instruction": "请只摘画面中的 2 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+    "reference_source": "previous observed number"
+  },
+  {
+    "id": "Apple_004-100mm",
+    "target": "Apple_004",
+    "scene": "L1-A",
+    "seed": 6200003,
+    "shift_mm": 100,
+    "gripper": "cradle",
+    "center_m": [
+      -0.18843530095860592,
+      -0.18063290021859513,
+      0.9390890193441773
+    ],
+    "delta_m": [
+      -0.07643529750153652,
+      -0.05363289616547928,
+      0.03579326395782483
+    ],
+    "nearest_training_mm": 99.99999999999997,
+    "ik_approach_waypoints": 5,
+    "baseline_contacts": [],
+    "rejected_candidates": {},
+    "reference_dynamic_id": "2",
+    "instruction": "请只摘画面中的 2 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+    "reference_source": "previous observed number"
+  },
+  {
+    "id": "Apple_005-050mm",
+    "target": "Apple_005",
+    "scene": "L1-A",
+    "seed": 6200004,
+    "shift_mm": 50,
+    "gripper": "cradle",
+    "center_m": [
+      -0.0021324235801819524,
+      -0.18628328592772805,
+      0.47082447622943085
+    ],
+    "delta_m": [
+      0.03986757585357392,
+      -0.02628328950400673,
+      0.014824475991012276
+    ],
+    "nearest_training_mm": 50.0,
+    "ik_approach_waypoints": 5,
+    "baseline_contacts": [],
+    "rejected_candidates": {
+      "ik_or_hard_contact": 6
+    },
+    "reference_dynamic_id": "4",
+    "instruction": "请只摘画面中的 4 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+    "reference_source": "previous observed number"
+  },
+  {
+    "id": "Apple_005-100mm",
+    "target": "Apple_005",
+    "scene": "L1-A",
+    "seed": 6200004,
+    "shift_mm": 100,
+    "gripper": "cradle",
+    "center_m": [
+      0.03773515227339197,
+      -0.21256657543173477,
+      0.48564895222044313
+    ],
+    "delta_m": [
+      0.07973515170714784,
+      -0.05256657900801346,
+      0.02964895198202455
+    ],
+    "nearest_training_mm": 100.0,
+    "ik_approach_waypoints": 5,
+    "baseline_contacts": [],
+    "rejected_candidates": {
+      "ik_or_hard_contact": 6
+    },
+    "reference_dynamic_id": "6",
+    "instruction": "请只摘画面中的 6 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+    "reference_source": "previous observed number"
+  },
+  {
+    "id": "Apple_007-050mm",
+    "target": "Apple_007",
+    "scene": "L1-A",
+    "seed": 6200005,
+    "shift_mm": 50,
+    "gripper": "cradle",
+    "center_m": [
+      -0.25559822256523274,
+      -0.06815592305225965,
+      0.7571055318728355
+    ],
+    "delta_m": [
+      -0.030598228525697213,
+      -0.035155923231073576,
+      0.018105509461489085
+    ],
+    "nearest_training_mm": 49.999999999999986,
+    "ik_approach_waypoints": 5,
+    "baseline_contacts": [],
+    "rejected_candidates": {},
+    "reference_dynamic_id": "1",
+    "instruction": "请只摘画面中的 1 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+    "reference_source": "previous observed number"
+  },
+  {
+    "id": "Apple_007-100mm",
+    "target": "Apple_007",
+    "scene": "L1-A",
+    "seed": 6200005,
+    "shift_mm": 100,
+    "gripper": "cradle",
+    "center_m": [
+      -0.26428453171346156,
+      -0.08993669610986965,
+      0.8112145480656502
+    ],
+    "delta_m": [
+      -0.039284537673926014,
+      -0.05693669628868358,
+      0.07221452565430375
+    ],
+    "nearest_training_mm": 100.00000000000001,
+    "ik_approach_waypoints": 5,
+    "baseline_contacts": [],
+    "rejected_candidates": {
+      "ik_or_hard_contact": 1
+    },
+    "reference_dynamic_id": "1",
+    "instruction": "请只摘画面中的 1 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+    "reference_source": "previous observed number"
+  },
+  {
+    "id": "Apple_008-050mm",
+    "target": "Apple_008",
+    "scene": "L2-A",
+    "seed": 6200006,
+    "shift_mm": 50,
+    "gripper": "cradle",
+    "center_m": [
+      0.066795611802178,
+      -0.10380808106583117,
+      0.9483127383229877
+    ],
+    "delta_m": [
+      0.043795611757474505,
+      -0.02180807880085467,
+      0.010312714957966915
+    ],
+    "nearest_training_mm": 50.000000000000014,
+    "ik_approach_waypoints": 5,
+    "baseline_contacts": [],
+    "rejected_candidates": {},
+    "reference_dynamic_id": "2",
+    "instruction": "请只摘画面中的 2 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+    "reference_source": "previous observed number"
+  },
+  {
+    "id": "Apple_008-100mm",
+    "target": "Apple_008",
+    "scene": "L2-A",
+    "seed": 6200006,
+    "shift_mm": 100,
+    "gripper": "cradle",
+    "center_m": [
+      0.1105912235596525,
+      -0.12561615986668584,
+      0.9586254532809546
+    ],
+    "delta_m": [
+      0.08759122351494901,
+      -0.04361615760170934,
+      0.02062542991593383
+    ],
+    "nearest_training_mm": 100.0,
+    "ik_approach_waypoints": 5,
+    "baseline_contacts": [],
+    "rejected_candidates": {},
+    "reference_dynamic_id": "2",
+    "instruction": "请只摘画面中的 2 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+    "reference_source": "previous observed number"
+  },
+  {
+    "id": "Apple_010-050mm",
+    "target": "Apple_010",
+    "scene": "L2-A",
+    "seed": 6200007,
+    "shift_mm": 50,
+    "gripper": "cradle",
+    "center_m": [
+      0.23738647574101937,
+      0.04619690773006244,
+      0.7430098036596086
+    ],
+    "delta_m": [
+      0.032386477529158714,
+      -0.03580309453491406,
+      0.013009784586122248
+    ],
+    "nearest_training_mm": 49.999999999999986,
+    "ik_approach_waypoints": 5,
+    "baseline_contacts": [],
+    "rejected_candidates": {
+      "ik_or_hard_contact": 2
+    },
+    "reference_dynamic_id": null,
+    "instruction": "请只摘Apple_010这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+    "reference_source": "previous target undetected; unknown reference must be rejected"
+  },
+  {
+    "id": "Apple_010-100mm",
+    "target": "Apple_010",
+    "scene": "L2-A",
+    "seed": 6200007,
+    "shift_mm": 100,
+    "gripper": "cradle",
+    "center_m": [
+      0.2697729532701781,
+      0.010393813195148385,
+      0.7560195882457308
+    ],
+    "delta_m": [
+      0.06477295505831743,
+      -0.07160618906982812,
+      0.026019569172244496
+    ],
+    "nearest_training_mm": 99.99999999999997,
+    "ik_approach_waypoints": 5,
+    "baseline_contacts": [],
+    "rejected_candidates": {
+      "ik_or_hard_contact": 2
+    },
+    "reference_dynamic_id": null,
+    "instruction": "请只摘Apple_010这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+    "reference_source": "previous target undetected; unknown reference must be rejected"
+  },
+  {
+    "id": "Apple_015-050mm",
+    "target": "Apple_015",
+    "scene": "L2-A",
+    "seed": 6200008,
+    "shift_mm": 50,
+    "gripper": "cradle",
+    "center_m": [
+      0.23859116157946905,
+      0.031245607119592768,
+      0.9221438248432013
+    ],
+    "delta_m": [
+      0.04859116396365484,
+      -0.01175439434072103,
+      -0.0008561532222894011
+    ],
+    "nearest_training_mm": 50.0,
+    "ik_approach_waypoints": 5,
+    "baseline_contacts": [],
+    "rejected_candidates": {},
+    "reference_dynamic_id": null,
+    "instruction": "请只摘Apple_015这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+    "reference_source": "previous target undetected; unknown reference must be rejected"
+  },
+  {
+    "id": "Apple_015-100mm",
+    "target": "Apple_015",
+    "scene": "L2-A",
+    "seed": 6200008,
+    "shift_mm": 100,
+    "gripper": "cradle",
+    "center_m": [
+      0.2871823255431239,
+      0.019491212778871735,
+      0.921287671620912
+    ],
+    "delta_m": [
+      0.09718232792730969,
+      -0.02350878868144206,
+      -0.0017123064445788022
+    ],
+    "nearest_training_mm": 100.0,
+    "ik_approach_waypoints": 5,
+    "baseline_contacts": [],
+    "rejected_candidates": {},
+    "reference_dynamic_id": "2",
+    "instruction": "请只摘画面中的 2 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+    "reference_source": "previous observed number"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "old_samples": 2414,
+  "new_samples": 278,
+  "new_Ns": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "new_layouts": 18,
+  "new_stop_exposures": 8000,
+  "continue_and_count_inputs_exact": true
+}

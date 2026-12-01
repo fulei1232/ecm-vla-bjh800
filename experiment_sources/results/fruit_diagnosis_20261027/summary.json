@@ -1,0 +1,158 @@
+{
+  "replay": {
+    "train/FruitCount": {
+      "episodes": 10,
+      "decisions": 274,
+      "joint_abs_err_rad": {
+        "h1": 0.005228263788669637,
+        "h8": 0.017323086928730018,
+        "h16": 0.02505101515033687
+      },
+      "hold_abs_err_rad": {
+        "h1": 0.02207861503189803,
+        "h8": 0.0689400339982107,
+        "h16": 0.12072846076724227
+      },
+      "joint_abs_err_rad_near_fruit": {
+        "h1": 0.006210798357181704,
+        "h8": 0.011372068134152423,
+        "h16": 0.012651382024894622
+      },
+      "joint_abs_err_rad_carrying": {
+        "h1": 0.0077231440318689315,
+        "h8": 0.018364927215028175,
+        "h16": 0.02622728547272849
+      },
+      "gripper_sign_agreement": 0.9945255474452555,
+      "gripper_sign_agreement_at_switches": 0.9577114427860697
+    },
+    "train/FruitOccludedRipe": {
+      "episodes": 10,
+      "decisions": 243,
+      "joint_abs_err_rad": {
+        "h1": 0.005241811626487457,
+        "h8": 0.017750760051631603,
+        "h16": 0.027358912082647874
+      },
+      "hold_abs_err_rad": {
+        "h1": 0.01635164958964642,
+        "h8": 0.0669233414613131,
+        "h16": 0.13090980788661533
+      },
+      "joint_abs_err_rad_near_fruit": {
+        "h1": 0.007299844115722362,
+        "h8": 0.01958429138558397,
+        "h16": 0.018904541410956675
+      },
+      "joint_abs_err_rad_carrying": {
+        "h1": 0.006315544429290493,
+        "h8": 0.017818884093966696,
+        "h16": 0.029694551944008333
+      },
+      "gripper_sign_agreement": 0.9917695473251029,
+      "gripper_sign_agreement_at_switches": 0.9342465753424658
+    },
+    "val/FruitCount": {
+      "episodes": 10,
+      "decisions": 291,
+      "joint_abs_err_rad": {
+        "h1": 0.00640977792565984,
+        "h8": 0.023668586462431057,
+        "h16": 0.03627425704820949
+      },
+      "hold_abs_err_rad": {
+        "h1": 0.020856476959160545,
+        "h8": 0.07242467665019334,
+        "h16": 0.13377059177829145
+      },
+      "joint_abs_err_rad_near_fruit": {
+        "h1": 0.010157964707955785,
+        "h8": 0.01972215942661302,
+        "h16": 0.024495585869705794
+      },
+      "joint_abs_err_rad_carrying": {
+        "h1": 0.009478734055462734,
+        "h8": 0.02687972148221034,
+        "h16": 0.03719772512652002
+      },
+      "gripper_sign_agreement": 0.9804553264604811,
+      "gripper_sign_agreement_at_switches": 0.9432624113475178
+    },
+    "val/FruitOccludedRipe": {
+      "episodes": 10,
+      "decisions": 208,
+      "joint_abs_err_rad": {
+        "h1": 0.004876142446626847,
+        "h8": 0.017681103896978145,
+        "h16": 0.02602073992595994
+      },
+      "hold_abs_err_rad": {
+        "h1": 0.01763145202800824,
+        "h8": 0.0524190020452596,
+        "h16": 0.11282402109706538
+      },
+      "joint_abs_err_rad_near_fruit": {
+        "h1": 0.004893925730293241,
+        "h8": 0.011826037489101757,
+        "h16": 0.012280599978005497
+      },
+      "joint_abs_err_rad_carrying": {
+        "h1": 0.007520218946939948,
+        "h8": 0.021784063902300855,
+        "h16": 0.031085377953289195
+      },
+      "gripper_sign_agreement": 0.9885817307692307,
+      "gripper_sign_agreement_at_switches": 0.9034267912772586
+    }
+  },
+  "closed": {
+    "train/FruitCount": {
+      "episodes": 10,
+      "success": 0,
+      "outcomes": {
+        "timeout": 7,
+        "fail": 3
+      },
+      "detached_ge1": 5,
+      "in_basket_ge1": 2,
+      "mean_in_basket": 0.2,
+      "mean_n_pick": 2.7
+    },
+    "train/FruitOccludedRipe": {
+      "episodes": 10,
+      "success": 0,
+      "outcomes": {
+        "timeout": 9,
+        "fail": 1
+      },
+      "detached_ge1": 6,
+      "in_basket_ge1": 5,
+      "mean_in_basket": 0.5,
+      "mean_n_pick": 2.5
+    },
+    "val (formal K0, seed 7)/FruitCount": {
+      "episodes": 50,
+      "success": 0,
+      "outcomes": {
+        "timeout": 36,
+        "fail": 14
+      },
+      "detached_ge1": 20,
+      "in_basket_ge1": 6,
+      "mean_in_basket": 0.12,
+      "mean_n_pick": 2.82
+    },
+    "val (formal K0, seed 7)/FruitOccludedRipe": {
+      "episodes": 50,
+      "success": 0,
+      "outcomes": {
+        "timeout": 36,
+        "fail": 14
+      },
+      "detached_ge1": 20,
+      "in_basket_ge1": 6,
+      "mean_in_basket": 0.12,
+      "mean_n_pick": 2.5
+    }
+  }
+}

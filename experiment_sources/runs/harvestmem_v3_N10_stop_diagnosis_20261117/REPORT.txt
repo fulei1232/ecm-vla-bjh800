@@ -1,0 +1,57 @@
+HarvestMem v3 N=10 停止失败原因诊断
+结论：停止后的持续重规划是主要失稳环节，表现为速度脉冲反复打断静止保持，以及动作目标逐渐远离静止位。少数起始停止目标本身也未充分回位。
+匹配对照：原流程2/12；固定噪声3/12；末端目标保持11/12；专家停止12/12。
+全部门槛与检查点保持不变；本轮对照不替代原来的60对闭环结果（继续60/60，稳定停止2/60）。
+Run: /media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_stop_diagnosis_20261117
+Checkpoint: /media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_stop907_20261117/checkpoints/weighted400_step0400.npz
+Checkpoint SHA256: 356d6bc0651ad8c161c451d2dacb6e08acd3c2b28983b0d44ba25097666e9e83
+诊断选择：387、397、907、1205四个锚点，噪声7、37、303，共12组四路对照。样本特意包含失败锚点与两条原成功条件，不是新的无偏验收集。
+所有组使用同一物理k=9锚点、输入k=10；三条模型起始支路的首16步命令和物理反馈逐项完全一致。
+原生停止仍要求连续40步关节误差<=0.05rad、速度<=0.05rad/s、双指开度>=0.03m且不持物；原预算、环境N=10和guard不变。
+在实际只采9颗的锚点停住时，环境仍报告少采任务失败；这里单独统计是否达到原生停止动作条件。
+
+对照 | 达到原生稳定停止 | 最长保持步数的中位数 | 结束原因
+原流程：每次刷新噪声 | 2/12 | 15.0 | {'stop_unstable_continue': 10, 'native_finish_signal': 2}
+固定同一噪声，继续反馈重规划 | 3/12 | 15.0 | {'stop_unstable_continue': 9, 'native_finish_signal': 3}
+固定首16步最后动作目标（诊断控制） | 11/12 | 40.0 | {'native_finish_signal': 11, 'native_budget': 1}
+专家回位并保持（诊断控制） | 12/12 | 40.0 | {'native_finish_signal': 12}
+
+全量原60条停止轨迹的证据：
+- 静止计数中断413次；仅速度超限388次，姿态和速度同时超限17次，仅姿态超限8次。
+- 229次中断在新动作块前4步，占55.4%；这些位置只占全部执行帧的25.0%。
+- 首窗口最后动作目标已有52/60处于原关节容差内，但连续重规划后，556/638次末端动作目标离静止位更远。
+- 48条失败轨迹完全没有guard裁剪；10条有裁剪的轨迹都先出现姿态超限、后发生首次裁剪。不能把guard裁剪当作多数失败的起因。
+- 原配对验证中继续分支已完成60/60；本轮针对拖低配对成功率的停止分支做匹配诊断，没有重跑继续分支。
+
+匹配对照相对于原流程的救回/变差数量：{'fixed_noise': {'rescued': 1, 'lost': 0}, 'terminal_hold': {'rescued': 9, 'lost': 0}, 'expert_stop': {'rescued': 10, 'lost': 0}}
+
+同一观测/历史下的六噪声探针：共45个状态，其中33个为首查询之后。
+- 后续状态中，27/33的六噪声平均末端目标比当前姿态更远离静止位；19个状态的六个预测全部如此。
+- 21/33个状态的平均动作增量方向背离回位方向；20个状态的平均目标残差大于噪声分散程度。
+- 真正执行的预测与同输入、同噪声探针的最大差异为0.0；探针不消耗执行随机流，也不更新模型状态。
+探针的额外预测从未执行。这里的均值、方向和分散程度只描述登记的6个噪声，不声称等于整个噪声分布的期望。
+
+残余失败：末端目标保持唯一失败的是907、种子303。首16步最后目标的第1、5关节误差分别为+0.070563、-0.065459rad，已超过0.05rad；到原预算耗尽（再执行1534步），实际误差仍约+0.070555、-0.065458rad，关节速度已接近零。这是起始目标未充分回位，不能靠等待消除。
+907、种子7在本轮中：原流程最长保持15步；固定噪声2步；末端目标保持和专家停止均达到40步。这说明该条件不能仅靠固定采样噪声恢复稳定。
+
+event seed | 原流程 | 固定噪声 | 末端目标保持 | 专家停止
+387 7 | 0 (30/40, stop_unstable_continue, 288步) | 0 (15/40, stop_unstable_continue, 256步) | 1 (40/40, native_finish_signal, 43步) | 1 (40/40, native_finish_signal, 32步)
+397 7 | 0 (32/40, stop_unstable_continue, 336步) | 0 (15/40, stop_unstable_continue, 176步) | 1 (40/40, native_finish_signal, 43步) | 1 (40/40, native_finish_signal, 32步)
+907 7 | 0 (15/40, stop_unstable_continue, 288步) | 0 (2/40, stop_unstable_continue, 64步) | 1 (40/40, native_finish_signal, 54步) | 1 (40/40, native_finish_signal, 49步)
+1205 7 | 0 (15/40, stop_unstable_continue, 144步) | 0 (15/40, stop_unstable_continue, 160步) | 1 (40/40, native_finish_signal, 42步) | 1 (40/40, native_finish_signal, 41步)
+387 37 | 0 (14/40, stop_unstable_continue, 80步) | 1 (40/40, native_finish_signal, 42步) | 1 (40/40, native_finish_signal, 42步) | 1 (40/40, native_finish_signal, 32步)
+397 37 | 0 (14/40, stop_unstable_continue, 80步) | 0 (9/40, stop_unstable_continue, 720步) | 1 (40/40, native_finish_signal, 54步) | 1 (40/40, native_finish_signal, 32步)
+907 37 | 0 (7/40, stop_unstable_continue, 64步) | 0 (6/40, stop_unstable_continue, 304步) | 1 (40/40, native_finish_signal, 55步) | 1 (40/40, native_finish_signal, 49步)
+1205 37 | 0 (30/40, stop_unstable_continue, 192步) | 0 (15/40, stop_unstable_continue, 576步) | 1 (40/40, native_finish_signal, 51步) | 1 (40/40, native_finish_signal, 41步)
+387 303 | 1 (40/40, native_finish_signal, 41步) | 1 (40/40, native_finish_signal, 41步) | 1 (40/40, native_finish_signal, 41步) | 1 (40/40, native_finish_signal, 32步)
+397 303 | 1 (40/40, native_finish_signal, 41步) | 1 (40/40, native_finish_signal, 73步) | 1 (40/40, native_finish_signal, 41步) | 1 (40/40, native_finish_signal, 32步)
+907 303 | 0 (0/40, stop_unstable_continue, 112步) | 0 (0/40, stop_unstable_continue, 32步) | 0 (0/40, native_budget, 1534步) | 1 (40/40, native_finish_signal, 49步)
+1205 303 | 0 (15/40, stop_unstable_continue, 112步) | 0 (31/40, stop_unstable_continue, 256步) | 1 (40/40, native_finish_signal, 41步) | 1 (40/40, native_finish_signal, 41步)
+
+复现和解释边界：
+- 原流程在所选12组中的原稳定数为2，本进程重跑为2；首16步关节命令的最大跨进程差为0.002750709rad。权重未变，本轮因果对照使用同一进程，并核验首16步完全相同。
+- 总数相同但个案有4/12变化（原成功变失败2，原失败变成功2），说明跨进程闭环复现也很脆弱；尚未定位数值差的具体后端算子来源。
+- 固定噪声只改变采样时序；末端动作保持和专家回位是诊断干预，不是训练结果或可替代的模型验收分数。
+- 原训练只监督20步动作并验收首16步，未覆盖本轮连续回位保持轨迹；这提示训练覆盖缺口，但没有进行新的训练消融，不能断言唯一训练原因或模型容量不足。
+- 完整性检查：{'K0_memory_unchanged': True, 'adapter_memory_unchanged': True, 'checkpoint_files_unchanged': True, 'original_sources_and_traces_unchanged': True, 'registered_scripts_unchanged': True, 'thresholds_unchanged': True, 'all_four_modes_anchor_exact': True, 'first16_three_model_arms_exact': True, 'gate_stays_active': True, 'no_optimizer': True, 'occupier_kept': True}
+- 未训练新模型、未更换注入位置；未验证混合N、从任务起点完整运行、自主计数或保留的232/1197。

@@ -1,0 +1,15 @@
+{
+  "source_repo": "Yinpei/perceptual-framesamp-modul",
+  "cached_hf_revision": "c0f565dd40082f32863b3ee9db99de5ed5d3d4e0",
+  "cached_archive_etag": "2bfde48a0e9c616c87afcac5359b69f281689765e1af3fecbbec5c918e6faa62",
+  "measured_archive_sha256": "2bfde48a0e9c616c87afcac5359b69f281689765e1af3fecbbec5c918e6faa62",
+  "matches_cached_etag": true,
+  "live_remote_identity_verified": false,
+  "extracted_file_count": 18,
+  "all_extracted_crc_matches_archive": true,
+  "zip_size_bytes": 11878950895,
+  "extracted_size_bytes": 11877152238,
+  "normalization_equals_upstream_reference": false,
+  "normalization_policy": "Use checkpoint assets/robomme; do not substitute upstream reference statistics.",
+  "per_file_sha256_evidence": "../logs/20261012T045914_checkpoint_2/run_manifest.json"
+}

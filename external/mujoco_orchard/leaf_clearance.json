@@ -1,0 +1,142 @@
+{
+  "target": "Apple_002",
+  "method": "Every 2 ms, visual triangles tested against gripper boxes inset by 0.2 mm; fruit side also checked with the ellipsoid proxy.",
+  "before": {
+    "target": "Apple_002",
+    "inset_mm": 0.2,
+    "timestep_s": 0.002,
+    "overlaps": [
+      {
+        "leaf": "Leaf_111",
+        "geom": "finger_right_bar",
+        "samples": 386,
+        "first_s": 1.588,
+        "last_s": 2.358,
+        "max_mm": 4.025,
+        "hinged": true
+      },
+      {
+        "leaf": "Leaf_966",
+        "geom": "finger_right_bar",
+        "samples": 243,
+        "first_s": 1.854,
+        "last_s": 2.338,
+        "max_mm": 3.2,
+        "hinged": true
+      }
+    ],
+    "pick": {
+      "target": "Apple_002",
+      "picked": true,
+      "grasp_detected": true,
+      "events": [
+        {
+          "apple": "Apple_002",
+          "time_s": 3.8239999999998004,
+          "stem_load_N": 5.890905805901761,
+          "threshold_N": 5.5,
+          "pad_normal_N": [
+            13.130212857723853,
+            12.723986514990447
+          ]
+        }
+      ],
+      "peak_pre_break_load_N": 5.8584,
+      "weak_pull_peak_N": 0.4407,
+      "peak_normal_N": [
+        13.1302,
+        12.977
+      ],
+      "carry_with_both_pads_s": 1.358,
+      "carry_displacement_m": 0.10222,
+      "fall_after_opening_m": 0.52737,
+      "fruit_final_xyz_m": [
+        -0.16349635430623524,
+        -0.23086016045806773,
+        0.030630353084326628
+      ],
+      "recovered_leaves": [
+        {
+          "name": "Leaf_023",
+          "peak_deflection_mm": 5.492,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_111",
+          "peak_deflection_mm": 36.085,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_966",
+          "peak_deflection_mm": 16.608,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        }
+      ],
+      "other_hard_contacts": [],
+      "success": true
+    }
+  },
+  "after": {
+    "target": "Apple_002",
+    "inset_mm": 0.2,
+    "timestep_s": 0.002,
+    "overlaps": [],
+    "pick": {
+      "target": "Apple_002",
+      "picked": true,
+      "grasp_detected": true,
+      "events": [
+        {
+          "apple": "Apple_002",
+          "time_s": 3.8239999999998004,
+          "stem_load_N": 5.890881121866717,
+          "threshold_N": 5.5,
+          "pad_normal_N": [
+            13.130216146175838,
+            12.723983222223943
+          ]
+        }
+      ],
+      "peak_pre_break_load_N": 5.8584,
+      "weak_pull_peak_N": 0.4407,
+      "peak_normal_N": [
+        13.1302,
+        12.977
+      ],
+      "carry_with_both_pads_s": 1.358,
+      "carry_displacement_m": 0.10222,
+      "fall_after_opening_m": 0.52737,
+      "fruit_final_xyz_m": [
+        -0.16349635583281913,
+        -0.2308602311817634,
+        0.030630351810742737
+      ],
+      "recovered_leaves": [
+        {
+          "name": "Leaf_023",
+          "peak_deflection_mm": 6.4,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_111",
+          "peak_deflection_mm": 39.65,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        },
+        {
+          "name": "Leaf_966",
+          "peak_deflection_mm": 26.323,
+          "final_deflection_mm": 0.0,
+          "pushed_by_gripper": true
+        }
+      ],
+      "other_hard_contacts": [],
+      "success": true
+    }
+  },
+  "physical_collision": "visible leaf convex hull with a 1.5 mm contact margin"
+}

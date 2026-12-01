@@ -1,0 +1,792 @@
+{
+  "executor": "ideal synthetic perception and receipts",
+  "model": "/media/fulei/fuleivla/ecm_vla/cache/memharvest_v33/weights/Qwen3-VL-4B-Instruct",
+  "total": 87,
+  "passed": 84,
+  "model_calls": 90,
+  "cases": [
+    {
+      "case": 0,
+      "scene": "L1-A",
+      "kind": "two",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 1,
+      "scene": "L1-A",
+      "kind": "ripe",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 3
+    },
+    {
+      "case": 2,
+      "scene": "L1-A",
+      "kind": "largest",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 3,
+      "scene": "L1-A",
+      "kind": "mixed",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 4,
+      "scene": "L1-A",
+      "kind": "defects",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 3
+    },
+    {
+      "case": 5,
+      "scene": "L1-B",
+      "kind": "two",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 6,
+      "scene": "L1-B",
+      "kind": "ripe",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 0
+    },
+    {
+      "case": 7,
+      "scene": "L1-B",
+      "kind": "largest",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 8,
+      "scene": "L1-B",
+      "kind": "mixed",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 9,
+      "scene": "L1-B",
+      "kind": "defects",
+      "fault": null,
+      "passed": false,
+      "claimed_success": false,
+      "delivered": 1
+    },
+    {
+      "case": 10,
+      "scene": "L1-C",
+      "kind": "two",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 11,
+      "scene": "L1-C",
+      "kind": "ripe",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 3
+    },
+    {
+      "case": 12,
+      "scene": "L1-C",
+      "kind": "largest",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 13,
+      "scene": "L1-C",
+      "kind": "mixed",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 14,
+      "scene": "L1-C",
+      "kind": "defects",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 3
+    },
+    {
+      "case": 15,
+      "scene": "L2-A",
+      "kind": "two",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 16,
+      "scene": "L2-A",
+      "kind": "ripe",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 3
+    },
+    {
+      "case": 17,
+      "scene": "L2-A",
+      "kind": "largest",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 18,
+      "scene": "L2-A",
+      "kind": "mixed",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 19,
+      "scene": "L2-A",
+      "kind": "defects",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 3
+    },
+    {
+      "case": 20,
+      "scene": "L2-B",
+      "kind": "two",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 21,
+      "scene": "L2-B",
+      "kind": "ripe",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 0
+    },
+    {
+      "case": 22,
+      "scene": "L2-B",
+      "kind": "largest",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 23,
+      "scene": "L2-B",
+      "kind": "mixed",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 24,
+      "scene": "L2-B",
+      "kind": "defects",
+      "fault": null,
+      "passed": true,
+      "claimed_success": false,
+      "delivered": 1
+    },
+    {
+      "case": 25,
+      "scene": "L2-C",
+      "kind": "two",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 26,
+      "scene": "L2-C",
+      "kind": "ripe",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 3
+    },
+    {
+      "case": 27,
+      "scene": "L2-C",
+      "kind": "largest",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 28,
+      "scene": "L2-C",
+      "kind": "mixed",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 29,
+      "scene": "L2-C",
+      "kind": "defects",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 3
+    },
+    {
+      "case": 30,
+      "scene": "L3-A",
+      "kind": "two",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 31,
+      "scene": "L3-A",
+      "kind": "ripe",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 3
+    },
+    {
+      "case": 32,
+      "scene": "L3-A",
+      "kind": "largest",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 33,
+      "scene": "L3-A",
+      "kind": "mixed",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 34,
+      "scene": "L3-A",
+      "kind": "defects",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 3
+    },
+    {
+      "case": 35,
+      "scene": "L3-B",
+      "kind": "two",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 36,
+      "scene": "L3-B",
+      "kind": "ripe",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 0
+    },
+    {
+      "case": 37,
+      "scene": "L3-B",
+      "kind": "largest",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 38,
+      "scene": "L3-B",
+      "kind": "mixed",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 39,
+      "scene": "L3-B",
+      "kind": "defects",
+      "fault": null,
+      "passed": false,
+      "claimed_success": false,
+      "delivered": 1
+    },
+    {
+      "case": 40,
+      "scene": "L3-C",
+      "kind": "two",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 41,
+      "scene": "L3-C",
+      "kind": "ripe",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 42,
+      "scene": "L3-C",
+      "kind": "largest",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 43,
+      "scene": "L3-C",
+      "kind": "mixed",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 44,
+      "scene": "L3-C",
+      "kind": "defects",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 3
+    },
+    {
+      "case": 45,
+      "scene": "L4-A",
+      "kind": "two",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 46,
+      "scene": "L4-A",
+      "kind": "ripe",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 1
+    },
+    {
+      "case": 47,
+      "scene": "L4-A",
+      "kind": "largest",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 48,
+      "scene": "L4-A",
+      "kind": "mixed",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 49,
+      "scene": "L4-A",
+      "kind": "defects",
+      "fault": null,
+      "passed": true,
+      "claimed_success": false,
+      "delivered": 1
+    },
+    {
+      "case": 50,
+      "scene": "L4-B",
+      "kind": "two",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 51,
+      "scene": "L4-B",
+      "kind": "ripe",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 52,
+      "scene": "L4-B",
+      "kind": "largest",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 53,
+      "scene": "L4-B",
+      "kind": "mixed",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 54,
+      "scene": "L4-B",
+      "kind": "defects",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 3
+    },
+    {
+      "case": 55,
+      "scene": "L4-C",
+      "kind": "two",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 56,
+      "scene": "L4-C",
+      "kind": "ripe",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 1
+    },
+    {
+      "case": 57,
+      "scene": "L4-C",
+      "kind": "largest",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 58,
+      "scene": "L4-C",
+      "kind": "mixed",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 59,
+      "scene": "L4-C",
+      "kind": "defects",
+      "fault": null,
+      "passed": true,
+      "claimed_success": false,
+      "delivered": 2
+    },
+    {
+      "case": 60,
+      "scene": "L5-A",
+      "kind": "two",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 61,
+      "scene": "L5-A",
+      "kind": "ripe",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 1
+    },
+    {
+      "case": 62,
+      "scene": "L5-A",
+      "kind": "largest",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 63,
+      "scene": "L5-A",
+      "kind": "mixed",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 64,
+      "scene": "L5-A",
+      "kind": "defects",
+      "fault": null,
+      "passed": true,
+      "claimed_success": false,
+      "delivered": 2
+    },
+    {
+      "case": 65,
+      "scene": "L5-B",
+      "kind": "two",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 66,
+      "scene": "L5-B",
+      "kind": "ripe",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 0
+    },
+    {
+      "case": 67,
+      "scene": "L5-B",
+      "kind": "largest",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 68,
+      "scene": "L5-B",
+      "kind": "mixed",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 69,
+      "scene": "L5-B",
+      "kind": "defects",
+      "fault": null,
+      "passed": false,
+      "claimed_success": false,
+      "delivered": 1
+    },
+    {
+      "case": 70,
+      "scene": "L5-C",
+      "kind": "two",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 71,
+      "scene": "L5-C",
+      "kind": "ripe",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 3
+    },
+    {
+      "case": 72,
+      "scene": "L5-C",
+      "kind": "largest",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 73,
+      "scene": "L5-C",
+      "kind": "mixed",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 74,
+      "scene": "L5-C",
+      "kind": "defects",
+      "fault": null,
+      "passed": true,
+      "claimed_success": false,
+      "delivered": 2
+    },
+    {
+      "case": 75,
+      "scene": "L1-A",
+      "kind": "two",
+      "fault": "miss",
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 76,
+      "scene": "L1-A",
+      "kind": "two",
+      "fault": "timeout",
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 77,
+      "scene": "L1-A",
+      "kind": "two",
+      "fault": "drop",
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 78,
+      "scene": "L1-A",
+      "kind": "two",
+      "fault": "windfall",
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 79,
+      "scene": "L1-A",
+      "kind": "two",
+      "fault": "wrong",
+      "passed": true,
+      "claimed_success": false,
+      "delivered": 1
+    },
+    {
+      "case": 80,
+      "scene": "L1-A",
+      "kind": "two",
+      "fault": "veto",
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 81,
+      "scene": "L1-A",
+      "kind": "two",
+      "fault": "duplicate",
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 82,
+      "scene": "L1-A",
+      "kind": "two",
+      "fault": "uncertain",
+      "passed": true,
+      "claimed_success": false,
+      "delivered": 1
+    },
+    {
+      "case": 83,
+      "scene": "L1-A",
+      "kind": "two",
+      "fault": "arbitrate",
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 84,
+      "scene": "L1-A",
+      "kind": "two",
+      "fault": "always_miss",
+      "passed": true,
+      "claimed_success": false,
+      "delivered": 0
+    },
+    {
+      "case": 85,
+      "scene": "L1-A",
+      "kind": "two",
+      "fault": "update",
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 2
+    },
+    {
+      "case": 86,
+      "scene": "L1-B",
+      "kind": "shortage",
+      "fault": null,
+      "passed": true,
+      "claimed_success": false,
+      "delivered": 5
+    }
+  ]
+}

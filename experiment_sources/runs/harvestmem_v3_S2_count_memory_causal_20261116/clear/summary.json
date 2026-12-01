@@ -1,0 +1,74 @@
+[
+  {
+    "mode": "clear",
+    "seed": 7,
+    "outcome": "fail",
+    "reason": "overpick",
+    "steps": 1026,
+    "n_in_basket": 2,
+    "wall_s": 149.3,
+    "max_finish_streak": 2,
+    "first_basket_step": 197,
+    "second_basket_step": 942
+  },
+  {
+    "mode": "clear",
+    "seed": 37,
+    "outcome": "fail",
+    "reason": "overpick",
+    "steps": 1387,
+    "n_in_basket": 2,
+    "wall_s": 91.0,
+    "max_finish_streak": 1,
+    "first_basket_step": 1098,
+    "second_basket_step": 1298
+  },
+  {
+    "mode": "clear",
+    "seed": 87,
+    "outcome": "fail",
+    "reason": "budget",
+    "steps": 2800,
+    "n_in_basket": 0,
+    "wall_s": 161.6,
+    "max_finish_streak": 1,
+    "first_basket_step": null,
+    "second_basket_step": null
+  },
+  {
+    "mode": "clear",
+    "seed": 207,
+    "outcome": "fail",
+    "reason": "budget",
+    "steps": 2800,
+    "n_in_basket": 0,
+    "wall_s": 161.9,
+    "max_finish_streak": 1,
+    "first_basket_step": null,
+    "second_basket_step": null
+  },
+  {
+    "mode": "clear",
+    "seed": 1007,
+    "outcome": "fail",
+    "reason": "overpick",
+    "steps": 1139,
+    "n_in_basket": 2,
+    "wall_s": 72.7,
+    "max_finish_streak": 2,
+    "first_basket_step": 364,
+    "second_basket_step": 1037
+  },
+  {
+    "mode": "clear",
+    "seed": 1197,
+    "outcome": "fail",
+    "reason": "budget",
+    "steps": 2800,
+    "n_in_basket": 2,
+    "wall_s": 169.6,
+    "max_finish_streak": 1,
+    "first_basket_step": 238,
+    "second_basket_step": 586
+  }
+]

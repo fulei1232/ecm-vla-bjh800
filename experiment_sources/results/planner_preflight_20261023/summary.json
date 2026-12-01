@@ -1,0 +1,1923 @@
+{
+  "formal": true,
+  "analyzed_utc": "2026-10-23T16:36:38.998402+00:00",
+  "overall": {
+    "usable_tasks": [
+      "PatternLock"
+    ],
+    "per_task_usable": {
+      "BinFill": false,
+      "VideoUnmaskSwap": false,
+      "PatternLock": true
+    }
+  },
+  "per_task": {
+    "BinFill": {
+      "gates": {
+        "P0_branch_start": true,
+        "P1_chunk_available": true,
+        "P2_full_competent": false,
+        "P3_rh_competent": false,
+        "P4_deterministic": true
+      },
+      "rates": {
+        "P1_chunk_available": 0.937037037037037,
+        "P2_full_success_on_success_episodes": 0.8521739130434782,
+        "P3_rh_success_on_success_episodes": 0.0
+      },
+      "usable": false,
+      "counts": {
+        "decisions": 270,
+        "success_episode_decisions": 115,
+        "branches": 588,
+        "expected_branches": 588,
+        "missing_jobs": [],
+        "repeat_pairs": 48,
+        "comparable_pairs": 45
+      },
+      "diagnostics": {
+        "outcomes": {
+          "success_episode/full": {
+            "success": 98,
+            "stuck": 17
+          },
+          "success_episode/rh": {
+            "exception": 2,
+            "stuck": 113
+          },
+          "fail_episode/full": {
+            "success": 80,
+            "fail": 29,
+            "stuck": 46
+          },
+          "fail_episode/rh": {
+            "stuck": 147,
+            "fail": 7,
+            "exception": 1
+          }
+        },
+        "chunk_metrics": {
+          "fail/fresh": {
+            "l2_expert_policy": {
+              "median": 0.15535759994533777,
+              "n": 23
+            },
+            "l2_hold_policy": {
+              "median": 0.1963797482228387,
+              "n": 23
+            },
+            "l2_hold_expert": {
+              "median": 0.17885791952080127,
+              "n": 23
+            },
+            "direction_cosine": {
+              "median": 0.9033989969728504,
+              "n": 23
+            },
+            "start_speed_expert": {
+              "median": 0.0034216639012961386,
+              "n": 23
+            },
+            "start_speed_policy": {
+              "median": 0.011145123853165417,
+              "n": 23
+            },
+            "start_speed_ratio": {
+              "median": 0.08195891312358432,
+              "n": 23
+            },
+            "hold_steps": {
+              "median": 0,
+              "n": 23
+            },
+            "gripper_agreement": {
+              "median": 1.0,
+              "n": 23
+            }
+          },
+          "fail/mid": {
+            "l2_expert_policy": {
+              "median": 0.18140676853242466,
+              "n": 132
+            },
+            "l2_hold_policy": {
+              "median": 0.19570356769527025,
+              "n": 132
+            },
+            "l2_hold_expert": {
+              "median": 0.07002982376654306,
+              "n": 132
+            },
+            "direction_cosine": {
+              "median": 0.4475818949893783,
+              "n": 132
+            },
+            "start_speed_expert": {
+              "median": 0.0,
+              "n": 132
+            },
+            "start_speed_policy": {
+              "median": 0.02107576165158711,
+              "n": 132
+            },
+            "start_speed_ratio": {
+              "median": 0.0,
+              "n": 132
+            },
+            "hold_steps": {
+              "median": 6.0,
+              "n": 132
+            },
+            "gripper_agreement": {
+              "median": 1.0,
+              "n": 132
+            }
+          },
+          "success/fresh": {
+            "l2_expert_policy": {
+              "median": 0.11752855199318943,
+              "n": 20
+            },
+            "l2_hold_policy": {
+              "median": 0.18805246189210434,
+              "n": 20
+            },
+            "l2_hold_expert": {
+              "median": 0.18242971938713126,
+              "n": 20
+            },
+            "direction_cosine": {
+              "median": 0.9720120125659342,
+              "n": 20
+            },
+            "start_speed_expert": {
+              "median": 0.0034508010819355116,
+              "n": 20
+            },
+            "start_speed_policy": {
+              "median": 0.0111797938978189,
+              "n": 20
+            },
+            "start_speed_ratio": {
+              "median": 0.11348242609483832,
+              "n": 20
+            },
+            "hold_steps": {
+              "median": 0.0,
+              "n": 20
+            },
+            "gripper_agreement": {
+              "median": 1.0,
+              "n": 20
+            }
+          },
+          "success/mid": {
+            "l2_expert_policy": {
+              "median": 0.14440048410624767,
+              "n": 95
+            },
+            "l2_hold_policy": {
+              "median": 0.19148603919719973,
+              "n": 95
+            },
+            "l2_hold_expert": {
+              "median": 0.06741330981647241,
+              "n": 95
+            },
+            "direction_cosine": {
+              "median": 0.8248575747513955,
+              "n": 95
+            },
+            "start_speed_expert": {
+              "median": 0.0,
+              "n": 95
+            },
+            "start_speed_policy": {
+              "median": 0.01922846221941798,
+              "n": 95
+            },
+            "start_speed_ratio": {
+              "median": 0.0,
+              "n": 95
+            },
+            "hold_steps": {
+              "median": 6,
+              "n": 95
+            },
+            "gripper_agreement": {
+              "median": 1.0,
+              "n": 95
+            }
+          }
+        },
+        "recoverability": {
+          "BinFill_ep00_seed7": {
+            "n_steps": 516,
+            "points": [
+              [
+                0,
+                "success",
+                "stuck"
+              ],
+              [
+                16,
+                "success",
+                "stuck"
+              ],
+              [
+                32,
+                "success",
+                "stuck"
+              ],
+              [
+                48,
+                "success",
+                "stuck"
+              ],
+              [
+                64,
+                "success",
+                "stuck"
+              ],
+              [
+                80,
+                "success",
+                "stuck"
+              ],
+              [
+                96,
+                "success",
+                "stuck"
+              ],
+              [
+                112,
+                "success",
+                "stuck"
+              ],
+              [
+                128,
+                "success",
+                "stuck"
+              ],
+              [
+                144,
+                "success",
+                "stuck"
+              ],
+              [
+                160,
+                "success",
+                "stuck"
+              ],
+              [
+                176,
+                "success",
+                "stuck"
+              ],
+              [
+                192,
+                "success",
+                "stuck"
+              ],
+              [
+                208,
+                "success",
+                "stuck"
+              ],
+              [
+                224,
+                "success",
+                "stuck"
+              ],
+              [
+                240,
+                "success",
+                "stuck"
+              ],
+              [
+                256,
+                "success",
+                "stuck"
+              ],
+              [
+                272,
+                "success",
+                "stuck"
+              ],
+              [
+                288,
+                "success",
+                "stuck"
+              ],
+              [
+                304,
+                "success",
+                "stuck"
+              ],
+              [
+                320,
+                "success",
+                "stuck"
+              ],
+              [
+                336,
+                "success",
+                "stuck"
+              ],
+              [
+                352,
+                "success",
+                "stuck"
+              ],
+              [
+                368,
+                "success",
+                "stuck"
+              ],
+              [
+                384,
+                "success",
+                "stuck"
+              ],
+              [
+                400,
+                "success",
+                "stuck"
+              ],
+              [
+                416,
+                "success",
+                "stuck"
+              ],
+              [
+                432,
+                "success",
+                "stuck"
+              ],
+              [
+                448,
+                "success",
+                "stuck"
+              ],
+              [
+                464,
+                "success",
+                "stuck"
+              ],
+              [
+                480,
+                "success",
+                "stuck"
+              ],
+              [
+                496,
+                "success",
+                "stuck"
+              ],
+              [
+                512,
+                "fail",
+                "fail"
+              ]
+            ],
+            "full_recoverable": 0.9696969696969697,
+            "full_last_recoverable_t": 496,
+            "rh_recoverable": 0.0,
+            "rh_last_recoverable_t": null
+          },
+          "BinFill_ep02_seed7": {
+            "n_steps": 834,
+            "points": [
+              [
+                0,
+                "success",
+                "stuck"
+              ],
+              [
+                16,
+                "success",
+                "stuck"
+              ],
+              [
+                32,
+                "success",
+                "stuck"
+              ],
+              [
+                48,
+                "success",
+                "stuck"
+              ],
+              [
+                64,
+                "success",
+                "stuck"
+              ],
+              [
+                80,
+                "success",
+                "stuck"
+              ],
+              [
+                96,
+                "success",
+                "stuck"
+              ],
+              [
+                112,
+                "success",
+                "stuck"
+              ],
+              [
+                128,
+                "stuck",
+                "stuck"
+              ],
+              [
+                144,
+                "stuck",
+                "stuck"
+              ],
+              [
+                160,
+                "stuck",
+                "stuck"
+              ],
+              [
+                176,
+                "stuck",
+                "stuck"
+              ],
+              [
+                192,
+                "stuck",
+                "stuck"
+              ],
+              [
+                208,
+                "stuck",
+                "stuck"
+              ],
+              [
+                224,
+                "stuck",
+                "stuck"
+              ],
+              [
+                240,
+                "stuck",
+                "stuck"
+              ],
+              [
+                256,
+                "stuck",
+                "stuck"
+              ],
+              [
+                272,
+                "stuck",
+                "stuck"
+              ],
+              [
+                288,
+                "stuck",
+                "stuck"
+              ],
+              [
+                304,
+                "stuck",
+                "stuck"
+              ],
+              [
+                320,
+                "stuck",
+                "stuck"
+              ],
+              [
+                336,
+                "stuck",
+                "stuck"
+              ],
+              [
+                352,
+                "stuck",
+                "stuck"
+              ],
+              [
+                368,
+                "stuck",
+                "stuck"
+              ],
+              [
+                384,
+                "stuck",
+                "stuck"
+              ],
+              [
+                400,
+                "stuck",
+                "stuck"
+              ],
+              [
+                416,
+                "success",
+                "stuck"
+              ],
+              [
+                432,
+                "success",
+                "stuck"
+              ],
+              [
+                448,
+                "success",
+                "stuck"
+              ],
+              [
+                464,
+                "success",
+                "stuck"
+              ],
+              [
+                480,
+                "success",
+                "stuck"
+              ],
+              [
+                496,
+                "success",
+                "stuck"
+              ],
+              [
+                512,
+                "success",
+                "stuck"
+              ],
+              [
+                528,
+                "success",
+                "stuck"
+              ],
+              [
+                544,
+                "success",
+                "stuck"
+              ],
+              [
+                560,
+                "success",
+                "stuck"
+              ],
+              [
+                576,
+                "success",
+                "stuck"
+              ],
+              [
+                592,
+                "success",
+                "stuck"
+              ],
+              [
+                608,
+                "success",
+                "stuck"
+              ],
+              [
+                624,
+                "success",
+                "stuck"
+              ],
+              [
+                640,
+                "success",
+                "stuck"
+              ],
+              [
+                656,
+                "success",
+                "stuck"
+              ],
+              [
+                672,
+                "success",
+                "stuck"
+              ],
+              [
+                688,
+                "success",
+                "stuck"
+              ],
+              [
+                704,
+                "success",
+                "stuck"
+              ],
+              [
+                720,
+                "success",
+                "stuck"
+              ],
+              [
+                736,
+                "success",
+                "stuck"
+              ],
+              [
+                752,
+                "success",
+                "stuck"
+              ],
+              [
+                768,
+                "success",
+                "stuck"
+              ],
+              [
+                784,
+                "success",
+                "stuck"
+              ],
+              [
+                800,
+                "success",
+                "stuck"
+              ],
+              [
+                816,
+                "success",
+                "stuck"
+              ],
+              [
+                832,
+                "fail",
+                "fail"
+              ]
+            ],
+            "full_recoverable": 0.6415094339622641,
+            "full_last_recoverable_t": 816,
+            "rh_recoverable": 0.0,
+            "rh_last_recoverable_t": null
+          },
+          "BinFill_ep03_seed7": {
+            "n_steps": 559,
+            "points": [
+              [
+                0,
+                "success",
+                "stuck"
+              ],
+              [
+                16,
+                "success",
+                "stuck"
+              ],
+              [
+                32,
+                "success",
+                "stuck"
+              ],
+              [
+                48,
+                "success",
+                "stuck"
+              ],
+              [
+                64,
+                "success",
+                "stuck"
+              ],
+              [
+                80,
+                "success",
+                "stuck"
+              ],
+              [
+                96,
+                "success",
+                "stuck"
+              ],
+              [
+                112,
+                "stuck",
+                "stuck"
+              ],
+              [
+                128,
+                "stuck",
+                "stuck"
+              ],
+              [
+                144,
+                "stuck",
+                "stuck"
+              ],
+              [
+                160,
+                "stuck",
+                "stuck"
+              ],
+              [
+                176,
+                "stuck",
+                "stuck"
+              ],
+              [
+                192,
+                "stuck",
+                "stuck"
+              ],
+              [
+                208,
+                "stuck",
+                "stuck"
+              ],
+              [
+                224,
+                "stuck",
+                "stuck"
+              ],
+              [
+                240,
+                "stuck",
+                "stuck"
+              ],
+              [
+                256,
+                "stuck",
+                "stuck"
+              ],
+              [
+                272,
+                "stuck",
+                "stuck"
+              ],
+              [
+                288,
+                "stuck",
+                "stuck"
+              ],
+              [
+                304,
+                "stuck",
+                "stuck"
+              ],
+              [
+                320,
+                "stuck",
+                "stuck"
+              ],
+              [
+                336,
+                "stuck",
+                "stuck"
+              ],
+              [
+                352,
+                "stuck",
+                "stuck"
+              ],
+              [
+                368,
+                "stuck",
+                "stuck"
+              ],
+              [
+                384,
+                "stuck",
+                "stuck"
+              ],
+              [
+                400,
+                "stuck",
+                "stuck"
+              ],
+              [
+                416,
+                "stuck",
+                "stuck"
+              ],
+              [
+                432,
+                "stuck",
+                "stuck"
+              ],
+              [
+                448,
+                "stuck",
+                "stuck"
+              ],
+              [
+                464,
+                "stuck",
+                "stuck"
+              ],
+              [
+                480,
+                "stuck",
+                "stuck"
+              ],
+              [
+                496,
+                "stuck",
+                "stuck"
+              ],
+              [
+                512,
+                "stuck",
+                "stuck"
+              ],
+              [
+                528,
+                "stuck",
+                "stuck"
+              ],
+              [
+                544,
+                "stuck",
+                "stuck"
+              ]
+            ],
+            "full_recoverable": 0.2,
+            "full_last_recoverable_t": 96,
+            "rh_recoverable": 0.0,
+            "rh_last_recoverable_t": null
+          },
+          "BinFill_ep06_seed7": {
+            "n_steps": 531,
+            "points": [
+              [
+                0,
+                "success",
+                "stuck"
+              ],
+              [
+                16,
+                "success",
+                "stuck"
+              ],
+              [
+                32,
+                "success",
+                "exception"
+              ],
+              [
+                48,
+                "success",
+                "stuck"
+              ],
+              [
+                64,
+                "success",
+                "stuck"
+              ],
+              [
+                80,
+                "success",
+                "stuck"
+              ],
+              [
+                96,
+                "success",
+                "stuck"
+              ],
+              [
+                112,
+                "fail",
+                "stuck"
+              ],
+              [
+                128,
+                "fail",
+                "stuck"
+              ],
+              [
+                144,
+                "fail",
+                "stuck"
+              ],
+              [
+                160,
+                "fail",
+                "stuck"
+              ],
+              [
+                176,
+                "fail",
+                "stuck"
+              ],
+              [
+                192,
+                "fail",
+                "stuck"
+              ],
+              [
+                208,
+                "fail",
+                "stuck"
+              ],
+              [
+                224,
+                "fail",
+                "stuck"
+              ],
+              [
+                240,
+                "fail",
+                "stuck"
+              ],
+              [
+                256,
+                "fail",
+                "stuck"
+              ],
+              [
+                272,
+                "fail",
+                "stuck"
+              ],
+              [
+                288,
+                "fail",
+                "stuck"
+              ],
+              [
+                304,
+                "fail",
+                "stuck"
+              ],
+              [
+                320,
+                "fail",
+                "stuck"
+              ],
+              [
+                336,
+                "fail",
+                "stuck"
+              ],
+              [
+                352,
+                "fail",
+                "stuck"
+              ],
+              [
+                368,
+                "fail",
+                "stuck"
+              ],
+              [
+                384,
+                "fail",
+                "stuck"
+              ],
+              [
+                400,
+                "fail",
+                "stuck"
+              ],
+              [
+                416,
+                "fail",
+                "stuck"
+              ],
+              [
+                432,
+                "fail",
+                "stuck"
+              ],
+              [
+                448,
+                "fail",
+                "stuck"
+              ],
+              [
+                464,
+                "fail",
+                "fail"
+              ],
+              [
+                480,
+                "fail",
+                "fail"
+              ],
+              [
+                496,
+                "fail",
+                "fail"
+              ],
+              [
+                512,
+                "fail",
+                "fail"
+              ],
+              [
+                528,
+                "fail",
+                "fail"
+              ]
+            ],
+            "full_recoverable": 0.20588235294117646,
+            "full_last_recoverable_t": 96,
+            "rh_recoverable": 0.0,
+            "rh_last_recoverable_t": null
+          }
+        },
+        "planner": {
+          "branches_with_rrt": 0.1598639455782313,
+          "chunks_with_rrt": 0.0,
+          "branches_with_exhausted": 0.13435374149659865,
+          "plan_seconds_per_move": 0.4974815380344253,
+          "expert_seconds_mean": 20.49266836734694
+        },
+        "targets_removed": 35,
+        "gripper_init_mismatches": 0,
+        "gripper_inits": 7582,
+        "determinism": {
+          "mismatched_pairs": [],
+          "rrt_pairs": 3,
+          "rrt_pairs_equal": 3
+        },
+        "errors": [],
+        "exceptions": [
+          {
+            "t": 0,
+            "mode": "rh",
+            "error": "tion/planner_branch.py\", line 206, in timed\n    return _plan(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mplib/planner.py\", line 858, in plan_screw\n    times, pos, vel, acc, duration = self.TOPP(np.vstack(path), time_step)\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mplib/planner.py\", line 433, in TOPP\n    raise RuntimeError(\"Fail to parameterize path\")\nRuntimeError: Fail to parameterize path\n"
+          },
+          {
+            "t": 0,
+            "mode": "rh",
+            "error": "tion/planner_branch.py\", line 206, in timed\n    return _plan(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mplib/planner.py\", line 858, in plan_screw\n    times, pos, vel, acc, duration = self.TOPP(np.vstack(path), time_step)\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mplib/planner.py\", line 433, in TOPP\n    raise RuntimeError(\"Fail to parameterize path\")\nRuntimeError: Fail to parameterize path\n"
+          },
+          {
+            "t": 80,
+            "mode": "rh",
+            "error": "tion/planner_branch.py\", line 206, in timed\n    return _plan(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mplib/planner.py\", line 858, in plan_screw\n    times, pos, vel, acc, duration = self.TOPP(np.vstack(path), time_step)\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mplib/planner.py\", line 433, in TOPP\n    raise RuntimeError(\"Fail to parameterize path\")\nRuntimeError: Fail to parameterize path\n"
+          },
+          {
+            "t": 32,
+            "mode": "rh",
+            "error": "tion/planner_branch.py\", line 206, in timed\n    return _plan(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mplib/planner.py\", line 858, in plan_screw\n    times, pos, vel, acc, duration = self.TOPP(np.vstack(path), time_step)\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mplib/planner.py\", line 433, in TOPP\n    raise RuntimeError(\"Fail to parameterize path\")\nRuntimeError: Fail to parameterize path\n"
+          }
+        ]
+      }
+    },
+    "VideoUnmaskSwap": {
+      "gates": {
+        "P0_branch_start": true,
+        "P1_chunk_available": true,
+        "P2_full_competent": true,
+        "P3_rh_competent": false,
+        "P4_deterministic": true
+      },
+      "rates": {
+        "P1_chunk_available": 1.0,
+        "P2_full_success_on_success_episodes": 1.0,
+        "P3_rh_success_on_success_episodes": 0.0
+      },
+      "usable": false,
+      "counts": {
+        "decisions": 69,
+        "success_episode_decisions": 29,
+        "branches": 186,
+        "expected_branches": 186,
+        "missing_jobs": [],
+        "repeat_pairs": 48,
+        "comparable_pairs": 46
+      },
+      "diagnostics": {
+        "outcomes": {
+          "success_episode/full": {
+            "success": 29
+          },
+          "success_episode/rh": {
+            "stuck": 23,
+            "exception": 6
+          },
+          "fail_episode/full": {
+            "success": 40
+          },
+          "fail_episode/rh": {
+            "stuck": 36,
+            "exception": 4
+          }
+        },
+        "chunk_metrics": {
+          "fail/fresh": {
+            "l2_expert_policy": {
+              "median": 0.024970979260415447,
+              "n": 6
+            },
+            "l2_hold_policy": {
+              "median": 0.07490490843478993,
+              "n": 6
+            },
+            "l2_hold_expert": {
+              "median": 0.07786126361071365,
+              "n": 6
+            },
+            "direction_cosine": {
+              "median": 0.9509013228949319,
+              "n": 6
+            },
+            "start_speed_expert": {
+              "median": 0.0,
+              "n": 6
+            },
+            "start_speed_policy": {
+              "median": 0.0012236289934435779,
+              "n": 6
+            },
+            "start_speed_ratio": {
+              "median": 0.0,
+              "n": 6
+            },
+            "hold_steps": {
+              "median": 6.0,
+              "n": 6
+            },
+            "gripper_agreement": {
+              "median": 1.0,
+              "n": 6
+            }
+          },
+          "fail/mid": {
+            "l2_expert_policy": {
+              "median": 0.17489508626276393,
+              "n": 34
+            },
+            "l2_hold_policy": {
+              "median": 0.20582715390461795,
+              "n": 34
+            },
+            "l2_hold_expert": {
+              "median": 0.07629089438691458,
+              "n": 34
+            },
+            "direction_cosine": {
+              "median": 0.35142055565212904,
+              "n": 34
+            },
+            "start_speed_expert": {
+              "median": 0.0,
+              "n": 34
+            },
+            "start_speed_policy": {
+              "median": 0.02161611985343618,
+              "n": 34
+            },
+            "start_speed_ratio": {
+              "median": 0.0,
+              "n": 34
+            },
+            "hold_steps": {
+              "median": 6.0,
+              "n": 34
+            },
+            "gripper_agreement": {
+              "median": 1.0,
+              "n": 34
+            }
+          },
+          "success/fresh": {
+            "l2_expert_policy": {
+              "median": 0.01132122287737955,
+              "n": 4
+            },
+            "l2_hold_policy": {
+              "median": 0.05408903885939094,
+              "n": 4
+            },
+            "l2_hold_expert": {
+              "median": 0.06854755621170452,
+              "n": 4
+            },
+            "direction_cosine": {
+              "median": 0.9996301248357174,
+              "n": 4
+            },
+            "start_speed_expert": {
+              "median": 0.0,
+              "n": 4
+            },
+            "start_speed_policy": {
+              "median": 0.0011500705539909885,
+              "n": 4
+            },
+            "start_speed_ratio": {
+              "median": 0.0,
+              "n": 4
+            },
+            "hold_steps": {
+              "median": 6.0,
+              "n": 4
+            },
+            "gripper_agreement": {
+              "median": 1.0,
+              "n": 4
+            }
+          },
+          "success/mid": {
+            "l2_expert_policy": {
+              "median": 0.18329346582035372,
+              "n": 25
+            },
+            "l2_hold_policy": {
+              "median": 0.24668173304041505,
+              "n": 25
+            },
+            "l2_hold_expert": {
+              "median": 0.06631959514244046,
+              "n": 25
+            },
+            "direction_cosine": {
+              "median": 0.9755857431281869,
+              "n": 25
+            },
+            "start_speed_expert": {
+              "median": 0.0,
+              "n": 25
+            },
+            "start_speed_policy": {
+              "median": 0.021988759064066634,
+              "n": 25
+            },
+            "start_speed_ratio": {
+              "median": 0.0,
+              "n": 25
+            },
+            "hold_steps": {
+              "median": 6,
+              "n": 25
+            },
+            "gripper_agreement": {
+              "median": 1.0,
+              "n": 25
+            }
+          }
+        },
+        "recoverability": {
+          "VideoUnmaskSwap_ep00_seed7": {
+            "n_steps": 105,
+            "points": [
+              [
+                0,
+                "success",
+                "stuck"
+              ],
+              [
+                16,
+                "success",
+                "stuck"
+              ],
+              [
+                32,
+                "success",
+                "stuck"
+              ],
+              [
+                48,
+                "success",
+                "stuck"
+              ],
+              [
+                64,
+                "success",
+                "stuck"
+              ],
+              [
+                80,
+                "success",
+                "exception"
+              ],
+              [
+                96,
+                "success",
+                "exception"
+              ]
+            ],
+            "full_recoverable": 1.0,
+            "full_last_recoverable_t": 96,
+            "rh_recoverable": 0.0,
+            "rh_last_recoverable_t": null
+          },
+          "VideoUnmaskSwap_ep01_seed7": {
+            "n_steps": 115,
+            "points": [
+              [
+                0,
+                "success",
+                "stuck"
+              ],
+              [
+                16,
+                "success",
+                "stuck"
+              ],
+              [
+                32,
+                "success",
+                "stuck"
+              ],
+              [
+                48,
+                "success",
+                "stuck"
+              ],
+              [
+                64,
+                "success",
+                "exception"
+              ],
+              [
+                80,
+                "success",
+                "stuck"
+              ],
+              [
+                96,
+                "success",
+                "exception"
+              ],
+              [
+                112,
+                "success",
+                "stuck"
+              ]
+            ],
+            "full_recoverable": 1.0,
+            "full_last_recoverable_t": 112,
+            "rh_recoverable": 0.0,
+            "rh_last_recoverable_t": null
+          },
+          "VideoUnmaskSwap_ep02_seed7": {
+            "n_steps": 108,
+            "points": [
+              [
+                0,
+                "success",
+                "stuck"
+              ],
+              [
+                16,
+                "success",
+                "stuck"
+              ],
+              [
+                32,
+                "success",
+                "stuck"
+              ],
+              [
+                48,
+                "success",
+                "stuck"
+              ],
+              [
+                64,
+                "success",
+                "stuck"
+              ],
+              [
+                80,
+                "success",
+                "stuck"
+              ],
+              [
+                96,
+                "success",
+                "stuck"
+              ]
+            ],
+            "full_recoverable": 1.0,
+            "full_last_recoverable_t": 96,
+            "rh_recoverable": 0.0,
+            "rh_last_recoverable_t": null
+          },
+          "VideoUnmaskSwap_ep03_seed7": {
+            "n_steps": 276,
+            "points": [
+              [
+                0,
+                "success",
+                "stuck"
+              ],
+              [
+                16,
+                "success",
+                "stuck"
+              ],
+              [
+                32,
+                "success",
+                "stuck"
+              ],
+              [
+                48,
+                "success",
+                "stuck"
+              ],
+              [
+                64,
+                "success",
+                "stuck"
+              ],
+              [
+                80,
+                "success",
+                "stuck"
+              ],
+              [
+                96,
+                "success",
+                "stuck"
+              ],
+              [
+                112,
+                "success",
+                "stuck"
+              ],
+              [
+                128,
+                "success",
+                "stuck"
+              ],
+              [
+                144,
+                "success",
+                "stuck"
+              ],
+              [
+                160,
+                "success",
+                "stuck"
+              ],
+              [
+                176,
+                "success",
+                "stuck"
+              ],
+              [
+                192,
+                "success",
+                "stuck"
+              ],
+              [
+                208,
+                "success",
+                "stuck"
+              ],
+              [
+                224,
+                "success",
+                "stuck"
+              ],
+              [
+                240,
+                "success",
+                "stuck"
+              ],
+              [
+                256,
+                "success",
+                "stuck"
+              ],
+              [
+                272,
+                "success",
+                "stuck"
+              ]
+            ],
+            "full_recoverable": 1.0,
+            "full_last_recoverable_t": 272,
+            "rh_recoverable": 0.0,
+            "rh_last_recoverable_t": null
+          }
+        },
+        "planner": {
+          "branches_with_rrt": 0.03225806451612903,
+          "chunks_with_rrt": 0.014492753623188406,
+          "branches_with_exhausted": 0.0,
+          "plan_seconds_per_move": 0.008902166150916449,
+          "expert_seconds_mean": 4.602887096774194
+        },
+        "targets_removed": 0,
+        "gripper_init_mismatches": 0,
+        "gripper_inits": 2332,
+        "determinism": {
+          "mismatched_pairs": [],
+          "rrt_pairs": 2,
+          "rrt_pairs_equal": 2
+        },
+        "errors": [],
+        "exceptions": [
+          {
+            "t": 64,
+            "mode": "rh",
+            "error": "tion/planner_branch.py\", line 206, in timed\n    return _plan(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mplib/planner.py\", line 858, in plan_screw\n    times, pos, vel, acc, duration = self.TOPP(np.vstack(path), time_step)\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mplib/planner.py\", line 433, in TOPP\n    raise RuntimeError(\"Fail to parameterize path\")\nRuntimeError: Fail to parameterize path\n"
+          },
+          {
+            "t": 96,
+            "mode": "rh",
+            "error": "tion/planner_branch.py\", line 206, in timed\n    return _plan(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mplib/planner.py\", line 858, in plan_screw\n    times, pos, vel, acc, duration = self.TOPP(np.vstack(path), time_step)\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mplib/planner.py\", line 433, in TOPP\n    raise RuntimeError(\"Fail to parameterize path\")\nRuntimeError: Fail to parameterize path\n"
+          },
+          {
+            "t": 112,
+            "mode": "rh",
+            "error": "tion/planner_branch.py\", line 206, in timed\n    return _plan(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mplib/planner.py\", line 858, in plan_screw\n    times, pos, vel, acc, duration = self.TOPP(np.vstack(path), time_step)\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mplib/planner.py\", line 433, in TOPP\n    raise RuntimeError(\"Fail to parameterize path\")\nRuntimeError: Fail to parameterize path\n"
+          },
+          {
+            "t": 64,
+            "mode": "rh",
+            "error": "tion/planner_branch.py\", line 206, in timed\n    return _plan(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mplib/planner.py\", line 858, in plan_screw\n    times, pos, vel, acc, duration = self.TOPP(np.vstack(path), time_step)\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mplib/planner.py\", line 433, in TOPP\n    raise RuntimeError(\"Fail to parameterize path\")\nRuntimeError: Fail to parameterize path\n"
+          },
+          {
+            "t": 112,
+            "mode": "rh",
+            "error": "tion/planner_branch.py\", line 206, in timed\n    return _plan(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mplib/planner.py\", line 858, in plan_screw\n    times, pos, vel, acc, duration = self.TOPP(np.vstack(path), time_step)\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/media/fulei/fuleivla/robomme_benchmark/.venv/lib/python3.11/site-packages/mplib/planner.py\", line 433, in TOPP\n    raise RuntimeError(\"Fail to parameterize path\")\nRuntimeError: Fail to parameterize path\n"
+          }
+        ]
+      }
+    },
+    "PatternLock": {
+      "gates": {
+        "P0_branch_start": true,
+        "P1_chunk_available": true,
+        "P2_full_competent": true,
+        "P3_rh_competent": true,
+        "P4_deterministic": true
+      },
+      "rates": {
+        "P1_chunk_available": 1.0,
+        "P2_full_success_on_success_episodes": 1.0,
+        "P3_rh_success_on_success_episodes": 1.0
+      },
+      "usable": true,
+      "counts": {
+        "decisions": 46,
+        "success_episode_decisions": 20,
+        "branches": 138,
+        "expected_branches": 138,
+        "missing_jobs": [],
+        "repeat_pairs": 46,
+        "comparable_pairs": 45
+      },
+      "diagnostics": {
+        "outcomes": {
+          "success_episode/full": {
+            "success": 20
+          },
+          "success_episode/rh": {
+            "success": 20
+          },
+          "fail_episode/full": {
+            "success": 26
+          },
+          "fail_episode/rh": {
+            "success": 26
+          }
+        },
+        "chunk_metrics": {
+          "fail/fresh": {
+            "l2_expert_policy": {
+              "median": 0.09056953360588069,
+              "n": 15
+            },
+            "l2_hold_policy": {
+              "median": 0.154646957246447,
+              "n": 15
+            },
+            "l2_hold_expert": {
+              "median": 0.12888685757687307,
+              "n": 15
+            },
+            "direction_cosine": {
+              "median": 0.9957328499857073,
+              "n": 15
+            },
+            "start_speed_expert": {
+              "median": 0.003985661728894793,
+              "n": 15
+            },
+            "start_speed_policy": {
+              "median": 0.006905630778298574,
+              "n": 15
+            },
+            "start_speed_ratio": {
+              "median": 0.4882599673007493,
+              "n": 15
+            },
+            "hold_steps": {
+              "median": 0,
+              "n": 15
+            },
+            "gripper_agreement": {
+              "median": null,
+              "n": 0
+            }
+          },
+          "fail/mid": {
+            "l2_expert_policy": {
+              "median": 0.08155678714672325,
+              "n": 11
+            },
+            "l2_hold_policy": {
+              "median": 0.12456618492287277,
+              "n": 11
+            },
+            "l2_hold_expert": {
+              "median": 0.13111123928347074,
+              "n": 11
+            },
+            "direction_cosine": {
+              "median": 0.9616144021019841,
+              "n": 11
+            },
+            "start_speed_expert": {
+              "median": 0.0043066687875644395,
+              "n": 11
+            },
+            "start_speed_policy": {
+              "median": 0.02164630290956746,
+              "n": 11
+            },
+            "start_speed_ratio": {
+              "median": 0.1887373119063201,
+              "n": 11
+            },
+            "hold_steps": {
+              "median": 0,
+              "n": 11
+            },
+            "gripper_agreement": {
+              "median": null,
+              "n": 0
+            }
+          },
+          "success/fresh": {
+            "l2_expert_policy": {
+              "median": 0.03422363206279811,
+              "n": 14
+            },
+            "l2_hold_policy": {
+              "median": 0.14193006693901825,
+              "n": 14
+            },
+            "l2_hold_expert": {
+              "median": 0.13268700487313906,
+              "n": 14
+            },
+            "direction_cosine": {
+              "median": 0.998106167042186,
+              "n": 14
+            },
+            "start_speed_expert": {
+              "median": 0.00383882509067216,
+              "n": 14
+            },
+            "start_speed_policy": {
+              "median": 0.006877827706230276,
+              "n": 14
+            },
+            "start_speed_ratio": {
+              "median": 0.5445575485616814,
+              "n": 14
+            },
+            "hold_steps": {
+              "median": 0.0,
+              "n": 14
+            },
+            "gripper_agreement": {
+              "median": null,
+              "n": 0
+            }
+          },
+          "success/mid": {
+            "l2_expert_policy": {
+              "median": 0.0589803294061762,
+              "n": 6
+            },
+            "l2_hold_policy": {
+              "median": 0.14333385675897736,
+              "n": 6
+            },
+            "l2_hold_expert": {
+              "median": 0.09513203307329282,
+              "n": 6
+            },
+            "direction_cosine": {
+              "median": 0.9937691470239927,
+              "n": 6
+            },
+            "start_speed_expert": {
+              "median": 0.00416826764987902,
+              "n": 6
+            },
+            "start_speed_policy": {
+              "median": 0.023147915609285707,
+              "n": 6
+            },
+            "start_speed_ratio": {
+              "median": 0.16953375254666056,
+              "n": 6
+            },
+            "hold_steps": {
+              "median": 0.0,
+              "n": 6
+            },
+            "gripper_agreement": {
+              "median": null,
+              "n": 0
+            }
+          }
+        },
+        "recoverability": {
+          "PatternLock_ep03_seed7": {
+            "n_steps": 31,
+            "points": [
+              [
+                0,
+                "success",
+                "success"
+              ],
+              [
+                16,
+                "success",
+                "success"
+              ]
+            ],
+            "full_recoverable": 1.0,
+            "full_last_recoverable_t": 16,
+            "rh_recoverable": 1.0,
+            "rh_last_recoverable_t": 16
+          },
+          "PatternLock_ep07_seed7": {
+            "n_steps": 183,
+            "points": [
+              [
+                0,
+                "success",
+                "success"
+              ],
+              [
+                16,
+                "success",
+                "success"
+              ],
+              [
+                32,
+                "success",
+                "success"
+              ],
+              [
+                48,
+                "success",
+                "success"
+              ],
+              [
+                64,
+                "success",
+                "success"
+              ],
+              [
+                80,
+                "success",
+                "success"
+              ],
+              [
+                96,
+                "success",
+                "success"
+              ],
+              [
+                112,
+                "success",
+                "success"
+              ],
+              [
+                128,
+                "success",
+                "success"
+              ],
+              [
+                144,
+                "success",
+                "success"
+              ],
+              [
+                160,
+                "success",
+                "success"
+              ],
+              [
+                176,
+                "success",
+                "success"
+              ]
+            ],
+            "full_recoverable": 1.0,
+            "full_last_recoverable_t": 176,
+            "rh_recoverable": 1.0,
+            "rh_last_recoverable_t": 176
+          },
+          "PatternLock_ep10_seed7": {
+            "n_steps": 35,
+            "points": [
+              [
+                0,
+                "success",
+                "success"
+              ],
+              [
+                16,
+                "success",
+                "success"
+              ],
+              [
+                32,
+                "success",
+                "success"
+              ]
+            ],
+            "full_recoverable": 1.0,
+            "full_last_recoverable_t": 32,
+            "rh_recoverable": 1.0,
+            "rh_last_recoverable_t": 32
+          },
+          "PatternLock_ep11_seed7": {
+            "n_steps": 137,
+            "points": [
+              [
+                0,
+                "success",
+                "success"
+              ],
+              [
+                16,
+                "success",
+                "success"
+              ],
+              [
+                32,
+                "success",
+                "success"
+              ],
+              [
+                48,
+                "success",
+                "success"
+              ],
+              [
+                64,
+                "success",
+                "success"
+              ],
+              [
+                80,
+                "success",
+                "success"
+              ],
+              [
+                96,
+                "success",
+                "success"
+              ],
+              [
+                112,
+                "success",
+                "success"
+              ],
+              [
+                128,
+                "success",
+                "success"
+              ]
+            ],
+            "full_recoverable": 1.0,
+            "full_last_recoverable_t": 128,
+            "rh_recoverable": 1.0,
+            "rh_last_recoverable_t": 128
+          }
+        },
+        "planner": {
+          "branches_with_rrt": 0.014492753623188406,
+          "chunks_with_rrt": 0.0,
+          "branches_with_exhausted": 0.0,
+          "plan_seconds_per_move": 0.010432432432432434,
+          "expert_seconds_mean": 1.6961376811594202
+        },
+        "targets_removed": 0,
+        "gripper_init_mismatches": 0,
+        "gripper_inits": 0,
+        "determinism": {
+          "mismatched_pairs": [],
+          "rrt_pairs": 1,
+          "rrt_pairs_equal": 1
+        },
+        "errors": [],
+        "exceptions": []
+      }
+    }
+  }
+}

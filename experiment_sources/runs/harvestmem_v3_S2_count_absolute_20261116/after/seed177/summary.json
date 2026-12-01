@@ -1,0 +1,13 @@
+{
+  "action_chunk": 8,
+  "stage": "after",
+  "policy_seed": 177,
+  "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_absolute_20261116/ckpt/mme_vla_suite/k0_count_absolute/399",
+  "outcome": "fail",
+  "reason": "overpick",
+  "steps": 533,
+  "n_in_basket": 2,
+  "wall_s": 32.1,
+  "max_finish_streak": 25,
+  "rest_error_at_second_basket": 0.013128756904602135
+}

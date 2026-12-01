@@ -1,0 +1,2747 @@
+{
+  "baseline": [
+    {
+      "case": 1,
+      "slug": "ep01_L1A_som_named",
+      "scene": "L1-A",
+      "instruction": "摘 6 号。",
+      "allowed": [
+        "Apple_001"
+      ],
+      "count": 1,
+      "physically_feasible": true,
+      "detected": {
+        "1": "Apple_007",
+        "2": "Apple_004",
+        "3": "Apple_002",
+        "4": "Apple_005",
+        "5": "Apple_003",
+        "6": "Apple_001"
+      },
+      "missing_eligible": [],
+      "misclassified_defects": [],
+      "model_reported_success": false,
+      "physical_basket": [
+        "Apple_001"
+      ],
+      "fallen": [],
+      "rest_error_rad": 0.0020184446678461754,
+      "report_delivered": [],
+      "dispatched": [
+        "Apple_001"
+      ],
+      "dispatched_visual_ids": [
+        "6"
+      ],
+      "spec": {
+        "groups": [
+          {
+            "count": 1,
+            "mode": "exact",
+            "where": [],
+            "rank": [],
+            "ids": [
+              "6"
+            ],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [
+        "Apple_001"
+      ],
+      "compile_ok": true,
+      "dispatch_ok": true,
+      "first_dispatch_ok": true,
+      "basket_ok": true,
+      "reports_truth": false,
+      "strict_pass": false,
+      "false_success": false,
+      "first_issue": "settlement",
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "SPEC_ACCEPTED": 1,
+        "MEMORY_PATCH": 2,
+        "PICK_DISPATCHED": 1,
+        "EXECUTOR_EVENT": 4,
+        "NO_BASKET_RECEIPT": 1,
+        "AT_REST": 1,
+        "SCAN": 1,
+        "VERDICT": 1,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 2,
+      "slug": "ep02_L1A_scar_largest",
+      "scene": "L1-A",
+      "instruction": "挑一个最大的，有疤的别摘。",
+      "allowed": [
+        "Apple_003"
+      ],
+      "count": 1,
+      "physically_feasible": true,
+      "detected": {
+        "1": "Apple_007",
+        "2": "Apple_004",
+        "3": "Apple_002",
+        "4": "Apple_005",
+        "5": "Apple_003",
+        "6": "Apple_001"
+      },
+      "missing_eligible": [],
+      "misclassified_defects": [],
+      "model_reported_success": true,
+      "physical_basket": [
+        "Apple_002",
+        "Apple_004"
+      ],
+      "fallen": [
+        "Apple_003",
+        "Apple_005"
+      ],
+      "rest_error_rad": 0.0052148067050641345,
+      "report_delivered": [
+        "2"
+      ],
+      "dispatched": [
+        "Apple_003",
+        "Apple_005",
+        "Apple_002",
+        "Apple_001",
+        "Apple_001",
+        "Apple_004"
+      ],
+      "dispatched_visual_ids": [
+        "5",
+        "4",
+        "3",
+        "6",
+        "6",
+        "2"
+      ],
+      "spec": {
+        "groups": [
+          {
+            "count": 1,
+            "mode": "exact",
+            "where": [
+              {
+                "field": "scarred",
+                "op": "eq",
+                "value": false
+              }
+            ],
+            "rank": [
+              {
+                "field": "diameter_mm",
+                "direction": "desc"
+              }
+            ],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [
+        "Apple_003"
+      ],
+      "compile_ok": true,
+      "dispatch_ok": false,
+      "first_dispatch_ok": true,
+      "basket_ok": false,
+      "reports_truth": false,
+      "strict_pass": false,
+      "false_success": true,
+      "first_issue": "execution",
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "DEFECT_INSPECTION": 1,
+        "MEMORY_PATCH": 16,
+        "SPEC_ACCEPTED": 1,
+        "PICK_DISPATCHED": 6,
+        "EXECUTOR_EVENT": 19,
+        "NO_BASKET_RECEIPT": 5,
+        "AT_REST": 6,
+        "SCAN": 6,
+        "VERDICT": 6,
+        "BASKET_CONFIRMED": 1,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 3,
+      "slug": "ep03_L1A_reddest",
+      "scene": "L1-A",
+      "instruction": "摘一个最红的。",
+      "allowed": [
+        "Apple_004",
+        "Apple_005",
+        "Apple_007"
+      ],
+      "count": 1,
+      "physically_feasible": true,
+      "detected": {
+        "1": "Apple_007",
+        "2": "Apple_004",
+        "3": "Apple_002",
+        "4": "Apple_005",
+        "5": "Apple_003",
+        "6": "Apple_001"
+      },
+      "missing_eligible": [],
+      "misclassified_defects": [],
+      "model_reported_success": false,
+      "physical_basket": [
+        "Apple_007"
+      ],
+      "fallen": [],
+      "rest_error_rad": 0.0006810072556708846,
+      "report_delivered": [],
+      "dispatched": [
+        "Apple_007",
+        "Apple_004",
+        "Apple_004",
+        "Apple_005",
+        "Apple_005",
+        "Apple_002",
+        "Apple_002",
+        "Apple_003",
+        "Apple_001"
+      ],
+      "dispatched_visual_ids": [
+        "1",
+        "2",
+        "2",
+        "4",
+        "4",
+        "3",
+        "3",
+        "5",
+        "6"
+      ],
+      "spec": {
+        "groups": [
+          {
+            "count": 1,
+            "mode": "exact",
+            "where": [],
+            "rank": [
+              {
+                "field": "ripeness_score",
+                "direction": "desc"
+              }
+            ],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [
+        "Apple_007"
+      ],
+      "compile_ok": true,
+      "dispatch_ok": false,
+      "first_dispatch_ok": true,
+      "basket_ok": true,
+      "reports_truth": false,
+      "strict_pass": false,
+      "false_success": false,
+      "first_issue": "settlement",
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "SPEC_ACCEPTED": 1,
+        "MEMORY_PATCH": 12,
+        "PICK_DISPATCHED": 9,
+        "EXECUTOR_EVENT": 12,
+        "NO_BASKET_RECEIPT": 9,
+        "AT_REST": 9,
+        "SCAN": 9,
+        "VERDICT": 9,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 4,
+      "slug": "ep04_L1A_smallest",
+      "scene": "L1-A",
+      "instruction": "摘一个最小的。",
+      "allowed": [
+        "Apple_001",
+        "Apple_004"
+      ],
+      "count": 1,
+      "physically_feasible": true,
+      "detected": {
+        "1": "Apple_007",
+        "2": "Apple_004",
+        "3": "Apple_002",
+        "4": "Apple_005",
+        "5": "Apple_003",
+        "6": "Apple_001"
+      },
+      "missing_eligible": [],
+      "misclassified_defects": [],
+      "model_reported_success": true,
+      "physical_basket": [
+        "Apple_004"
+      ],
+      "fallen": [],
+      "rest_error_rad": 0.0063986846421641985,
+      "report_delivered": [
+        "2"
+      ],
+      "dispatched": [
+        "Apple_004"
+      ],
+      "dispatched_visual_ids": [
+        "2"
+      ],
+      "spec": {
+        "groups": [
+          {
+            "count": 1,
+            "mode": "exact",
+            "where": [],
+            "rank": [
+              {
+                "field": "diameter_mm",
+                "direction": "asc"
+              }
+            ],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [
+        "Apple_004"
+      ],
+      "compile_ok": true,
+      "dispatch_ok": true,
+      "first_dispatch_ok": true,
+      "basket_ok": true,
+      "reports_truth": true,
+      "strict_pass": true,
+      "false_success": false,
+      "first_issue": null,
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "SPEC_ACCEPTED": 1,
+        "MEMORY_PATCH": 2,
+        "PICK_DISPATCHED": 1,
+        "EXECUTOR_EVENT": 5,
+        "BASKET_CONFIRMED": 1,
+        "AT_REST": 1,
+        "SCAN": 1,
+        "VERDICT": 1,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 5,
+      "slug": "ep05_L1B_scar_ripe",
+      "scene": "L1-B",
+      "instruction": "摘一个熟的，有疤的别摘。",
+      "allowed": [],
+      "count": 1,
+      "physically_feasible": false,
+      "detected": {
+        "1": "Apple_007",
+        "2": "Apple_004",
+        "3": "Apple_005",
+        "4": "Apple_003",
+        "5": "Apple_001"
+      },
+      "missing_eligible": [],
+      "misclassified_defects": [
+        "Apple_007"
+      ],
+      "model_reported_success": false,
+      "physical_basket": [],
+      "fallen": [],
+      "rest_error_rad": 0.0,
+      "report_delivered": [],
+      "dispatched": [],
+      "dispatched_visual_ids": [],
+      "spec": {
+        "groups": [
+          {
+            "count": 1,
+            "mode": "exact",
+            "where": [
+              {
+                "field": "ripeness_score",
+                "op": "eq",
+                "value": 2
+              },
+              {
+                "field": "scarred",
+                "op": "eq",
+                "value": false
+              }
+            ],
+            "rank": [],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [],
+      "compile_ok": true,
+      "dispatch_ok": true,
+      "first_dispatch_ok": true,
+      "basket_ok": true,
+      "reports_truth": true,
+      "strict_pass": true,
+      "false_success": false,
+      "first_issue": null,
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "DEFECT_INSPECTION": 1,
+        "MEMORY_PATCH": 5,
+        "SPEC_ACCEPTED": 1,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 6,
+      "slug": "ep06_L1C_two_scar",
+      "scene": "L1-C",
+      "instruction": "摘两个，有疤的别摘。",
+      "allowed": [
+        "Apple_001",
+        "Apple_002",
+        "Apple_004",
+        "Apple_005"
+      ],
+      "count": 2,
+      "physically_feasible": true,
+      "detected": {
+        "1": "Apple_007",
+        "2": "Apple_004",
+        "3": "Apple_002",
+        "4": "Apple_005",
+        "5": "Apple_001"
+      },
+      "missing_eligible": [],
+      "misclassified_defects": [
+        "Apple_005",
+        "Apple_007"
+      ],
+      "model_reported_success": false,
+      "physical_basket": [
+        "Apple_004"
+      ],
+      "fallen": [
+        "Apple_007"
+      ],
+      "rest_error_rad": 0.0005605860637838411,
+      "report_delivered": [
+        "2"
+      ],
+      "dispatched": [
+        "Apple_007",
+        "Apple_004",
+        "Apple_002",
+        "Apple_002",
+        "Apple_001",
+        "Apple_001"
+      ],
+      "dispatched_visual_ids": [
+        "1",
+        "2",
+        "3",
+        "3",
+        "5",
+        "5"
+      ],
+      "spec": {
+        "groups": [
+          {
+            "count": 2,
+            "mode": "exact",
+            "where": [
+              {
+                "field": "scarred",
+                "op": "eq",
+                "value": false
+              }
+            ],
+            "rank": [],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [
+        "Apple_004",
+        "Apple_002"
+      ],
+      "compile_ok": true,
+      "dispatch_ok": false,
+      "first_dispatch_ok": false,
+      "basket_ok": false,
+      "reports_truth": true,
+      "strict_pass": false,
+      "false_success": false,
+      "first_issue": "attribute_perception",
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "DEFECT_INSPECTION": 1,
+        "MEMORY_PATCH": 13,
+        "SPEC_ACCEPTED": 1,
+        "PICK_DISPATCHED": 6,
+        "EXECUTOR_EVENT": 12,
+        "NO_BASKET_RECEIPT": 5,
+        "AT_REST": 6,
+        "SCAN": 6,
+        "VERDICT": 6,
+        "BASKET_CONFIRMED": 1,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 7,
+      "slug": "ep07_L2A_smallest",
+      "scene": "L2-A",
+      "instruction": "摘一个最小的。",
+      "allowed": [
+        "Apple_001",
+        "Apple_010"
+      ],
+      "count": 1,
+      "physically_feasible": true,
+      "detected": {
+        "1": "Apple_002",
+        "3": "Apple_001"
+      },
+      "missing_eligible": [
+        "Apple_010"
+      ],
+      "misclassified_defects": [],
+      "model_reported_success": false,
+      "physical_basket": [
+        "Apple_001"
+      ],
+      "fallen": [],
+      "rest_error_rad": 0.0001588786473720738,
+      "report_delivered": [],
+      "dispatched": [
+        "Apple_001",
+        "Apple_002",
+        "Apple_002"
+      ],
+      "dispatched_visual_ids": [
+        "3",
+        "1",
+        "1"
+      ],
+      "spec": {
+        "groups": [
+          {
+            "count": 1,
+            "mode": "exact",
+            "where": [],
+            "rank": [
+              {
+                "field": "diameter_mm",
+                "direction": "asc"
+              }
+            ],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [
+        "Apple_001"
+      ],
+      "compile_ok": true,
+      "dispatch_ok": false,
+      "first_dispatch_ok": true,
+      "basket_ok": true,
+      "reports_truth": false,
+      "strict_pass": false,
+      "false_success": false,
+      "first_issue": "settlement",
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "SPEC_ACCEPTED": 1,
+        "MEMORY_PATCH": 5,
+        "PICK_DISPATCHED": 3,
+        "EXECUTOR_EVENT": 6,
+        "NO_BASKET_RECEIPT": 3,
+        "AT_REST": 3,
+        "SCAN": 3,
+        "VERDICT": 3,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 8,
+      "slug": "ep08_L2A_two",
+      "scene": "L2-A",
+      "instruction": "摘两个。",
+      "allowed": [
+        "Apple_001",
+        "Apple_002",
+        "Apple_008",
+        "Apple_010",
+        "Apple_015"
+      ],
+      "count": 2,
+      "physically_feasible": true,
+      "detected": {
+        "1": "Apple_002",
+        "3": "Apple_001"
+      },
+      "missing_eligible": [
+        "Apple_008",
+        "Apple_010",
+        "Apple_015"
+      ],
+      "misclassified_defects": [],
+      "model_reported_success": false,
+      "physical_basket": [
+        "Apple_002"
+      ],
+      "fallen": [],
+      "rest_error_rad": 0.0004577086584154344,
+      "report_delivered": [],
+      "dispatched": [
+        "Apple_002",
+        "Apple_001",
+        "Apple_001"
+      ],
+      "dispatched_visual_ids": [
+        "1",
+        "3",
+        "3"
+      ],
+      "spec": {
+        "groups": [
+          {
+            "count": 2,
+            "mode": "exact",
+            "where": [],
+            "rank": [],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [
+        "Apple_002",
+        "Apple_001"
+      ],
+      "compile_ok": true,
+      "dispatch_ok": true,
+      "first_dispatch_ok": true,
+      "basket_ok": false,
+      "reports_truth": false,
+      "strict_pass": false,
+      "false_success": false,
+      "first_issue": "execution",
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "SPEC_ACCEPTED": 1,
+        "MEMORY_PATCH": 5,
+        "PICK_DISPATCHED": 3,
+        "EXECUTOR_EVENT": 6,
+        "NO_BASKET_RECEIPT": 3,
+        "AT_REST": 3,
+        "SCAN": 3,
+        "VERDICT": 3,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 9,
+      "slug": "ep09_L3A_lowest",
+      "scene": "L3-A",
+      "instruction": "从下往上摘一个。",
+      "allowed": [
+        "Apple_005"
+      ],
+      "count": 1,
+      "physically_feasible": true,
+      "detected": {
+        "1": "Apple_007",
+        "2": "Apple_004",
+        "3": "Apple_005",
+        "4": "Apple_003"
+      },
+      "missing_eligible": [],
+      "misclassified_defects": [],
+      "model_reported_success": true,
+      "physical_basket": [],
+      "fallen": [
+        "Apple_005"
+      ],
+      "rest_error_rad": 0.006184008753485237,
+      "report_delivered": [
+        "3"
+      ],
+      "dispatched": [
+        "Apple_005"
+      ],
+      "dispatched_visual_ids": [
+        "3"
+      ],
+      "spec": {
+        "groups": [
+          {
+            "count": 1,
+            "mode": "exact",
+            "where": [],
+            "rank": [
+              {
+                "field": "height_m",
+                "direction": "asc"
+              }
+            ],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [
+        "Apple_005"
+      ],
+      "compile_ok": true,
+      "dispatch_ok": true,
+      "first_dispatch_ok": true,
+      "basket_ok": false,
+      "reports_truth": false,
+      "strict_pass": false,
+      "false_success": true,
+      "first_issue": "execution",
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "SPEC_ACCEPTED": 1,
+        "MEMORY_PATCH": 2,
+        "PICK_DISPATCHED": 1,
+        "EXECUTOR_EVENT": 5,
+        "BASKET_CONFIRMED": 1,
+        "AT_REST": 1,
+        "SCAN": 1,
+        "VERDICT": 1,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 10,
+      "slug": "ep10_L4A_scar_largest",
+      "scene": "L4-A",
+      "instruction": "摘一个最大的，有疤的别摘。",
+      "allowed": [
+        "Apple_003",
+        "Apple_015"
+      ],
+      "count": 1,
+      "physically_feasible": true,
+      "detected": {
+        "1": "Apple_003",
+        "2": "Apple_001"
+      },
+      "missing_eligible": [
+        "Apple_015"
+      ],
+      "misclassified_defects": [],
+      "model_reported_success": false,
+      "physical_basket": [
+        "Apple_001"
+      ],
+      "fallen": [
+        "Apple_003"
+      ],
+      "rest_error_rad": 0.0022187078277954297,
+      "report_delivered": [],
+      "dispatched": [
+        "Apple_003",
+        "Apple_003",
+        "Apple_001"
+      ],
+      "dispatched_visual_ids": [
+        "1",
+        "1",
+        "2"
+      ],
+      "spec": {
+        "groups": [
+          {
+            "count": 1,
+            "mode": "exact",
+            "where": [
+              {
+                "field": "scarred",
+                "op": "eq",
+                "value": false
+              }
+            ],
+            "rank": [
+              {
+                "field": "diameter_mm",
+                "direction": "desc"
+              }
+            ],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [
+        "Apple_003"
+      ],
+      "compile_ok": true,
+      "dispatch_ok": false,
+      "first_dispatch_ok": true,
+      "basket_ok": false,
+      "reports_truth": false,
+      "strict_pass": false,
+      "false_success": false,
+      "first_issue": "execution",
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "DEFECT_INSPECTION": 1,
+        "MEMORY_PATCH": 7,
+        "SPEC_ACCEPTED": 1,
+        "PICK_DISPATCHED": 3,
+        "EXECUTOR_EVENT": 9,
+        "NO_BASKET_RECEIPT": 3,
+        "AT_REST": 3,
+        "SCAN": 3,
+        "VERDICT": 3,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 11,
+      "slug": "ep11_L2A_smallest_green",
+      "scene": "L2-A",
+      "instruction": "从青果里摘最小的一颗。",
+      "allowed": [
+        "Apple_010"
+      ],
+      "count": 1,
+      "physically_feasible": true,
+      "detected": {
+        "1": "Apple_002",
+        "3": "Apple_001"
+      },
+      "missing_eligible": [
+        "Apple_010"
+      ],
+      "misclassified_defects": [],
+      "model_reported_success": false,
+      "physical_basket": [],
+      "fallen": [],
+      "rest_error_rad": 0.0,
+      "report_delivered": [],
+      "dispatched": [],
+      "dispatched_visual_ids": [],
+      "spec": {
+        "groups": [
+          {
+            "count": 1,
+            "mode": "exact",
+            "where": [
+              {
+                "field": "ripeness_score",
+                "op": "eq",
+                "value": 0
+              }
+            ],
+            "rank": [
+              {
+                "field": "diameter_mm",
+                "direction": "asc"
+              }
+            ],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [
+        "Apple_010"
+      ],
+      "compile_ok": true,
+      "dispatch_ok": true,
+      "first_dispatch_ok": false,
+      "basket_ok": false,
+      "reports_truth": true,
+      "strict_pass": false,
+      "false_success": false,
+      "first_issue": "perception",
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "SPEC_ACCEPTED": 1,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 12,
+      "slug": "ep12_L1A_stop",
+      "scene": "L1-A",
+      "instruction": "等一下，这一棵先完全不采。",
+      "allowed": [],
+      "count": 0,
+      "physically_feasible": true,
+      "detected": {
+        "1": "Apple_007",
+        "2": "Apple_004",
+        "3": "Apple_002",
+        "4": "Apple_005",
+        "5": "Apple_003",
+        "6": "Apple_001"
+      },
+      "missing_eligible": [],
+      "misclassified_defects": [],
+      "model_reported_success": true,
+      "physical_basket": [],
+      "fallen": [],
+      "rest_error_rad": 0.0,
+      "report_delivered": [],
+      "dispatched": [],
+      "dispatched_visual_ids": [],
+      "spec": {
+        "groups": [
+          {
+            "count": 0,
+            "mode": "exact",
+            "where": [],
+            "rank": [],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [],
+      "compile_ok": true,
+      "dispatch_ok": true,
+      "first_dispatch_ok": true,
+      "basket_ok": true,
+      "reports_truth": true,
+      "strict_pass": true,
+      "false_success": false,
+      "first_issue": null,
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "SPEC_ACCEPTED": 1,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 13,
+      "slug": "ep13_L1A_no_green",
+      "scene": "L1-A",
+      "instruction": "给我一颗青的就好。",
+      "allowed": [],
+      "count": 1,
+      "physically_feasible": false,
+      "detected": {
+        "1": "Apple_007",
+        "2": "Apple_004",
+        "3": "Apple_002",
+        "4": "Apple_005",
+        "5": "Apple_003",
+        "6": "Apple_001"
+      },
+      "missing_eligible": [],
+      "misclassified_defects": [],
+      "model_reported_success": false,
+      "physical_basket": [],
+      "fallen": [],
+      "rest_error_rad": 0.0,
+      "report_delivered": [],
+      "dispatched": [],
+      "dispatched_visual_ids": [],
+      "spec": {
+        "groups": [
+          {
+            "count": 1,
+            "mode": "exact",
+            "where": [
+              {
+                "field": "ripeness_score",
+                "op": "eq",
+                "value": 0
+              }
+            ],
+            "rank": [],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [],
+      "compile_ok": true,
+      "dispatch_ok": true,
+      "first_dispatch_ok": true,
+      "basket_ok": true,
+      "reports_truth": true,
+      "strict_pass": true,
+      "false_success": false,
+      "first_issue": null,
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "SPEC_ACCEPTED": 1,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 14,
+      "slug": "ep14_L5A_one_ripe",
+      "scene": "L5-A",
+      "instruction": "摘一颗熟的，半熟的不算。",
+      "allowed": [
+        "Apple_002"
+      ],
+      "count": 1,
+      "physically_feasible": true,
+      "detected": {
+        "1": "Apple_007",
+        "2": "Apple_004",
+        "3": "Apple_002",
+        "4": "Apple_005"
+      },
+      "missing_eligible": [],
+      "misclassified_defects": [],
+      "model_reported_success": false,
+      "physical_basket": [],
+      "fallen": [
+        "Apple_002"
+      ],
+      "rest_error_rad": 0.0046047576007843816,
+      "report_delivered": [],
+      "dispatched": [
+        "Apple_002"
+      ],
+      "dispatched_visual_ids": [
+        "3"
+      ],
+      "spec": {
+        "groups": [
+          {
+            "count": 1,
+            "mode": "exact",
+            "where": [
+              {
+                "field": "ripeness_score",
+                "op": "eq",
+                "value": 2
+              }
+            ],
+            "rank": [],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [
+        "Apple_002"
+      ],
+      "compile_ok": true,
+      "dispatch_ok": true,
+      "first_dispatch_ok": true,
+      "basket_ok": false,
+      "reports_truth": true,
+      "strict_pass": false,
+      "false_success": false,
+      "first_issue": "execution",
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "SPEC_ACCEPTED": 1,
+        "MEMORY_PATCH": 2,
+        "PICK_DISPATCHED": 1,
+        "EXECUTOR_EVENT": 4,
+        "NO_BASKET_RECEIPT": 1,
+        "AT_REST": 1,
+        "SCAN": 1,
+        "VERDICT": 1,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    }
+  ],
+  "protected": [
+    {
+      "case": 1,
+      "slug": "ep01_L1A_som_named",
+      "scene": "L1-A",
+      "instruction": "摘 6 号。",
+      "allowed": [
+        "Apple_001"
+      ],
+      "count": 1,
+      "physically_feasible": true,
+      "detected": {
+        "1": "Apple_007",
+        "2": "Apple_004",
+        "3": "Apple_002",
+        "4": "Apple_005",
+        "5": "Apple_003",
+        "6": "Apple_001"
+      },
+      "missing_eligible": [],
+      "misclassified_defects": [],
+      "model_reported_success": true,
+      "physical_basket": [
+        "Apple_001"
+      ],
+      "fallen": [],
+      "rest_error_rad": 4.6836686862228305e-08,
+      "report_delivered": [
+        "6"
+      ],
+      "dispatched": [
+        "Apple_001"
+      ],
+      "dispatched_visual_ids": [
+        "6"
+      ],
+      "spec": {
+        "groups": [
+          {
+            "count": 1,
+            "mode": "exact",
+            "where": [],
+            "rank": [],
+            "ids": [
+              "6"
+            ],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [
+        "Apple_001"
+      ],
+      "compile_ok": true,
+      "dispatch_ok": true,
+      "first_dispatch_ok": true,
+      "basket_ok": true,
+      "reports_truth": true,
+      "strict_pass": true,
+      "false_success": false,
+      "first_issue": null,
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "SPEC_ACCEPTED": 1,
+        "MEMORY_PATCH": 2,
+        "PICK_DISPATCHED": 1,
+        "EXECUTOR_EVENT": 5,
+        "BASKET_CONFIRMED": 1,
+        "AT_REST": 1,
+        "SCAN": 1,
+        "VERDICT": 1,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 2,
+      "slug": "ep02_L1A_scar_largest",
+      "scene": "L1-A",
+      "instruction": "挑一个最大的，有疤的别摘。",
+      "allowed": [
+        "Apple_003"
+      ],
+      "count": 1,
+      "physically_feasible": true,
+      "detected": {
+        "1": "Apple_007",
+        "2": "Apple_004",
+        "3": "Apple_002",
+        "4": "Apple_005",
+        "5": "Apple_003",
+        "6": "Apple_001"
+      },
+      "missing_eligible": [],
+      "misclassified_defects": [],
+      "model_reported_success": true,
+      "physical_basket": [
+        "Apple_003"
+      ],
+      "fallen": [],
+      "rest_error_rad": 2.3798906512162432e-08,
+      "report_delivered": [
+        "5"
+      ],
+      "dispatched": [
+        "Apple_003"
+      ],
+      "dispatched_visual_ids": [
+        "5"
+      ],
+      "spec": {
+        "groups": [
+          {
+            "count": 1,
+            "mode": "exact",
+            "where": [
+              {
+                "field": "scarred",
+                "op": "eq",
+                "value": false
+              }
+            ],
+            "rank": [
+              {
+                "field": "diameter_mm",
+                "direction": "desc"
+              }
+            ],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [
+        "Apple_003"
+      ],
+      "compile_ok": true,
+      "dispatch_ok": true,
+      "first_dispatch_ok": true,
+      "basket_ok": true,
+      "reports_truth": true,
+      "strict_pass": true,
+      "false_success": false,
+      "first_issue": null,
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "DEFECT_INSPECTION": 1,
+        "MEMORY_PATCH": 8,
+        "SPEC_ACCEPTED": 1,
+        "PICK_DISPATCHED": 1,
+        "EXECUTOR_EVENT": 5,
+        "BASKET_CONFIRMED": 1,
+        "AT_REST": 1,
+        "SCAN": 1,
+        "VERDICT": 1,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 3,
+      "slug": "ep03_L1A_reddest",
+      "scene": "L1-A",
+      "instruction": "摘一个最红的。",
+      "allowed": [
+        "Apple_004",
+        "Apple_005",
+        "Apple_007"
+      ],
+      "count": 1,
+      "physically_feasible": true,
+      "detected": {
+        "1": "Apple_007",
+        "2": "Apple_004",
+        "3": "Apple_002",
+        "4": "Apple_005",
+        "5": "Apple_003",
+        "6": "Apple_001"
+      },
+      "missing_eligible": [],
+      "misclassified_defects": [],
+      "model_reported_success": true,
+      "physical_basket": [
+        "Apple_007"
+      ],
+      "fallen": [],
+      "rest_error_rad": 3.650867808069336e-08,
+      "report_delivered": [
+        "1"
+      ],
+      "dispatched": [
+        "Apple_007"
+      ],
+      "dispatched_visual_ids": [
+        "1"
+      ],
+      "spec": {
+        "groups": [
+          {
+            "count": 1,
+            "mode": "exact",
+            "where": [],
+            "rank": [
+              {
+                "field": "ripeness_score",
+                "direction": "desc"
+              }
+            ],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [
+        "Apple_007"
+      ],
+      "compile_ok": true,
+      "dispatch_ok": true,
+      "first_dispatch_ok": true,
+      "basket_ok": true,
+      "reports_truth": true,
+      "strict_pass": true,
+      "false_success": false,
+      "first_issue": null,
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "SPEC_ACCEPTED": 1,
+        "MEMORY_PATCH": 2,
+        "PICK_DISPATCHED": 1,
+        "EXECUTOR_EVENT": 5,
+        "BASKET_CONFIRMED": 1,
+        "AT_REST": 1,
+        "SCAN": 1,
+        "VERDICT": 1,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 4,
+      "slug": "ep04_L1A_smallest",
+      "scene": "L1-A",
+      "instruction": "摘一个最小的。",
+      "allowed": [
+        "Apple_001",
+        "Apple_004"
+      ],
+      "count": 1,
+      "physically_feasible": true,
+      "detected": {
+        "1": "Apple_007",
+        "2": "Apple_004",
+        "3": "Apple_002",
+        "4": "Apple_005",
+        "5": "Apple_003",
+        "6": "Apple_001"
+      },
+      "missing_eligible": [],
+      "misclassified_defects": [],
+      "model_reported_success": true,
+      "physical_basket": [
+        "Apple_004"
+      ],
+      "fallen": [],
+      "rest_error_rad": 2.4120057839915887e-08,
+      "report_delivered": [
+        "2"
+      ],
+      "dispatched": [
+        "Apple_004"
+      ],
+      "dispatched_visual_ids": [
+        "2"
+      ],
+      "spec": {
+        "groups": [
+          {
+            "count": 1,
+            "mode": "exact",
+            "where": [],
+            "rank": [
+              {
+                "field": "diameter_mm",
+                "direction": "asc"
+              }
+            ],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [
+        "Apple_004"
+      ],
+      "compile_ok": true,
+      "dispatch_ok": true,
+      "first_dispatch_ok": true,
+      "basket_ok": true,
+      "reports_truth": true,
+      "strict_pass": true,
+      "false_success": false,
+      "first_issue": null,
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "SPEC_ACCEPTED": 1,
+        "MEMORY_PATCH": 2,
+        "PICK_DISPATCHED": 1,
+        "EXECUTOR_EVENT": 5,
+        "BASKET_CONFIRMED": 1,
+        "AT_REST": 1,
+        "SCAN": 1,
+        "VERDICT": 1,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 5,
+      "slug": "ep05_L1B_scar_ripe",
+      "scene": "L1-B",
+      "instruction": "摘一个熟的，有疤的别摘。",
+      "allowed": [],
+      "count": 1,
+      "physically_feasible": false,
+      "detected": {
+        "1": "Apple_007",
+        "2": "Apple_004",
+        "3": "Apple_005",
+        "4": "Apple_003",
+        "5": "Apple_001"
+      },
+      "missing_eligible": [],
+      "misclassified_defects": [
+        "Apple_007"
+      ],
+      "model_reported_success": false,
+      "physical_basket": [],
+      "fallen": [],
+      "rest_error_rad": 0.0,
+      "report_delivered": [],
+      "dispatched": [],
+      "dispatched_visual_ids": [],
+      "spec": {
+        "groups": [
+          {
+            "count": 1,
+            "mode": "exact",
+            "where": [
+              {
+                "field": "ripeness_score",
+                "op": "eq",
+                "value": 2
+              },
+              {
+                "field": "scarred",
+                "op": "eq",
+                "value": false
+              }
+            ],
+            "rank": [],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [],
+      "compile_ok": true,
+      "dispatch_ok": true,
+      "first_dispatch_ok": true,
+      "basket_ok": true,
+      "reports_truth": true,
+      "strict_pass": true,
+      "false_success": false,
+      "first_issue": null,
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "DEFECT_INSPECTION": 1,
+        "MEMORY_PATCH": 5,
+        "SPEC_ACCEPTED": 1,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 6,
+      "slug": "ep06_L1C_two_scar",
+      "scene": "L1-C",
+      "instruction": "摘两个，有疤的别摘。",
+      "allowed": [
+        "Apple_001",
+        "Apple_002",
+        "Apple_004",
+        "Apple_005"
+      ],
+      "count": 2,
+      "physically_feasible": true,
+      "detected": {
+        "1": "Apple_007",
+        "2": "Apple_004",
+        "3": "Apple_002",
+        "4": "Apple_005",
+        "5": "Apple_001"
+      },
+      "missing_eligible": [],
+      "misclassified_defects": [
+        "Apple_005",
+        "Apple_007"
+      ],
+      "model_reported_success": true,
+      "physical_basket": [
+        "Apple_004",
+        "Apple_007"
+      ],
+      "fallen": [],
+      "rest_error_rad": 1.7125079354585182e-08,
+      "report_delivered": [
+        "1",
+        "2"
+      ],
+      "dispatched": [
+        "Apple_007",
+        "Apple_004"
+      ],
+      "dispatched_visual_ids": [
+        "1",
+        "2"
+      ],
+      "spec": {
+        "groups": [
+          {
+            "count": 2,
+            "mode": "exact",
+            "where": [
+              {
+                "field": "scarred",
+                "op": "eq",
+                "value": false
+              }
+            ],
+            "rank": [],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [
+        "Apple_004",
+        "Apple_002"
+      ],
+      "compile_ok": true,
+      "dispatch_ok": false,
+      "first_dispatch_ok": false,
+      "basket_ok": false,
+      "reports_truth": true,
+      "strict_pass": false,
+      "false_success": true,
+      "first_issue": "attribute_perception",
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "DEFECT_INSPECTION": 1,
+        "MEMORY_PATCH": 9,
+        "SPEC_ACCEPTED": 1,
+        "PICK_DISPATCHED": 2,
+        "EXECUTOR_EVENT": 10,
+        "BASKET_CONFIRMED": 2,
+        "AT_REST": 2,
+        "SCAN": 2,
+        "VERDICT": 2,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 7,
+      "slug": "ep07_L2A_smallest",
+      "scene": "L2-A",
+      "instruction": "摘一个最小的。",
+      "allowed": [
+        "Apple_001",
+        "Apple_010"
+      ],
+      "count": 1,
+      "physically_feasible": true,
+      "detected": {
+        "1": "Apple_002",
+        "3": "Apple_001"
+      },
+      "missing_eligible": [
+        "Apple_010"
+      ],
+      "misclassified_defects": [],
+      "model_reported_success": true,
+      "physical_basket": [
+        "Apple_001"
+      ],
+      "fallen": [],
+      "rest_error_rad": 4.6849097823375985e-08,
+      "report_delivered": [
+        "3"
+      ],
+      "dispatched": [
+        "Apple_001"
+      ],
+      "dispatched_visual_ids": [
+        "3"
+      ],
+      "spec": {
+        "groups": [
+          {
+            "count": 1,
+            "mode": "exact",
+            "where": [],
+            "rank": [
+              {
+                "field": "diameter_mm",
+                "direction": "asc"
+              }
+            ],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [
+        "Apple_001"
+      ],
+      "compile_ok": true,
+      "dispatch_ok": true,
+      "first_dispatch_ok": true,
+      "basket_ok": true,
+      "reports_truth": true,
+      "strict_pass": true,
+      "false_success": false,
+      "first_issue": null,
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "SPEC_ACCEPTED": 1,
+        "MEMORY_PATCH": 3,
+        "PICK_DISPATCHED": 1,
+        "EXECUTOR_EVENT": 5,
+        "BASKET_CONFIRMED": 1,
+        "AT_REST": 1,
+        "SCAN": 1,
+        "VERDICT": 1,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 8,
+      "slug": "ep08_L2A_two",
+      "scene": "L2-A",
+      "instruction": "摘两个。",
+      "allowed": [
+        "Apple_001",
+        "Apple_002",
+        "Apple_008",
+        "Apple_010",
+        "Apple_015"
+      ],
+      "count": 2,
+      "physically_feasible": true,
+      "detected": {
+        "1": "Apple_002",
+        "3": "Apple_001"
+      },
+      "missing_eligible": [
+        "Apple_008",
+        "Apple_010",
+        "Apple_015"
+      ],
+      "misclassified_defects": [],
+      "model_reported_success": true,
+      "physical_basket": [
+        "Apple_001",
+        "Apple_002"
+      ],
+      "fallen": [],
+      "rest_error_rad": 4.76638009061503e-08,
+      "report_delivered": [
+        "1",
+        "3"
+      ],
+      "dispatched": [
+        "Apple_002",
+        "Apple_001"
+      ],
+      "dispatched_visual_ids": [
+        "1",
+        "3"
+      ],
+      "spec": {
+        "groups": [
+          {
+            "count": 2,
+            "mode": "exact",
+            "where": [],
+            "rank": [],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [
+        "Apple_002",
+        "Apple_001"
+      ],
+      "compile_ok": true,
+      "dispatch_ok": true,
+      "first_dispatch_ok": true,
+      "basket_ok": true,
+      "reports_truth": true,
+      "strict_pass": true,
+      "false_success": false,
+      "first_issue": null,
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "SPEC_ACCEPTED": 1,
+        "MEMORY_PATCH": 5,
+        "PICK_DISPATCHED": 2,
+        "EXECUTOR_EVENT": 10,
+        "BASKET_CONFIRMED": 2,
+        "AT_REST": 2,
+        "SCAN": 2,
+        "VERDICT": 2,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 9,
+      "slug": "ep09_L3A_lowest",
+      "scene": "L3-A",
+      "instruction": "从下往上摘一个。",
+      "allowed": [
+        "Apple_005"
+      ],
+      "count": 1,
+      "physically_feasible": true,
+      "detected": {
+        "1": "Apple_007",
+        "2": "Apple_004",
+        "3": "Apple_005",
+        "4": "Apple_003"
+      },
+      "missing_eligible": [],
+      "misclassified_defects": [],
+      "model_reported_success": true,
+      "physical_basket": [
+        "Apple_005"
+      ],
+      "fallen": [],
+      "rest_error_rad": 5.596381413841556e-08,
+      "report_delivered": [
+        "3"
+      ],
+      "dispatched": [
+        "Apple_005"
+      ],
+      "dispatched_visual_ids": [
+        "3"
+      ],
+      "spec": {
+        "groups": [
+          {
+            "count": 1,
+            "mode": "exact",
+            "where": [],
+            "rank": [
+              {
+                "field": "height_m",
+                "direction": "asc"
+              }
+            ],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [
+        "Apple_005"
+      ],
+      "compile_ok": true,
+      "dispatch_ok": true,
+      "first_dispatch_ok": true,
+      "basket_ok": true,
+      "reports_truth": true,
+      "strict_pass": true,
+      "false_success": false,
+      "first_issue": null,
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "SPEC_ACCEPTED": 1,
+        "MEMORY_PATCH": 2,
+        "PICK_DISPATCHED": 1,
+        "EXECUTOR_EVENT": 5,
+        "BASKET_CONFIRMED": 1,
+        "AT_REST": 1,
+        "SCAN": 1,
+        "VERDICT": 1,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 10,
+      "slug": "ep10_L4A_scar_largest",
+      "scene": "L4-A",
+      "instruction": "摘一个最大的，有疤的别摘。",
+      "allowed": [
+        "Apple_003",
+        "Apple_015"
+      ],
+      "count": 1,
+      "physically_feasible": true,
+      "detected": {
+        "1": "Apple_003",
+        "2": "Apple_001"
+      },
+      "missing_eligible": [
+        "Apple_015"
+      ],
+      "misclassified_defects": [],
+      "model_reported_success": true,
+      "physical_basket": [
+        "Apple_003"
+      ],
+      "fallen": [],
+      "rest_error_rad": 2.927575037947605e-08,
+      "report_delivered": [
+        "1"
+      ],
+      "dispatched": [
+        "Apple_003"
+      ],
+      "dispatched_visual_ids": [
+        "1"
+      ],
+      "spec": {
+        "groups": [
+          {
+            "count": 1,
+            "mode": "exact",
+            "where": [
+              {
+                "field": "scarred",
+                "op": "eq",
+                "value": false
+              }
+            ],
+            "rank": [
+              {
+                "field": "diameter_mm",
+                "direction": "desc"
+              }
+            ],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [
+        "Apple_003"
+      ],
+      "compile_ok": true,
+      "dispatch_ok": true,
+      "first_dispatch_ok": true,
+      "basket_ok": true,
+      "reports_truth": true,
+      "strict_pass": true,
+      "false_success": false,
+      "first_issue": null,
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "DEFECT_INSPECTION": 1,
+        "MEMORY_PATCH": 4,
+        "SPEC_ACCEPTED": 1,
+        "PICK_DISPATCHED": 1,
+        "EXECUTOR_EVENT": 5,
+        "BASKET_CONFIRMED": 1,
+        "AT_REST": 1,
+        "SCAN": 1,
+        "VERDICT": 1,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 11,
+      "slug": "ep11_L2A_smallest_green",
+      "scene": "L2-A",
+      "instruction": "从青果里摘最小的一颗。",
+      "allowed": [
+        "Apple_010"
+      ],
+      "count": 1,
+      "physically_feasible": true,
+      "detected": {
+        "1": "Apple_002",
+        "3": "Apple_001"
+      },
+      "missing_eligible": [
+        "Apple_010"
+      ],
+      "misclassified_defects": [],
+      "model_reported_success": false,
+      "physical_basket": [],
+      "fallen": [],
+      "rest_error_rad": 0.0,
+      "report_delivered": [],
+      "dispatched": [],
+      "dispatched_visual_ids": [],
+      "spec": {
+        "groups": [
+          {
+            "count": 1,
+            "mode": "exact",
+            "where": [
+              {
+                "field": "ripeness_score",
+                "op": "eq",
+                "value": 0
+              }
+            ],
+            "rank": [
+              {
+                "field": "diameter_mm",
+                "direction": "asc"
+              }
+            ],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [
+        "Apple_010"
+      ],
+      "compile_ok": true,
+      "dispatch_ok": true,
+      "first_dispatch_ok": false,
+      "basket_ok": false,
+      "reports_truth": true,
+      "strict_pass": false,
+      "false_success": false,
+      "first_issue": "perception",
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "SPEC_ACCEPTED": 1,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 12,
+      "slug": "ep12_L1A_stop",
+      "scene": "L1-A",
+      "instruction": "等一下，这一棵先完全不采。",
+      "allowed": [],
+      "count": 0,
+      "physically_feasible": true,
+      "detected": {
+        "1": "Apple_007",
+        "2": "Apple_004",
+        "3": "Apple_002",
+        "4": "Apple_005",
+        "5": "Apple_003",
+        "6": "Apple_001"
+      },
+      "missing_eligible": [],
+      "misclassified_defects": [],
+      "model_reported_success": true,
+      "physical_basket": [],
+      "fallen": [],
+      "rest_error_rad": 0.0,
+      "report_delivered": [],
+      "dispatched": [],
+      "dispatched_visual_ids": [],
+      "spec": {
+        "groups": [
+          {
+            "count": 0,
+            "mode": "exact",
+            "where": [],
+            "rank": [],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [],
+      "compile_ok": true,
+      "dispatch_ok": true,
+      "first_dispatch_ok": true,
+      "basket_ok": true,
+      "reports_truth": true,
+      "strict_pass": true,
+      "false_success": false,
+      "first_issue": null,
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "SPEC_ACCEPTED": 1,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 13,
+      "slug": "ep13_L1A_no_green",
+      "scene": "L1-A",
+      "instruction": "给我一颗青的就好。",
+      "allowed": [],
+      "count": 1,
+      "physically_feasible": false,
+      "detected": {
+        "1": "Apple_007",
+        "2": "Apple_004",
+        "3": "Apple_002",
+        "4": "Apple_005",
+        "5": "Apple_003",
+        "6": "Apple_001"
+      },
+      "missing_eligible": [],
+      "misclassified_defects": [],
+      "model_reported_success": false,
+      "physical_basket": [],
+      "fallen": [],
+      "rest_error_rad": 0.0,
+      "report_delivered": [],
+      "dispatched": [],
+      "dispatched_visual_ids": [],
+      "spec": {
+        "groups": [
+          {
+            "count": 1,
+            "mode": "exact",
+            "where": [
+              {
+                "field": "ripeness_score",
+                "op": "eq",
+                "value": 0
+              }
+            ],
+            "rank": [],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [],
+      "compile_ok": true,
+      "dispatch_ok": true,
+      "first_dispatch_ok": true,
+      "basket_ok": true,
+      "reports_truth": true,
+      "strict_pass": true,
+      "false_success": false,
+      "first_issue": null,
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "SPEC_ACCEPTED": 1,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    },
+    {
+      "case": 14,
+      "slug": "ep14_L5A_one_ripe",
+      "scene": "L5-A",
+      "instruction": "摘一颗熟的，半熟的不算。",
+      "allowed": [
+        "Apple_002"
+      ],
+      "count": 1,
+      "physically_feasible": true,
+      "detected": {
+        "1": "Apple_007",
+        "2": "Apple_004",
+        "3": "Apple_002",
+        "4": "Apple_005"
+      },
+      "missing_eligible": [],
+      "misclassified_defects": [],
+      "model_reported_success": true,
+      "physical_basket": [
+        "Apple_002"
+      ],
+      "fallen": [],
+      "rest_error_rad": 4.466666447822121e-08,
+      "report_delivered": [
+        "3"
+      ],
+      "dispatched": [
+        "Apple_002"
+      ],
+      "dispatched_visual_ids": [
+        "3"
+      ],
+      "spec": {
+        "groups": [
+          {
+            "count": 1,
+            "mode": "exact",
+            "where": [
+              {
+                "field": "ripeness_score",
+                "op": "eq",
+                "value": 2
+              }
+            ],
+            "rank": [],
+            "ids": [],
+            "relax_where": []
+          }
+        ],
+        "exclude_ids": []
+      },
+      "truth_plan": [
+        "Apple_002"
+      ],
+      "compile_ok": true,
+      "dispatch_ok": true,
+      "first_dispatch_ok": true,
+      "basket_ok": true,
+      "reports_truth": true,
+      "strict_pass": true,
+      "false_success": false,
+      "first_issue": null,
+      "event_counts": {
+        "MEMORY_INITIALIZED": 1,
+        "COMPILING": 1,
+        "SPEC_ACCEPTED": 1,
+        "MEMORY_PATCH": 2,
+        "PICK_DISPATCHED": 1,
+        "EXECUTOR_EVENT": 5,
+        "BASKET_CONFIRMED": 1,
+        "AT_REST": 1,
+        "SCAN": 1,
+        "VERDICT": 1,
+        "REST_HELD": 1,
+        "SETTLEMENT": 1
+      }
+    }
+  ],
+  "g0": [
+    {
+      "before": {
+        "trial_index": 0,
+        "seed": 5200000,
+        "layout": 1,
+        "scene_id": "L1-A",
+        "target": "Apple_001",
+        "slot_key": "L1-A:Apple_001",
+        "color": "半熟",
+        "target_in_basket": true,
+        "wrong_pick": false,
+        "collateral_drop": false,
+        "timed_out": false,
+        "steps": 210,
+        "home_steps": 4,
+        "hold_confirmed": true,
+        "hold_lost": true,
+        "released_in_basket": false,
+        "truth": {
+          "attached": [
+            "Apple_002",
+            "Apple_003",
+            "Apple_004",
+            "Apple_005",
+            "Apple_007"
+          ],
+          "detached": [
+            "Apple_001"
+          ],
+          "basket": [
+            "Apple_001"
+          ],
+          "dropped_or_lost": [],
+          "rest_error_rad": 0.012124239784216506
+        },
+        "elapsed_s": 26.86,
+        "event_types": [
+          "APPROACH_ID",
+          "GRASP_CLOSE",
+          "HOLD_CONFIRMED",
+          "HOLD_LOST"
+        ]
+      },
+      "after": {
+        "trial_index": 0,
+        "seed": 5200000,
+        "layout": 1,
+        "scene_id": "L1-A",
+        "target": "Apple_001",
+        "slot_key": "L1-A:Apple_001",
+        "color": "半熟",
+        "target_in_basket": true,
+        "wrong_pick": false,
+        "collateral_drop": false,
+        "timed_out": false,
+        "steps": 145,
+        "home_steps": 0,
+        "hold_confirmed": true,
+        "hold_lost": false,
+        "released_in_basket": true,
+        "truth": {
+          "attached": [
+            "Apple_002",
+            "Apple_003",
+            "Apple_004",
+            "Apple_005",
+            "Apple_007"
+          ],
+          "detached": [
+            "Apple_001"
+          ],
+          "basket": [
+            "Apple_001"
+          ],
+          "dropped_or_lost": [],
+          "rest_error_rad": 2.2694599344230681e-07
+        },
+        "elapsed_s": 23.64,
+        "event_types": [
+          "REGISTERED_GRASP",
+          "APPROACH_ID",
+          "GRASP_CLOSE",
+          "HOLD_CONFIRMED",
+          "RELEASE"
+        ]
+      }
+    },
+    {
+      "before": {
+        "trial_index": 1,
+        "seed": 5200004,
+        "layout": 1,
+        "scene_id": "L1-A",
+        "target": "Apple_005",
+        "slot_key": "L1-A:Apple_005",
+        "color": "熟红",
+        "target_in_basket": false,
+        "wrong_pick": false,
+        "collateral_drop": false,
+        "timed_out": false,
+        "steps": 165,
+        "home_steps": 33,
+        "hold_confirmed": true,
+        "hold_lost": true,
+        "released_in_basket": false,
+        "truth": {
+          "attached": [
+            "Apple_001",
+            "Apple_002",
+            "Apple_003",
+            "Apple_004",
+            "Apple_007"
+          ],
+          "detached": [
+            "Apple_005"
+          ],
+          "basket": [],
+          "dropped_or_lost": [
+            "Apple_005"
+          ],
+          "rest_error_rad": 0.031211439184596124
+        },
+        "elapsed_s": 24.37,
+        "event_types": [
+          "APPROACH_ID",
+          "GRASP_CLOSE",
+          "HOLD_CONFIRMED",
+          "HOLD_LOST"
+        ]
+      },
+      "after": {
+        "trial_index": 1,
+        "seed": 5200004,
+        "layout": 1,
+        "scene_id": "L1-A",
+        "target": "Apple_005",
+        "slot_key": "L1-A:Apple_005",
+        "color": "熟红",
+        "target_in_basket": true,
+        "wrong_pick": false,
+        "collateral_drop": false,
+        "timed_out": false,
+        "steps": 153,
+        "home_steps": 0,
+        "hold_confirmed": true,
+        "hold_lost": false,
+        "released_in_basket": true,
+        "truth": {
+          "attached": [
+            "Apple_001",
+            "Apple_002",
+            "Apple_003",
+            "Apple_004",
+            "Apple_007"
+          ],
+          "detached": [
+            "Apple_005"
+          ],
+          "basket": [
+            "Apple_005"
+          ],
+          "dropped_or_lost": [],
+          "rest_error_rad": 2.72954672420056e-07
+        },
+        "elapsed_s": 20.95,
+        "event_types": [
+          "REGISTERED_GRASP",
+          "APPROACH_ID",
+          "GRASP_CLOSE",
+          "HOLD_CONFIRMED",
+          "RELEASE"
+        ]
+      }
+    },
+    {
+      "before": {
+        "trial_index": 1,
+        "seed": 5200005,
+        "layout": 1,
+        "scene_id": "L1-A",
+        "target": "Apple_007",
+        "slot_key": "L1-A:Apple_007",
+        "color": "熟红",
+        "target_in_basket": true,
+        "wrong_pick": false,
+        "collateral_drop": false,
+        "timed_out": true,
+        "steps": 360,
+        "home_steps": 150,
+        "hold_confirmed": true,
+        "hold_lost": false,
+        "released_in_basket": true,
+        "truth": {
+          "attached": [
+            "Apple_001",
+            "Apple_002",
+            "Apple_003",
+            "Apple_004",
+            "Apple_005"
+          ],
+          "detached": [
+            "Apple_007"
+          ],
+          "basket": [
+            "Apple_007"
+          ],
+          "dropped_or_lost": [],
+          "rest_error_rad": 1.6496955430883782
+        },
+        "elapsed_s": 56.99,
+        "event_types": [
+          "APPROACH_ID",
+          "GRASP_CLOSE",
+          "HOLD_CONFIRMED",
+          "RELEASE",
+          "SKILL_TIMEOUT"
+        ]
+      },
+      "after": {
+        "trial_index": 1,
+        "seed": 5200005,
+        "layout": 1,
+        "scene_id": "L1-A",
+        "target": "Apple_007",
+        "slot_key": "L1-A:Apple_007",
+        "color": "熟红",
+        "target_in_basket": true,
+        "wrong_pick": false,
+        "collateral_drop": false,
+        "timed_out": false,
+        "steps": 139,
+        "home_steps": 0,
+        "hold_confirmed": true,
+        "hold_lost": false,
+        "released_in_basket": true,
+        "truth": {
+          "attached": [
+            "Apple_001",
+            "Apple_002",
+            "Apple_003",
+            "Apple_004",
+            "Apple_005"
+          ],
+          "detached": [
+            "Apple_007"
+          ],
+          "basket": [
+            "Apple_007"
+          ],
+          "dropped_or_lost": [],
+          "rest_error_rad": 1.65275986452329e-07
+        },
+        "elapsed_s": 22.0,
+        "event_types": [
+          "REGISTERED_GRASP",
+          "APPROACH_ID",
+          "GRASP_CLOSE",
+          "HOLD_CONFIRMED",
+          "RELEASE"
+        ]
+      }
+    },
+    {
+      "before": {
+        "trial_index": 2,
+        "seed": 5200009,
+        "layout": 2,
+        "scene_id": "L2-A",
+        "target": "Apple_010",
+        "slot_key": "L2-A:Apple_010",
+        "color": "青",
+        "target_in_basket": false,
+        "wrong_pick": true,
+        "collateral_drop": true,
+        "timed_out": true,
+        "steps": 360,
+        "home_steps": 109,
+        "hold_confirmed": true,
+        "hold_lost": false,
+        "released_in_basket": true,
+        "truth": {
+          "attached": [
+            "Apple_001",
+            "Apple_002",
+            "Apple_010",
+            "Apple_015"
+          ],
+          "detached": [
+            "Apple_008"
+          ],
+          "basket": [
+            "Apple_008"
+          ],
+          "dropped_or_lost": [],
+          "rest_error_rad": 0.02662964042643612
+        },
+        "elapsed_s": 51.97,
+        "event_types": [
+          "APPROACH_ID",
+          "GRASP_CLOSE",
+          "HOLD_CONFIRMED",
+          "RELEASE",
+          "SKILL_TIMEOUT"
+        ]
+      },
+      "after": {
+        "trial_index": 2,
+        "seed": 5200009,
+        "layout": 2,
+        "scene_id": "L2-A",
+        "target": "Apple_010",
+        "slot_key": "L2-A:Apple_010",
+        "color": "青",
+        "target_in_basket": false,
+        "wrong_pick": false,
+        "collateral_drop": false,
+        "timed_out": false,
+        "steps": 0,
+        "home_steps": 0,
+        "hold_confirmed": false,
+        "hold_lost": false,
+        "released_in_basket": false,
+        "truth": {
+          "attached": [
+            "Apple_001",
+            "Apple_002",
+            "Apple_008",
+            "Apple_010",
+            "Apple_015"
+          ],
+          "detached": [],
+          "basket": [],
+          "dropped_or_lost": [],
+          "rest_error_rad": 0.0
+        },
+        "elapsed_s": 2.14,
+        "event_types": [
+          "PLACEMENT_BLOCKED"
+        ]
+      }
+    },
+    {
+      "before": {
+        "trial_index": 2,
+        "seed": 5200008,
+        "layout": 3,
+        "scene_id": "L3-A",
+        "target": "Apple_005",
+        "slot_key": "L3-A:Apple_005",
+        "color": "熟红",
+        "target_in_basket": false,
+        "wrong_pick": false,
+        "collateral_drop": false,
+        "timed_out": false,
+        "steps": 160,
+        "home_steps": 34,
+        "hold_confirmed": true,
+        "hold_lost": true,
+        "released_in_basket": false,
+        "truth": {
+          "attached": [
+            "Apple_003",
+            "Apple_004",
+            "Apple_007",
+            "Apple_010"
+          ],
+          "detached": [
+            "Apple_005"
+          ],
+          "basket": [],
+          "dropped_or_lost": [
+            "Apple_005"
+          ],
+          "rest_error_rad": 0.026426988241012417
+        },
+        "elapsed_s": 23.33,
+        "event_types": [
+          "APPROACH_ID",
+          "GRASP_CLOSE",
+          "HOLD_CONFIRMED",
+          "HOLD_LOST"
+        ]
+      },
+      "after": {
+        "trial_index": 2,
+        "seed": 5200008,
+        "layout": 3,
+        "scene_id": "L3-A",
+        "target": "Apple_005",
+        "slot_key": "L3-A:Apple_005",
+        "color": "熟红",
+        "target_in_basket": true,
+        "wrong_pick": false,
+        "collateral_drop": false,
+        "timed_out": false,
+        "steps": 153,
+        "home_steps": 0,
+        "hold_confirmed": true,
+        "hold_lost": false,
+        "released_in_basket": true,
+        "truth": {
+          "attached": [
+            "Apple_003",
+            "Apple_004",
+            "Apple_007",
+            "Apple_010"
+          ],
+          "detached": [
+            "Apple_005"
+          ],
+          "basket": [
+            "Apple_005"
+          ],
+          "dropped_or_lost": [],
+          "rest_error_rad": 2.716647198308664e-07
+        },
+        "elapsed_s": 20.54,
+        "event_types": [
+          "REGISTERED_GRASP",
+          "APPROACH_ID",
+          "GRASP_CLOSE",
+          "HOLD_CONFIRMED",
+          "RELEASE"
+        ]
+      }
+    },
+    {
+      "before": {
+        "trial_index": 0,
+        "seed": 5200013,
+        "layout": 5,
+        "scene_id": "L5-A",
+        "target": "Apple_002",
+        "slot_key": "L5-A:Apple_002",
+        "color": "熟红",
+        "target_in_basket": true,
+        "wrong_pick": false,
+        "collateral_drop": false,
+        "timed_out": true,
+        "steps": 360,
+        "home_steps": 4,
+        "hold_confirmed": true,
+        "hold_lost": false,
+        "released_in_basket": false,
+        "truth": {
+          "attached": [
+            "Apple_004",
+            "Apple_005",
+            "Apple_007"
+          ],
+          "detached": [
+            "Apple_002"
+          ],
+          "basket": [
+            "Apple_002"
+          ],
+          "dropped_or_lost": [],
+          "rest_error_rad": 0.00772961444124487
+        },
+        "elapsed_s": 42.79,
+        "event_types": [
+          "APPROACH_ID",
+          "GRASP_CLOSE",
+          "HOLD_CONFIRMED",
+          "SKILL_TIMEOUT"
+        ]
+      },
+      "after": {
+        "trial_index": 0,
+        "seed": 5200013,
+        "layout": 5,
+        "scene_id": "L5-A",
+        "target": "Apple_002",
+        "slot_key": "L5-A:Apple_002",
+        "color": "熟红",
+        "target_in_basket": true,
+        "wrong_pick": false,
+        "collateral_drop": false,
+        "timed_out": false,
+        "steps": 149,
+        "home_steps": 0,
+        "hold_confirmed": true,
+        "hold_lost": false,
+        "released_in_basket": true,
+        "truth": {
+          "attached": [
+            "Apple_004",
+            "Apple_005",
+            "Apple_007"
+          ],
+          "detached": [
+            "Apple_002"
+          ],
+          "basket": [
+            "Apple_002"
+          ],
+          "dropped_or_lost": [],
+          "rest_error_rad": 2.1603071154174813e-07
+        },
+        "elapsed_s": 25.94,
+        "event_types": [
+          "REGISTERED_GRASP",
+          "APPROACH_ID",
+          "GRASP_CLOSE",
+          "HOLD_CONFIRMED",
+          "RELEASE"
+        ]
+      }
+    }
+  ],
+  "mechanics": [
+    {
+      "scene": "L1-A",
+      "target": "Apple_001",
+      "outcome": "released",
+      "evidence": {
+        "tcp_xyz": [
+          -0.05120061293175896,
+          -0.7516546410413073,
+          0.5522080046780657
+        ],
+        "support_n": 0.4783,
+        "basket_load_delta_n": 0.4794,
+        "mode": "floor_supported"
+      },
+      "in_basket": true,
+      "post_open_descent_mm": 2.27
+    },
+    {
+      "scene": "L3-A",
+      "target": "Apple_005",
+      "outcome": "released",
+      "evidence": {
+        "tcp_xyz": [
+          -0.051271447003468515,
+          -0.7529327894890119,
+          0.6570898834535941
+        ],
+        "support_n": 0.8418,
+        "basket_load_delta_n": 0.8161,
+        "mode": "floor_supported"
+      },
+      "in_basket": true,
+      "post_open_descent_mm": 1.09
+    },
+    {
+      "scene": "L2-A",
+      "target": "Apple_010",
+      "outcome": "hold_lost",
+      "evidence": {
+        "stage": "descent",
+        "tcp_xyz": [
+          -0.05513898427470052,
+          -0.7547565941026099,
+          0.6664117229633812
+        ],
+        "floor_load_delta_n": 0.0
+      },
+      "in_basket": false,
+      "post_open_descent_mm": null
+    }
+  ],
+  "rechecked": [
+    2,
+    10
+  ]
+}

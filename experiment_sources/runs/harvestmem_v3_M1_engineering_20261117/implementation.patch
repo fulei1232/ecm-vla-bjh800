@@ -1,0 +1,561 @@
+--- /media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/models/integration/history_pi0.py.before
++++ /media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/models/integration/history_pi0.py
+@@ -530,6 +530,10 @@
+             time_emb = nnx.swish(time_emb)
+             action_expert_tokens = action_tokens
+             adarms_cond = time_emb
++            if hasattr(self, "count_condition"):
++                if obs.count_k is None or obs.decision_active is None:
++                    raise ValueError("count-conditioned K0 requires count_k and decision_active")
++                adarms_cond = adarms_cond + self.count_condition(obs.count_k, obs.decision_active)
+         else:
+             # mix timestep + action information using an MLP (no adaRMS)
+             time_tokens = einops.repeat(
+--- /media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/models/integration/history_observation.py.before
++++ /media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/models/integration/history_observation.py
+@@ -18,6 +18,9 @@
+ @at.typecheck
+ @struct.dataclass
+ class HistAugObservation(_Observation):
++    # Optional count condition: dynamic pytree leaves, never mutable server state.
++    count_k: at.Int[at.Array, "b"] | None = None
++    decision_active: at.Bool[at.Array, "b"] | None = None
+     # for perceptual memory
+     static_image_emb: at.Float[at.Array, "b l1 d1"] | None = None
+     static_mask: at.Bool[at.Array, "b l1"] | None = None
+@@ -47,6 +50,8 @@
+             token_ar_mask=parent_obs.token_ar_mask,
+             token_loss_mask=parent_obs.token_loss_mask,
+             # MMEVLA fields
++            count_k=data.get("count_k", None),
++            decision_active=data.get("decision_active", None),
+             static_image_emb=data.get("static_image_emb", None),
+             static_mask=data.get("static_mask", None),
+             static_pos_emb=data.get("static_pos_emb", None),
+@@ -63,6 +68,8 @@
+ 
+     def to_dict(self) -> at.PyTree[ArrayT]:
+         result = super().to_dict()
++        result["count_k"] = self.count_k
++        result["decision_active"] = self.decision_active
+         result["static_image_emb"] = self.static_image_emb
+         result["static_mask"] = self.static_mask
+         result["static_pos_emb"] = self.static_pos_emb
+@@ -100,11 +107,15 @@
+         recur_state_emb: at.Float[ArrayT, "*b t d3"] | None = None,
+         symbolic_tokenized_prompt: at.Int[ArrayT, "*b l d5"] | None = None,
+         symbolic_tokenized_prompt_mask: at.Bool[ArrayT, "*b l d6"] | None = None,
++        count_k: at.Int[ArrayT, "*b"] | None = None,
++        decision_active: at.Bool[ArrayT, "*b"] | None = None,
+     ) -> "HistAugObservation":
+         return HistAugObservation(
+             images=base_obs.images,
+             image_masks=base_obs.image_masks,
+             state=base_obs.state,
++            count_k=count_k,
++            decision_active=decision_active,
+             tokenized_prompt=base_obs.tokenized_prompt,
+             tokenized_prompt_mask=base_obs.tokenized_prompt_mask,
+             token_ar_mask=base_obs.token_ar_mask,
+@@ -136,6 +147,8 @@
+     )
+     return HistAugObservation.from_base_obs(
+         base_obs,
++        count_k=observation.count_k,
++        decision_active=observation.decision_active,
+         static_image_emb=observation.static_image_emb,
+         static_mask=observation.static_mask,
+         static_pos_emb=observation.static_pos_emb,
+--- /media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/policies/robomme_policy.py.before
++++ /media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/policies/robomme_policy.py
+@@ -79,6 +79,13 @@
+         if "actions" in data:
+             inputs["actions"] = data["actions"]
+ 
++        if "count_k" in data or "decision_active" in data:
++            from memory_management.count_decision import validate_count_inputs
++            if "count_k" not in data or "decision_active" not in data:
++                raise ValueError("count condition requires both count_k and decision_active")
++            inputs["count_k"], inputs["decision_active"] = validate_count_inputs(
++                data["count_k"], data["decision_active"])
++
+         # Pass the prompt (aka language instruction) to the model.
+         # Keep this for your own dataset (but modify the key if the instruction is not
+         # stored in "prompt"; the output dict always needs to have the key "prompt").
+--- /media/fulei/fuleivla/ecm_vla/scripts/harvestmem_v3/eval_episode.py.before
++++ /media/fulei/fuleivla/ecm_vla/scripts/harvestmem_v3/eval_episode.py
+@@ -132,7 +132,11 @@
+ 
+ 
+ class Episode:
+-    def __init__(self, task: str, episode: int, arm: str, out: Path, *, split="dev", seed=None):
++    def __init__(self, task: str, episode: int, arm: str, out: Path, *, split="dev", seed=None, count_decision=False):
++        self.count_controller = None
++        self.count_decision = count_decision
++        self.control_event = {}
++        self.last_executed_action = None
+         self.task = task
+         self.episode = episode
+         self.arm = arm
+@@ -207,6 +211,11 @@
+         self.trace_file = (self.out / "trace.jsonl").open("w")
+         self.actions_file = (self.out / "actions.jsonl").open("w")
+         self.timeline_file = (self.out / "subgoal_timeline.jsonl").open("w")
++        if self.count_decision:
++            from memory_management.count_decision import DecisionController
++            self.count_controller = DecisionController(self.u.layout.basket, self._current_tcp(),
++                                                       self.u.agent.keyframes["rest"].qpos)
++            self._observe_count_control(None)
+         initial = _snapshot(self.u, self.obs, 0)
+         initial["instruction"] = self.instruction
+         self._write_trace(initial, self.oracle.step(initial))
+@@ -257,7 +266,10 @@
+             action, clipping = guard_v2(action, q, GUARD)
+         else:
+             clipping = {}
+-        self.obs, _, terminated, truncated, info = self.env.step(np.asarray(action, dtype=np.float32))
++        self.last_executed_action = np.asarray(action, dtype=np.float32)
++        self.obs, _, terminated, truncated, info = self.env.step(self.last_executed_action)
++        if self.count_controller is not None:
++            self._observe_count_control(float(self.last_executed_action[7]))
+         self.front, self.wrist, self.state = _front_wrist_state(self.u, self.obs)
+         for handoff_index, offset in self.handoff_frame_schedule.pop(int(self.u.control_steps), []):
+             imageio.imwrite(self.out / f"handoff_{handoff_index:03d}_plus_{offset:02d}.png", self.front)
+@@ -272,6 +284,20 @@
+         self.last_info = info
+         return self.front, self.wrist, self.state, bool(terminated) or timeout or success or fail, self.last_outcome, clipping
+ 
++    def _observe_count_control(self, previous_gripper):
++        q = self.u.agent.robot.get_qpos()[0].cpu().numpy()
++        hanging, positions = self.u.hanging(), self.u.fruit_positions()
++        candidates = [(slot, positions[actor]) for slot, actor in enumerate(self.u.hanging_slot)
++                      if actor is not None and bool(hanging[actor])]
++        self.control_event = self.count_controller.observe(
++            int(self.u.control_steps), previous_gripper, q[7:9], self._current_tcp(), q[:7], candidates)
++        self.planner_pending = self.count_controller.pending_target is not None
++        if self.control_event['signal'] is not None:
++            self.timeline_file.write(json.dumps({'timestep': int(self.u.control_steps),
++                'previous_command_timestep': int(self.u.control_steps)-1,
++                'count_control': self.control_event, 'decision_active': self.count_controller.decision_active,
++                'pending_target': self.count_controller.pending_target}) + "\n")
++
+     def close(self):
+         if self.video is not None:
+             self.video.close()
+@@ -287,6 +313,8 @@
+         }) + "\n")
+ 
+     def run_stop_primitive(self):
++        if self.count_controller is not None:
++            raise RuntimeError('count decision protocol forbids the external stop primitive')
+         rest = np.asarray(self.u.agent.keyframes["rest"].qpos[:7], dtype=np.float64)
+         current = np.asarray(self.u.agent.robot.get_qpos()[0].cpu().numpy()[:7], dtype=np.float64)
+         delta = rest - current
+@@ -311,6 +339,10 @@
+         self.stop_end_step = int(self.u.control_steps)
+ 
+     def should_stop(self, debug_step=None, enforce_stop=False):
++        if self.count_controller is not None:
++            if debug_step is not None or enforce_stop:
++                raise ValueError('count decision protocol forbids GT/debug stop control')
++            return False
+         if self.task != "count":
+             return False
+         if debug_step is not None and self.u.control_steps >= debug_step:
+@@ -367,8 +399,11 @@
+         if args.planner_reach == "first" and self.planner_done_first:
+             self.planner_pending = False
+             return
+-        target = self.latest_oracle.target_slot
+-        if target is None or self.latest_oracle.phase != "pick":
++        target = (self.count_controller.pending_target if self.count_controller is not None
++                  else self.latest_oracle.target_slot)
++        valid_phase = (self.count_controller.phase == 'planner' if self.count_controller is not None
++                       else self.latest_oracle.phase == 'pick')
++        if target is None or not valid_phase:
+             self.planner_pending = False
+             return
+         max_attempts = 3 if args.planner_reach == "all" else 1
+@@ -379,6 +414,8 @@
+                 reached = self.planner_reach_to_target(target)
+                 if not reached:
+                     self.planner_pending = False
++                    if self.count_controller is not None:
++                        self.count_controller.planner_handoff()
+                     return
+                 self.handoffs.append({"start_step": start_step,
+                     "timestep": int(self.u.control_steps), "target_slot": target,
+@@ -391,6 +428,9 @@
+                         self.handoff_frame_schedule.setdefault(int(self.u.control_steps) + offset, []).append((idx, offset))
+                 self.planner_pending = False
+                 self.planner_done_first = True
++                if self.count_controller is not None:
++                    self.count_controller.planner_handoff()
++                    return
+                 if args.planner_reach == "all" and self.latest_oracle.phase == "pick" and self.latest_oracle.target_slot != target:
+                     self.planner_replans += 1
+                     target = self.latest_oracle.target_slot
+@@ -400,6 +440,8 @@
+             except Exception as exc:
+                 self.planner_failures.append({"timestep": int(self.u.control_steps), "target_slot": target, "error": repr(exc)})
+                 self.planner_pending = False
++                if self.count_controller is not None:
++                    raise RuntimeError('count decision planner failed; do not infer local success') from exc
+                 return
+ 
+     def _current_tcp(self):
+@@ -408,7 +450,16 @@
+ 
+ def run_episode(args) -> dict:
+     started = time.monotonic()
++    count_decision = bool(getattr(args, 'count_decision', False))
++    count_input = getattr(args, 'count_input', 'none')
++    if count_decision:
++        if (args.task != 'count' or ARM_MODEL[args.arm] != 'k0' or args.memory != 'uniform'
++                or args.enforce_stop or args.debug_stop_at_step is not None or args.planner_reach != 'all'):
++            raise ValueError('M1 requires Count/K0/uniform/planner-all and no GT/debug stop')
++    elif count_input != 'none':
++        raise ValueError('count input requires the count-blind decision protocol')
+     episode = Episode(args.task, args.episode, args.arm, args.out,
++                      count_decision=count_decision,
+                       **{key: getattr(args, key) for key in ("split", "seed") if hasattr(args, key)})
+     result = {"task": args.task, "episode": args.episode, "arm": args.arm,
+               "outcome": "error", "error": "", "self_checks": {}}
+@@ -445,7 +496,8 @@
+         for _ in range(30):
+             front, wrist, state, stop, outcome, _ = episode.step(fixed, guard=False)
+             images.append(front); states.append(state)
+-            if episode.latest_oracle and "target_selected" in episode.latest_oracle.events:
++            if (not count_decision and episode.latest_oracle
++                    and "target_selected" in episode.latest_oracle.events):
+                 episode.planner_pending = True
+             if episode.should_stop(args.debug_stop_at_step, args.enforce_stop):
+                 episode.stop_trigger_step = int(episode.u.control_steps)
+@@ -472,11 +524,17 @@
+             prompt = episode.instruction.lower()
+             if ARM_MODEL[args.arm] == "sg":
+                 prompt = compose_prompt(episode.instruction, episode.latest_oracle.subgoal)
+-            prediction = client.infer({"observation/image": front, "observation/wrist_image": wrist,
+-                                       "observation/state": state, "prompt": prompt})
++            model_input = {"observation/image": front, "observation/wrist_image": wrist,
++                           "observation/state": state, "prompt": prompt}
++            if count_input == 'oracle':
++                # Explicit M2 readout upper bound; never used by the controller or target provider.
++                model_input.update(count_k=int(np.sum(episode.u.in_basket() & ~np.asarray(episode.u.wind_detached, bool))),
++                                   decision_active=episode.count_controller.decision_active)
++            prediction = client.infer(model_input)
++            query_step = int(episode.u.control_steps)
+             chunk = np.asarray(prediction["actions"], dtype=np.float32)[:16]
+             new_images, new_states = [], []
+-            for action in chunk:
++            for chunk_index, action in enumerate(chunk):
+                 action_step = int(episode.u.control_steps)
+                 action_labels = {"prompt": prompt, "oracle_subgoal": episode.latest_oracle.subgoal,
+                                  "oracle_phase": episode.latest_oracle.phase,
+@@ -486,7 +544,21 @@
+                                      guard_clipped=bool(clipping["guard_clipped"]),
+                                      guard_projection=bool(clipping["guard_projection"]))
+                 new_images.append(front); new_states.append(state)
+-                if episode.latest_oracle and "target_selected" in episode.latest_oracle.events:
++                if count_decision:
++                    episode.actions_file.write(json.dumps({'source': 'count_execution_audit',
++                        'step': action_step, 'query_step': query_step, 'chunk_index': chunk_index,
++                        'model_count_k': model_input.get('count_k'),
++                        'query_decision_active': model_input.get('decision_active'),
++                        'actual_command': episode.last_executed_action.tolist(),
++                        'measured_joint_q': state[:7].tolist(), 'measured_tcp': episode._current_tcp(),
++                        'measured_fingers': episode.u.agent.robot.get_qpos()[0,7:9].cpu().numpy().tolist(),
++                        'control_event': episode.control_event,
++                        'discarded_chunk_tail': len(chunk)-chunk_index-1 if episode.control_event.get('interrupt_chunk') else 0,
++                        'normalized_first4': prediction.get('count_audit_normalized_first4', None)}) + "\n")
++                    if episode.control_event.get('interrupt_chunk'):
++                        break
++                if (not count_decision and episode.latest_oracle
++                    and "target_selected" in episode.latest_oracle.events):
+                     episode.planner_pending = True
+                     if args.planner_reach == "all":
+                         break
+@@ -511,6 +583,7 @@
+                       n_in_basket=int(episode.last_info.get("n_in_basket", [episode.oracle.n_pick])[0])
+                       if episode.last_info else int(episode.oracle.n_pick),
+                       reason=episode.last_info.get("v2_reason") if episode.last_info else "smoke_timeout",
++                      count_decision=count_decision, count_input=count_input,
+                       enforce_stop=bool(args.enforce_stop),
+                       debug_stop_at_step=args.debug_stop_at_step,
+                       stop_trigger_step=episode.stop_trigger_step,
+@@ -554,6 +627,8 @@
+     parser.add_argument("--memory", choices=("uniform", "none"), default="uniform")
+     parser.add_argument("--context", type=Path)
+     parser.add_argument("--max-steps", type=int)
++    parser.add_argument("--count-decision", action="store_true")
++    parser.add_argument("--count-input", choices=('none', 'oracle'), default='none')
+     parser.add_argument("--enforce-stop", action="store_true")
+     parser.add_argument("--debug-stop-at-step", type=int)
+     parser.add_argument("--planner-reach", choices=("off", "first", "all"), default="off")
+--- /media/fulei/fuleivla/ecm_vla/scripts/overnight_r12/serve.py.before
++++ /media/fulei/fuleivla/ecm_vla/scripts/overnight_r12/serve.py
+@@ -67,7 +67,13 @@
+     p.add_argument('--checkpoint', required=True)
+     p.add_argument('--port', type=int, required=True)
+     p.add_argument('--context', type=Path, required=True)
++    p.add_argument('--count-condition-zero', action='store_true',
++                   help='M1 opt-in: attach a zero-initialized count condition; no parameter updates')
+     a = p.parse_args()
++    if a.count_condition_zero:
++        # The interpreter's editable install may point to another experimental vendor copy.
++        sys.path[:0] = [str(POLICY / 'src'), str(POLICY / 'examples/robomme'),
++                       str(POLICY / 'packages/openpi-client/src')]
+     sampling = sampling_settings(a.checkpoint)
+     model_input = model_input_settings(a.checkpoint)
+     action_sampling = action_sampling_settings(a.checkpoint)
+@@ -101,6 +107,15 @@
+                 return original_infer(obs)
+             policy.infer = infer
+         state = {'memory': 'uniform', 'trace': None}
++        if a.count_condition_zero:
++            import inspect
++            expected = POLICY / 'src/mme_vla_suite/models/integration/history_pi0.py'
++            if Path(inspect.getfile(type(policy._model))).resolve() != expected.resolve():
++                raise RuntimeError('M1 count condition requires the audited K0 model source')
++            from memory_management.count_condition import install_count_condition
++            from openpi.shared import nnx_utils
++            install_count_condition(policy._model)
++            policy._sample_actions = nnx_utils.module_jit(policy._model.sample_actions)
+         original_reset = policy.reset
+ 
+         def read_distances(n):
+--- /media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/policies/policy.py.before
++++ /media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/src/mme_vla_suite/policies/policy.py
+@@ -75,6 +75,14 @@
+ 
+     @override
+     def infer(self, obs: dict) -> dict:
++        if hasattr(self._model, "count_condition"):
++            from memory_management.count_decision import validate_count_inputs
++            if "count_k" not in obs or "decision_active" not in obs:
++                raise ValueError("count-conditioned policy requires explicit count and gate")
++            k, active = validate_count_inputs(obs["count_k"], obs["decision_active"])
++            if k.shape != ():
++                raise ValueError("policy request count and gate must be scalars")
++            obs = {**obs, "count_k": k, "decision_active": active}
+         if self.config is not None and self.config.representation_type != "symbolic":
+             assert len(self.mem_buffer._history_feats) > 0, \
+                 "history feats is empty, add buffer first"
+@@ -94,7 +102,10 @@
+         }
+         model_time = time.monotonic() - start_time
+         outputs = jax.tree.map(lambda x: np.asarray(x[0, ...]), outputs)      
++        count_first4 = outputs["actions"][:4, :8].copy() if hasattr(self._model, "count_condition") else None
+         outputs = self._output_transform(outputs)
++        if count_first4 is not None:
++            outputs["count_audit_normalized_first4"] = count_first4.tolist()
+         outputs["infer_time_ms"] = model_time * 1000
+         
+         return outputs
+@@ -165,4 +176,4 @@
+ 
+     @property
+     def metadata(self) -> dict[str, Any]:
+-        return self._metadata+        return self._metadata
+--- /media/fulei/fuleivla/ecm_vla/src/memory_management/count_condition.py.before
++++ /media/fulei/fuleivla/ecm_vla/src/memory_management/count_condition.py
+@@ -0,0 +1,45 @@
++"""Optional L1 adapter: frozen K0 plus a zero-output count residual."""
++import flax.nnx as nnx
++import jax
++import jax.numpy as jnp
++from openpi.shared import nnx_utils
++
++
++class CountCondition(nnx.Module):
++    def __init__(self, width, seed=20261117):
++        rngs = nnx.Rngs(jax.random.key(seed))
++        self.embedding = nnx.Embed(11,32,rngs=rngs)
++        self.hidden = nnx.Linear(32,64,rngs=rngs)
++        self.output = nnx.Linear(64,width,kernel_init=nnx.initializers.zeros,
++                                 bias_init=nnx.initializers.zeros,rngs=rngs)
++
++    def __call__(self, k, active):
++        residual = self.output(nnx.swish(self.hidden(self.embedding(k))))
++        return jnp.where(active[...,None], residual, jnp.zeros_like(residual))
++
++
++def install_count_condition(model, seed=20261117):
++    if hasattr(model,'count_condition'):
++        raise ValueError('count condition already installed')
++    if not model.pi05:
++        raise ValueError('count condition requires the audited PI0.5 K0')
++    # Dedicated RNG; original model and query RNGs are not consumed or replaced.
++    model.count_condition = CountCondition(model.action_in_proj.out_features,seed)
++    return model
++
++
++def l1_trainable_filter():
++    return nnx.All(nnx.Param,nnx_utils.PathRegex(r'count_condition/.*'))
++
++
++def count_data_config(data_config):
++    """Explicit training opt-in: the default repacker otherwise drops new fields."""
++    import dataclasses
++    from openpi import transforms
++    repack = data_config.repack_transforms.inputs
++    if len(repack) != 1 or not isinstance(repack[0], transforms.RepackTransform):
++        raise ValueError('expected audited RoboMME repack contract')
++    enriched = dataclasses.replace(repack[0], structure={**repack[0].structure,
++        'count_k': 'count_k', 'decision_active': 'decision_active'})
++    return dataclasses.replace(data_config, repack_transforms=dataclasses.replace(
++        data_config.repack_transforms, inputs=[enriched]))
+--- /media/fulei/fuleivla/ecm_vla/src/memory_management/count_decision.py.before
++++ /media/fulei/fuleivla/ecm_vla/src/memory_management/count_decision.py
+@@ -0,0 +1,151 @@
++"""Count-blind release/decision control. Counts are model inputs, never control inputs."""
++from dataclasses import dataclass
++import numpy as np
++
++
++@dataclass(frozen=True)
++class ReleaseSpec:
++    open_threshold: float = .0392
++    open_frames: int = 3
++
++
++class ReleaseTrigger:
++    def __init__(self, basket, spec=ReleaseSpec()):
++        self.basket = dict(basket)
++        self.spec = spec
++        self.reset()
++
++    def reset(self):
++        self.last_t = None
++        self.armed = False
++        self.open_streak = 0
++        self.cycle = 0
++
++    def observe(self, timestep, previous_executed_gripper, fingers, tcp):
++        """Observation at t is paired ONLY with the command executed from t-1 to t."""
++        t = int(timestep)
++        if self.last_t is not None:
++            if t == self.last_t:
++                return False
++            if t != self.last_t + 1:
++                raise ValueError('release observations must be consecutive; reset before replay')
++        self.last_t = t
++        q, p = np.asarray(fingers, float), np.asarray(tcp, float)
++        if q.shape != (2,) or p.shape != (3,) or not np.isfinite(np.r_[q,p]).all():
++            raise ValueError('invalid observed gripper/TCP')
++        if previous_executed_gripper is None:
++            if t != 0:
++                raise ValueError('missing previously executed command')
++            return False
++        command = float(previous_executed_gripper)
++        if not np.isfinite(command):
++            raise ValueError('invalid executed gripper command')
++        if command < 0:
++            if not self.armed:
++                self.cycle += 1
++            self.armed = True
++            self.open_streak = 0
++            return False
++        if not self.armed or command == 0:
++            self.open_streak = 0
++            return False
++        self.open_streak = self.open_streak + 1 if min(q) >= self.spec.open_threshold else 0
++        if self.open_streak < self.spec.open_frames:
++            return False
++        self.armed = False
++        self.open_streak = 0
++        center = np.asarray(self.basket['center'], float)
++        return bool(np.all(abs(p[:2]-center[:2]) < self.basket['inner_half'])
++                    and p[2] > center[2]+self.basket['height'])
++
++
++def next_target(candidates):
++    """Input is only (slot, position) of hanging candidates from shared geometry."""
++    return max(candidates, key=lambda item: float(item[1][1]))[0] if candidates else None
++
++
++@dataclass(frozen=True)
++class DecisionSpec:
++    window: int = 16
++    continue_away_m: float = .02
++    stop_toward_m: float = -.0005
++    rest_joint_tolerance_rad: float = .05
++
++
++class DecisionController:
++    def __init__(self, basket, rest_tcp, rest_q, spec=DecisionSpec()):
++        self.trigger = ReleaseTrigger(basket)
++        self.rest_tcp = np.asarray(rest_tcp, float)
++        self.rest_q = np.asarray(rest_q, float)[:7]
++        self.spec = spec
++        self.reset()
++
++    def reset(self):
++        self.trigger.reset()
++        self.phase = 'initial'
++        self.pending_target = None
++        self.window_start = None
++        self.window_tcp = None
++        self.last_t = None
++
++    @property
++    def decision_active(self):
++        return self.phase == 'decision'
++
++    def planner_handoff(self):
++        if self.phase != 'planner':
++            raise RuntimeError('unexpected planner handoff')
++        self.phase = 'local'
++        self.pending_target = None
++
++    def observe(self, timestep, previous_executed_gripper, fingers, tcp, joint_q, candidates):
++        t = int(timestep)
++        result = {'release_complete': False, 'interrupt_chunk': False, 'signal': None}
++        if t == self.last_t:
++            return result
++        released = self.trigger.observe(t, previous_executed_gripper, fingers, tcp)
++        self.last_t = t
++        tcp = np.asarray(tcp, float)
++        q = np.asarray(joint_q, float)[:7]
++        if self.phase in ('initial','waiting_target') and t >= 30:
++            self.pending_target = next_target(candidates)
++            self.phase = 'planner' if self.pending_target is not None else 'waiting_target'
++            result['interrupt_chunk'] = self.pending_target is not None
++            result['signal'] = 'initial_target' if self.pending_target is not None else 'no_candidate'
++            return result
++        if released and self.phase != 'planner':
++            self.phase = 'decision'
++            self.window_start, self.window_tcp = t, tcp.copy()
++            result.update(release_complete=True, interrupt_chunk=True, signal='release_complete', release_cycle=self.trigger.cycle)
++            return result
++        if not self.decision_active or t-self.window_start < self.spec.window:
++            return result
++        away = float(np.linalg.norm(tcp-self.rest_tcp)-np.linalg.norm(self.window_tcp-self.rest_tcp))
++        target = next_target(candidates)
++        directed = False
++        if target is not None:
++            pos = np.asarray(next(p for slot,p in candidates if slot==target), float)
++            directed = float(np.dot(tcp-self.window_tcp, pos-self.window_tcp)) > 0
++        near_rest = np.max(abs(q-self.rest_q)) <= self.spec.rest_joint_tolerance_rad
++        if target is None:
++            result['signal'] = 'no_candidate'
++        elif away >= self.spec.continue_away_m and directed:
++            self.phase, self.pending_target = 'planner', target
++            result.update(interrupt_chunk=True, signal='continue')
++        elif away <= self.spec.stop_toward_m or (near_rest and away < self.spec.continue_away_m):
++            # Keep the condition active: stopping is still executed by the model.
++            result['signal'] = 'stop'
++        else:
++            result['signal'] = 'uncertain' if target is not None else 'no_candidate'
++        self.window_start, self.window_tcp = t, tcp.copy()
++        return result
++
++
++def validate_count_inputs(k, active):
++    k = np.asarray(k)
++    active = np.asarray(active)
++    if k.dtype.kind not in 'iu' or k.dtype.kind == 'b' or np.any((k<0)|(k>10)):
++        raise ValueError('count_k must be integer in [0,10], never clipped to N')
++    if active.dtype.kind != 'b' or active.shape != k.shape:
++        raise ValueError('decision_active must be boolean with the same shape as count_k')
++    return k.astype(np.int32), active

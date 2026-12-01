@@ -1,0 +1,1205 @@
+{
+  "created_unix": 1794924167.3358963,
+  "authorization": "User: fixed current checkpoint, N10 paired closed-loop, more noise seeds, unchanged thresholds",
+  "adapter": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_stop907_20261117/checkpoints/weighted400_step0400.npz",
+  "adapter_sha256": "356d6bc0651ad8c161c451d2dacb6e08acd3c2b28983b0d44ba25097666e9e83",
+  "base_checkpoint": "/media/fulei/fuleivla/acm_vla/vendor/robomme_policy_learning/runs/harvestmem_v3_S2_20261111/k0/ckpt/mme_vla_suite/k0/11999",
+  "base_hash": "4ce4e8a80df1897d8257e510a03d3d4b9dad9237e3b5091c46728695d4ccf20c",
+  "rows": [
+    {
+      "id": 387,
+      "episode": 73,
+      "t": 1270,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "train",
+      "sample_index": 75039,
+      "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+      "seed": 4101168,
+      "branch_split": "train"
+    },
+    {
+      "id": 397,
+      "episode": 75,
+      "t": 1286,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "train",
+      "sample_index": 76794,
+      "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+      "seed": 4101200,
+      "branch_split": "train"
+    },
+    {
+      "id": 907,
+      "episode": 173,
+      "t": 1266,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "train",
+      "sample_index": 173992,
+      "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+      "seed": 4101168,
+      "branch_split": "train"
+    },
+    {
+      "id": 917,
+      "episode": 175,
+      "t": 1286,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "train",
+      "sample_index": 175750,
+      "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+      "seed": 4101200,
+      "branch_split": "train"
+    },
+    {
+      "id": 1078,
+      "episode": 26,
+      "t": 1505,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "holdout",
+      "sample_index": 25745,
+      "layout_sha256": "e6f8aa9cea0dc84239a8dcae54b3b2d15e164b299cacbe5a2bbab9c8407aa472",
+      "seed": 4100416,
+      "branch_split": "holdout"
+    },
+    {
+      "id": 1111,
+      "episode": 46,
+      "t": 1259,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "holdout",
+      "sample_index": 45946,
+      "layout_sha256": "5008f3cd409e1862500cd41d761b9515610bfe5e91a0b32822f3163854b62429",
+      "seed": 4100736,
+      "branch_split": "holdout"
+    },
+    {
+      "id": 1135,
+      "episode": 61,
+      "t": 1266,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "holdout",
+      "sample_index": 62545,
+      "layout_sha256": "3e887e986a5d68950970d737553c107933096a50733d4e3bdff80444d5cb08d6",
+      "seed": 4100976,
+      "branch_split": "holdout"
+    },
+    {
+      "id": 1205,
+      "episode": 126,
+      "t": 1505,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "holdout",
+      "sample_index": 124497,
+      "layout_sha256": "e6f8aa9cea0dc84239a8dcae54b3b2d15e164b299cacbe5a2bbab9c8407aa472",
+      "seed": 4100416,
+      "branch_split": "holdout"
+    },
+    {
+      "id": 1238,
+      "episode": 146,
+      "t": 1259,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "holdout",
+      "sample_index": 144837,
+      "layout_sha256": "5008f3cd409e1862500cd41d761b9515610bfe5e91a0b32822f3163854b62429",
+      "seed": 4100736,
+      "branch_split": "holdout"
+    },
+    {
+      "id": 1262,
+      "episode": 161,
+      "t": 1266,
+      "k": 9,
+      "N": 10,
+      "label": "continue",
+      "split": "holdout",
+      "sample_index": 161479,
+      "layout_sha256": "3e887e986a5d68950970d737553c107933096a50733d4e3bdff80444d5cb08d6",
+      "seed": 4100976,
+      "branch_split": "holdout"
+    }
+  ],
+  "seeds": [
+    7,
+    37,
+    101,
+    202,
+    303,
+    404
+  ],
+  "pairs": [
+    {
+      "pair_id": 0,
+      "row": {
+        "id": 387,
+        "episode": 73,
+        "t": 1270,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 75039,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 1,
+      "row": {
+        "id": 397,
+        "episode": 75,
+        "t": 1286,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 76794,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "train"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 2,
+      "row": {
+        "id": 907,
+        "episode": 173,
+        "t": 1266,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 173992,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 3,
+      "row": {
+        "id": 917,
+        "episode": 175,
+        "t": 1286,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 175750,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "train"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 4,
+      "row": {
+        "id": 1078,
+        "episode": 26,
+        "t": 1505,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 25745,
+        "layout_sha256": "e6f8aa9cea0dc84239a8dcae54b3b2d15e164b299cacbe5a2bbab9c8407aa472",
+        "seed": 4100416,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 5,
+      "row": {
+        "id": 1111,
+        "episode": 46,
+        "t": 1259,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 45946,
+        "layout_sha256": "5008f3cd409e1862500cd41d761b9515610bfe5e91a0b32822f3163854b62429",
+        "seed": 4100736,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 6,
+      "row": {
+        "id": 1135,
+        "episode": 61,
+        "t": 1266,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 62545,
+        "layout_sha256": "3e887e986a5d68950970d737553c107933096a50733d4e3bdff80444d5cb08d6",
+        "seed": 4100976,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 7,
+      "row": {
+        "id": 1205,
+        "episode": 126,
+        "t": 1505,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 124497,
+        "layout_sha256": "e6f8aa9cea0dc84239a8dcae54b3b2d15e164b299cacbe5a2bbab9c8407aa472",
+        "seed": 4100416,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 8,
+      "row": {
+        "id": 1238,
+        "episode": 146,
+        "t": 1259,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 144837,
+        "layout_sha256": "5008f3cd409e1862500cd41d761b9515610bfe5e91a0b32822f3163854b62429",
+        "seed": 4100736,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 9,
+      "row": {
+        "id": 1262,
+        "episode": 161,
+        "t": 1266,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 161479,
+        "layout_sha256": "3e887e986a5d68950970d737553c107933096a50733d4e3bdff80444d5cb08d6",
+        "seed": 4100976,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 7
+    },
+    {
+      "pair_id": 10,
+      "row": {
+        "id": 387,
+        "episode": 73,
+        "t": 1270,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 75039,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 11,
+      "row": {
+        "id": 397,
+        "episode": 75,
+        "t": 1286,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 76794,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "train"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 12,
+      "row": {
+        "id": 907,
+        "episode": 173,
+        "t": 1266,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 173992,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 13,
+      "row": {
+        "id": 917,
+        "episode": 175,
+        "t": 1286,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 175750,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "train"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 14,
+      "row": {
+        "id": 1078,
+        "episode": 26,
+        "t": 1505,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 25745,
+        "layout_sha256": "e6f8aa9cea0dc84239a8dcae54b3b2d15e164b299cacbe5a2bbab9c8407aa472",
+        "seed": 4100416,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 15,
+      "row": {
+        "id": 1111,
+        "episode": 46,
+        "t": 1259,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 45946,
+        "layout_sha256": "5008f3cd409e1862500cd41d761b9515610bfe5e91a0b32822f3163854b62429",
+        "seed": 4100736,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 16,
+      "row": {
+        "id": 1135,
+        "episode": 61,
+        "t": 1266,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 62545,
+        "layout_sha256": "3e887e986a5d68950970d737553c107933096a50733d4e3bdff80444d5cb08d6",
+        "seed": 4100976,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 17,
+      "row": {
+        "id": 1205,
+        "episode": 126,
+        "t": 1505,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 124497,
+        "layout_sha256": "e6f8aa9cea0dc84239a8dcae54b3b2d15e164b299cacbe5a2bbab9c8407aa472",
+        "seed": 4100416,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 18,
+      "row": {
+        "id": 1238,
+        "episode": 146,
+        "t": 1259,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 144837,
+        "layout_sha256": "5008f3cd409e1862500cd41d761b9515610bfe5e91a0b32822f3163854b62429",
+        "seed": 4100736,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 19,
+      "row": {
+        "id": 1262,
+        "episode": 161,
+        "t": 1266,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 161479,
+        "layout_sha256": "3e887e986a5d68950970d737553c107933096a50733d4e3bdff80444d5cb08d6",
+        "seed": 4100976,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 37
+    },
+    {
+      "pair_id": 20,
+      "row": {
+        "id": 387,
+        "episode": 73,
+        "t": 1270,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 75039,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 101
+    },
+    {
+      "pair_id": 21,
+      "row": {
+        "id": 397,
+        "episode": 75,
+        "t": 1286,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 76794,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "train"
+      },
+      "noise_seed": 101
+    },
+    {
+      "pair_id": 22,
+      "row": {
+        "id": 907,
+        "episode": 173,
+        "t": 1266,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 173992,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 101
+    },
+    {
+      "pair_id": 23,
+      "row": {
+        "id": 917,
+        "episode": 175,
+        "t": 1286,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 175750,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "train"
+      },
+      "noise_seed": 101
+    },
+    {
+      "pair_id": 24,
+      "row": {
+        "id": 1078,
+        "episode": 26,
+        "t": 1505,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 25745,
+        "layout_sha256": "e6f8aa9cea0dc84239a8dcae54b3b2d15e164b299cacbe5a2bbab9c8407aa472",
+        "seed": 4100416,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 101
+    },
+    {
+      "pair_id": 25,
+      "row": {
+        "id": 1111,
+        "episode": 46,
+        "t": 1259,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 45946,
+        "layout_sha256": "5008f3cd409e1862500cd41d761b9515610bfe5e91a0b32822f3163854b62429",
+        "seed": 4100736,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 101
+    },
+    {
+      "pair_id": 26,
+      "row": {
+        "id": 1135,
+        "episode": 61,
+        "t": 1266,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 62545,
+        "layout_sha256": "3e887e986a5d68950970d737553c107933096a50733d4e3bdff80444d5cb08d6",
+        "seed": 4100976,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 101
+    },
+    {
+      "pair_id": 27,
+      "row": {
+        "id": 1205,
+        "episode": 126,
+        "t": 1505,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 124497,
+        "layout_sha256": "e6f8aa9cea0dc84239a8dcae54b3b2d15e164b299cacbe5a2bbab9c8407aa472",
+        "seed": 4100416,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 101
+    },
+    {
+      "pair_id": 28,
+      "row": {
+        "id": 1238,
+        "episode": 146,
+        "t": 1259,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 144837,
+        "layout_sha256": "5008f3cd409e1862500cd41d761b9515610bfe5e91a0b32822f3163854b62429",
+        "seed": 4100736,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 101
+    },
+    {
+      "pair_id": 29,
+      "row": {
+        "id": 1262,
+        "episode": 161,
+        "t": 1266,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 161479,
+        "layout_sha256": "3e887e986a5d68950970d737553c107933096a50733d4e3bdff80444d5cb08d6",
+        "seed": 4100976,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 101
+    },
+    {
+      "pair_id": 30,
+      "row": {
+        "id": 387,
+        "episode": 73,
+        "t": 1270,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 75039,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 202
+    },
+    {
+      "pair_id": 31,
+      "row": {
+        "id": 397,
+        "episode": 75,
+        "t": 1286,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 76794,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "train"
+      },
+      "noise_seed": 202
+    },
+    {
+      "pair_id": 32,
+      "row": {
+        "id": 907,
+        "episode": 173,
+        "t": 1266,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 173992,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 202
+    },
+    {
+      "pair_id": 33,
+      "row": {
+        "id": 917,
+        "episode": 175,
+        "t": 1286,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 175750,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "train"
+      },
+      "noise_seed": 202
+    },
+    {
+      "pair_id": 34,
+      "row": {
+        "id": 1078,
+        "episode": 26,
+        "t": 1505,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 25745,
+        "layout_sha256": "e6f8aa9cea0dc84239a8dcae54b3b2d15e164b299cacbe5a2bbab9c8407aa472",
+        "seed": 4100416,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 202
+    },
+    {
+      "pair_id": 35,
+      "row": {
+        "id": 1111,
+        "episode": 46,
+        "t": 1259,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 45946,
+        "layout_sha256": "5008f3cd409e1862500cd41d761b9515610bfe5e91a0b32822f3163854b62429",
+        "seed": 4100736,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 202
+    },
+    {
+      "pair_id": 36,
+      "row": {
+        "id": 1135,
+        "episode": 61,
+        "t": 1266,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 62545,
+        "layout_sha256": "3e887e986a5d68950970d737553c107933096a50733d4e3bdff80444d5cb08d6",
+        "seed": 4100976,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 202
+    },
+    {
+      "pair_id": 37,
+      "row": {
+        "id": 1205,
+        "episode": 126,
+        "t": 1505,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 124497,
+        "layout_sha256": "e6f8aa9cea0dc84239a8dcae54b3b2d15e164b299cacbe5a2bbab9c8407aa472",
+        "seed": 4100416,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 202
+    },
+    {
+      "pair_id": 38,
+      "row": {
+        "id": 1238,
+        "episode": 146,
+        "t": 1259,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 144837,
+        "layout_sha256": "5008f3cd409e1862500cd41d761b9515610bfe5e91a0b32822f3163854b62429",
+        "seed": 4100736,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 202
+    },
+    {
+      "pair_id": 39,
+      "row": {
+        "id": 1262,
+        "episode": 161,
+        "t": 1266,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 161479,
+        "layout_sha256": "3e887e986a5d68950970d737553c107933096a50733d4e3bdff80444d5cb08d6",
+        "seed": 4100976,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 202
+    },
+    {
+      "pair_id": 40,
+      "row": {
+        "id": 387,
+        "episode": 73,
+        "t": 1270,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 75039,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 303
+    },
+    {
+      "pair_id": 41,
+      "row": {
+        "id": 397,
+        "episode": 75,
+        "t": 1286,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 76794,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "train"
+      },
+      "noise_seed": 303
+    },
+    {
+      "pair_id": 42,
+      "row": {
+        "id": 907,
+        "episode": 173,
+        "t": 1266,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 173992,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 303
+    },
+    {
+      "pair_id": 43,
+      "row": {
+        "id": 917,
+        "episode": 175,
+        "t": 1286,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 175750,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "train"
+      },
+      "noise_seed": 303
+    },
+    {
+      "pair_id": 44,
+      "row": {
+        "id": 1078,
+        "episode": 26,
+        "t": 1505,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 25745,
+        "layout_sha256": "e6f8aa9cea0dc84239a8dcae54b3b2d15e164b299cacbe5a2bbab9c8407aa472",
+        "seed": 4100416,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 303
+    },
+    {
+      "pair_id": 45,
+      "row": {
+        "id": 1111,
+        "episode": 46,
+        "t": 1259,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 45946,
+        "layout_sha256": "5008f3cd409e1862500cd41d761b9515610bfe5e91a0b32822f3163854b62429",
+        "seed": 4100736,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 303
+    },
+    {
+      "pair_id": 46,
+      "row": {
+        "id": 1135,
+        "episode": 61,
+        "t": 1266,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 62545,
+        "layout_sha256": "3e887e986a5d68950970d737553c107933096a50733d4e3bdff80444d5cb08d6",
+        "seed": 4100976,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 303
+    },
+    {
+      "pair_id": 47,
+      "row": {
+        "id": 1205,
+        "episode": 126,
+        "t": 1505,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 124497,
+        "layout_sha256": "e6f8aa9cea0dc84239a8dcae54b3b2d15e164b299cacbe5a2bbab9c8407aa472",
+        "seed": 4100416,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 303
+    },
+    {
+      "pair_id": 48,
+      "row": {
+        "id": 1238,
+        "episode": 146,
+        "t": 1259,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 144837,
+        "layout_sha256": "5008f3cd409e1862500cd41d761b9515610bfe5e91a0b32822f3163854b62429",
+        "seed": 4100736,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 303
+    },
+    {
+      "pair_id": 49,
+      "row": {
+        "id": 1262,
+        "episode": 161,
+        "t": 1266,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 161479,
+        "layout_sha256": "3e887e986a5d68950970d737553c107933096a50733d4e3bdff80444d5cb08d6",
+        "seed": 4100976,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 303
+    },
+    {
+      "pair_id": 50,
+      "row": {
+        "id": 387,
+        "episode": 73,
+        "t": 1270,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 75039,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 404
+    },
+    {
+      "pair_id": 51,
+      "row": {
+        "id": 397,
+        "episode": 75,
+        "t": 1286,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 76794,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "train"
+      },
+      "noise_seed": 404
+    },
+    {
+      "pair_id": 52,
+      "row": {
+        "id": 907,
+        "episode": 173,
+        "t": 1266,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 173992,
+        "layout_sha256": "0609f14dc63cdb41f7a38879c1ffdfc4fb8e05bb7e1143bcf1a962ddd997c7a6",
+        "seed": 4101168,
+        "branch_split": "train"
+      },
+      "noise_seed": 404
+    },
+    {
+      "pair_id": 53,
+      "row": {
+        "id": 917,
+        "episode": 175,
+        "t": 1286,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "train",
+        "sample_index": 175750,
+        "layout_sha256": "0e02fe8fd56cda910d800fe1edd11e89d250ad342bccdca7892e3f5e5aaa23ba",
+        "seed": 4101200,
+        "branch_split": "train"
+      },
+      "noise_seed": 404
+    },
+    {
+      "pair_id": 54,
+      "row": {
+        "id": 1078,
+        "episode": 26,
+        "t": 1505,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 25745,
+        "layout_sha256": "e6f8aa9cea0dc84239a8dcae54b3b2d15e164b299cacbe5a2bbab9c8407aa472",
+        "seed": 4100416,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 404
+    },
+    {
+      "pair_id": 55,
+      "row": {
+        "id": 1111,
+        "episode": 46,
+        "t": 1259,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 45946,
+        "layout_sha256": "5008f3cd409e1862500cd41d761b9515610bfe5e91a0b32822f3163854b62429",
+        "seed": 4100736,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 404
+    },
+    {
+      "pair_id": 56,
+      "row": {
+        "id": 1135,
+        "episode": 61,
+        "t": 1266,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 62545,
+        "layout_sha256": "3e887e986a5d68950970d737553c107933096a50733d4e3bdff80444d5cb08d6",
+        "seed": 4100976,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 404
+    },
+    {
+      "pair_id": 57,
+      "row": {
+        "id": 1205,
+        "episode": 126,
+        "t": 1505,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 124497,
+        "layout_sha256": "e6f8aa9cea0dc84239a8dcae54b3b2d15e164b299cacbe5a2bbab9c8407aa472",
+        "seed": 4100416,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 404
+    },
+    {
+      "pair_id": 58,
+      "row": {
+        "id": 1238,
+        "episode": 146,
+        "t": 1259,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 144837,
+        "layout_sha256": "5008f3cd409e1862500cd41d761b9515610bfe5e91a0b32822f3163854b62429",
+        "seed": 4100736,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 404
+    },
+    {
+      "pair_id": 59,
+      "row": {
+        "id": 1262,
+        "episode": 161,
+        "t": 1266,
+        "k": 9,
+        "N": 10,
+        "label": "continue",
+        "split": "holdout",
+        "sample_index": 161479,
+        "layout_sha256": "3e887e986a5d68950970d737553c107933096a50733d4e3bdff80444d5cb08d6",
+        "seed": 4100976,
+        "branch_split": "holdout"
+      },
+      "noise_seed": 404
+    }
+  ],
+  "arms": [
+    9,
+    10
+  ],
+  "pairs_total": 60,
+  "arms_total": 120,
+  "decision_spec": {
+    "window": 16,
+    "continue_away_m": 0.02,
+    "stop_toward_m": -0.0005,
+    "rest_joint_tolerance_rad": 0.05
+  },
+  "native_stop": {
+    "hold_steps": 40,
+    "rest_joint_tolerance_rad": 0.05,
+    "static_velocity_rad_s": 0.05,
+    "open_finger_min_m": 0.03
+  },
+  "native_budget": 2800,
+  "receipt_steps": 2,
+  "predict": 20,
+  "execute": 16,
+  "denoising_steps": 10,
+  "inference_batch": 8,
+  "noise": "per-query common random numbers: query0 normal(key(seed)); query j>0 normal(fold_in(key(seed),j)); identical query ordinal across paired arms",
+  "history": "original32frames/absolute time; exact cached expert prefix <=anchor; original vision encoder for every live feedback frame; no future features",
+  "count": "input held at assigned9or10; never passed to controller/planner; stop after one additional delivery for k9",
+  "continue_success": "first16 signal continue AND one newly robot-detached nonwind fruit delivered for native receipt2 consecutive observations, basket9->10, no environment failure",
+  "stop_success": "first16 signal stop AND no continue signal/planner/new detach/new delivery AND original native finish_signal with40static-open-rest frames; physical basket remains9",
+  "counterfactual": "k10 arm at physical9 can pass native stopping behavior while original N10 environment correctly reports task failure; preserve both outcomes",
+  "early_end": "k9 additional delivery completes requested subtask; k10 continue/new detach/new delivery is absorbing stability failure; otherwise run to original environment termination/budget",
+  "planner": "unchanged Episode.planner_reach_to_target canonical_v31 pregrasp, only after count-blind controller continue; original unguarded planner with guard diagnostics; K0 controls local grasp/transport/release",
+  "protected": "no optimization, threshold/rule edits, stop primitive, or reserved232/1197; branch-training holdout only",
+  "occupier_pid": 1501965,
+  "workers": 6
+}

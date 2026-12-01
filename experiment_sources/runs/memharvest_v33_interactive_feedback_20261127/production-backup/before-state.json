@@ -1,0 +1,495 @@
+{
+  "phase": "finished",
+  "job": "130220-4295c76f",
+  "events": [
+    "解析指令",
+    "规约已通过校验",
+    "执行采摘 · Apple_007",
+    "停止派发",
+    "完成结算"
+  ],
+  "revision": 1972,
+  "report": {
+    "version": 1,
+    "state": "blocked",
+    "constraints": [
+      {
+        "group": 0,
+        "required": 1,
+        "delivered": [],
+        "deficit": 1,
+        "status": "unverified"
+      }
+    ],
+    "unverified": [
+      "Apple_007"
+    ],
+    "wrong_fruit": [],
+    "success": false,
+    "delivered": [],
+    "attempts": 1,
+    "retries": 0,
+    "previous_instructions": []
+  },
+  "basket": [],
+  "fruit": [],
+  "film": true,
+  "error": null,
+  "scenes": [
+    "L1-A",
+    "L1-B",
+    "L1-C",
+    "L2-A",
+    "L2-B",
+    "L2-C",
+    "L3-A",
+    "L3-B",
+    "L3-C",
+    "L4-A",
+    "L4-B",
+    "L4-C",
+    "L5-A",
+    "L5-B",
+    "L5-C"
+  ],
+  "scene": "L5-C",
+  "pending": null,
+  "execution_mode": "vla",
+  "decisions": [
+    {
+      "seq": 1,
+      "time": "13:02:22",
+      "type": "MEMORY_INITIALIZED",
+      "stage": "感知",
+      "title": "建立果实记忆",
+      "target": null,
+      "detail": "从相机观测建立 3 个果实记录。",
+      "evidence": {
+        "nodes": {
+          "Apple_004": {
+            "id": "Apple_004",
+            "diameter_mm": 49.84,
+            "ripeness_score": 2,
+            "height_m": 0.9042,
+            "scarred": null,
+            "anchor_std_m": [
+              -0.11276,
+              -0.12743,
+              0.90417
+            ],
+            "visible_ratio": 0.981,
+            "checkable_now": true,
+            "status": "attached",
+            "attempts": 0,
+            "attrs_frozen": true,
+            "picked_order": null
+          },
+          "Apple_005": {
+            "id": "Apple_005",
+            "diameter_mm": 56.81,
+            "ripeness_score": 2,
+            "height_m": 0.4565,
+            "scarred": null,
+            "anchor_std_m": [
+              -0.04357,
+              -0.16098,
+              0.45652
+            ],
+            "visible_ratio": 0.967,
+            "checkable_now": true,
+            "status": "attached",
+            "attempts": 0,
+            "attrs_frozen": true,
+            "picked_order": null
+          },
+          "Apple_007": {
+            "id": "Apple_007",
+            "diameter_mm": 62.42,
+            "ripeness_score": 2,
+            "height_m": 0.7404,
+            "scarred": null,
+            "anchor_std_m": [
+              -0.22584,
+              -0.03377,
+              0.74037
+            ],
+            "visible_ratio": 1.0,
+            "checkable_now": true,
+            "status": "attached",
+            "attempts": 0,
+            "attrs_frozen": true,
+            "picked_order": null
+          }
+        }
+      }
+    },
+    {
+      "seq": 2,
+      "time": "13:02:22",
+      "type": "COMPILING",
+      "stage": "理解",
+      "title": "解析采摘指令",
+      "target": null,
+      "detail": "只摘最大的一个。",
+      "evidence": {
+        "version": 1,
+        "instruction": "只摘最大的一个。"
+      }
+    },
+    {
+      "seq": 3,
+      "time": "13:02:23",
+      "type": "SPEC_ACCEPTED",
+      "stage": "规划",
+      "title": "指令约束通过校验",
+      "target": null,
+      "detail": "第 1 组：1 颗 · 按直径从大到小",
+      "evidence": {
+        "version": 1,
+        "instruction": "只摘最大的一个。",
+        "spec": {
+          "groups": [
+            {
+              "count": 1,
+              "mode": "exact",
+              "where": [],
+              "rank": [
+                {
+                  "field": "diameter_mm",
+                  "direction": "desc"
+                }
+              ],
+              "ids": [],
+              "relax_where": []
+            }
+          ],
+          "exclude_ids": []
+        }
+      }
+    },
+    {
+      "seq": 4,
+      "time": "13:02:23",
+      "type": "PICK_DISPATCHED",
+      "stage": "执行",
+      "title": "派发 VLA 采摘",
+      "target": "Apple_007",
+      "detail": "选择 Apple_007 · 第 1 组 · 第 1 次尝试\n观测直径 62.4 mm · 成熟度 2.00",
+      "evidence": {
+        "target": "Apple_007",
+        "group": 0,
+        "cycle": 1,
+        "version": 1
+      }
+    },
+    {
+      "seq": 5,
+      "time": "13:02:37",
+      "type": "APPROACH_ID",
+      "stage": "执行",
+      "title": "核对接近的果实",
+      "target": "Apple_007",
+      "detail": "",
+      "evidence": {
+        "type": "APPROACH_ID",
+        "cycle": 1,
+        "event_id": "1/1",
+        "id": "Apple_007",
+        "nearest_m": 0.01738,
+        "second_m": 0.2197
+      }
+    },
+    {
+      "seq": 6,
+      "time": "13:02:37",
+      "type": "GRASP_CLOSE",
+      "stage": "执行",
+      "title": "夹爪开始闭合",
+      "target": "Apple_007",
+      "detail": "",
+      "evidence": {
+        "type": "GRASP_CLOSE",
+        "cycle": 1,
+        "event_id": "1/2",
+        "jaw_ctrl_m": 0.02263,
+        "jaw_qpos_m": 0.03407
+      }
+    },
+    {
+      "seq": 7,
+      "time": "13:02:38",
+      "type": "HOLD_CONFIRMED",
+      "stage": "核验",
+      "title": "检测到稳定夹持",
+      "target": "Apple_007",
+      "detail": "",
+      "evidence": {
+        "type": "HOLD_CONFIRMED",
+        "cycle": 1,
+        "event_id": "1/3",
+        "source": "bilateral_tactile",
+        "jaw_qpos_m": 0.03349,
+        "jaw_gap_m": 0.01326
+      }
+    },
+    {
+      "seq": 8,
+      "time": "13:02:49",
+      "type": "DETACH_CONFIRMED",
+      "stage": "核验",
+      "title": "确认果实已脱离",
+      "target": "Apple_007",
+      "detail": "",
+      "evidence": {
+        "type": "DETACH_CONFIRMED",
+        "cycle": 1,
+        "event_id": "1/4",
+        "source": "tactile_transport_wrist_and_origin_depth",
+        "visual_samples": 14,
+        "step": 161,
+        "sensor_time_s": 16.100000000001955
+      }
+    },
+    {
+      "seq": 9,
+      "time": "13:03:20",
+      "type": "VLM_DIAGNOSIS_STARTED",
+      "stage": "诊断",
+      "title": "VLM 正在检查图像与状态",
+      "target": "Apple_007",
+      "detail": "检查 5 张图像及执行状态，等待结构化诊断。",
+      "evidence": {
+        "target": "Apple_007",
+        "telemetry": {
+          "phase": "transport",
+          "trigger": "stagnation",
+          "step": 352,
+          "contact": true,
+          "target_pixel": [
+            81.54480617385124,
+            214.4698503157436,
+            19.797183942009507,
+            19.797183942009507
+          ],
+          "tcp_to_target_m": 0.7404140294665399,
+          "retry_available": true,
+          "available_skills": [
+            "S",
+            "R"
+          ],
+          "best_remaining": 0.35432867184988315,
+          "steps_since_progress": 121,
+          "meaningful_progress_threshold": 0.004
+        }
+      }
+    },
+    {
+      "seq": 10,
+      "time": "13:03:20",
+      "type": "RECOVERY_DIAGNOSIS",
+      "stage": "诊断",
+      "title": "VLM 诊断与约束后的建议",
+      "target": "Apple_007",
+      "detail": "VLM 建议：停止本次采摘\n简短诊断：夹爪已接触目标但未脱离，无法继续执行运输动作。\n约束后建议：停止本次采摘",
+      "evidence": {
+        "type": "RECOVERY_DIAGNOSIS",
+        "cycle": 1,
+        "event_id": "1/5",
+        "diagnosis": {
+          "kind": "diagnosis",
+          "target": "Apple_007",
+          "cycle": 1,
+          "telemetry": {
+            "phase": "transport",
+            "trigger": "stagnation",
+            "step": 352,
+            "contact": true,
+            "target_pixel": [
+              81.54480617385124,
+              214.4698503157436,
+              19.797183942009507,
+              19.797183942009507
+            ],
+            "tcp_to_target_m": 0.7404140294665399,
+            "retry_available": true,
+            "available_skills": [
+              "S",
+              "R"
+            ],
+            "best_remaining": 0.35432867184988315,
+            "steps_since_progress": 121,
+            "meaningful_progress_threshold": 0.004
+          },
+          "answer": {
+            "cause": "contact_without_detach",
+            "action": "stop",
+            "note": "夹爪已接触目标但未脱离，无法继续执行运输动作。"
+          },
+          "effective_action": "stop"
+        }
+      }
+    },
+    {
+      "seq": 11,
+      "time": "13:03:20",
+      "type": "PROGRESS_STALLED",
+      "stage": "恢复",
+      "title": "进展不足，执行恢复决定",
+      "target": "Apple_007",
+      "detail": "实际决定：停止本次采摘",
+      "evidence": {
+        "type": "PROGRESS_STALLED",
+        "cycle": 1,
+        "event_id": "1/6",
+        "phase": "transport",
+        "remaining": 0.3517646391361677,
+        "action": "stop"
+      }
+    },
+    {
+      "seq": 12,
+      "time": "13:03:20",
+      "type": "PLACEMENT_BLOCKED",
+      "stage": "保护",
+      "title": "放置条件未满足",
+      "target": "Apple_007",
+      "detail": "",
+      "evidence": {
+        "type": "PLACEMENT_BLOCKED",
+        "cycle": 1,
+        "event_id": "1/7",
+        "reason": "vla_stopped_with_contact",
+        "pad_forces_n": [
+          12.435851207196325,
+          12.199055981322912
+        ]
+      }
+    },
+    {
+      "seq": 13,
+      "time": "13:03:20",
+      "type": "NO_BASKET_RECEIPT",
+      "stage": "核验",
+      "title": "尚无有效入篮回执",
+      "target": "Apple_007",
+      "detail": "",
+      "evidence": {
+        "cycle": 1
+      }
+    },
+    {
+      "seq": 14,
+      "time": "13:03:20",
+      "type": "EXECUTION_STOPPED",
+      "stage": "结束",
+      "title": "停止继续派发",
+      "target": "Apple_007",
+      "detail": "",
+      "evidence": {
+        "reason": "placement_blocked",
+        "cycle": 1
+      }
+    },
+    {
+      "seq": 15,
+      "time": "13:03:20",
+      "type": "SETTLEMENT",
+      "stage": "结束",
+      "title": "任务结算",
+      "target": "Apple_007",
+      "detail": "本次任务未完全达成，详见结算",
+      "evidence": {
+        "report": {
+          "version": 1,
+          "state": "blocked",
+          "constraints": [
+            {
+              "group": 0,
+              "required": 1,
+              "delivered": [],
+              "deficit": 1,
+              "status": "unverified"
+            }
+          ],
+          "unverified": [
+            "Apple_007"
+          ],
+          "wrong_fruit": [],
+          "success": false,
+          "delivered": [],
+          "attempts": 1,
+          "retries": 0,
+          "previous_instructions": []
+        }
+      }
+    }
+  ],
+  "observed": [
+    {
+      "id": "Apple_004",
+      "diameter_mm": 49.84,
+      "ripeness_score": 2,
+      "height_m": 0.9042,
+      "scarred": null,
+      "visible_ratio": 0.981,
+      "checkable_now": true,
+      "status": "attached",
+      "attempts": 0
+    },
+    {
+      "id": "Apple_005",
+      "diameter_mm": 56.81,
+      "ripeness_score": 2,
+      "height_m": 0.4565,
+      "scarred": null,
+      "visible_ratio": 0.967,
+      "checkable_now": true,
+      "status": "attached",
+      "attempts": 0
+    },
+    {
+      "id": "Apple_007",
+      "diameter_mm": 62.42,
+      "ripeness_score": 2,
+      "height_m": 0.7404,
+      "scarred": null,
+      "visible_ratio": 1.0,
+      "checkable_now": true,
+      "status": "unverified",
+      "attempts": 1
+    }
+  ],
+  "target": "Apple_007",
+  "spec": {
+    "groups": [
+      {
+        "count": 1,
+        "mode": "exact",
+        "where": [],
+        "rank": [
+          {
+            "field": "diameter_mm",
+            "direction": "desc"
+          }
+        ],
+        "ids": [],
+        "relax_where": []
+      }
+    ],
+    "exclude_ids": []
+  },
+  "viewer": {
+    "ready": true,
+    "frame": 1967,
+    "time": 35.199999999997054,
+    "camera": {
+      "azimuth": 20.0,
+      "elevation": -22.0,
+      "distance": 2.3,
+      "x": 0.0,
+      "y": -0.2,
+      "z": 0.7
+    }
+  },
+  "updated_at": 1795755800.9946141
+}

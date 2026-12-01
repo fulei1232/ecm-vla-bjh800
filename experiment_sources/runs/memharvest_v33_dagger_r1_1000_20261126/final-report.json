@@ -1,0 +1,208 @@
+{
+  "status": "COMPLETED",
+  "verified_at_utc": "2026-11-26T04:19:11.879225+00:00",
+  "root": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_dagger_r1_1000_20261126",
+  "prepared": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_dagger_r1_1000_20261126/prepared",
+  "episodes": {
+    "S": 1000,
+    "R": 0
+  },
+  "pilot_preserved": 50,
+  "new_episodes": 950,
+  "frames": {
+    "S": 202487,
+    "R": 0
+  },
+  "distance_bin_counts": {
+    "20-50": 350,
+    "50-100": 450,
+    "100-150": 200
+  },
+  "unique_target_positions": 1000,
+  "new_position_min_separation_mm": 6.015263031436984,
+  "heldout_min_distance_mm": 20.697615850523267,
+  "diameter_mm_counts": {
+    "50": 258,
+    "58": 266,
+    "62": 238,
+    "54": 238
+  },
+  "ripeness_counts": {
+    "半熟": 375,
+    "青": 319,
+    "熟红": 306
+  },
+  "scenes": {
+    "L1-A": 144,
+    "L3-B": 130,
+    "L5-A": 115,
+    "L5-B": 95,
+    "L5-C": 81,
+    "L1-C": 128,
+    "L2-B": 78,
+    "L1-B": 150,
+    "L3-C": 20,
+    "L3-A": 14,
+    "L2-C": 4,
+    "L2-A": 16,
+    "L4-A": 15,
+    "L4-C": 10
+  },
+  "targets": {
+    "Apple_001": 120,
+    "Apple_003": 133,
+    "Apple_002": 150,
+    "Apple_004": 150,
+    "Apple_008": 84,
+    "Apple_005": 150,
+    "Apple_007": 150,
+    "Apple_010": 63
+  },
+  "uncovered_scene_templates": [
+    "L4-B"
+  ],
+  "uncovered_target_categories": [
+    "Apple_015"
+  ],
+  "initial_arm_jitter_episodes": 950,
+  "interventions": {
+    "budget": 497,
+    "stalled_short_or_offset": 453,
+    "off_target_closing": 50
+  },
+  "camera_fields": [
+    "environment_rgb",
+    "environment_depth_z_m",
+    "wrist_rgb"
+  ],
+  "camera_full_validation_passed": true,
+  "motion_audit": {
+    "episodes": 1000,
+    "passed": true
+  },
+  "max_post_open_descent_mm": 5.950867921361014,
+  "worker_exits": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "error_markers": 0,
+  "rejected": 5312,
+  "rejection_categories": {
+    "non-target fruit remains visible after SAM isolation": 1573,
+    "expert approach IK or hard collision": 2754,
+    "target not detected by SAM": 796,
+    "no collision-free connection from learner state": 11,
+    "expert completion rejected": 26,
+    "target invisible or erased by isolation": 36,
+    "expert approach path collision": 38,
+    "learner detached a fruit before intervention": 50,
+    "expert did not detach only the intended fruit": 5,
+    "learner is in hard contact at intervention": 8,
+    "No collision-free basket descent for Apple_003": 8,
+    "No collision-free basket descent for Apple_004": 3,
+    "No collision-free basket descent for Apple_007": 2,
+    "No collision-free basket descent for Apple_005": 2
+  },
+  "surplus_episodes": 61,
+  "accepted_raw_bytes": 232089009971,
+  "temporary_policy_server_stopped": true,
+  "learner_checkpoint": 20000,
+  "new_training_started": false,
+  "example": {
+    "episode": "D02293",
+    "shift_mm": 145.03920632248673,
+    "remote_video": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_dagger_r1_1000_20261126/D02293-dagger.mp4"
+  },
+  "protocol": {
+    "round": 1,
+    "method": "intervention DAgger",
+    "accepted_goal": 1000,
+    "learner_checkpoint": 20000,
+    "gripper": "cradle",
+    "old_test_exclusion_m": 0.02,
+    "learner": "real SAM dynamic anchors; S policy; 4 actions/chunk; alpha=.5; 10 Hz",
+    "intervention": "stall, off-target closing, or 5/8/12/18 s budget; live continuous handoff",
+    "expert": "simulation-truth IK plus existing physical pick and low-placement controller",
+    "labels": "expert continuation only; no learner prefix actions; 10 Hz absolute joint targets plus jaw",
+    "acceptance": "only intended fruit detached, floor-supported low placement, open and back at rest, no hard collisions",
+    "training_started": false,
+    "evaluation_points_are_not_training_data": true,
+    "isolation_qa": "target >=40 visible pixels, <=10% erased; reject non-target with >=40 unmasked pixels and >10% unmasked; simulator truth only for QA",
+    "pilot_preserved": 50,
+    "distance_bin_quotas": {
+      "20-50": 350,
+      "50-100": 450,
+      "100-150": 200
+    },
+    "max_per_scene": 120,
+    "max_per_target": 150,
+    "candidate_count": 12650,
+    "target_diameter_mm": [
+      50,
+      54,
+      58,
+      62
+    ],
+    "target_colors": [
+      "青",
+      "半熟",
+      "熟红"
+    ],
+    "initial_arm_jitter_rad": 0.025,
+    "min_new_candidate_position_separation_m": 0.006,
+    "directions": "full 3D with frontal preference; physics/perception QA before acceptance",
+    "workers": 24,
+    "policy_gpus": [
+      0,
+      6
+    ],
+    "render_gpu": 5,
+    "large_max_per_scene": 150,
+    "large_scene_cap_reason": "Preserve the 200 large-displacement examples while allowing new large poses in otherwise full scene templates; target-category cap remains 150.",
+    "candidate_extension": {
+      "count": 600,
+      "seed": 202611261001,
+      "reason": "Fill remaining large-displacement quota with new positions",
+      "accepted_before": 991
+    }
+  },
+  "checks": [
+    "All raw camera ZIP CRCs, shapes, finite values and timestamps checked",
+    "Prepared actions match raw expert actions; wrist images match raw camera data",
+    "Expert starts from actual learner handoff state without reset",
+    "Independent saved-state audit confirms intended fruit only, basket placement and open home",
+    "Spatial quotas, independent held-out separation and unique positions reconciled"
+  ],
+  "limitations": [
+    "one intervention aggregation round; no retraining yet",
+    "accepted expert continuations only; failures retained separately",
+    "supplemental S dataset; mix with original S/R dataset for training",
+    "Collection accepts successful expert continuations; this is not a VLA success-rate evaluation",
+    "Nominal simulated fruit diameters do not establish real-camera diameter accuracy",
+    "Only scene and target categories listed here yielded accepted data",
+    "Offline teacher uses geometry and planning; learner execution uses RGB and joint/gripper state",
+    "Interventions occur before fruit detachment; transport/drop-recovery starts are not covered"
+  ]
+}

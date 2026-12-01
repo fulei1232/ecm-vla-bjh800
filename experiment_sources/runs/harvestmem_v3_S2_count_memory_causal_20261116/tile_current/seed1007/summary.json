@@ -1,0 +1,12 @@
+{
+  "mode": "tile_current",
+  "seed": 1007,
+  "outcome": "fail",
+  "reason": "finish_signal",
+  "steps": 309,
+  "n_in_basket": 1,
+  "wall_s": 28.2,
+  "max_finish_streak": 40,
+  "first_basket_step": 221,
+  "second_basket_step": null
+}

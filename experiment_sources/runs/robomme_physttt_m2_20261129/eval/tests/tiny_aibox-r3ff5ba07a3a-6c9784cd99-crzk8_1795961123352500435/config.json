@@ -1,0 +1,17 @@
+{
+  "model": {
+    "action_dim": 32,
+    "action_horizon": 20,
+    "max_token_len": 200,
+    "dtype": "float32",
+    "paligemma_variant": "dummy",
+    "action_expert_variant": "dummy",
+    "pi05": true,
+    "discrete_state_input": false,
+    "disable_vis_gate": false,
+    "mode": "seq",
+    "lambda_vis": 0.05
+  },
+  "run": "cpu_test",
+  "source_sha256": {}
+}

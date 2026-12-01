@@ -1,0 +1,793 @@
+{
+  "schema": "fruit-failure-modes-v2",
+  "generated_utc": "2026-11-02T22:27:15.694730+00:00",
+  "input": {
+    "root": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0",
+    "pattern": "ep{e}",
+    "episodes": "200-219",
+    "seeds": null
+  },
+  "definitions": {
+    "q7_center": -1.5764960646629333,
+    "wrist_limit": 6.28,
+    "wrist_deviation": 3,
+    "motion_threshold": 0.005,
+    "freeze_after_step": 60,
+    "freeze_strictly_over": 200,
+    "start_idle_index": "one-based control_step of first moving action; no motion = null",
+    "context": "post-action snapshot at max(0,onset_control_step-32); gripper from command",
+    "leave_home_step": "first control step with TCP >0.05m from frame0; null and never-left count if absent",
+    "post_release_resume_steps": "per basket-entry transition, first subsequent TCP >0.05m from entry position; simultaneous fruit entries one event, re-entries included, unresumed entries right-censored",
+    "legacy_proposed_action": "falls back to executed action",
+    "open_before_first_detach": "fourth residual class; includes open after detached loss",
+    "missing_metric": "null; excluded only from its own metric denominator"
+  },
+  "script_sha256": "db1c7d1d376f1b5d8a70c76508ad11fdea5db5a6300f9bfd5a6aba7a65c05351",
+  "missing_expected_episodes": [],
+  "all": {
+    "episodes": 40,
+    "success": {
+      "numerator": 16,
+      "denominator": 40,
+      "fraction": 0.4
+    },
+    "fail": {
+      "numerator": 11,
+      "denominator": 40,
+      "fraction": 0.275
+    },
+    "timeout": {
+      "numerator": 13,
+      "denominator": 40,
+      "fraction": 0.325
+    },
+    "engineering_error": {
+      "numerator": 40,
+      "denominator": 40,
+      "fraction": 1.0
+    },
+    "first_target_in_basket": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "never_detached": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "near_miss": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "wrist_over_limit": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "wrist_deviation_executed": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "wrist_deviation_proposed": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "freeze_200": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "count_exact": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "correct_in_basket": {
+      "total_fruits": 0,
+      "episodes_with_data": 0
+    },
+    "wrong_in_basket": {
+      "total_fruits": 0,
+      "episodes_with_data": 0
+    },
+    "freeze_200_basket_unsuccessful": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "start_idle": {
+      "median": null,
+      "observed": 0,
+      "right_censored": 0
+    },
+    "leave_home_step": {
+      "median": null,
+      "observed": 0,
+      "episodes_with_data": 0,
+      "never_left_home": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "median_convention": "observed crossings only; never-left episodes counted separately"
+    },
+    "post_release_resume_steps": {
+      "median": null,
+      "events": 0,
+      "observed_resumptions": 0,
+      "unresumed_at_end": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "episodes_with_entries": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "median_convention": "observed resumptions only; right-censored events counted separately"
+    },
+    "deviation_onset_context": {
+      "carrying_fruit": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "closed_empty": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "open_after_basket": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "open_before_first_detach": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      }
+    },
+    "guard_clip_rate": {
+      "any_joint": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "per_joint": [
+        {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        }
+      ]
+    }
+  },
+  "by_task": {
+    "FruitCount": {
+      "episodes": 20,
+      "success": {
+        "numerator": 14,
+        "denominator": 20,
+        "fraction": 0.7
+      },
+      "fail": {
+        "numerator": 4,
+        "denominator": 20,
+        "fraction": 0.2
+      },
+      "timeout": {
+        "numerator": 2,
+        "denominator": 20,
+        "fraction": 0.1
+      },
+      "engineering_error": {
+        "numerator": 20,
+        "denominator": 20,
+        "fraction": 1.0
+      },
+      "first_target_in_basket": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "never_detached": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "near_miss": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "wrist_over_limit": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "wrist_deviation_executed": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "wrist_deviation_proposed": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "freeze_200": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "count_exact": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "correct_in_basket": {
+        "total_fruits": 0,
+        "episodes_with_data": 0
+      },
+      "wrong_in_basket": {
+        "total_fruits": 0,
+        "episodes_with_data": 0
+      },
+      "freeze_200_basket_unsuccessful": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "start_idle": {
+        "median": null,
+        "observed": 0,
+        "right_censored": 0
+      },
+      "leave_home_step": {
+        "median": null,
+        "observed": 0,
+        "episodes_with_data": 0,
+        "never_left_home": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "median_convention": "observed crossings only; never-left episodes counted separately"
+      },
+      "post_release_resume_steps": {
+        "median": null,
+        "events": 0,
+        "observed_resumptions": 0,
+        "unresumed_at_end": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "episodes_with_entries": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "median_convention": "observed resumptions only; right-censored events counted separately"
+      },
+      "deviation_onset_context": {
+        "carrying_fruit": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "closed_empty": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "open_after_basket": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "open_before_first_detach": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        }
+      },
+      "guard_clip_rate": {
+        "any_joint": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "per_joint": [
+          {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          },
+          {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          },
+          {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          },
+          {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          },
+          {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          },
+          {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          },
+          {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          }
+        ]
+      }
+    },
+    "FruitOccludedRipe": {
+      "episodes": 20,
+      "success": {
+        "numerator": 2,
+        "denominator": 20,
+        "fraction": 0.1
+      },
+      "fail": {
+        "numerator": 7,
+        "denominator": 20,
+        "fraction": 0.35
+      },
+      "timeout": {
+        "numerator": 11,
+        "denominator": 20,
+        "fraction": 0.55
+      },
+      "engineering_error": {
+        "numerator": 20,
+        "denominator": 20,
+        "fraction": 1.0
+      },
+      "first_target_in_basket": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "never_detached": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "near_miss": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "wrist_over_limit": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "wrist_deviation_executed": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "wrist_deviation_proposed": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "freeze_200": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "count_exact": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "correct_in_basket": {
+        "total_fruits": 0,
+        "episodes_with_data": 0
+      },
+      "wrong_in_basket": {
+        "total_fruits": 0,
+        "episodes_with_data": 0
+      },
+      "freeze_200_basket_unsuccessful": {
+        "numerator": 0,
+        "denominator": 0,
+        "fraction": null
+      },
+      "start_idle": {
+        "median": null,
+        "observed": 0,
+        "right_censored": 0
+      },
+      "leave_home_step": {
+        "median": null,
+        "observed": 0,
+        "episodes_with_data": 0,
+        "never_left_home": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "median_convention": "observed crossings only; never-left episodes counted separately"
+      },
+      "post_release_resume_steps": {
+        "median": null,
+        "events": 0,
+        "observed_resumptions": 0,
+        "unresumed_at_end": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "episodes_with_entries": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "median_convention": "observed resumptions only; right-censored events counted separately"
+      },
+      "deviation_onset_context": {
+        "carrying_fruit": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "closed_empty": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "open_after_basket": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "open_before_first_detach": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        }
+      },
+      "guard_clip_rate": {
+        "any_joint": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "per_joint": [
+          {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          },
+          {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          },
+          {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          },
+          {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          },
+          {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          },
+          {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          },
+          {
+            "numerator": 0,
+            "denominator": 0,
+            "fraction": null
+          }
+        ]
+      }
+    }
+  },
+  "failed_runs": [
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitCount/ep200",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitCount/ep201",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitCount/ep202",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitCount/ep203",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitCount/ep204",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitCount/ep205",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitCount/ep206",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitCount/ep207",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitCount/ep208",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitCount/ep209",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitCount/ep210",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitCount/ep211",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitCount/ep212",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitCount/ep213",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitCount/ep214",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitCount/ep215",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitCount/ep216",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitCount/ep217",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitCount/ep218",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitCount/ep219",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitOccludedRipe/ep200",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitOccludedRipe/ep201",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitOccludedRipe/ep202",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitOccludedRipe/ep203",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitOccludedRipe/ep204",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitOccludedRipe/ep205",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitOccludedRipe/ep206",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitOccludedRipe/ep207",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitOccludedRipe/ep208",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitOccludedRipe/ep209",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitOccludedRipe/ep210",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitOccludedRipe/ep211",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitOccludedRipe/ep212",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitOccludedRipe/ep213",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitOccludedRipe/ep214",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitOccludedRipe/ep215",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitOccludedRipe/ep216",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitOccludedRipe/ep217",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitOccludedRipe/ep218",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    },
+    {
+      "directory": "/media/fulei/fuleivla/ecm_vla/results/fruit_k0v2_gate_20261102/dev/A0/FruitOccludedRipe/ep219",
+      "errors": [
+        "ValueError: raw frame control steps disagree with actions"
+      ]
+    }
+  ]
+}

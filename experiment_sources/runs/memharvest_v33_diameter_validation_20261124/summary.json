@@ -1,0 +1,586 @@
+{
+  "stage": "I0",
+  "scenes": 400,
+  "frames": 800,
+  "resolution": [
+    [
+      640,
+      480
+    ]
+  ],
+  "seed_start": 5220000,
+  "seed_end": 5220399,
+  "mode": "MuJoCo rest and approach snapshots",
+  "gpu": "NVIDIA L20",
+  "primary_radius_padding_mm": 0,
+  "approach_frames_arm_over_fruit": 397,
+  "approach_frames_target_fully_occluded": 48,
+  "expected_anchors": 1497,
+  "assigned_present_anchors": 1417,
+  "assigned_absent_anchors": 0,
+  "center_p95_mm": 2.9129818947448483,
+  "diameter_scale": 1.043,
+  "diameter_observations": 1417,
+  "baseline_diameter_p95_mm": 4.5375596279872115,
+  "diameter_p95_mm": 3.0161716430889784,
+  "metrics": {
+    "0": {
+      "all": {
+        "distractor_retained": {
+          "bad_pixels": 3593,
+          "eligible_pixels": 1903534,
+          "ratio": 0.0018875418038238351,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "target_painted": {
+          "bad_pixels": 1045,
+          "eligible_pixels": 618966,
+          "ratio": 0.001688299518875027,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "arm_painted": {
+          "bad_pixels": 208,
+          "eligible_pixels": 47647276,
+          "ratio": 4.365412201108831e-06,
+          "limit": 0.01,
+          "pass_threshold": true
+        }
+      },
+      "approach": {
+        "distractor_retained": {
+          "bad_pixels": 1404,
+          "eligible_pixels": 849560,
+          "ratio": 0.0016526201798578088,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "target_painted": {
+          "bad_pixels": 477,
+          "eligible_pixels": 233900,
+          "ratio": 0.0020393330483112443,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "arm_painted": {
+          "bad_pixels": 208,
+          "eligible_pixels": 27760876,
+          "ratio": 7.492558952390407e-06,
+          "limit": 0.01,
+          "pass_threshold": true
+        }
+      },
+      "approach-arm-over-fruit": {
+        "distractor_retained": {
+          "bad_pixels": 1399,
+          "eligible_pixels": 843535,
+          "ratio": 0.0016584966835993765,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "target_painted": {
+          "bad_pixels": 477,
+          "eligible_pixels": 230863,
+          "ratio": 0.0020661604501370943,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "arm_painted": {
+          "bad_pixels": 208,
+          "eligible_pixels": 27557901,
+          "ratio": 7.547744655879271e-06,
+          "limit": 0.01,
+          "pass_threshold": true
+        }
+      },
+      "approach-dim": {
+        "distractor_retained": {
+          "bad_pixels": 39,
+          "eligible_pixels": 69017,
+          "ratio": 0.000565078169146732,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "target_painted": {
+          "bad_pixels": 0,
+          "eligible_pixels": 18300,
+          "ratio": 0.0,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "arm_painted": {
+          "bad_pixels": 0,
+          "eligible_pixels": 2051706,
+          "ratio": 0.0,
+          "limit": 0.01,
+          "pass_threshold": true
+        }
+      },
+      "approach-gray": {
+        "distractor_retained": {
+          "bad_pixels": 235,
+          "eligible_pixels": 106143,
+          "ratio": 0.0022139943284060185,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "target_painted": {
+          "bad_pixels": 10,
+          "eligible_pixels": 30534,
+          "ratio": 0.00032750376629331237,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "arm_painted": {
+          "bad_pixels": 5,
+          "eligible_pixels": 3552992,
+          "ratio": 1.4072646378038565e-06,
+          "limit": 0.01,
+          "pass_threshold": true
+        }
+      },
+      "approach-normal": {
+        "distractor_retained": {
+          "bad_pixels": 1130,
+          "eligible_pixels": 674400,
+          "ratio": 0.0016755634638196916,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "target_painted": {
+          "bad_pixels": 467,
+          "eligible_pixels": 185066,
+          "ratio": 0.0025234240757351432,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "arm_painted": {
+          "bad_pixels": 203,
+          "eligible_pixels": 22156178,
+          "ratio": 9.162230056104442e-06,
+          "limit": 0.01,
+          "pass_threshold": true
+        }
+      },
+      "layout-1": {
+        "distractor_retained": {
+          "bad_pixels": 1136,
+          "eligible_pixels": 509574,
+          "ratio": 0.0022293131125214393,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "target_painted": {
+          "bad_pixels": 0,
+          "eligible_pixels": 147257,
+          "ratio": 0.0,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "arm_painted": {
+          "bad_pixels": 0,
+          "eligible_pixels": 9863016,
+          "ratio": 0.0,
+          "limit": 0.01,
+          "pass_threshold": true
+        }
+      },
+      "layout-2": {
+        "distractor_retained": {
+          "bad_pixels": 411,
+          "eligible_pixels": 322530,
+          "ratio": 0.0012743000651102222,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "target_painted": {
+          "bad_pixels": 0,
+          "eligible_pixels": 115298,
+          "ratio": 0.0,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "arm_painted": {
+          "bad_pixels": 0,
+          "eligible_pixels": 9584727,
+          "ratio": 0.0,
+          "limit": 0.01,
+          "pass_threshold": true
+        }
+      },
+      "layout-3": {
+        "distractor_retained": {
+          "bad_pixels": 821,
+          "eligible_pixels": 393662,
+          "ratio": 0.0020855454679395012,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "target_painted": {
+          "bad_pixels": 0,
+          "eligible_pixels": 102790,
+          "ratio": 0.0,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "arm_painted": {
+          "bad_pixels": 0,
+          "eligible_pixels": 9088409,
+          "ratio": 0.0,
+          "limit": 0.01,
+          "pass_threshold": true
+        }
+      },
+      "layout-4": {
+        "distractor_retained": {
+          "bad_pixels": 428,
+          "eligible_pixels": 353737,
+          "ratio": 0.0012099384571023105,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "target_painted": {
+          "bad_pixels": 1045,
+          "eligible_pixels": 118811,
+          "ratio": 0.008795481899824091,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "arm_painted": {
+          "bad_pixels": 208,
+          "eligible_pixels": 9402959,
+          "ratio": 2.2120696261676777e-05,
+          "limit": 0.01,
+          "pass_threshold": true
+        }
+      },
+      "layout-5": {
+        "distractor_retained": {
+          "bad_pixels": 797,
+          "eligible_pixels": 324031,
+          "ratio": 0.0024596412071684498,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "target_painted": {
+          "bad_pixels": 0,
+          "eligible_pixels": 134810,
+          "ratio": 0.0,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "arm_painted": {
+          "bad_pixels": 0,
+          "eligible_pixels": 9708165,
+          "ratio": 0.0,
+          "limit": 0.01,
+          "pass_threshold": true
+        }
+      },
+      "rest": {
+        "distractor_retained": {
+          "bad_pixels": 2189,
+          "eligible_pixels": 1053974,
+          "ratio": 0.0020769013277367374,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "target_painted": {
+          "bad_pixels": 568,
+          "eligible_pixels": 385066,
+          "ratio": 0.0014750718058722401,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "arm_painted": {
+          "bad_pixels": 0,
+          "eligible_pixels": 19886400,
+          "ratio": 0.0,
+          "limit": 0.01,
+          "pass_threshold": true
+        }
+      }
+    },
+    "4": {
+      "all": {
+        "distractor_retained": {
+          "bad_pixels": 160,
+          "eligible_pixels": 1903534,
+          "ratio": 8.405418553070237e-05,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "target_painted": {
+          "bad_pixels": 1257,
+          "eligible_pixels": 618966,
+          "ratio": 0.0020308062155271855,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "arm_painted": {
+          "bad_pixels": 223,
+          "eligible_pixels": 47647276,
+          "ratio": 4.680225580996487e-06,
+          "limit": 0.01,
+          "pass_threshold": true
+        }
+      },
+      "approach": {
+        "distractor_retained": {
+          "bad_pixels": 56,
+          "eligible_pixels": 849560,
+          "ratio": 6.591647441028297e-05,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "target_painted": {
+          "bad_pixels": 579,
+          "eligible_pixels": 233900,
+          "ratio": 0.0024754168448054724,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "arm_painted": {
+          "bad_pixels": 223,
+          "eligible_pixels": 27760876,
+          "ratio": 8.032887722995486e-06,
+          "limit": 0.01,
+          "pass_threshold": true
+        }
+      },
+      "approach-arm-over-fruit": {
+        "distractor_retained": {
+          "bad_pixels": 56,
+          "eligible_pixels": 843535,
+          "ratio": 6.638728683457118e-05,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "target_painted": {
+          "bad_pixels": 579,
+          "eligible_pixels": 230863,
+          "ratio": 0.002507980923751316,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "arm_painted": {
+          "bad_pixels": 223,
+          "eligible_pixels": 27557901,
+          "ratio": 8.092053164716719e-06,
+          "limit": 0.01,
+          "pass_threshold": true
+        }
+      },
+      "approach-dim": {
+        "distractor_retained": {
+          "bad_pixels": 0,
+          "eligible_pixels": 69017,
+          "ratio": 0.0,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "target_painted": {
+          "bad_pixels": 0,
+          "eligible_pixels": 18300,
+          "ratio": 0.0,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "arm_painted": {
+          "bad_pixels": 0,
+          "eligible_pixels": 2051706,
+          "ratio": 0.0,
+          "limit": 0.01,
+          "pass_threshold": true
+        }
+      },
+      "approach-gray": {
+        "distractor_retained": {
+          "bad_pixels": 20,
+          "eligible_pixels": 106143,
+          "ratio": 0.0001884250492260441,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "target_painted": {
+          "bad_pixels": 17,
+          "eligible_pixels": 30534,
+          "ratio": 0.000556756402698631,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "arm_painted": {
+          "bad_pixels": 8,
+          "eligible_pixels": 3552992,
+          "ratio": 2.2516234204861707e-06,
+          "limit": 0.01,
+          "pass_threshold": true
+        }
+      },
+      "approach-normal": {
+        "distractor_retained": {
+          "bad_pixels": 36,
+          "eligible_pixels": 674400,
+          "ratio": 5.338078291814947e-05,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "target_painted": {
+          "bad_pixels": 562,
+          "eligible_pixels": 185066,
+          "ratio": 0.0030367544551673457,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "arm_painted": {
+          "bad_pixels": 215,
+          "eligible_pixels": 22156178,
+          "ratio": 9.703839714593375e-06,
+          "limit": 0.01,
+          "pass_threshold": true
+        }
+      },
+      "layout-1": {
+        "distractor_retained": {
+          "bad_pixels": 85,
+          "eligible_pixels": 509574,
+          "ratio": 0.00016680599873619925,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "target_painted": {
+          "bad_pixels": 0,
+          "eligible_pixels": 147257,
+          "ratio": 0.0,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "arm_painted": {
+          "bad_pixels": 0,
+          "eligible_pixels": 9863016,
+          "ratio": 0.0,
+          "limit": 0.01,
+          "pass_threshold": true
+        }
+      },
+      "layout-2": {
+        "distractor_retained": {
+          "bad_pixels": 0,
+          "eligible_pixels": 322530,
+          "ratio": 0.0,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "target_painted": {
+          "bad_pixels": 0,
+          "eligible_pixels": 115298,
+          "ratio": 0.0,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "arm_painted": {
+          "bad_pixels": 0,
+          "eligible_pixels": 9584727,
+          "ratio": 0.0,
+          "limit": 0.01,
+          "pass_threshold": true
+        }
+      },
+      "layout-3": {
+        "distractor_retained": {
+          "bad_pixels": 32,
+          "eligible_pixels": 393662,
+          "ratio": 8.128800849459688e-05,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "target_painted": {
+          "bad_pixels": 0,
+          "eligible_pixels": 102790,
+          "ratio": 0.0,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "arm_painted": {
+          "bad_pixels": 0,
+          "eligible_pixels": 9088409,
+          "ratio": 0.0,
+          "limit": 0.01,
+          "pass_threshold": true
+        }
+      },
+      "layout-4": {
+        "distractor_retained": {
+          "bad_pixels": 5,
+          "eligible_pixels": 353737,
+          "ratio": 1.413479505960643e-05,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "target_painted": {
+          "bad_pixels": 1257,
+          "eligible_pixels": 118811,
+          "ratio": 0.01057982846706113,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "arm_painted": {
+          "bad_pixels": 223,
+          "eligible_pixels": 9402959,
+          "ratio": 2.3715938780547696e-05,
+          "limit": 0.01,
+          "pass_threshold": true
+        }
+      },
+      "layout-5": {
+        "distractor_retained": {
+          "bad_pixels": 38,
+          "eligible_pixels": 324031,
+          "ratio": 0.00011727273007829498,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "target_painted": {
+          "bad_pixels": 0,
+          "eligible_pixels": 134810,
+          "ratio": 0.0,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "arm_painted": {
+          "bad_pixels": 0,
+          "eligible_pixels": 9708165,
+          "ratio": 0.0,
+          "limit": 0.01,
+          "pass_threshold": true
+        }
+      },
+      "rest": {
+        "distractor_retained": {
+          "bad_pixels": 104,
+          "eligible_pixels": 1053974,
+          "ratio": 9.867416084267734e-05,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "target_painted": {
+          "bad_pixels": 678,
+          "eligible_pixels": 385066,
+          "ratio": 0.0017607371203897514,
+          "limit": 0.02,
+          "pass_threshold": true
+        },
+        "arm_painted": {
+          "bad_pixels": 0,
+          "eligible_pixels": 19886400,
+          "ratio": 0.0,
+          "limit": 0.01,
+          "pass_threshold": true
+        }
+      }
+    }
+  },
+  "primary_pass": true,
+  "evaluation_seconds": 71.07271489501
+}

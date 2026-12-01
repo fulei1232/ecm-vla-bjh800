@@ -1,0 +1,5901 @@
+{
+  "status": "COMPLETED",
+  "pure_vla": true,
+  "checkpoint": 20000,
+  "depth_noise_mm": 0.0,
+  "baseline": {
+    "n": 18,
+    "strict_success": 2,
+    "first_attempt_success": 1,
+    "saved_by_retry": 1,
+    "target_detached": 3,
+    "target_in_basket": 2,
+    "wrong_pick": 0,
+    "collateral_detachment": 1,
+    "returned_open": 16,
+    "false_success_reports": 0,
+    "attempts": 28,
+    "S_steps": 16387,
+    "R_steps": 1504,
+    "vlm_diagnoses": 0,
+    "refreshes": 0,
+    "detach_confirmations": 0,
+    "stagnation_events": 0,
+    "by_shift": {
+      "50": {
+        "n": 9,
+        "success": 1
+      },
+      "100": {
+        "n": 9,
+        "success": 1
+      }
+    }
+  },
+  "candidate": {
+    "n": 18,
+    "strict_success": 6,
+    "first_attempt_success": 6,
+    "saved_by_retry": 0,
+    "target_detached": 6,
+    "target_in_basket": 6,
+    "wrong_pick": 0,
+    "collateral_detachment": 0,
+    "returned_open": 9,
+    "false_success_reports": 0,
+    "attempts": 15,
+    "S_steps": 9000,
+    "R_steps": 0,
+    "vlm_diagnoses": 0,
+    "refreshes": 0,
+    "detach_confirmations": 0,
+    "stagnation_events": 0,
+    "by_shift": {
+      "50": {
+        "n": 9,
+        "success": 2
+      },
+      "100": {
+        "n": 9,
+        "success": 4
+      }
+    }
+  },
+  "paired": [
+    {
+      "id": "Apple_001-050mm",
+      "baseline_success": false,
+      "candidate_success": true,
+      "initial_inputs_identical": true,
+      "baseline_depth_noise_mm": 0.0,
+      "depth_noise_mm": 0.0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150
+    },
+    {
+      "id": "Apple_001-100mm",
+      "baseline_success": false,
+      "candidate_success": true,
+      "initial_inputs_identical": true,
+      "baseline_depth_noise_mm": 0.0,
+      "depth_noise_mm": 0.0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150
+    },
+    {
+      "id": "Apple_002-050mm",
+      "baseline_success": false,
+      "candidate_success": false,
+      "initial_inputs_identical": true,
+      "baseline_depth_noise_mm": 0.0,
+      "depth_noise_mm": 0.0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150
+    },
+    {
+      "id": "Apple_002-100mm",
+      "baseline_success": false,
+      "candidate_success": false,
+      "initial_inputs_identical": true,
+      "baseline_depth_noise_mm": 0.0,
+      "depth_noise_mm": 0.0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150
+    },
+    {
+      "id": "Apple_003-050mm",
+      "baseline_success": false,
+      "candidate_success": false,
+      "initial_inputs_identical": true,
+      "baseline_depth_noise_mm": 0.0,
+      "depth_noise_mm": 0.0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150
+    },
+    {
+      "id": "Apple_003-100mm",
+      "baseline_success": false,
+      "candidate_success": false,
+      "initial_inputs_identical": true,
+      "baseline_depth_noise_mm": 0.0,
+      "depth_noise_mm": 0.0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150
+    },
+    {
+      "id": "Apple_004-050mm",
+      "baseline_success": false,
+      "candidate_success": false,
+      "initial_inputs_identical": true,
+      "baseline_depth_noise_mm": 0.0,
+      "depth_noise_mm": 0.0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150
+    },
+    {
+      "id": "Apple_004-100mm",
+      "baseline_success": false,
+      "candidate_success": false,
+      "initial_inputs_identical": true,
+      "baseline_depth_noise_mm": 0.0,
+      "depth_noise_mm": 0.0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150
+    },
+    {
+      "id": "Apple_005-050mm",
+      "baseline_success": false,
+      "candidate_success": true,
+      "initial_inputs_identical": true,
+      "baseline_depth_noise_mm": 0.0,
+      "depth_noise_mm": 0.0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150
+    },
+    {
+      "id": "Apple_005-100mm",
+      "baseline_success": false,
+      "candidate_success": true,
+      "initial_inputs_identical": true,
+      "baseline_depth_noise_mm": 0.0,
+      "depth_noise_mm": 0.0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150
+    },
+    {
+      "id": "Apple_007-050mm",
+      "baseline_success": true,
+      "candidate_success": false,
+      "initial_inputs_identical": true,
+      "baseline_depth_noise_mm": 0.0,
+      "depth_noise_mm": 0.0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150
+    },
+    {
+      "id": "Apple_007-100mm",
+      "baseline_success": false,
+      "candidate_success": true,
+      "initial_inputs_identical": true,
+      "baseline_depth_noise_mm": 0.0,
+      "depth_noise_mm": 0.0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150
+    },
+    {
+      "id": "Apple_008-050mm",
+      "baseline_success": false,
+      "candidate_success": false,
+      "initial_inputs_identical": true,
+      "baseline_depth_noise_mm": 0.0,
+      "depth_noise_mm": 0.0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150
+    },
+    {
+      "id": "Apple_008-100mm",
+      "baseline_success": true,
+      "candidate_success": true,
+      "initial_inputs_identical": true,
+      "baseline_depth_noise_mm": 0.0,
+      "depth_noise_mm": 0.0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150
+    },
+    {
+      "id": "Apple_010-050mm",
+      "baseline_success": false,
+      "candidate_success": false,
+      "initial_inputs_identical": true,
+      "baseline_depth_noise_mm": 0.0,
+      "depth_noise_mm": 0.0,
+      "simulation_s": 0.0,
+      "policy_calls": 0
+    },
+    {
+      "id": "Apple_010-100mm",
+      "baseline_success": false,
+      "candidate_success": false,
+      "initial_inputs_identical": true,
+      "baseline_depth_noise_mm": 0.0,
+      "depth_noise_mm": 0.0,
+      "simulation_s": 0.0,
+      "policy_calls": 0
+    },
+    {
+      "id": "Apple_015-050mm",
+      "baseline_success": false,
+      "candidate_success": false,
+      "initial_inputs_identical": true,
+      "baseline_depth_noise_mm": 0.0,
+      "depth_noise_mm": 0.0,
+      "simulation_s": 0.0,
+      "policy_calls": 0
+    },
+    {
+      "id": "Apple_015-100mm",
+      "baseline_success": false,
+      "candidate_success": false,
+      "initial_inputs_identical": true,
+      "baseline_depth_noise_mm": 0.0,
+      "depth_noise_mm": 0.0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150
+    }
+  ],
+  "cases": [
+    {
+      "id": "Apple_001-050mm",
+      "target": "Apple_001",
+      "scene": "L1-A",
+      "seed": 6200000,
+      "shift_mm": 50,
+      "gripper": "cradle",
+      "center_m": [
+        0.0490507006580873,
+        -0.18926561728381427,
+        0.7280264342989783
+      ],
+      "delta_m": [
+        -0.01794930101084275,
+        -0.01226561621093066,
+        0.04502640616558593
+      ],
+      "nearest_training_mm": 50.00000000000002,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {},
+      "reference_dynamic_id": "6",
+      "instruction": "请只摘画面中的 6 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous observed number",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10,
+        "arch": "PhysTTT-Rel-pi0.5",
+        "use_physttt": true,
+        "use_rel_prefix": true,
+        "use_ph_fm": true,
+        "use_self_check": true,
+        "partial_self_check": true,
+        "cf_eta_zero": false,
+        "cf_force_write": false,
+        "cf_shuffle_w": false
+      },
+      "elapsed_s": 110.77,
+      "depth_noise_mm": 0.0,
+      "pure_vla": true,
+      "neural_close_guard": false,
+      "neural_vetoes": 0,
+      "self_check": {
+        "count": 150,
+        "mean": {
+          "gamma_vis": 0.04977917748192946,
+          "p_safe_close": null,
+          "p_phase": 0.26666666666666666,
+          "d_pred": null,
+          "delta_w_norm": 0.0007536019516798358
+        },
+        "last": {
+          "gamma_vis": 0.05000000074505806,
+          "p_safe_close": null,
+          "p_phase": 0.0,
+          "d_pred": null,
+          "delta_w_norm": 0.0007400019676424563
+        }
+      },
+      "initial_anchors": {
+        "1": [
+          [
+            -0.22584339124666178,
+            -0.033768646633784,
+            0.7403703359514816
+          ],
+          0.031209240322173273
+        ],
+        "2": [
+          [
+            -0.11280305661930884,
+            -0.12746697128674836,
+            0.9041681439298178
+          ],
+          0.024876780180600605
+        ],
+        "3": [
+          [
+            -0.16430264968837752,
+            -0.1288148982884122,
+            0.5609168521186151
+          ],
+          0.028174260185887014
+        ],
+        "4": [
+          [
+            -0.04356921847835965,
+            -0.1609774644006859,
+            0.456517336378203
+          ],
+          0.02840511118936203
+        ],
+        "5": [
+          [
+            0.1577418860522809,
+            -0.13404173952884674,
+            0.8285510402433311
+          ],
+          0.029796269660105856
+        ],
+        "6": [
+          [
+            0.04410364992687729,
+            -0.19130332163601196,
+            0.729288926348151
+          ],
+          0.022625700503671263
+        ]
+      },
+      "initial_target_matched": true,
+      "initial_anchor_error_mm": 5.497220764927969,
+      "noisy_initial_anchor_error_mm": 5.497220764927969,
+      "selection_correct": true,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [
+              "6"
+            ],
+            "deficit": 0,
+            "status": "satisfied"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": true,
+        "delivered": [
+          "6"
+        ],
+        "attempts": 1,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_002",
+          "Apple_003",
+          "Apple_004",
+          "Apple_005",
+          "Apple_007"
+        ],
+        "detached": [
+          "Apple_001"
+        ],
+        "basket": [
+          "Apple_001"
+        ],
+        "dropped_or_lost": [],
+        "rest_error_rad": 0.002655255940680945
+      },
+      "traces": [
+        {
+          "target": "6",
+          "cycle": 1,
+          "steps": 600,
+          "home_steps": 0,
+          "vetoed": false,
+          "timed_out": false,
+          "hold_confirmed": true,
+          "hold_lost": false,
+          "released": true,
+          "released_in_basket": true,
+          "events": [
+            {
+              "type": "APPROACH_ID",
+              "cycle": 1,
+              "event_id": "1/1",
+              "id": "6",
+              "nearest_m": 0.01353,
+              "second_m": 0.153
+            },
+            {
+              "type": "GRASP_CLOSE",
+              "cycle": 1,
+              "event_id": "1/2",
+              "jaw_ctrl_m": 0.02017,
+              "jaw_qpos_m": 0.02792
+            },
+            {
+              "type": "HOLD_CONFIRMED",
+              "cycle": 1,
+              "event_id": "1/3",
+              "source": "bilateral_tactile",
+              "jaw_qpos_m": 0.02499,
+              "jaw_gap_m": 0.00772
+            },
+            {
+              "type": "RELEASE",
+              "cycle": 1,
+              "event_id": "1/4",
+              "in_basket": true,
+              "jaw_qpos_m": 0.02515,
+              "tcp_xyz": [
+                -0.05014,
+                -0.74988,
+                0.50405
+              ],
+              "over_basket": true,
+              "awaiting_basket_load": false,
+              "release_clearance_m": 0.0018736471441960223
+            }
+          ],
+          "self_check": {
+            "count": 150,
+            "mean": {
+              "gamma_vis": 0.04977917748192946,
+              "p_safe_close": null,
+              "p_phase": 0.26666666666666666,
+              "d_pred": null,
+              "delta_w_norm": 0.0007536019516798358
+            },
+            "last": {
+              "gamma_vis": 0.05000000074505806,
+              "p_safe_close": null,
+              "p_phase": 0.0,
+              "d_pred": null,
+              "delta_w_norm": 0.0007400019676424563
+            }
+          },
+          "neural_vetoes": 0,
+          "neural_close_guard": false
+        }
+      ],
+      "cycle_scores": [
+        {
+          "cycle": 1,
+          "start_time": 0.0,
+          "end_time": 60.00000000002736,
+          "trace": {
+            "target": "6",
+            "cycle": 1,
+            "steps": 600,
+            "home_steps": 0,
+            "vetoed": false,
+            "timed_out": false,
+            "hold_confirmed": true,
+            "hold_lost": false,
+            "released": true,
+            "released_in_basket": true,
+            "events": [
+              {
+                "type": "APPROACH_ID",
+                "cycle": 1,
+                "event_id": "1/1",
+                "id": "6",
+                "nearest_m": 0.01353,
+                "second_m": 0.153
+              },
+              {
+                "type": "GRASP_CLOSE",
+                "cycle": 1,
+                "event_id": "1/2",
+                "jaw_ctrl_m": 0.02017,
+                "jaw_qpos_m": 0.02792
+              },
+              {
+                "type": "HOLD_CONFIRMED",
+                "cycle": 1,
+                "event_id": "1/3",
+                "source": "bilateral_tactile",
+                "jaw_qpos_m": 0.02499,
+                "jaw_gap_m": 0.00772
+              },
+              {
+                "type": "RELEASE",
+                "cycle": 1,
+                "event_id": "1/4",
+                "in_basket": true,
+                "jaw_qpos_m": 0.02515,
+                "tcp_xyz": [
+                  -0.05014,
+                  -0.74988,
+                  0.50405
+                ],
+                "over_basket": true,
+                "awaiting_basket_load": false,
+                "release_clearance_m": 0.0018736471441960223
+              }
+            ],
+            "self_check": {
+              "count": 150,
+              "mean": {
+                "gamma_vis": 0.04977917748192946,
+                "p_safe_close": null,
+                "p_phase": 0.26666666666666666,
+                "d_pred": null,
+                "delta_w_norm": 0.0007536019516798358
+              },
+              "last": {
+                "gamma_vis": 0.05000000074505806,
+                "p_safe_close": null,
+                "p_phase": 0.0,
+                "d_pred": null,
+                "delta_w_norm": 0.0007400019676424563
+              }
+            },
+            "neural_vetoes": 0,
+            "neural_close_guard": false
+          },
+          "truth": {
+            "attached": [
+              "Apple_002",
+              "Apple_003",
+              "Apple_004",
+              "Apple_005",
+              "Apple_007"
+            ],
+            "detached": [
+              "Apple_001"
+            ],
+            "basket": [
+              "Apple_001"
+            ],
+            "dropped_or_lost": [],
+            "rest_error_rad": 0.002655255940680945
+          },
+          "returned_open": true,
+          "still_held": false,
+          "strict_success": true
+        }
+      ],
+      "vlm_calls": [
+        {
+          "kind": "compile",
+          "instruction": "请只摘画面中的 6 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "raw": "{\n  \"groups\": [\n    {\n      \"count\": 1,\n      \"mode\": \"exact\",\n      \"where\": [],\n      \"rank\": [],\n      \"ids\": [\"6\"],\n      \"relax_where\": []\n    }\n  ],\n  \"exclude_ids\": []\n}",
+          "attempt": 0,
+          "seconds": 2.381,
+          "valid": true
+        }
+      ],
+      "dispatch_inputs": [
+        {
+          "cycle": 1,
+          "target": "6",
+          "isolated_sha256": "d8d2f4b8ce4774058624592b497e5bd71929e0ed3be683f9d95ca7a434ba127c",
+          "wrist_sha256": "556f07882b9f080c8e08ce8f932e92571aee6fe24b8cce07ac6e8ff1f710332c"
+        }
+      ],
+      "first_attempt_success": true,
+      "physical_success": true,
+      "strict_success": true,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": true,
+      "target_in_basket": true,
+      "returned_open": true,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 0,
+      "recovery_config": {
+        "progress": false,
+        "drift_back": false,
+        "refresh": false,
+        "detach": false,
+        "adaptive_chunks": false,
+        "diagnosis": false,
+        "telemetry_diagnosis": false,
+        "cautious_memory": false,
+        "preclose_guard": false,
+        "retry_diversification": false,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "depth_aware"
+      },
+      "recovery_log": [],
+      "peak_pad_force_n": 23.163,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150,
+      "policy_calls_are_S_or_R": true
+    },
+    {
+      "id": "Apple_001-100mm",
+      "target": "Apple_001",
+      "scene": "L1-A",
+      "seed": 6200000,
+      "shift_mm": 100,
+      "gripper": "cradle",
+      "center_m": [
+        0.03110139964724455,
+        -0.20153123349474492,
+        0.7730528404645642
+      ],
+      "delta_m": [
+        -0.0358986020216855,
+        -0.02453123242186132,
+        0.09005281233117186
+      ],
+      "nearest_training_mm": 100.00000000000004,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {},
+      "reference_dynamic_id": "6",
+      "instruction": "请只摘画面中的 6 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous observed number",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10,
+        "arch": "PhysTTT-Rel-pi0.5",
+        "use_physttt": true,
+        "use_rel_prefix": true,
+        "use_ph_fm": true,
+        "use_self_check": true,
+        "partial_self_check": true,
+        "cf_eta_zero": false,
+        "cf_force_write": false,
+        "cf_shuffle_w": false
+      },
+      "elapsed_s": 112.38,
+      "depth_noise_mm": 0.0,
+      "pure_vla": true,
+      "neural_close_guard": false,
+      "neural_vetoes": 0,
+      "self_check": {
+        "count": 150,
+        "mean": {
+          "gamma_vis": 0.8486757921675842,
+          "p_safe_close": null,
+          "p_phase": 0.32,
+          "d_pred": null,
+          "delta_w_norm": 0.01478217419256301
+        },
+        "last": {
+          "gamma_vis": 1.0,
+          "p_safe_close": null,
+          "p_phase": 0.0,
+          "d_pred": null,
+          "delta_w_norm": 0.018631765618920326
+        }
+      },
+      "initial_anchors": {
+        "1": [
+          [
+            -0.22584339124666178,
+            -0.033768646633784,
+            0.7403703359514816
+          ],
+          0.031209240322173273
+        ],
+        "2": [
+          [
+            -0.11270439960574012,
+            -0.12739844534212935,
+            0.9041906415096349
+          ],
+          0.024970078396124435
+        ],
+        "3": [
+          [
+            -0.1643031999623644,
+            -0.12881325293258405,
+            0.5609186647967133
+          ],
+          0.02817472987155451
+        ],
+        "4": [
+          [
+            -0.04356921847835965,
+            -0.1609774644006859,
+            0.456517336378203
+          ],
+          0.02840511118936203
+        ],
+        "5": [
+          [
+            0.1577418860522809,
+            -0.13404173952884674,
+            0.8285510402433311
+          ],
+          0.029796269660105856
+        ],
+        "6": [
+          [
+            0.03018533247827671,
+            -0.20184713806368743,
+            0.7742049138940257
+          ],
+          0.025239202622490773
+        ]
+      },
+      "initial_target_matched": true,
+      "initial_anchor_error_mm": 1.5054062380668414,
+      "noisy_initial_anchor_error_mm": 1.5054062380668414,
+      "selection_correct": true,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [
+              "6"
+            ],
+            "deficit": 0,
+            "status": "satisfied"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": true,
+        "delivered": [
+          "6"
+        ],
+        "attempts": 1,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_002",
+          "Apple_003",
+          "Apple_004",
+          "Apple_005",
+          "Apple_007"
+        ],
+        "detached": [
+          "Apple_001"
+        ],
+        "basket": [
+          "Apple_001"
+        ],
+        "dropped_or_lost": [],
+        "rest_error_rad": 0.0017611070351715163
+      },
+      "traces": [
+        {
+          "target": "6",
+          "cycle": 1,
+          "steps": 600,
+          "home_steps": 0,
+          "vetoed": false,
+          "timed_out": false,
+          "hold_confirmed": true,
+          "hold_lost": false,
+          "released": true,
+          "released_in_basket": true,
+          "events": [
+            {
+              "type": "APPROACH_ID",
+              "cycle": 1,
+              "event_id": "1/1",
+              "id": "6",
+              "nearest_m": 0.00985,
+              "second_m": 0.14817
+            },
+            {
+              "type": "GRASP_CLOSE",
+              "cycle": 1,
+              "event_id": "1/2",
+              "jaw_ctrl_m": 0.02158,
+              "jaw_qpos_m": 0.02657
+            },
+            {
+              "type": "HOLD_CONFIRMED",
+              "cycle": 1,
+              "event_id": "1/3",
+              "source": "bilateral_tactile",
+              "jaw_qpos_m": 0.02632,
+              "jaw_gap_m": 0.00832
+            },
+            {
+              "type": "RELEASE",
+              "cycle": 1,
+              "event_id": "1/4",
+              "in_basket": true,
+              "jaw_qpos_m": 0.03016,
+              "tcp_xyz": [
+                -0.04973,
+                -0.74979,
+                0.50518
+              ],
+              "over_basket": true,
+              "awaiting_basket_load": false,
+              "release_clearance_m": -0.0005548964413136237
+            }
+          ],
+          "self_check": {
+            "count": 150,
+            "mean": {
+              "gamma_vis": 0.8486757921675842,
+              "p_safe_close": null,
+              "p_phase": 0.32,
+              "d_pred": null,
+              "delta_w_norm": 0.01478217419256301
+            },
+            "last": {
+              "gamma_vis": 1.0,
+              "p_safe_close": null,
+              "p_phase": 0.0,
+              "d_pred": null,
+              "delta_w_norm": 0.018631765618920326
+            }
+          },
+          "neural_vetoes": 0,
+          "neural_close_guard": false
+        }
+      ],
+      "cycle_scores": [
+        {
+          "cycle": 1,
+          "start_time": 0.0,
+          "end_time": 60.00000000002736,
+          "trace": {
+            "target": "6",
+            "cycle": 1,
+            "steps": 600,
+            "home_steps": 0,
+            "vetoed": false,
+            "timed_out": false,
+            "hold_confirmed": true,
+            "hold_lost": false,
+            "released": true,
+            "released_in_basket": true,
+            "events": [
+              {
+                "type": "APPROACH_ID",
+                "cycle": 1,
+                "event_id": "1/1",
+                "id": "6",
+                "nearest_m": 0.00985,
+                "second_m": 0.14817
+              },
+              {
+                "type": "GRASP_CLOSE",
+                "cycle": 1,
+                "event_id": "1/2",
+                "jaw_ctrl_m": 0.02158,
+                "jaw_qpos_m": 0.02657
+              },
+              {
+                "type": "HOLD_CONFIRMED",
+                "cycle": 1,
+                "event_id": "1/3",
+                "source": "bilateral_tactile",
+                "jaw_qpos_m": 0.02632,
+                "jaw_gap_m": 0.00832
+              },
+              {
+                "type": "RELEASE",
+                "cycle": 1,
+                "event_id": "1/4",
+                "in_basket": true,
+                "jaw_qpos_m": 0.03016,
+                "tcp_xyz": [
+                  -0.04973,
+                  -0.74979,
+                  0.50518
+                ],
+                "over_basket": true,
+                "awaiting_basket_load": false,
+                "release_clearance_m": -0.0005548964413136237
+              }
+            ],
+            "self_check": {
+              "count": 150,
+              "mean": {
+                "gamma_vis": 0.8486757921675842,
+                "p_safe_close": null,
+                "p_phase": 0.32,
+                "d_pred": null,
+                "delta_w_norm": 0.01478217419256301
+              },
+              "last": {
+                "gamma_vis": 1.0,
+                "p_safe_close": null,
+                "p_phase": 0.0,
+                "d_pred": null,
+                "delta_w_norm": 0.018631765618920326
+              }
+            },
+            "neural_vetoes": 0,
+            "neural_close_guard": false
+          },
+          "truth": {
+            "attached": [
+              "Apple_002",
+              "Apple_003",
+              "Apple_004",
+              "Apple_005",
+              "Apple_007"
+            ],
+            "detached": [
+              "Apple_001"
+            ],
+            "basket": [
+              "Apple_001"
+            ],
+            "dropped_or_lost": [],
+            "rest_error_rad": 0.0017611070351715163
+          },
+          "returned_open": true,
+          "still_held": false,
+          "strict_success": true
+        }
+      ],
+      "vlm_calls": [
+        {
+          "kind": "compile",
+          "instruction": "请只摘画面中的 6 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "raw": "{\n  \"groups\": [\n    {\n      \"count\": 1,\n      \"mode\": \"exact\",\n      \"where\": [],\n      \"rank\": [],\n      \"ids\": [\"6\"],\n      \"relax_where\": []\n    }\n  ],\n  \"exclude_ids\": [\"1\", \"2\", \"3\", \"4\", \"5\"]\n}",
+          "attempt": 0,
+          "seconds": 3.337,
+          "valid": true
+        }
+      ],
+      "dispatch_inputs": [
+        {
+          "cycle": 1,
+          "target": "6",
+          "isolated_sha256": "30a69a57c333e23afb15e24a59dc5d9f210da02db809d559066b2a543cc72c34",
+          "wrist_sha256": "556f07882b9f080c8e08ce8f932e92571aee6fe24b8cce07ac6e8ff1f710332c"
+        }
+      ],
+      "first_attempt_success": true,
+      "physical_success": true,
+      "strict_success": true,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": true,
+      "target_in_basket": true,
+      "returned_open": true,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 0,
+      "recovery_config": {
+        "progress": false,
+        "drift_back": false,
+        "refresh": false,
+        "detach": false,
+        "adaptive_chunks": false,
+        "diagnosis": false,
+        "telemetry_diagnosis": false,
+        "cautious_memory": false,
+        "preclose_guard": false,
+        "retry_diversification": false,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "depth_aware"
+      },
+      "recovery_log": [],
+      "peak_pad_force_n": 14.454,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150,
+      "policy_calls_are_S_or_R": true
+    },
+    {
+      "id": "Apple_002-050mm",
+      "target": "Apple_002",
+      "scene": "L1-A",
+      "seed": 6200001,
+      "shift_mm": 50,
+      "gripper": "cradle",
+      "center_m": [
+        -0.20697333197702744,
+        -0.14344394156515092,
+        0.5430956215061741
+      ],
+      "delta_m": [
+        -0.04397332947363235,
+        -0.01644393751203507,
+        -0.01720300014833642
+      ],
+      "nearest_training_mm": 50.000000000000014,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {},
+      "reference_dynamic_id": "3",
+      "instruction": "请只摘画面中的 3 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous observed number",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10,
+        "arch": "PhysTTT-Rel-pi0.5",
+        "use_physttt": true,
+        "use_rel_prefix": true,
+        "use_ph_fm": true,
+        "use_self_check": true,
+        "partial_self_check": true,
+        "cf_eta_zero": false,
+        "cf_force_write": false,
+        "cf_shuffle_w": false
+      },
+      "elapsed_s": 113.18,
+      "depth_noise_mm": 0.0,
+      "pure_vla": true,
+      "neural_close_guard": false,
+      "neural_vetoes": 0,
+      "self_check": {
+        "count": 150,
+        "mean": {
+          "gamma_vis": 0.7425293743113677,
+          "p_safe_close": null,
+          "p_phase": 0.02666666666666667,
+          "d_pred": null,
+          "delta_w_norm": 0.009353181197075172
+        },
+        "last": {
+          "gamma_vis": 0.7850186824798584,
+          "p_safe_close": null,
+          "p_phase": 0.0,
+          "d_pred": null,
+          "delta_w_norm": 0.00815563090145588
+        }
+      },
+      "initial_anchors": {
+        "1": [
+          [
+            -0.2258445271487777,
+            -0.033769264422885026,
+            0.7403721649915266
+          ],
+          0.031207654495982465
+        ],
+        "2": [
+          [
+            -0.11280305661930884,
+            -0.12746697128674836,
+            0.9041681439298178
+          ],
+          0.024876780180600605
+        ],
+        "3": [
+          [
+            -0.2082108975405506,
+            -0.14449730812425546,
+            0.5436780951765933
+          ],
+          0.02868149614926957
+        ],
+        "4": [
+          [
+            -0.04356921847835965,
+            -0.1609774644006859,
+            0.456517336378203
+          ],
+          0.02840511118936203
+        ],
+        "5": [
+          [
+            0.1577418860522809,
+            -0.13404173952884674,
+            0.8285510402433311
+          ],
+          0.029796269660105856
+        ],
+        "6": [
+          [
+            0.06640047486382131,
+            -0.17717736002496537,
+            0.6842222114545018
+          ],
+          0.025489249563076747
+        ]
+      },
+      "initial_target_matched": true,
+      "initial_anchor_error_mm": 1.7263908041314873,
+      "noisy_initial_anchor_error_mm": 1.7263908041314873,
+      "selection_correct": true,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [],
+            "deficit": 1,
+            "status": "violated"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 1,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_001",
+          "Apple_002",
+          "Apple_003",
+          "Apple_004",
+          "Apple_005",
+          "Apple_007"
+        ],
+        "detached": [],
+        "basket": [],
+        "dropped_or_lost": [],
+        "rest_error_rad": 2.1655542694395082
+      },
+      "traces": [
+        {
+          "target": "3",
+          "cycle": 1,
+          "steps": 600,
+          "home_steps": 0,
+          "vetoed": false,
+          "timed_out": true,
+          "hold_confirmed": false,
+          "hold_lost": false,
+          "released": false,
+          "released_in_basket": false,
+          "events": [
+            {
+              "type": "SKILL_TIMEOUT",
+              "cycle": 1,
+              "event_id": "1/1"
+            }
+          ],
+          "self_check": {
+            "count": 150,
+            "mean": {
+              "gamma_vis": 0.7425293743113677,
+              "p_safe_close": null,
+              "p_phase": 0.02666666666666667,
+              "d_pred": null,
+              "delta_w_norm": 0.009353181197075172
+            },
+            "last": {
+              "gamma_vis": 0.7850186824798584,
+              "p_safe_close": null,
+              "p_phase": 0.0,
+              "d_pred": null,
+              "delta_w_norm": 0.00815563090145588
+            }
+          },
+          "neural_vetoes": 0,
+          "neural_close_guard": false
+        }
+      ],
+      "cycle_scores": [
+        {
+          "cycle": 1,
+          "start_time": 0.0,
+          "end_time": 60.00000000002736,
+          "trace": {
+            "target": "3",
+            "cycle": 1,
+            "steps": 600,
+            "home_steps": 0,
+            "vetoed": false,
+            "timed_out": true,
+            "hold_confirmed": false,
+            "hold_lost": false,
+            "released": false,
+            "released_in_basket": false,
+            "events": [
+              {
+                "type": "SKILL_TIMEOUT",
+                "cycle": 1,
+                "event_id": "1/1"
+              }
+            ],
+            "self_check": {
+              "count": 150,
+              "mean": {
+                "gamma_vis": 0.7425293743113677,
+                "p_safe_close": null,
+                "p_phase": 0.02666666666666667,
+                "d_pred": null,
+                "delta_w_norm": 0.009353181197075172
+              },
+              "last": {
+                "gamma_vis": 0.7850186824798584,
+                "p_safe_close": null,
+                "p_phase": 0.0,
+                "d_pred": null,
+                "delta_w_norm": 0.00815563090145588
+              }
+            },
+            "neural_vetoes": 0,
+            "neural_close_guard": false
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_003",
+              "Apple_004",
+              "Apple_005",
+              "Apple_007"
+            ],
+            "detached": [],
+            "basket": [],
+            "dropped_or_lost": [],
+            "rest_error_rad": 2.1655542694395082
+          },
+          "returned_open": false,
+          "still_held": false,
+          "strict_success": false
+        }
+      ],
+      "vlm_calls": [
+        {
+          "kind": "compile",
+          "instruction": "请只摘画面中的 3 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "raw": "{\n  \"groups\": [\n    {\n      \"count\": 1,\n      \"mode\": \"exact\",\n      \"where\": [],\n      \"rank\": [],\n      \"ids\": [\"3\"],\n      \"relax_where\": []\n    }\n  ],\n  \"exclude_ids\": []\n}",
+          "attempt": 0,
+          "seconds": 4.105,
+          "valid": true
+        }
+      ],
+      "dispatch_inputs": [
+        {
+          "cycle": 1,
+          "target": "3",
+          "isolated_sha256": "dfff4c37b642436ae354c46ae9dd338ea2c827f4daca4ddb3f54bf4667fa34be",
+          "wrist_sha256": "556f07882b9f080c8e08ce8f932e92571aee6fe24b8cce07ac6e8ff1f710332c"
+        }
+      ],
+      "first_attempt_success": false,
+      "physical_success": false,
+      "strict_success": false,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": false,
+      "target_in_basket": false,
+      "returned_open": false,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 0,
+      "recovery_config": {
+        "progress": false,
+        "drift_back": false,
+        "refresh": false,
+        "detach": false,
+        "adaptive_chunks": false,
+        "diagnosis": false,
+        "telemetry_diagnosis": false,
+        "cautious_memory": false,
+        "preclose_guard": false,
+        "retry_diversification": false,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "depth_aware"
+      },
+      "recovery_log": [],
+      "peak_pad_force_n": 8.799,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150,
+      "policy_calls_are_S_or_R": true
+    },
+    {
+      "id": "Apple_002-100mm",
+      "target": "Apple_002",
+      "scene": "L1-A",
+      "seed": 6200001,
+      "shift_mm": 100,
+      "gripper": "cradle",
+      "center_m": [
+        -0.2509466614506598,
+        -0.159887879077186,
+        0.5258926213578377
+      ],
+      "delta_m": [
+        -0.0879466589472647,
+        -0.03288787502407014,
+        -0.03440600029667284
+      ],
+      "nearest_training_mm": 100.00000000000003,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {},
+      "reference_dynamic_id": "2",
+      "instruction": "请只摘画面中的 2 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous observed number",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10,
+        "arch": "PhysTTT-Rel-pi0.5",
+        "use_physttt": true,
+        "use_rel_prefix": true,
+        "use_ph_fm": true,
+        "use_self_check": true,
+        "partial_self_check": true,
+        "cf_eta_zero": false,
+        "cf_force_write": false,
+        "cf_shuffle_w": false
+      },
+      "elapsed_s": 113.89,
+      "depth_noise_mm": 0.0,
+      "pure_vla": true,
+      "neural_close_guard": false,
+      "neural_vetoes": 0,
+      "self_check": {
+        "count": 150,
+        "mean": {
+          "gamma_vis": 0.81796457807223,
+          "p_safe_close": null,
+          "p_phase": 0.0,
+          "d_pred": null,
+          "delta_w_norm": 0.01728841455963751
+        },
+        "last": {
+          "gamma_vis": 0.8660044074058533,
+          "p_safe_close": null,
+          "p_phase": 0.0,
+          "d_pred": null,
+          "delta_w_norm": 0.01732092723250389
+        }
+      },
+      "initial_anchors": {
+        "1": [
+          [
+            -0.22584339124666178,
+            -0.033768646633784,
+            0.7403703359514816
+          ],
+          0.031209240322173273
+        ],
+        "2": [
+          [
+            -0.2521371953937254,
+            -0.16092361960000398,
+            0.5263913021215916
+          ],
+          0.028748749615641975
+        ],
+        "3": [
+          [
+            -0.11280305661930884,
+            -0.12746697128674836,
+            0.9041681439298178
+          ],
+          0.024876780180600605
+        ],
+        "4": [
+          [
+            -0.04356921847835965,
+            -0.1609774644006859,
+            0.456517336378203
+          ],
+          0.02840511118936203
+        ],
+        "5": [
+          [
+            0.1577418860522809,
+            -0.13404173952884674,
+            0.8285510402433311
+          ],
+          0.029796269660105856
+        ],
+        "6": [
+          [
+            0.06634603947328972,
+            -0.17721218032648287,
+            0.6842129105966238
+          ],
+          0.025439726801566073
+        ]
+      },
+      "initial_target_matched": true,
+      "initial_anchor_error_mm": 1.6549356496060055,
+      "noisy_initial_anchor_error_mm": 1.6549356496060055,
+      "selection_correct": true,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [],
+            "deficit": 1,
+            "status": "violated"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 1,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_001",
+          "Apple_002",
+          "Apple_003",
+          "Apple_004",
+          "Apple_005",
+          "Apple_007"
+        ],
+        "detached": [],
+        "basket": [],
+        "dropped_or_lost": [],
+        "rest_error_rad": 2.190962494612301
+      },
+      "traces": [
+        {
+          "target": "2",
+          "cycle": 1,
+          "steps": 600,
+          "home_steps": 0,
+          "vetoed": false,
+          "timed_out": true,
+          "hold_confirmed": false,
+          "hold_lost": false,
+          "released": false,
+          "released_in_basket": false,
+          "events": [
+            {
+              "type": "SKILL_TIMEOUT",
+              "cycle": 1,
+              "event_id": "1/1"
+            }
+          ],
+          "self_check": {
+            "count": 150,
+            "mean": {
+              "gamma_vis": 0.81796457807223,
+              "p_safe_close": null,
+              "p_phase": 0.0,
+              "d_pred": null,
+              "delta_w_norm": 0.01728841455963751
+            },
+            "last": {
+              "gamma_vis": 0.8660044074058533,
+              "p_safe_close": null,
+              "p_phase": 0.0,
+              "d_pred": null,
+              "delta_w_norm": 0.01732092723250389
+            }
+          },
+          "neural_vetoes": 0,
+          "neural_close_guard": false
+        }
+      ],
+      "cycle_scores": [
+        {
+          "cycle": 1,
+          "start_time": 0.0,
+          "end_time": 60.00000000002736,
+          "trace": {
+            "target": "2",
+            "cycle": 1,
+            "steps": 600,
+            "home_steps": 0,
+            "vetoed": false,
+            "timed_out": true,
+            "hold_confirmed": false,
+            "hold_lost": false,
+            "released": false,
+            "released_in_basket": false,
+            "events": [
+              {
+                "type": "SKILL_TIMEOUT",
+                "cycle": 1,
+                "event_id": "1/1"
+              }
+            ],
+            "self_check": {
+              "count": 150,
+              "mean": {
+                "gamma_vis": 0.81796457807223,
+                "p_safe_close": null,
+                "p_phase": 0.0,
+                "d_pred": null,
+                "delta_w_norm": 0.01728841455963751
+              },
+              "last": {
+                "gamma_vis": 0.8660044074058533,
+                "p_safe_close": null,
+                "p_phase": 0.0,
+                "d_pred": null,
+                "delta_w_norm": 0.01732092723250389
+              }
+            },
+            "neural_vetoes": 0,
+            "neural_close_guard": false
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_003",
+              "Apple_004",
+              "Apple_005",
+              "Apple_007"
+            ],
+            "detached": [],
+            "basket": [],
+            "dropped_or_lost": [],
+            "rest_error_rad": 2.190962494612301
+          },
+          "returned_open": false,
+          "still_held": false,
+          "strict_success": false
+        }
+      ],
+      "vlm_calls": [
+        {
+          "kind": "compile",
+          "instruction": "请只摘画面中的 2 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "raw": "{\n  \"groups\": [\n    {\n      \"count\": 1,\n      \"mode\": \"exact\",\n      \"where\": [],\n      \"rank\": [],\n      \"ids\": [\"2\"],\n      \"relax_where\": []\n    }\n  ],\n  \"exclude_ids\": []\n}",
+          "attempt": 0,
+          "seconds": 4.881,
+          "valid": true
+        }
+      ],
+      "dispatch_inputs": [
+        {
+          "cycle": 1,
+          "target": "2",
+          "isolated_sha256": "aea6e7f47979d7100c15f12b2b5f78eda1d12e1a84778fef14cc11a181cff23c",
+          "wrist_sha256": "556f07882b9f080c8e08ce8f932e92571aee6fe24b8cce07ac6e8ff1f710332c"
+        }
+      ],
+      "first_attempt_success": false,
+      "physical_success": false,
+      "strict_success": false,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": false,
+      "target_in_basket": false,
+      "returned_open": false,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 0,
+      "recovery_config": {
+        "progress": false,
+        "drift_back": false,
+        "refresh": false,
+        "detach": false,
+        "adaptive_chunks": false,
+        "diagnosis": false,
+        "telemetry_diagnosis": false,
+        "cautious_memory": false,
+        "preclose_guard": false,
+        "retry_diversification": false,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "depth_aware"
+      },
+      "recovery_log": [],
+      "peak_pad_force_n": 0.0,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150,
+      "policy_calls_are_S_or_R": true
+    },
+    {
+      "id": "Apple_003-050mm",
+      "target": "Apple_003",
+      "scene": "L1-A",
+      "seed": 6200002,
+      "shift_mm": 50,
+      "gripper": "cradle",
+      "center_m": [
+        0.19190122556567019,
+        -0.16029999168155787,
+        0.8003471258856243
+      ],
+      "delta_m": [
+        0.03190122914194887,
+        -0.027299990370255673,
+        -0.027148151042323668
+      ],
+      "nearest_training_mm": 50.00000000000003,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {},
+      "reference_dynamic_id": "6",
+      "instruction": "请只摘画面中的 6 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous observed number",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10,
+        "arch": "PhysTTT-Rel-pi0.5",
+        "use_physttt": true,
+        "use_rel_prefix": true,
+        "use_ph_fm": true,
+        "use_self_check": true,
+        "partial_self_check": true,
+        "cf_eta_zero": false,
+        "cf_force_write": false,
+        "cf_shuffle_w": false
+      },
+      "elapsed_s": 106.81,
+      "depth_noise_mm": 0.0,
+      "pure_vla": true,
+      "neural_close_guard": false,
+      "neural_vetoes": 0,
+      "self_check": {
+        "count": 150,
+        "mean": {
+          "gamma_vis": 0.9396301594624916,
+          "p_safe_close": null,
+          "p_phase": 0.0,
+          "d_pred": null,
+          "delta_w_norm": 0.013081995678367092
+        },
+        "last": {
+          "gamma_vis": 0.9657159447669983,
+          "p_safe_close": null,
+          "p_phase": 0.0,
+          "d_pred": null,
+          "delta_w_norm": 0.01575876586139202
+        }
+      },
+      "initial_anchors": {
+        "1": [
+          [
+            -0.22584339124666178,
+            -0.033768646633784,
+            0.7403703359514816
+          ],
+          0.031209240322173273
+        ],
+        "2": [
+          [
+            -0.11275594511859041,
+            -0.12743353595712884,
+            0.9041733993033905
+          ],
+          0.024921926865005176
+        ],
+        "3": [
+          [
+            -0.1643031999623644,
+            -0.12881325293258405,
+            0.5609186647967133
+          ],
+          0.02817472987155451
+        ],
+        "4": [
+          [
+            -0.04356921847835965,
+            -0.1609774644006859,
+            0.456517336378203
+          ],
+          0.02840511118936203
+        ],
+        "5": [
+          [
+            0.06640047486382131,
+            -0.17717736002496537,
+            0.6842222114545018
+          ],
+          0.025489249563076747
+        ],
+        "6": [
+          [
+            0.18937260101131867,
+            -0.16140579218534032,
+            0.8014237666764428
+          ],
+          0.029592263113846395
+        ]
+      },
+      "initial_target_matched": true,
+      "initial_anchor_error_mm": 2.96241325332729,
+      "noisy_initial_anchor_error_mm": 2.96241325332729,
+      "selection_correct": true,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [],
+            "deficit": 1,
+            "status": "violated"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 1,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_001",
+          "Apple_002",
+          "Apple_003",
+          "Apple_004",
+          "Apple_005",
+          "Apple_007"
+        ],
+        "detached": [],
+        "basket": [],
+        "dropped_or_lost": [],
+        "rest_error_rad": 4.842697820424117
+      },
+      "traces": [
+        {
+          "target": "6",
+          "cycle": 1,
+          "steps": 600,
+          "home_steps": 0,
+          "vetoed": false,
+          "timed_out": true,
+          "hold_confirmed": false,
+          "hold_lost": false,
+          "released": false,
+          "released_in_basket": false,
+          "events": [
+            {
+              "type": "SKILL_TIMEOUT",
+              "cycle": 1,
+              "event_id": "1/1"
+            }
+          ],
+          "self_check": {
+            "count": 150,
+            "mean": {
+              "gamma_vis": 0.9396301594624916,
+              "p_safe_close": null,
+              "p_phase": 0.0,
+              "d_pred": null,
+              "delta_w_norm": 0.013081995678367092
+            },
+            "last": {
+              "gamma_vis": 0.9657159447669983,
+              "p_safe_close": null,
+              "p_phase": 0.0,
+              "d_pred": null,
+              "delta_w_norm": 0.01575876586139202
+            }
+          },
+          "neural_vetoes": 0,
+          "neural_close_guard": false
+        }
+      ],
+      "cycle_scores": [
+        {
+          "cycle": 1,
+          "start_time": 0.0,
+          "end_time": 60.00000000002736,
+          "trace": {
+            "target": "6",
+            "cycle": 1,
+            "steps": 600,
+            "home_steps": 0,
+            "vetoed": false,
+            "timed_out": true,
+            "hold_confirmed": false,
+            "hold_lost": false,
+            "released": false,
+            "released_in_basket": false,
+            "events": [
+              {
+                "type": "SKILL_TIMEOUT",
+                "cycle": 1,
+                "event_id": "1/1"
+              }
+            ],
+            "self_check": {
+              "count": 150,
+              "mean": {
+                "gamma_vis": 0.9396301594624916,
+                "p_safe_close": null,
+                "p_phase": 0.0,
+                "d_pred": null,
+                "delta_w_norm": 0.013081995678367092
+              },
+              "last": {
+                "gamma_vis": 0.9657159447669983,
+                "p_safe_close": null,
+                "p_phase": 0.0,
+                "d_pred": null,
+                "delta_w_norm": 0.01575876586139202
+              }
+            },
+            "neural_vetoes": 0,
+            "neural_close_guard": false
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_003",
+              "Apple_004",
+              "Apple_005",
+              "Apple_007"
+            ],
+            "detached": [],
+            "basket": [],
+            "dropped_or_lost": [],
+            "rest_error_rad": 4.842697820424117
+          },
+          "returned_open": false,
+          "still_held": false,
+          "strict_success": false
+        }
+      ],
+      "vlm_calls": [
+        {
+          "kind": "compile",
+          "instruction": "请只摘画面中的 6 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "raw": "{\n  \"groups\": [\n    {\n      \"count\": 1,\n      \"mode\": \"exact\",\n      \"where\": [],\n      \"rank\": [],\n      \"ids\": [\"6\"],\n      \"relax_where\": []\n    }\n  ],\n  \"exclude_ids\": []\n}",
+          "attempt": 0,
+          "seconds": 0.914,
+          "valid": true
+        }
+      ],
+      "dispatch_inputs": [
+        {
+          "cycle": 1,
+          "target": "6",
+          "isolated_sha256": "494c93420776513ff0c04bf71658b263939094c6e89eed8fb0143c7f03c788eb",
+          "wrist_sha256": "556f07882b9f080c8e08ce8f932e92571aee6fe24b8cce07ac6e8ff1f710332c"
+        }
+      ],
+      "first_attempt_success": false,
+      "physical_success": false,
+      "strict_success": false,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": false,
+      "target_in_basket": false,
+      "returned_open": false,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 0,
+      "recovery_config": {
+        "progress": false,
+        "drift_back": false,
+        "refresh": false,
+        "detach": false,
+        "adaptive_chunks": false,
+        "diagnosis": false,
+        "telemetry_diagnosis": false,
+        "cautious_memory": false,
+        "preclose_guard": false,
+        "retry_diversification": false,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "depth_aware"
+      },
+      "recovery_log": [],
+      "peak_pad_force_n": 0.129,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150,
+      "policy_calls_are_S_or_R": true
+    },
+    {
+      "id": "Apple_003-100mm",
+      "target": "Apple_003",
+      "scene": "L1-A",
+      "seed": 6200002,
+      "shift_mm": 100,
+      "gripper": "cradle",
+      "center_m": [
+        0.22380245470761906,
+        -0.18759998205181352,
+        0.7731989748433007
+      ],
+      "delta_m": [
+        0.06380245828389774,
+        -0.054599980740511346,
+        -0.054296302084647335
+      ],
+      "nearest_training_mm": 99.99999999999997,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {},
+      "reference_dynamic_id": "6",
+      "instruction": "请只摘画面中的 6 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous observed number",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10,
+        "arch": "PhysTTT-Rel-pi0.5",
+        "use_physttt": true,
+        "use_rel_prefix": true,
+        "use_ph_fm": true,
+        "use_self_check": true,
+        "partial_self_check": true,
+        "cf_eta_zero": false,
+        "cf_force_write": false,
+        "cf_shuffle_w": false
+      },
+      "elapsed_s": 107.68,
+      "depth_noise_mm": 0.0,
+      "pure_vla": true,
+      "neural_close_guard": false,
+      "neural_vetoes": 0,
+      "self_check": {
+        "count": 150,
+        "mean": {
+          "gamma_vis": 0.7762537157535553,
+          "p_safe_close": null,
+          "p_phase": 0.0,
+          "d_pred": null,
+          "delta_w_norm": 0.01068812162304918
+        },
+        "last": {
+          "gamma_vis": 0.8025960326194763,
+          "p_safe_close": null,
+          "p_phase": 0.0,
+          "d_pred": null,
+          "delta_w_norm": 0.01056748814880848
+        }
+      },
+      "initial_anchors": {
+        "1": [
+          [
+            -0.22584339124666178,
+            -0.033768646633784,
+            0.7403703359514816
+          ],
+          0.031209240322173273
+        ],
+        "2": [
+          [
+            -0.11275594511859041,
+            -0.12743353595712884,
+            0.9041733993033905
+          ],
+          0.024921926865005176
+        ],
+        "3": [
+          [
+            -0.16430264968837752,
+            -0.1288148982884122,
+            0.5609168521186151
+          ],
+          0.028174260185887014
+        ],
+        "4": [
+          [
+            -0.04356921847835965,
+            -0.1609774644006859,
+            0.456517336378203
+          ],
+          0.02840511118936203
+        ],
+        "5": [
+          [
+            0.06640047486382131,
+            -0.17717736002496537,
+            0.6842222114545018
+          ],
+          0.025489249563076747
+        ],
+        "6": [
+          [
+            0.22128884882672908,
+            -0.18861891182382648,
+            0.7742571598529232
+          ],
+          0.029631687433024294
+        ]
+      },
+      "initial_target_matched": true,
+      "initial_anchor_error_mm": 2.9113893451973816,
+      "noisy_initial_anchor_error_mm": 2.9113893451973816,
+      "selection_correct": true,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [],
+            "deficit": 1,
+            "status": "violated"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 1,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_001",
+          "Apple_002",
+          "Apple_003",
+          "Apple_004",
+          "Apple_005",
+          "Apple_007"
+        ],
+        "detached": [],
+        "basket": [],
+        "dropped_or_lost": [],
+        "rest_error_rad": 4.882064411920881
+      },
+      "traces": [
+        {
+          "target": "6",
+          "cycle": 1,
+          "steps": 600,
+          "home_steps": 0,
+          "vetoed": false,
+          "timed_out": true,
+          "hold_confirmed": false,
+          "hold_lost": false,
+          "released": false,
+          "released_in_basket": false,
+          "events": [
+            {
+              "type": "SKILL_TIMEOUT",
+              "cycle": 1,
+              "event_id": "1/1"
+            }
+          ],
+          "self_check": {
+            "count": 150,
+            "mean": {
+              "gamma_vis": 0.7762537157535553,
+              "p_safe_close": null,
+              "p_phase": 0.0,
+              "d_pred": null,
+              "delta_w_norm": 0.01068812162304918
+            },
+            "last": {
+              "gamma_vis": 0.8025960326194763,
+              "p_safe_close": null,
+              "p_phase": 0.0,
+              "d_pred": null,
+              "delta_w_norm": 0.01056748814880848
+            }
+          },
+          "neural_vetoes": 0,
+          "neural_close_guard": false
+        }
+      ],
+      "cycle_scores": [
+        {
+          "cycle": 1,
+          "start_time": 0.0,
+          "end_time": 60.00000000002736,
+          "trace": {
+            "target": "6",
+            "cycle": 1,
+            "steps": 600,
+            "home_steps": 0,
+            "vetoed": false,
+            "timed_out": true,
+            "hold_confirmed": false,
+            "hold_lost": false,
+            "released": false,
+            "released_in_basket": false,
+            "events": [
+              {
+                "type": "SKILL_TIMEOUT",
+                "cycle": 1,
+                "event_id": "1/1"
+              }
+            ],
+            "self_check": {
+              "count": 150,
+              "mean": {
+                "gamma_vis": 0.7762537157535553,
+                "p_safe_close": null,
+                "p_phase": 0.0,
+                "d_pred": null,
+                "delta_w_norm": 0.01068812162304918
+              },
+              "last": {
+                "gamma_vis": 0.8025960326194763,
+                "p_safe_close": null,
+                "p_phase": 0.0,
+                "d_pred": null,
+                "delta_w_norm": 0.01056748814880848
+              }
+            },
+            "neural_vetoes": 0,
+            "neural_close_guard": false
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_003",
+              "Apple_004",
+              "Apple_005",
+              "Apple_007"
+            ],
+            "detached": [],
+            "basket": [],
+            "dropped_or_lost": [],
+            "rest_error_rad": 4.882064411920881
+          },
+          "returned_open": false,
+          "still_held": false,
+          "strict_success": false
+        }
+      ],
+      "vlm_calls": [
+        {
+          "kind": "compile",
+          "instruction": "请只摘画面中的 6 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "raw": "{\n  \"groups\": [\n    {\n      \"count\": 1,\n      \"mode\": \"exact\",\n      \"where\": [],\n      \"rank\": [],\n      \"ids\": [\"6\"],\n      \"relax_where\": []\n    }\n  ],\n  \"exclude_ids\": []\n}",
+          "attempt": 0,
+          "seconds": 1.15,
+          "valid": true
+        }
+      ],
+      "dispatch_inputs": [
+        {
+          "cycle": 1,
+          "target": "6",
+          "isolated_sha256": "f8c7a6cd071178ec3393dca7c6cfdde5af27297cbf3226d11f9558d7c9ad47f7",
+          "wrist_sha256": "556f07882b9f080c8e08ce8f932e92571aee6fe24b8cce07ac6e8ff1f710332c"
+        }
+      ],
+      "first_attempt_success": false,
+      "physical_success": false,
+      "strict_success": false,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": false,
+      "target_in_basket": false,
+      "returned_open": false,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 0,
+      "recovery_config": {
+        "progress": false,
+        "drift_back": false,
+        "refresh": false,
+        "detach": false,
+        "adaptive_chunks": false,
+        "diagnosis": false,
+        "telemetry_diagnosis": false,
+        "cautious_memory": false,
+        "preclose_guard": false,
+        "retry_diversification": false,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "depth_aware"
+      },
+      "recovery_log": [],
+      "peak_pad_force_n": 0.049,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150,
+      "policy_calls_are_S_or_R": true
+    },
+    {
+      "id": "Apple_004-050mm",
+      "target": "Apple_004",
+      "scene": "L1-A",
+      "seed": 6200003,
+      "shift_mm": 50,
+      "gripper": "cradle",
+      "center_m": [
+        -0.15021765220783767,
+        -0.15381645213585549,
+        0.921192387365265
+      ],
+      "delta_m": [
+        -0.03821764875076826,
+        -0.02681644808273964,
+        0.017896631978912416
+      ],
+      "nearest_training_mm": 50.00000000000002,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {},
+      "reference_dynamic_id": "2",
+      "instruction": "请只摘画面中的 2 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous observed number",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10,
+        "arch": "PhysTTT-Rel-pi0.5",
+        "use_physttt": true,
+        "use_rel_prefix": true,
+        "use_ph_fm": true,
+        "use_self_check": true,
+        "partial_self_check": true,
+        "cf_eta_zero": false,
+        "cf_force_write": false,
+        "cf_shuffle_w": false
+      },
+      "elapsed_s": 107.96,
+      "depth_noise_mm": 0.0,
+      "pure_vla": true,
+      "neural_close_guard": false,
+      "neural_vetoes": 0,
+      "self_check": {
+        "count": 150,
+        "mean": {
+          "gamma_vis": 0.8587139083445072,
+          "p_safe_close": null,
+          "p_phase": 0.11333333333333333,
+          "d_pred": null,
+          "delta_w_norm": 0.011495318554613429
+        },
+        "last": {
+          "gamma_vis": 0.9733282923698425,
+          "p_safe_close": null,
+          "p_phase": 0.0,
+          "d_pred": null,
+          "delta_w_norm": 0.011795904487371445
+        }
+      },
+      "initial_anchors": {
+        "1": [
+          [
+            -0.22584339124666178,
+            -0.033768646633784,
+            0.7403703359514816
+          ],
+          0.031209240322173273
+        ],
+        "2": [
+          [
+            -0.15155549370953939,
+            -0.15469143000993094,
+            0.9220720564229528
+          ],
+          0.024359555359953104
+        ],
+        "3": [
+          [
+            -0.16429100468077587,
+            -0.12881866080515042,
+            0.5608924431438825
+          ],
+          0.028181053515814194
+        ],
+        "4": [
+          [
+            -0.04356921847835965,
+            -0.1609774644006859,
+            0.456517336378203
+          ],
+          0.02840511118936203
+        ],
+        "5": [
+          [
+            0.1577418860522809,
+            -0.13404173952884674,
+            0.8285510402433311
+          ],
+          0.029796269660105856
+        ],
+        "6": [
+          [
+            0.06640047486382131,
+            -0.17717736002496537,
+            0.6842222114545018
+          ],
+          0.025489249563076747
+        ]
+      },
+      "initial_target_matched": true,
+      "initial_anchor_error_mm": 1.8246160732741512,
+      "noisy_initial_anchor_error_mm": 1.8246160732741512,
+      "selection_correct": true,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [],
+            "deficit": 1,
+            "status": "violated"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 1,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_001",
+          "Apple_002",
+          "Apple_003",
+          "Apple_004",
+          "Apple_005",
+          "Apple_007"
+        ],
+        "detached": [],
+        "basket": [],
+        "dropped_or_lost": [],
+        "rest_error_rad": 1.921696210067699
+      },
+      "traces": [
+        {
+          "target": "2",
+          "cycle": 1,
+          "steps": 600,
+          "home_steps": 0,
+          "vetoed": false,
+          "timed_out": true,
+          "hold_confirmed": false,
+          "hold_lost": false,
+          "released": false,
+          "released_in_basket": false,
+          "events": [
+            {
+              "type": "SKILL_TIMEOUT",
+              "cycle": 1,
+              "event_id": "1/1"
+            }
+          ],
+          "self_check": {
+            "count": 150,
+            "mean": {
+              "gamma_vis": 0.8587139083445072,
+              "p_safe_close": null,
+              "p_phase": 0.11333333333333333,
+              "d_pred": null,
+              "delta_w_norm": 0.011495318554613429
+            },
+            "last": {
+              "gamma_vis": 0.9733282923698425,
+              "p_safe_close": null,
+              "p_phase": 0.0,
+              "d_pred": null,
+              "delta_w_norm": 0.011795904487371445
+            }
+          },
+          "neural_vetoes": 0,
+          "neural_close_guard": false
+        }
+      ],
+      "cycle_scores": [
+        {
+          "cycle": 1,
+          "start_time": 0.0,
+          "end_time": 60.00000000002736,
+          "trace": {
+            "target": "2",
+            "cycle": 1,
+            "steps": 600,
+            "home_steps": 0,
+            "vetoed": false,
+            "timed_out": true,
+            "hold_confirmed": false,
+            "hold_lost": false,
+            "released": false,
+            "released_in_basket": false,
+            "events": [
+              {
+                "type": "SKILL_TIMEOUT",
+                "cycle": 1,
+                "event_id": "1/1"
+              }
+            ],
+            "self_check": {
+              "count": 150,
+              "mean": {
+                "gamma_vis": 0.8587139083445072,
+                "p_safe_close": null,
+                "p_phase": 0.11333333333333333,
+                "d_pred": null,
+                "delta_w_norm": 0.011495318554613429
+              },
+              "last": {
+                "gamma_vis": 0.9733282923698425,
+                "p_safe_close": null,
+                "p_phase": 0.0,
+                "d_pred": null,
+                "delta_w_norm": 0.011795904487371445
+              }
+            },
+            "neural_vetoes": 0,
+            "neural_close_guard": false
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_003",
+              "Apple_004",
+              "Apple_005",
+              "Apple_007"
+            ],
+            "detached": [],
+            "basket": [],
+            "dropped_or_lost": [],
+            "rest_error_rad": 1.921696210067699
+          },
+          "returned_open": false,
+          "still_held": false,
+          "strict_success": false
+        }
+      ],
+      "vlm_calls": [
+        {
+          "kind": "compile",
+          "instruction": "请只摘画面中的 2 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "raw": "{\n  \"groups\": [\n    {\n      \"count\": 1,\n      \"mode\": \"exact\",\n      \"where\": [],\n      \"rank\": [],\n      \"ids\": [\"2\"],\n      \"relax_where\": []\n    }\n  ],\n  \"exclude_ids\": []\n}",
+          "attempt": 0,
+          "seconds": 1.109,
+          "valid": true
+        }
+      ],
+      "dispatch_inputs": [
+        {
+          "cycle": 1,
+          "target": "2",
+          "isolated_sha256": "129095b2ca1d5384ca5ceb8faeaf7c1bc4d2651084f2984ffc560a41b27f0271",
+          "wrist_sha256": "556f07882b9f080c8e08ce8f932e92571aee6fe24b8cce07ac6e8ff1f710332c"
+        }
+      ],
+      "first_attempt_success": false,
+      "physical_success": false,
+      "strict_success": false,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": false,
+      "target_in_basket": false,
+      "returned_open": false,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 0,
+      "recovery_config": {
+        "progress": false,
+        "drift_back": false,
+        "refresh": false,
+        "detach": false,
+        "adaptive_chunks": false,
+        "diagnosis": false,
+        "telemetry_diagnosis": false,
+        "cautious_memory": false,
+        "preclose_guard": false,
+        "retry_diversification": false,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "depth_aware"
+      },
+      "recovery_log": [],
+      "peak_pad_force_n": 73.94,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150,
+      "policy_calls_are_S_or_R": true
+    },
+    {
+      "id": "Apple_004-100mm",
+      "target": "Apple_004",
+      "scene": "L1-A",
+      "seed": 6200003,
+      "shift_mm": 100,
+      "gripper": "cradle",
+      "center_m": [
+        -0.18843530095860592,
+        -0.18063290021859513,
+        0.9390890193441773
+      ],
+      "delta_m": [
+        -0.07643529750153652,
+        -0.05363289616547928,
+        0.03579326395782483
+      ],
+      "nearest_training_mm": 99.99999999999997,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {},
+      "reference_dynamic_id": "2",
+      "instruction": "请只摘画面中的 2 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous observed number",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10,
+        "arch": "PhysTTT-Rel-pi0.5",
+        "use_physttt": true,
+        "use_rel_prefix": true,
+        "use_ph_fm": true,
+        "use_self_check": true,
+        "partial_self_check": true,
+        "cf_eta_zero": false,
+        "cf_force_write": false,
+        "cf_shuffle_w": false
+      },
+      "elapsed_s": 107.89,
+      "depth_noise_mm": 0.0,
+      "pure_vla": true,
+      "neural_close_guard": false,
+      "neural_vetoes": 0,
+      "self_check": {
+        "count": 150,
+        "mean": {
+          "gamma_vis": 0.924627179702123,
+          "p_safe_close": null,
+          "p_phase": 0.0,
+          "d_pred": null,
+          "delta_w_norm": 0.013438420354699094
+        },
+        "last": {
+          "gamma_vis": 0.9077181816101074,
+          "p_safe_close": null,
+          "p_phase": 0.0,
+          "d_pred": null,
+          "delta_w_norm": 0.013779309578239918
+        }
+      },
+      "initial_anchors": {
+        "1": [
+          [
+            -0.22584339124666178,
+            -0.033768646633784,
+            0.7403703359514816
+          ],
+          0.031209240322173273
+        ],
+        "2": [
+          [
+            -0.18975002195848775,
+            -0.1814563344972743,
+            0.9399784216094519
+          ],
+          0.024397955057337665
+        ],
+        "3": [
+          [
+            -0.1643031999623644,
+            -0.12881325293258405,
+            0.5609186647967133
+          ],
+          0.02817472987155451
+        ],
+        "4": [
+          [
+            -0.04356921847835965,
+            -0.1609774644006859,
+            0.456517336378203
+          ],
+          0.02840511118936203
+        ],
+        "5": [
+          [
+            0.1577418860522809,
+            -0.13404173952884674,
+            0.8285510402433311
+          ],
+          0.029796269660105856
+        ],
+        "6": [
+          [
+            0.06634501415360827,
+            -0.17720952425945682,
+            0.6842096123988471
+          ],
+          0.025439182190552984
+        ]
+      },
+      "initial_target_matched": true,
+      "initial_anchor_error_mm": 1.7881755250281532,
+      "noisy_initial_anchor_error_mm": 1.7881755250281532,
+      "selection_correct": true,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [],
+            "deficit": 1,
+            "status": "violated"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 1,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_001",
+          "Apple_002",
+          "Apple_003",
+          "Apple_004",
+          "Apple_005",
+          "Apple_007"
+        ],
+        "detached": [],
+        "basket": [],
+        "dropped_or_lost": [],
+        "rest_error_rad": 1.9144968450249915
+      },
+      "traces": [
+        {
+          "target": "2",
+          "cycle": 1,
+          "steps": 600,
+          "home_steps": 0,
+          "vetoed": false,
+          "timed_out": true,
+          "hold_confirmed": false,
+          "hold_lost": false,
+          "released": false,
+          "released_in_basket": false,
+          "events": [
+            {
+              "type": "SKILL_TIMEOUT",
+              "cycle": 1,
+              "event_id": "1/1"
+            }
+          ],
+          "self_check": {
+            "count": 150,
+            "mean": {
+              "gamma_vis": 0.924627179702123,
+              "p_safe_close": null,
+              "p_phase": 0.0,
+              "d_pred": null,
+              "delta_w_norm": 0.013438420354699094
+            },
+            "last": {
+              "gamma_vis": 0.9077181816101074,
+              "p_safe_close": null,
+              "p_phase": 0.0,
+              "d_pred": null,
+              "delta_w_norm": 0.013779309578239918
+            }
+          },
+          "neural_vetoes": 0,
+          "neural_close_guard": false
+        }
+      ],
+      "cycle_scores": [
+        {
+          "cycle": 1,
+          "start_time": 0.0,
+          "end_time": 60.00000000002736,
+          "trace": {
+            "target": "2",
+            "cycle": 1,
+            "steps": 600,
+            "home_steps": 0,
+            "vetoed": false,
+            "timed_out": true,
+            "hold_confirmed": false,
+            "hold_lost": false,
+            "released": false,
+            "released_in_basket": false,
+            "events": [
+              {
+                "type": "SKILL_TIMEOUT",
+                "cycle": 1,
+                "event_id": "1/1"
+              }
+            ],
+            "self_check": {
+              "count": 150,
+              "mean": {
+                "gamma_vis": 0.924627179702123,
+                "p_safe_close": null,
+                "p_phase": 0.0,
+                "d_pred": null,
+                "delta_w_norm": 0.013438420354699094
+              },
+              "last": {
+                "gamma_vis": 0.9077181816101074,
+                "p_safe_close": null,
+                "p_phase": 0.0,
+                "d_pred": null,
+                "delta_w_norm": 0.013779309578239918
+              }
+            },
+            "neural_vetoes": 0,
+            "neural_close_guard": false
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_003",
+              "Apple_004",
+              "Apple_005",
+              "Apple_007"
+            ],
+            "detached": [],
+            "basket": [],
+            "dropped_or_lost": [],
+            "rest_error_rad": 1.9144968450249915
+          },
+          "returned_open": false,
+          "still_held": false,
+          "strict_success": false
+        }
+      ],
+      "vlm_calls": [
+        {
+          "kind": "compile",
+          "instruction": "请只摘画面中的 2 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "raw": "{\n  \"groups\": [\n    {\n      \"count\": 1,\n      \"mode\": \"exact\",\n      \"where\": [],\n      \"rank\": [],\n      \"ids\": [\"2\"],\n      \"relax_where\": []\n    }\n  ],\n  \"exclude_ids\": []\n}",
+          "attempt": 0,
+          "seconds": 1.421,
+          "valid": true
+        }
+      ],
+      "dispatch_inputs": [
+        {
+          "cycle": 1,
+          "target": "2",
+          "isolated_sha256": "bf30165de4a4e2dbc34be5a6c4204bbdf27fd7b0d419c1710e6405a940a3cbc6",
+          "wrist_sha256": "556f07882b9f080c8e08ce8f932e92571aee6fe24b8cce07ac6e8ff1f710332c"
+        }
+      ],
+      "first_attempt_success": false,
+      "physical_success": false,
+      "strict_success": false,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": false,
+      "target_in_basket": false,
+      "returned_open": false,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 0,
+      "recovery_config": {
+        "progress": false,
+        "drift_back": false,
+        "refresh": false,
+        "detach": false,
+        "adaptive_chunks": false,
+        "diagnosis": false,
+        "telemetry_diagnosis": false,
+        "cautious_memory": false,
+        "preclose_guard": false,
+        "retry_diversification": false,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "depth_aware"
+      },
+      "recovery_log": [],
+      "peak_pad_force_n": 0.0,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150,
+      "policy_calls_are_S_or_R": true
+    },
+    {
+      "id": "Apple_005-050mm",
+      "target": "Apple_005",
+      "scene": "L1-A",
+      "seed": 6200004,
+      "shift_mm": 50,
+      "gripper": "cradle",
+      "center_m": [
+        -0.0021324235801819524,
+        -0.18628328592772805,
+        0.47082447622943085
+      ],
+      "delta_m": [
+        0.03986757585357392,
+        -0.02628328950400673,
+        0.014824475991012276
+      ],
+      "nearest_training_mm": 50.0,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {
+        "ik_or_hard_contact": 6
+      },
+      "reference_dynamic_id": "4",
+      "instruction": "请只摘画面中的 4 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous observed number",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10,
+        "arch": "PhysTTT-Rel-pi0.5",
+        "use_physttt": true,
+        "use_rel_prefix": true,
+        "use_ph_fm": true,
+        "use_self_check": true,
+        "partial_self_check": true,
+        "cf_eta_zero": false,
+        "cf_force_write": false,
+        "cf_shuffle_w": false
+      },
+      "elapsed_s": 106.58,
+      "depth_noise_mm": 0.0,
+      "pure_vla": true,
+      "neural_close_guard": false,
+      "neural_vetoes": 0,
+      "self_check": {
+        "count": 150,
+        "mean": {
+          "gamma_vis": 0.9235408061991135,
+          "p_safe_close": null,
+          "p_phase": 0.25333333333333335,
+          "d_pred": null,
+          "delta_w_norm": 0.015740445570942636
+        },
+        "last": {
+          "gamma_vis": 1.0,
+          "p_safe_close": null,
+          "p_phase": 0.0,
+          "d_pred": null,
+          "delta_w_norm": 0.014721788465976715
+        }
+      },
+      "initial_anchors": {
+        "1": [
+          [
+            -0.22582432483684198,
+            -0.03375409981474281,
+            0.7403720192902858
+          ],
+          0.031227388887483505
+        ],
+        "2": [
+          [
+            -0.11280305661930884,
+            -0.12746697128674836,
+            0.9041681439298178
+          ],
+          0.024876780180600605
+        ],
+        "3": [
+          [
+            -0.16426373022376003,
+            -0.1287800082658486,
+            0.5609109851279614
+          ],
+          0.028214492844164923
+        ],
+        "4": [
+          [
+            -0.004155258246679235,
+            -0.18777729220138936,
+            0.471467371047909
+          ],
+          0.02782642351713934
+        ],
+        "5": [
+          [
+            0.1577418860522809,
+            -0.13404173952884674,
+            0.8285510402433311
+          ],
+          0.029796269660105856
+        ],
+        "6": [
+          [
+            0.06640149831757874,
+            -0.17717990321021307,
+            0.6842254017650722
+          ],
+          0.02548980536147953
+        ]
+      },
+      "initial_target_matched": true,
+      "initial_anchor_error_mm": 2.5956171869804954,
+      "noisy_initial_anchor_error_mm": 2.5956171869804954,
+      "selection_correct": true,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [
+              "4"
+            ],
+            "deficit": 0,
+            "status": "satisfied"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": true,
+        "delivered": [
+          "4"
+        ],
+        "attempts": 1,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_001",
+          "Apple_002",
+          "Apple_003",
+          "Apple_004",
+          "Apple_007"
+        ],
+        "detached": [
+          "Apple_005"
+        ],
+        "basket": [
+          "Apple_005"
+        ],
+        "dropped_or_lost": [],
+        "rest_error_rad": 0.002552917112889297
+      },
+      "traces": [
+        {
+          "target": "4",
+          "cycle": 1,
+          "steps": 600,
+          "home_steps": 0,
+          "vetoed": false,
+          "timed_out": false,
+          "hold_confirmed": true,
+          "hold_lost": false,
+          "released": true,
+          "released_in_basket": true,
+          "events": [
+            {
+              "type": "APPROACH_ID",
+              "cycle": 1,
+              "event_id": "1/1",
+              "id": "4",
+              "nearest_m": 0.00809,
+              "second_m": 0.18796
+            },
+            {
+              "type": "GRASP_CLOSE",
+              "cycle": 1,
+              "event_id": "1/2",
+              "jaw_ctrl_m": 0.02463,
+              "jaw_qpos_m": 0.02999
+            },
+            {
+              "type": "HOLD_CONFIRMED",
+              "cycle": 1,
+              "event_id": "1/3",
+              "source": "bilateral_tactile",
+              "jaw_qpos_m": 0.0291,
+              "jaw_gap_m": 0.01092
+            },
+            {
+              "type": "RELEASE",
+              "cycle": 1,
+              "event_id": "1/4",
+              "in_basket": true,
+              "jaw_qpos_m": 0.02978,
+              "tcp_xyz": [
+                -0.05139,
+                -0.75008,
+                0.50859
+              ],
+              "over_basket": true,
+              "awaiting_basket_load": false,
+              "release_clearance_m": 0.0003969251515346661
+            }
+          ],
+          "self_check": {
+            "count": 150,
+            "mean": {
+              "gamma_vis": 0.9235408061991135,
+              "p_safe_close": null,
+              "p_phase": 0.25333333333333335,
+              "d_pred": null,
+              "delta_w_norm": 0.015740445570942636
+            },
+            "last": {
+              "gamma_vis": 1.0,
+              "p_safe_close": null,
+              "p_phase": 0.0,
+              "d_pred": null,
+              "delta_w_norm": 0.014721788465976715
+            }
+          },
+          "neural_vetoes": 0,
+          "neural_close_guard": false
+        }
+      ],
+      "cycle_scores": [
+        {
+          "cycle": 1,
+          "start_time": 0.0,
+          "end_time": 60.00000000002736,
+          "trace": {
+            "target": "4",
+            "cycle": 1,
+            "steps": 600,
+            "home_steps": 0,
+            "vetoed": false,
+            "timed_out": false,
+            "hold_confirmed": true,
+            "hold_lost": false,
+            "released": true,
+            "released_in_basket": true,
+            "events": [
+              {
+                "type": "APPROACH_ID",
+                "cycle": 1,
+                "event_id": "1/1",
+                "id": "4",
+                "nearest_m": 0.00809,
+                "second_m": 0.18796
+              },
+              {
+                "type": "GRASP_CLOSE",
+                "cycle": 1,
+                "event_id": "1/2",
+                "jaw_ctrl_m": 0.02463,
+                "jaw_qpos_m": 0.02999
+              },
+              {
+                "type": "HOLD_CONFIRMED",
+                "cycle": 1,
+                "event_id": "1/3",
+                "source": "bilateral_tactile",
+                "jaw_qpos_m": 0.0291,
+                "jaw_gap_m": 0.01092
+              },
+              {
+                "type": "RELEASE",
+                "cycle": 1,
+                "event_id": "1/4",
+                "in_basket": true,
+                "jaw_qpos_m": 0.02978,
+                "tcp_xyz": [
+                  -0.05139,
+                  -0.75008,
+                  0.50859
+                ],
+                "over_basket": true,
+                "awaiting_basket_load": false,
+                "release_clearance_m": 0.0003969251515346661
+              }
+            ],
+            "self_check": {
+              "count": 150,
+              "mean": {
+                "gamma_vis": 0.9235408061991135,
+                "p_safe_close": null,
+                "p_phase": 0.25333333333333335,
+                "d_pred": null,
+                "delta_w_norm": 0.015740445570942636
+              },
+              "last": {
+                "gamma_vis": 1.0,
+                "p_safe_close": null,
+                "p_phase": 0.0,
+                "d_pred": null,
+                "delta_w_norm": 0.014721788465976715
+              }
+            },
+            "neural_vetoes": 0,
+            "neural_close_guard": false
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_003",
+              "Apple_004",
+              "Apple_007"
+            ],
+            "detached": [
+              "Apple_005"
+            ],
+            "basket": [
+              "Apple_005"
+            ],
+            "dropped_or_lost": [],
+            "rest_error_rad": 0.002552917112889297
+          },
+          "returned_open": true,
+          "still_held": false,
+          "strict_success": true
+        }
+      ],
+      "vlm_calls": [
+        {
+          "kind": "compile",
+          "instruction": "请只摘画面中的 4 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "raw": "{\n  \"groups\": [\n    {\n      \"count\": 1,\n      \"mode\": \"exact\",\n      \"where\": [],\n      \"rank\": [],\n      \"ids\": [\"4\"],\n      \"relax_where\": []\n    }\n  ],\n  \"exclude_ids\": []\n}",
+          "attempt": 0,
+          "seconds": 0.902,
+          "valid": true
+        }
+      ],
+      "dispatch_inputs": [
+        {
+          "cycle": 1,
+          "target": "4",
+          "isolated_sha256": "ff63156570ace31f8090520edaa9dcf418c9b26f34ddf89c640a6124c51d5ef0",
+          "wrist_sha256": "556f07882b9f080c8e08ce8f932e92571aee6fe24b8cce07ac6e8ff1f710332c"
+        }
+      ],
+      "first_attempt_success": true,
+      "physical_success": true,
+      "strict_success": true,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": true,
+      "target_in_basket": true,
+      "returned_open": true,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 0,
+      "recovery_config": {
+        "progress": false,
+        "drift_back": false,
+        "refresh": false,
+        "detach": false,
+        "adaptive_chunks": false,
+        "diagnosis": false,
+        "telemetry_diagnosis": false,
+        "cautious_memory": false,
+        "preclose_guard": false,
+        "retry_diversification": false,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "depth_aware"
+      },
+      "recovery_log": [],
+      "peak_pad_force_n": 13.571,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150,
+      "policy_calls_are_S_or_R": true
+    },
+    {
+      "id": "Apple_005-100mm",
+      "target": "Apple_005",
+      "scene": "L1-A",
+      "seed": 6200004,
+      "shift_mm": 100,
+      "gripper": "cradle",
+      "center_m": [
+        0.03773515227339197,
+        -0.21256657543173477,
+        0.48564895222044313
+      ],
+      "delta_m": [
+        0.07973515170714784,
+        -0.05256657900801346,
+        0.02964895198202455
+      ],
+      "nearest_training_mm": 100.0,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {
+        "ik_or_hard_contact": 6
+      },
+      "reference_dynamic_id": "6",
+      "instruction": "请只摘画面中的 6 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous observed number",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10,
+        "arch": "PhysTTT-Rel-pi0.5",
+        "use_physttt": true,
+        "use_rel_prefix": true,
+        "use_ph_fm": true,
+        "use_self_check": true,
+        "partial_self_check": true,
+        "cf_eta_zero": false,
+        "cf_force_write": false,
+        "cf_shuffle_w": false
+      },
+      "elapsed_s": 107.27,
+      "depth_noise_mm": 0.0,
+      "pure_vla": true,
+      "neural_close_guard": false,
+      "neural_vetoes": 0,
+      "self_check": {
+        "count": 150,
+        "mean": {
+          "gamma_vis": 0.8998965220277508,
+          "p_safe_close": null,
+          "p_phase": 0.26,
+          "d_pred": null,
+          "delta_w_norm": 0.017034781335193355
+        },
+        "last": {
+          "gamma_vis": 1.0,
+          "p_safe_close": null,
+          "p_phase": 0.0,
+          "d_pred": null,
+          "delta_w_norm": 0.01702566258609295
+        }
+      },
+      "initial_anchors": {
+        "1": [
+          [
+            -0.22582432483684198,
+            -0.03375409981474281,
+            0.7403720192902858
+          ],
+          0.031227388887483505
+        ],
+        "2": [
+          [
+            -0.11280305661930884,
+            -0.12746697128674836,
+            0.9041681439298178
+          ],
+          0.024876780180600605
+        ],
+        "3": [
+          [
+            -0.16426373022376003,
+            -0.1287800082658486,
+            0.5609109851279614
+          ],
+          0.028214492844164923
+        ],
+        "4": [
+          [
+            0.1577418860522809,
+            -0.13404173952884674,
+            0.8285510402433311
+          ],
+          0.029796269660105856
+        ],
+        "5": [
+          [
+            0.06640149831757874,
+            -0.17717990321021307,
+            0.6842254017650722
+          ],
+          0.02548980536147953
+        ],
+        "6": [
+          [
+            0.0355824760766286,
+            -0.21356745042145853,
+            0.48756715205153883
+          ],
+          0.02769911332855347
+        ]
+      },
+      "initial_target_matched": true,
+      "initial_anchor_error_mm": 3.0520904549475127,
+      "noisy_initial_anchor_error_mm": 3.0520904549475127,
+      "selection_correct": true,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [
+              "6"
+            ],
+            "deficit": 0,
+            "status": "satisfied"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": true,
+        "delivered": [
+          "6"
+        ],
+        "attempts": 1,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_001",
+          "Apple_002",
+          "Apple_003",
+          "Apple_004",
+          "Apple_007"
+        ],
+        "detached": [
+          "Apple_005"
+        ],
+        "basket": [
+          "Apple_005"
+        ],
+        "dropped_or_lost": [],
+        "rest_error_rad": 0.0039649522259823655
+      },
+      "traces": [
+        {
+          "target": "6",
+          "cycle": 1,
+          "steps": 600,
+          "home_steps": 0,
+          "vetoed": false,
+          "timed_out": false,
+          "hold_confirmed": true,
+          "hold_lost": false,
+          "released": true,
+          "released_in_basket": true,
+          "events": [
+            {
+              "type": "APPROACH_ID",
+              "cycle": 1,
+              "event_id": "1/1",
+              "id": "6",
+              "nearest_m": 0.01361,
+              "second_m": 0.19769
+            },
+            {
+              "type": "GRASP_CLOSE",
+              "cycle": 1,
+              "event_id": "1/2",
+              "jaw_ctrl_m": 0.0244,
+              "jaw_qpos_m": 0.03007
+            },
+            {
+              "type": "HOLD_CONFIRMED",
+              "cycle": 1,
+              "event_id": "1/3",
+              "source": "bilateral_tactile",
+              "jaw_qpos_m": 0.0294,
+              "jaw_gap_m": 0.01109
+            },
+            {
+              "type": "RELEASE",
+              "cycle": 1,
+              "event_id": "1/4",
+              "in_basket": true,
+              "jaw_qpos_m": 0.02921,
+              "tcp_xyz": [
+                -0.05025,
+                -0.75078,
+                0.50802
+              ],
+              "over_basket": true,
+              "awaiting_basket_load": false,
+              "release_clearance_m": 0.0011460028987473891
+            }
+          ],
+          "self_check": {
+            "count": 150,
+            "mean": {
+              "gamma_vis": 0.8998965220277508,
+              "p_safe_close": null,
+              "p_phase": 0.26,
+              "d_pred": null,
+              "delta_w_norm": 0.017034781335193355
+            },
+            "last": {
+              "gamma_vis": 1.0,
+              "p_safe_close": null,
+              "p_phase": 0.0,
+              "d_pred": null,
+              "delta_w_norm": 0.01702566258609295
+            }
+          },
+          "neural_vetoes": 0,
+          "neural_close_guard": false
+        }
+      ],
+      "cycle_scores": [
+        {
+          "cycle": 1,
+          "start_time": 0.0,
+          "end_time": 60.00000000002736,
+          "trace": {
+            "target": "6",
+            "cycle": 1,
+            "steps": 600,
+            "home_steps": 0,
+            "vetoed": false,
+            "timed_out": false,
+            "hold_confirmed": true,
+            "hold_lost": false,
+            "released": true,
+            "released_in_basket": true,
+            "events": [
+              {
+                "type": "APPROACH_ID",
+                "cycle": 1,
+                "event_id": "1/1",
+                "id": "6",
+                "nearest_m": 0.01361,
+                "second_m": 0.19769
+              },
+              {
+                "type": "GRASP_CLOSE",
+                "cycle": 1,
+                "event_id": "1/2",
+                "jaw_ctrl_m": 0.0244,
+                "jaw_qpos_m": 0.03007
+              },
+              {
+                "type": "HOLD_CONFIRMED",
+                "cycle": 1,
+                "event_id": "1/3",
+                "source": "bilateral_tactile",
+                "jaw_qpos_m": 0.0294,
+                "jaw_gap_m": 0.01109
+              },
+              {
+                "type": "RELEASE",
+                "cycle": 1,
+                "event_id": "1/4",
+                "in_basket": true,
+                "jaw_qpos_m": 0.02921,
+                "tcp_xyz": [
+                  -0.05025,
+                  -0.75078,
+                  0.50802
+                ],
+                "over_basket": true,
+                "awaiting_basket_load": false,
+                "release_clearance_m": 0.0011460028987473891
+              }
+            ],
+            "self_check": {
+              "count": 150,
+              "mean": {
+                "gamma_vis": 0.8998965220277508,
+                "p_safe_close": null,
+                "p_phase": 0.26,
+                "d_pred": null,
+                "delta_w_norm": 0.017034781335193355
+              },
+              "last": {
+                "gamma_vis": 1.0,
+                "p_safe_close": null,
+                "p_phase": 0.0,
+                "d_pred": null,
+                "delta_w_norm": 0.01702566258609295
+              }
+            },
+            "neural_vetoes": 0,
+            "neural_close_guard": false
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_003",
+              "Apple_004",
+              "Apple_007"
+            ],
+            "detached": [
+              "Apple_005"
+            ],
+            "basket": [
+              "Apple_005"
+            ],
+            "dropped_or_lost": [],
+            "rest_error_rad": 0.0039649522259823655
+          },
+          "returned_open": true,
+          "still_held": false,
+          "strict_success": true
+        }
+      ],
+      "vlm_calls": [
+        {
+          "kind": "compile",
+          "instruction": "请只摘画面中的 6 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "raw": "{\n  \"groups\": [\n    {\n      \"count\": 1,\n      \"mode\": \"exact\",\n      \"where\": [],\n      \"rank\": [],\n      \"ids\": [\"6\"],\n      \"relax_where\": []\n    }\n  ],\n  \"exclude_ids\": []\n}",
+          "attempt": 0,
+          "seconds": 1.05,
+          "valid": true
+        }
+      ],
+      "dispatch_inputs": [
+        {
+          "cycle": 1,
+          "target": "6",
+          "isolated_sha256": "597b73aa2be810991730743fb4d4fe4a73b60c116e3ae38a5bacbd3ba9713c9a",
+          "wrist_sha256": "556f07882b9f080c8e08ce8f932e92571aee6fe24b8cce07ac6e8ff1f710332c"
+        }
+      ],
+      "first_attempt_success": true,
+      "physical_success": true,
+      "strict_success": true,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": true,
+      "target_in_basket": true,
+      "returned_open": true,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 0,
+      "recovery_config": {
+        "progress": false,
+        "drift_back": false,
+        "refresh": false,
+        "detach": false,
+        "adaptive_chunks": false,
+        "diagnosis": false,
+        "telemetry_diagnosis": false,
+        "cautious_memory": false,
+        "preclose_guard": false,
+        "retry_diversification": false,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "depth_aware"
+      },
+      "recovery_log": [],
+      "peak_pad_force_n": 14.483,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150,
+      "policy_calls_are_S_or_R": true
+    },
+    {
+      "id": "Apple_007-050mm",
+      "target": "Apple_007",
+      "scene": "L1-A",
+      "seed": 6200005,
+      "shift_mm": 50,
+      "gripper": "cradle",
+      "center_m": [
+        -0.25559822256523274,
+        -0.06815592305225965,
+        0.7571055318728355
+      ],
+      "delta_m": [
+        -0.030598228525697213,
+        -0.035155923231073576,
+        0.018105509461489085
+      ],
+      "nearest_training_mm": 49.999999999999986,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {},
+      "reference_dynamic_id": "1",
+      "instruction": "请只摘画面中的 1 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous observed number",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10,
+        "arch": "PhysTTT-Rel-pi0.5",
+        "use_physttt": true,
+        "use_rel_prefix": true,
+        "use_ph_fm": true,
+        "use_self_check": true,
+        "partial_self_check": true,
+        "cf_eta_zero": false,
+        "cf_force_write": false,
+        "cf_shuffle_w": false
+      },
+      "elapsed_s": 107.68,
+      "depth_noise_mm": 0.0,
+      "pure_vla": true,
+      "neural_close_guard": false,
+      "neural_vetoes": 0,
+      "self_check": {
+        "count": 150,
+        "mean": {
+          "gamma_vis": 0.8906345363457998,
+          "p_safe_close": null,
+          "p_phase": 0.0,
+          "d_pred": null,
+          "delta_w_norm": 0.01235118627237777
+        },
+        "last": {
+          "gamma_vis": 0.9296457171440125,
+          "p_safe_close": null,
+          "p_phase": 0.0,
+          "d_pred": null,
+          "delta_w_norm": 0.013035780750215054
+        }
+      },
+      "initial_anchors": {
+        "1": [
+          [
+            -0.25637012376053614,
+            -0.0688533756757711,
+            0.7584626503011487
+          ],
+          0.03128185369342556
+        ],
+        "2": [
+          [
+            -0.11275594511859041,
+            -0.12743353595712884,
+            0.9041733993033905
+          ],
+          0.024921926865005176
+        ],
+        "3": [
+          [
+            -0.16426373022376003,
+            -0.1287800082658486,
+            0.5609109851279614
+          ],
+          0.028214492844164923
+        ],
+        "4": [
+          [
+            -0.04356921847835965,
+            -0.1609774644006859,
+            0.456517336378203
+          ],
+          0.02840511118936203
+        ],
+        "5": [
+          [
+            0.1577418860522809,
+            -0.13404173952884674,
+            0.8285510402433311
+          ],
+          0.029796269660105856
+        ],
+        "6": [
+          [
+            0.06640047486382131,
+            -0.17717736002496537,
+            0.6842222114545018
+          ],
+          0.025489249563076747
+        ]
+      },
+      "initial_target_matched": true,
+      "initial_anchor_error_mm": 1.7099830542497034,
+      "noisy_initial_anchor_error_mm": 1.7099830542497034,
+      "selection_correct": true,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [],
+            "deficit": 1,
+            "status": "violated"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 1,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_001",
+          "Apple_002",
+          "Apple_003",
+          "Apple_004",
+          "Apple_005",
+          "Apple_007"
+        ],
+        "detached": [],
+        "basket": [],
+        "dropped_or_lost": [],
+        "rest_error_rad": 2.062397159569648
+      },
+      "traces": [
+        {
+          "target": "1",
+          "cycle": 1,
+          "steps": 600,
+          "home_steps": 0,
+          "vetoed": false,
+          "timed_out": true,
+          "hold_confirmed": false,
+          "hold_lost": false,
+          "released": false,
+          "released_in_basket": false,
+          "events": [
+            {
+              "type": "SKILL_TIMEOUT",
+              "cycle": 1,
+              "event_id": "1/1"
+            }
+          ],
+          "self_check": {
+            "count": 150,
+            "mean": {
+              "gamma_vis": 0.8906345363457998,
+              "p_safe_close": null,
+              "p_phase": 0.0,
+              "d_pred": null,
+              "delta_w_norm": 0.01235118627237777
+            },
+            "last": {
+              "gamma_vis": 0.9296457171440125,
+              "p_safe_close": null,
+              "p_phase": 0.0,
+              "d_pred": null,
+              "delta_w_norm": 0.013035780750215054
+            }
+          },
+          "neural_vetoes": 0,
+          "neural_close_guard": false
+        }
+      ],
+      "cycle_scores": [
+        {
+          "cycle": 1,
+          "start_time": 0.0,
+          "end_time": 60.00000000002736,
+          "trace": {
+            "target": "1",
+            "cycle": 1,
+            "steps": 600,
+            "home_steps": 0,
+            "vetoed": false,
+            "timed_out": true,
+            "hold_confirmed": false,
+            "hold_lost": false,
+            "released": false,
+            "released_in_basket": false,
+            "events": [
+              {
+                "type": "SKILL_TIMEOUT",
+                "cycle": 1,
+                "event_id": "1/1"
+              }
+            ],
+            "self_check": {
+              "count": 150,
+              "mean": {
+                "gamma_vis": 0.8906345363457998,
+                "p_safe_close": null,
+                "p_phase": 0.0,
+                "d_pred": null,
+                "delta_w_norm": 0.01235118627237777
+              },
+              "last": {
+                "gamma_vis": 0.9296457171440125,
+                "p_safe_close": null,
+                "p_phase": 0.0,
+                "d_pred": null,
+                "delta_w_norm": 0.013035780750215054
+              }
+            },
+            "neural_vetoes": 0,
+            "neural_close_guard": false
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_003",
+              "Apple_004",
+              "Apple_005",
+              "Apple_007"
+            ],
+            "detached": [],
+            "basket": [],
+            "dropped_or_lost": [],
+            "rest_error_rad": 2.062397159569648
+          },
+          "returned_open": false,
+          "still_held": false,
+          "strict_success": false
+        }
+      ],
+      "vlm_calls": [
+        {
+          "kind": "compile",
+          "instruction": "请只摘画面中的 1 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "raw": "{\n  \"groups\": [\n    {\n      \"count\": 1,\n      \"mode\": \"exact\",\n      \"where\": [],\n      \"rank\": [],\n      \"ids\": [\"1\"],\n      \"relax_where\": []\n    }\n  ],\n  \"exclude_ids\": []\n}",
+          "attempt": 0,
+          "seconds": 1.067,
+          "valid": true
+        }
+      ],
+      "dispatch_inputs": [
+        {
+          "cycle": 1,
+          "target": "1",
+          "isolated_sha256": "23ee221e86155c4b32f814a66282d353be9bbd02e21d21c4d119d9126b81f207",
+          "wrist_sha256": "556f07882b9f080c8e08ce8f932e92571aee6fe24b8cce07ac6e8ff1f710332c"
+        }
+      ],
+      "first_attempt_success": false,
+      "physical_success": false,
+      "strict_success": false,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": false,
+      "target_in_basket": false,
+      "returned_open": false,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 0,
+      "recovery_config": {
+        "progress": false,
+        "drift_back": false,
+        "refresh": false,
+        "detach": false,
+        "adaptive_chunks": false,
+        "diagnosis": false,
+        "telemetry_diagnosis": false,
+        "cautious_memory": false,
+        "preclose_guard": false,
+        "retry_diversification": false,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "depth_aware"
+      },
+      "recovery_log": [],
+      "peak_pad_force_n": 0.0,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150,
+      "policy_calls_are_S_or_R": true
+    },
+    {
+      "id": "Apple_007-100mm",
+      "target": "Apple_007",
+      "scene": "L1-A",
+      "seed": 6200005,
+      "shift_mm": 100,
+      "gripper": "cradle",
+      "center_m": [
+        -0.26428453171346156,
+        -0.08993669610986965,
+        0.8112145480656502
+      ],
+      "delta_m": [
+        -0.039284537673926014,
+        -0.05693669628868358,
+        0.07221452565430375
+      ],
+      "nearest_training_mm": 100.00000000000001,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {
+        "ik_or_hard_contact": 1
+      },
+      "reference_dynamic_id": "1",
+      "instruction": "请只摘画面中的 1 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous observed number",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10,
+        "arch": "PhysTTT-Rel-pi0.5",
+        "use_physttt": true,
+        "use_rel_prefix": true,
+        "use_ph_fm": true,
+        "use_self_check": true,
+        "partial_self_check": true,
+        "cf_eta_zero": false,
+        "cf_force_write": false,
+        "cf_shuffle_w": false
+      },
+      "elapsed_s": 107.7,
+      "depth_noise_mm": 0.0,
+      "pure_vla": true,
+      "neural_close_guard": false,
+      "neural_vetoes": 0,
+      "self_check": {
+        "count": 150,
+        "mean": {
+          "gamma_vis": 0.8916862909992536,
+          "p_safe_close": null,
+          "p_phase": 0.24,
+          "d_pred": null,
+          "delta_w_norm": 0.01614145595948988
+        },
+        "last": {
+          "gamma_vis": 1.0,
+          "p_safe_close": null,
+          "p_phase": 0.0,
+          "d_pred": null,
+          "delta_w_norm": 0.01838296838104725
+        }
+      },
+      "initial_anchors": {
+        "1": [
+          [
+            -0.2650435059164894,
+            -0.09058901525928298,
+            0.8125922377270232
+          ],
+          0.031306575333749045
+        ],
+        "2": [
+          [
+            -0.11280305661930884,
+            -0.12746697128674836,
+            0.9041681439298178
+          ],
+          0.024876780180600605
+        ],
+        "3": [
+          [
+            -0.16426373022376003,
+            -0.1287800082658486,
+            0.5609109851279614
+          ],
+          0.028214492844164923
+        ],
+        "4": [
+          [
+            -0.04356921847835965,
+            -0.1609774644006859,
+            0.456517336378203
+          ],
+          0.02840511118936203
+        ],
+        "5": [
+          [
+            0.1577418860522809,
+            -0.13404173952884674,
+            0.8285510402433311
+          ],
+          0.029796269660105856
+        ],
+        "6": [
+          [
+            0.06640047486382131,
+            -0.17717736002496537,
+            0.6842222114545018
+          ],
+          0.025489249563076747
+        ]
+      },
+      "initial_target_matched": true,
+      "initial_anchor_error_mm": 1.7028185213366236,
+      "noisy_initial_anchor_error_mm": 1.7028185213366236,
+      "selection_correct": true,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [
+              "1"
+            ],
+            "deficit": 0,
+            "status": "satisfied"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": true,
+        "delivered": [
+          "1"
+        ],
+        "attempts": 1,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_001",
+          "Apple_002",
+          "Apple_003",
+          "Apple_004",
+          "Apple_005"
+        ],
+        "detached": [
+          "Apple_007"
+        ],
+        "basket": [
+          "Apple_007"
+        ],
+        "dropped_or_lost": [],
+        "rest_error_rad": 0.0013455890626654643
+      },
+      "traces": [
+        {
+          "target": "1",
+          "cycle": 1,
+          "steps": 600,
+          "home_steps": 0,
+          "vetoed": false,
+          "timed_out": false,
+          "hold_confirmed": true,
+          "hold_lost": false,
+          "released": true,
+          "released_in_basket": true,
+          "events": [
+            {
+              "type": "APPROACH_ID",
+              "cycle": 1,
+              "event_id": "1/1",
+              "id": "1",
+              "nearest_m": 0.01141,
+              "second_m": 0.18648
+            },
+            {
+              "type": "GRASP_CLOSE",
+              "cycle": 1,
+              "event_id": "1/2",
+              "jaw_ctrl_m": 0.02277,
+              "jaw_qpos_m": 0.03269
+            },
+            {
+              "type": "HOLD_CONFIRMED",
+              "cycle": 1,
+              "event_id": "1/3",
+              "source": "bilateral_tactile",
+              "jaw_qpos_m": 0.03251,
+              "jaw_gap_m": 0.01204
+            },
+            {
+              "type": "RELEASE",
+              "cycle": 1,
+              "event_id": "1/4",
+              "in_basket": true,
+              "jaw_qpos_m": 0.03492,
+              "tcp_xyz": [
+                -0.0537,
+                -0.74656,
+                0.51166
+              ],
+              "over_basket": true,
+              "awaiting_basket_load": false,
+              "release_clearance_m": 0.00038138657160552425
+            }
+          ],
+          "self_check": {
+            "count": 150,
+            "mean": {
+              "gamma_vis": 0.8916862909992536,
+              "p_safe_close": null,
+              "p_phase": 0.24,
+              "d_pred": null,
+              "delta_w_norm": 0.01614145595948988
+            },
+            "last": {
+              "gamma_vis": 1.0,
+              "p_safe_close": null,
+              "p_phase": 0.0,
+              "d_pred": null,
+              "delta_w_norm": 0.01838296838104725
+            }
+          },
+          "neural_vetoes": 0,
+          "neural_close_guard": false
+        }
+      ],
+      "cycle_scores": [
+        {
+          "cycle": 1,
+          "start_time": 0.0,
+          "end_time": 60.00000000002736,
+          "trace": {
+            "target": "1",
+            "cycle": 1,
+            "steps": 600,
+            "home_steps": 0,
+            "vetoed": false,
+            "timed_out": false,
+            "hold_confirmed": true,
+            "hold_lost": false,
+            "released": true,
+            "released_in_basket": true,
+            "events": [
+              {
+                "type": "APPROACH_ID",
+                "cycle": 1,
+                "event_id": "1/1",
+                "id": "1",
+                "nearest_m": 0.01141,
+                "second_m": 0.18648
+              },
+              {
+                "type": "GRASP_CLOSE",
+                "cycle": 1,
+                "event_id": "1/2",
+                "jaw_ctrl_m": 0.02277,
+                "jaw_qpos_m": 0.03269
+              },
+              {
+                "type": "HOLD_CONFIRMED",
+                "cycle": 1,
+                "event_id": "1/3",
+                "source": "bilateral_tactile",
+                "jaw_qpos_m": 0.03251,
+                "jaw_gap_m": 0.01204
+              },
+              {
+                "type": "RELEASE",
+                "cycle": 1,
+                "event_id": "1/4",
+                "in_basket": true,
+                "jaw_qpos_m": 0.03492,
+                "tcp_xyz": [
+                  -0.0537,
+                  -0.74656,
+                  0.51166
+                ],
+                "over_basket": true,
+                "awaiting_basket_load": false,
+                "release_clearance_m": 0.00038138657160552425
+              }
+            ],
+            "self_check": {
+              "count": 150,
+              "mean": {
+                "gamma_vis": 0.8916862909992536,
+                "p_safe_close": null,
+                "p_phase": 0.24,
+                "d_pred": null,
+                "delta_w_norm": 0.01614145595948988
+              },
+              "last": {
+                "gamma_vis": 1.0,
+                "p_safe_close": null,
+                "p_phase": 0.0,
+                "d_pred": null,
+                "delta_w_norm": 0.01838296838104725
+              }
+            },
+            "neural_vetoes": 0,
+            "neural_close_guard": false
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_003",
+              "Apple_004",
+              "Apple_005"
+            ],
+            "detached": [
+              "Apple_007"
+            ],
+            "basket": [
+              "Apple_007"
+            ],
+            "dropped_or_lost": [],
+            "rest_error_rad": 0.0013455890626654643
+          },
+          "returned_open": true,
+          "still_held": false,
+          "strict_success": true
+        }
+      ],
+      "vlm_calls": [
+        {
+          "kind": "compile",
+          "instruction": "请只摘画面中的 1 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "raw": "{\n  \"groups\": [\n    {\n      \"count\": 1,\n      \"mode\": \"exact\",\n      \"where\": [],\n      \"rank\": [],\n      \"ids\": [\"1\"],\n      \"relax_where\": []\n    }\n  ],\n  \"exclude_ids\": []\n}",
+          "attempt": 0,
+          "seconds": 1.191,
+          "valid": true
+        }
+      ],
+      "dispatch_inputs": [
+        {
+          "cycle": 1,
+          "target": "1",
+          "isolated_sha256": "998c5043e1a6d372218f5f4e628566d1e429aee4c8c52846ad70c236f968a2e3",
+          "wrist_sha256": "556f07882b9f080c8e08ce8f932e92571aee6fe24b8cce07ac6e8ff1f710332c"
+        }
+      ],
+      "first_attempt_success": true,
+      "physical_success": true,
+      "strict_success": true,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": true,
+      "target_in_basket": true,
+      "returned_open": true,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 0,
+      "recovery_config": {
+        "progress": false,
+        "drift_back": false,
+        "refresh": false,
+        "detach": false,
+        "adaptive_chunks": false,
+        "diagnosis": false,
+        "telemetry_diagnosis": false,
+        "cautious_memory": false,
+        "preclose_guard": false,
+        "retry_diversification": false,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "depth_aware"
+      },
+      "recovery_log": [],
+      "peak_pad_force_n": 15.08,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150,
+      "policy_calls_are_S_or_R": true
+    },
+    {
+      "id": "Apple_008-050mm",
+      "target": "Apple_008",
+      "scene": "L2-A",
+      "seed": 6200006,
+      "shift_mm": 50,
+      "gripper": "cradle",
+      "center_m": [
+        0.066795611802178,
+        -0.10380808106583117,
+        0.9483127383229877
+      ],
+      "delta_m": [
+        0.043795611757474505,
+        -0.02180807880085467,
+        0.010312714957966915
+      ],
+      "nearest_training_mm": 50.000000000000014,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {},
+      "reference_dynamic_id": "2",
+      "instruction": "请只摘画面中的 2 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous observed number",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10,
+        "arch": "PhysTTT-Rel-pi0.5",
+        "use_physttt": true,
+        "use_rel_prefix": true,
+        "use_ph_fm": true,
+        "use_self_check": true,
+        "partial_self_check": true,
+        "cf_eta_zero": false,
+        "cf_force_write": false,
+        "cf_shuffle_w": false
+      },
+      "elapsed_s": 72.0,
+      "depth_noise_mm": 0.0,
+      "pure_vla": true,
+      "neural_close_guard": false,
+      "neural_vetoes": 0,
+      "self_check": {
+        "count": 150,
+        "mean": {
+          "gamma_vis": 0.8212479412307342,
+          "p_safe_close": null,
+          "p_phase": 0.04,
+          "d_pred": null,
+          "delta_w_norm": 0.011563803935035442
+        },
+        "last": {
+          "gamma_vis": 0.9479794502258301,
+          "p_safe_close": null,
+          "p_phase": 0.0,
+          "d_pred": null,
+          "delta_w_norm": 0.015105534344911575
+        }
+      },
+      "initial_anchors": {
+        "1": [
+          [
+            -0.1643601287925271,
+            -0.1288756886274442,
+            0.5609047025327705
+          ],
+          0.0281120755326816
+        ],
+        "2": [
+          [
+            0.0648009268560287,
+            -0.10572359860752532,
+            0.9497801780700691
+          ],
+          0.029977719120879164
+        ],
+        "3": [
+          [
+            0.06634217908242618,
+            -0.17721449264783112,
+            0.6842153006713207
+          ],
+          0.02543729503912377
+        ]
+      },
+      "initial_target_matched": true,
+      "initial_anchor_error_mm": 3.1307115642050105,
+      "noisy_initial_anchor_error_mm": 3.1307115642050105,
+      "selection_correct": true,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [],
+            "deficit": 1,
+            "status": "violated"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 1,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_001",
+          "Apple_002",
+          "Apple_008",
+          "Apple_010",
+          "Apple_015"
+        ],
+        "detached": [],
+        "basket": [],
+        "dropped_or_lost": [],
+        "rest_error_rad": 5.054474299681924
+      },
+      "traces": [
+        {
+          "target": "2",
+          "cycle": 1,
+          "steps": 600,
+          "home_steps": 0,
+          "vetoed": false,
+          "timed_out": true,
+          "hold_confirmed": false,
+          "hold_lost": false,
+          "released": false,
+          "released_in_basket": false,
+          "events": [
+            {
+              "type": "SKILL_TIMEOUT",
+              "cycle": 1,
+              "event_id": "1/1"
+            }
+          ],
+          "self_check": {
+            "count": 150,
+            "mean": {
+              "gamma_vis": 0.8212479412307342,
+              "p_safe_close": null,
+              "p_phase": 0.04,
+              "d_pred": null,
+              "delta_w_norm": 0.011563803935035442
+            },
+            "last": {
+              "gamma_vis": 0.9479794502258301,
+              "p_safe_close": null,
+              "p_phase": 0.0,
+              "d_pred": null,
+              "delta_w_norm": 0.015105534344911575
+            }
+          },
+          "neural_vetoes": 0,
+          "neural_close_guard": false
+        }
+      ],
+      "cycle_scores": [
+        {
+          "cycle": 1,
+          "start_time": 0.0,
+          "end_time": 60.00000000002736,
+          "trace": {
+            "target": "2",
+            "cycle": 1,
+            "steps": 600,
+            "home_steps": 0,
+            "vetoed": false,
+            "timed_out": true,
+            "hold_confirmed": false,
+            "hold_lost": false,
+            "released": false,
+            "released_in_basket": false,
+            "events": [
+              {
+                "type": "SKILL_TIMEOUT",
+                "cycle": 1,
+                "event_id": "1/1"
+              }
+            ],
+            "self_check": {
+              "count": 150,
+              "mean": {
+                "gamma_vis": 0.8212479412307342,
+                "p_safe_close": null,
+                "p_phase": 0.04,
+                "d_pred": null,
+                "delta_w_norm": 0.011563803935035442
+              },
+              "last": {
+                "gamma_vis": 0.9479794502258301,
+                "p_safe_close": null,
+                "p_phase": 0.0,
+                "d_pred": null,
+                "delta_w_norm": 0.015105534344911575
+              }
+            },
+            "neural_vetoes": 0,
+            "neural_close_guard": false
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_008",
+              "Apple_010",
+              "Apple_015"
+            ],
+            "detached": [],
+            "basket": [],
+            "dropped_or_lost": [],
+            "rest_error_rad": 5.054474299681924
+          },
+          "returned_open": false,
+          "still_held": false,
+          "strict_success": false
+        }
+      ],
+      "vlm_calls": [
+        {
+          "kind": "compile",
+          "instruction": "请只摘画面中的 2 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "raw": "{\n  \"groups\": [\n    {\n      \"count\": 1,\n      \"mode\": \"exact\",\n      \"where\": [],\n      \"rank\": [],\n      \"ids\": [\"2\"],\n      \"relax_where\": []\n    }\n  ],\n  \"exclude_ids\": [\"1\", \"3\"]\n}",
+          "attempt": 0,
+          "seconds": 0.908,
+          "valid": true
+        }
+      ],
+      "dispatch_inputs": [
+        {
+          "cycle": 1,
+          "target": "2",
+          "isolated_sha256": "b9e28f223f4cec95a168110fe54c0257215b91612cddccc6eab23d5d159211c9",
+          "wrist_sha256": "556f07882b9f080c8e08ce8f932e92571aee6fe24b8cce07ac6e8ff1f710332c"
+        }
+      ],
+      "first_attempt_success": false,
+      "physical_success": false,
+      "strict_success": false,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": false,
+      "target_in_basket": false,
+      "returned_open": false,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 0,
+      "recovery_config": {
+        "progress": false,
+        "drift_back": false,
+        "refresh": false,
+        "detach": false,
+        "adaptive_chunks": false,
+        "diagnosis": false,
+        "telemetry_diagnosis": false,
+        "cautious_memory": false,
+        "preclose_guard": false,
+        "retry_diversification": false,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "depth_aware"
+      },
+      "recovery_log": [],
+      "peak_pad_force_n": 15.998,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150,
+      "policy_calls_are_S_or_R": true
+    },
+    {
+      "id": "Apple_008-100mm",
+      "target": "Apple_008",
+      "scene": "L2-A",
+      "seed": 6200006,
+      "shift_mm": 100,
+      "gripper": "cradle",
+      "center_m": [
+        0.1105912235596525,
+        -0.12561615986668584,
+        0.9586254532809546
+      ],
+      "delta_m": [
+        0.08759122351494901,
+        -0.04361615760170934,
+        0.02062542991593383
+      ],
+      "nearest_training_mm": 100.0,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {},
+      "reference_dynamic_id": "2",
+      "instruction": "请只摘画面中的 2 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous observed number",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10,
+        "arch": "PhysTTT-Rel-pi0.5",
+        "use_physttt": true,
+        "use_rel_prefix": true,
+        "use_ph_fm": true,
+        "use_self_check": true,
+        "partial_self_check": true,
+        "cf_eta_zero": false,
+        "cf_force_write": false,
+        "cf_shuffle_w": false
+      },
+      "elapsed_s": 71.83,
+      "depth_noise_mm": 0.0,
+      "pure_vla": true,
+      "neural_close_guard": false,
+      "neural_vetoes": 0,
+      "self_check": {
+        "count": 150,
+        "mean": {
+          "gamma_vis": 0.8830589624245961,
+          "p_safe_close": null,
+          "p_phase": 0.35333333333333333,
+          "d_pred": null,
+          "delta_w_norm": 0.014463158396538348
+        },
+        "last": {
+          "gamma_vis": 1.0,
+          "p_safe_close": null,
+          "p_phase": 0.0,
+          "d_pred": null,
+          "delta_w_norm": 0.016376342624425888
+        }
+      },
+      "initial_anchors": {
+        "1": [
+          [
+            -0.1643601287925271,
+            -0.1288756886274442,
+            0.5609047025327705
+          ],
+          0.0281120755326816
+        ],
+        "2": [
+          [
+            0.1092140644641402,
+            -0.12661836612300992,
+            0.9600537777980054
+          ],
+          0.030808589660423047
+        ],
+        "3": [
+          [
+            0.06634177453624159,
+            -0.17721509868508187,
+            0.6842158521522006
+          ],
+          0.025436997905033284
+        ]
+      },
+      "initial_target_matched": true,
+      "initial_anchor_error_mm": 2.222857503434642,
+      "noisy_initial_anchor_error_mm": 2.222857503434642,
+      "selection_correct": true,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [
+              "2"
+            ],
+            "deficit": 0,
+            "status": "satisfied"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": true,
+        "delivered": [
+          "2"
+        ],
+        "attempts": 1,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_001",
+          "Apple_002",
+          "Apple_010",
+          "Apple_015"
+        ],
+        "detached": [
+          "Apple_008"
+        ],
+        "basket": [
+          "Apple_008"
+        ],
+        "dropped_or_lost": [],
+        "rest_error_rad": 0.007896858829712805
+      },
+      "traces": [
+        {
+          "target": "2",
+          "cycle": 1,
+          "steps": 600,
+          "home_steps": 0,
+          "vetoed": false,
+          "timed_out": false,
+          "hold_confirmed": true,
+          "hold_lost": false,
+          "released": true,
+          "released_in_basket": true,
+          "events": [
+            {
+              "type": "APPROACH_ID",
+              "cycle": 1,
+              "event_id": "1/1",
+              "id": "2",
+              "nearest_m": 0.012,
+              "second_m": 0.29057
+            },
+            {
+              "type": "GRASP_CLOSE",
+              "cycle": 1,
+              "event_id": "1/2",
+              "jaw_ctrl_m": 0.02419,
+              "jaw_qpos_m": 0.03258
+            },
+            {
+              "type": "HOLD_CONFIRMED",
+              "cycle": 1,
+              "event_id": "1/3",
+              "source": "bilateral_tactile",
+              "jaw_qpos_m": 0.03183,
+              "jaw_gap_m": 0.01378
+            },
+            {
+              "type": "RELEASE",
+              "cycle": 1,
+              "event_id": "1/4",
+              "in_basket": true,
+              "jaw_qpos_m": 0.03174,
+              "tcp_xyz": [
+                -0.05305,
+                -0.74794,
+                0.51104
+              ],
+              "over_basket": true,
+              "awaiting_basket_load": false,
+              "release_clearance_m": -5.8206941711880233e-05
+            }
+          ],
+          "self_check": {
+            "count": 150,
+            "mean": {
+              "gamma_vis": 0.8830589624245961,
+              "p_safe_close": null,
+              "p_phase": 0.35333333333333333,
+              "d_pred": null,
+              "delta_w_norm": 0.014463158396538348
+            },
+            "last": {
+              "gamma_vis": 1.0,
+              "p_safe_close": null,
+              "p_phase": 0.0,
+              "d_pred": null,
+              "delta_w_norm": 0.016376342624425888
+            }
+          },
+          "neural_vetoes": 0,
+          "neural_close_guard": false
+        }
+      ],
+      "cycle_scores": [
+        {
+          "cycle": 1,
+          "start_time": 0.0,
+          "end_time": 60.00000000002736,
+          "trace": {
+            "target": "2",
+            "cycle": 1,
+            "steps": 600,
+            "home_steps": 0,
+            "vetoed": false,
+            "timed_out": false,
+            "hold_confirmed": true,
+            "hold_lost": false,
+            "released": true,
+            "released_in_basket": true,
+            "events": [
+              {
+                "type": "APPROACH_ID",
+                "cycle": 1,
+                "event_id": "1/1",
+                "id": "2",
+                "nearest_m": 0.012,
+                "second_m": 0.29057
+              },
+              {
+                "type": "GRASP_CLOSE",
+                "cycle": 1,
+                "event_id": "1/2",
+                "jaw_ctrl_m": 0.02419,
+                "jaw_qpos_m": 0.03258
+              },
+              {
+                "type": "HOLD_CONFIRMED",
+                "cycle": 1,
+                "event_id": "1/3",
+                "source": "bilateral_tactile",
+                "jaw_qpos_m": 0.03183,
+                "jaw_gap_m": 0.01378
+              },
+              {
+                "type": "RELEASE",
+                "cycle": 1,
+                "event_id": "1/4",
+                "in_basket": true,
+                "jaw_qpos_m": 0.03174,
+                "tcp_xyz": [
+                  -0.05305,
+                  -0.74794,
+                  0.51104
+                ],
+                "over_basket": true,
+                "awaiting_basket_load": false,
+                "release_clearance_m": -5.8206941711880233e-05
+              }
+            ],
+            "self_check": {
+              "count": 150,
+              "mean": {
+                "gamma_vis": 0.8830589624245961,
+                "p_safe_close": null,
+                "p_phase": 0.35333333333333333,
+                "d_pred": null,
+                "delta_w_norm": 0.014463158396538348
+              },
+              "last": {
+                "gamma_vis": 1.0,
+                "p_safe_close": null,
+                "p_phase": 0.0,
+                "d_pred": null,
+                "delta_w_norm": 0.016376342624425888
+              }
+            },
+            "neural_vetoes": 0,
+            "neural_close_guard": false
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_010",
+              "Apple_015"
+            ],
+            "detached": [
+              "Apple_008"
+            ],
+            "basket": [
+              "Apple_008"
+            ],
+            "dropped_or_lost": [],
+            "rest_error_rad": 0.007896858829712805
+          },
+          "returned_open": true,
+          "still_held": false,
+          "strict_success": true
+        }
+      ],
+      "vlm_calls": [
+        {
+          "kind": "compile",
+          "instruction": "请只摘画面中的 2 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "raw": "{\n  \"groups\": [\n    {\n      \"count\": 1,\n      \"mode\": \"exact\",\n      \"where\": [],\n      \"rank\": [],\n      \"ids\": [\"2\"],\n      \"relax_where\": []\n    }\n  ],\n  \"exclude_ids\": [\"1\", \"3\"]\n}",
+          "attempt": 0,
+          "seconds": 0.925,
+          "valid": true
+        }
+      ],
+      "dispatch_inputs": [
+        {
+          "cycle": 1,
+          "target": "2",
+          "isolated_sha256": "5556f73d5f3b8ed6f9927d655301e7e6998045f81ff41d258061bb0cf9b584ae",
+          "wrist_sha256": "556f07882b9f080c8e08ce8f932e92571aee6fe24b8cce07ac6e8ff1f710332c"
+        }
+      ],
+      "first_attempt_success": true,
+      "physical_success": true,
+      "strict_success": true,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": true,
+      "target_in_basket": true,
+      "returned_open": true,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 0,
+      "recovery_config": {
+        "progress": false,
+        "drift_back": false,
+        "refresh": false,
+        "detach": false,
+        "adaptive_chunks": false,
+        "diagnosis": false,
+        "telemetry_diagnosis": false,
+        "cautious_memory": false,
+        "preclose_guard": false,
+        "retry_diversification": false,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "depth_aware"
+      },
+      "recovery_log": [],
+      "peak_pad_force_n": 15.503,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150,
+      "policy_calls_are_S_or_R": true
+    },
+    {
+      "id": "Apple_010-050mm",
+      "target": "Apple_010",
+      "scene": "L2-A",
+      "seed": 6200007,
+      "shift_mm": 50,
+      "gripper": "cradle",
+      "center_m": [
+        0.23738647574101937,
+        0.04619690773006244,
+        0.7430098036596086
+      ],
+      "delta_m": [
+        0.032386477529158714,
+        -0.03580309453491406,
+        0.013009784586122248
+      ],
+      "nearest_training_mm": 49.999999999999986,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {
+        "ik_or_hard_contact": 2
+      },
+      "reference_dynamic_id": null,
+      "instruction": "请只摘Apple_010这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous target undetected; unknown reference must be rejected",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10,
+        "arch": "PhysTTT-Rel-pi0.5",
+        "use_physttt": true,
+        "use_rel_prefix": true,
+        "use_ph_fm": true,
+        "use_self_check": true,
+        "partial_self_check": true,
+        "cf_eta_zero": false,
+        "cf_force_write": false,
+        "cf_shuffle_w": false
+      },
+      "elapsed_s": 2.3,
+      "depth_noise_mm": 0.0,
+      "pure_vla": true,
+      "neural_close_guard": false,
+      "neural_vetoes": 0,
+      "self_check": {
+        "count": 0,
+        "mean": {},
+        "last": {}
+      },
+      "initial_anchors": {
+        "1": [
+          [
+            -0.1643601287925271,
+            -0.1288756886274442,
+            0.5609047025327705
+          ],
+          0.0281120755326816
+        ],
+        "2": [
+          [
+            0.0062344493295652045,
+            -0.14767610123106928,
+            0.9512047227248418
+          ],
+          0.04554699368207121
+        ],
+        "3": [
+          [
+            0.06634217908242618,
+            -0.17721449264783112,
+            0.6842153006713207
+          ],
+          0.02543729503912377
+        ]
+      },
+      "initial_target_matched": false,
+      "initial_anchor_error_mm": null,
+      "noisy_initial_anchor_error_mm": null,
+      "selection_correct": false,
+      "report": {
+        "version": 1,
+        "state": "rejected",
+        "constraints": [],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 0,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_001",
+          "Apple_002",
+          "Apple_008",
+          "Apple_010",
+          "Apple_015"
+        ],
+        "detached": [],
+        "basket": [],
+        "dropped_or_lost": [],
+        "rest_error_rad": 0.0
+      },
+      "traces": [],
+      "cycle_scores": [],
+      "vlm_calls": [
+        {
+          "kind": "rejected_reference",
+          "instruction": "请只摘Apple_010这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "error": "果位 Apple_010 不在当前可采果位表中"
+        }
+      ],
+      "dispatch_inputs": [],
+      "first_attempt_success": false,
+      "physical_success": false,
+      "strict_success": false,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": false,
+      "target_in_basket": false,
+      "returned_open": true,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 0,
+      "recovery_config": {
+        "progress": false,
+        "drift_back": false,
+        "refresh": false,
+        "detach": false,
+        "adaptive_chunks": false,
+        "diagnosis": false,
+        "telemetry_diagnosis": false,
+        "cautious_memory": false,
+        "preclose_guard": false,
+        "retry_diversification": false,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "depth_aware"
+      },
+      "recovery_log": [],
+      "peak_pad_force_n": 0.0,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 0.0,
+      "policy_calls": 0,
+      "policy_calls_are_S_or_R": true
+    },
+    {
+      "id": "Apple_010-100mm",
+      "target": "Apple_010",
+      "scene": "L2-A",
+      "seed": 6200007,
+      "shift_mm": 100,
+      "gripper": "cradle",
+      "center_m": [
+        0.2697729532701781,
+        0.010393813195148385,
+        0.7560195882457308
+      ],
+      "delta_m": [
+        0.06477295505831743,
+        -0.07160618906982812,
+        0.026019569172244496
+      ],
+      "nearest_training_mm": 99.99999999999997,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {
+        "ik_or_hard_contact": 2
+      },
+      "reference_dynamic_id": null,
+      "instruction": "请只摘Apple_010这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous target undetected; unknown reference must be rejected",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10,
+        "arch": "PhysTTT-Rel-pi0.5",
+        "use_physttt": true,
+        "use_rel_prefix": true,
+        "use_ph_fm": true,
+        "use_self_check": true,
+        "partial_self_check": true,
+        "cf_eta_zero": false,
+        "cf_force_write": false,
+        "cf_shuffle_w": false
+      },
+      "elapsed_s": 2.22,
+      "depth_noise_mm": 0.0,
+      "pure_vla": true,
+      "neural_close_guard": false,
+      "neural_vetoes": 0,
+      "self_check": {
+        "count": 0,
+        "mean": {},
+        "last": {}
+      },
+      "initial_anchors": {
+        "1": [
+          [
+            -0.1643601287925271,
+            -0.1288756886274442,
+            0.5609047025327705
+          ],
+          0.0281120755326816
+        ],
+        "2": [
+          [
+            0.006312782303974886,
+            -0.14741355083989888,
+            0.9510904624961418
+          ],
+          0.0452550699127852
+        ],
+        "3": [
+          [
+            0.06634217908242618,
+            -0.17721449264783112,
+            0.6842153006713207
+          ],
+          0.02543729503912377
+        ]
+      },
+      "initial_target_matched": false,
+      "initial_anchor_error_mm": null,
+      "noisy_initial_anchor_error_mm": null,
+      "selection_correct": false,
+      "report": {
+        "version": 1,
+        "state": "rejected",
+        "constraints": [],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 0,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_001",
+          "Apple_002",
+          "Apple_008",
+          "Apple_010",
+          "Apple_015"
+        ],
+        "detached": [],
+        "basket": [],
+        "dropped_or_lost": [],
+        "rest_error_rad": 0.0
+      },
+      "traces": [],
+      "cycle_scores": [],
+      "vlm_calls": [
+        {
+          "kind": "rejected_reference",
+          "instruction": "请只摘Apple_010这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "error": "果位 Apple_010 不在当前可采果位表中"
+        }
+      ],
+      "dispatch_inputs": [],
+      "first_attempt_success": false,
+      "physical_success": false,
+      "strict_success": false,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": false,
+      "target_in_basket": false,
+      "returned_open": true,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 0,
+      "recovery_config": {
+        "progress": false,
+        "drift_back": false,
+        "refresh": false,
+        "detach": false,
+        "adaptive_chunks": false,
+        "diagnosis": false,
+        "telemetry_diagnosis": false,
+        "cautious_memory": false,
+        "preclose_guard": false,
+        "retry_diversification": false,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "depth_aware"
+      },
+      "recovery_log": [],
+      "peak_pad_force_n": 0.0,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 0.0,
+      "policy_calls": 0,
+      "policy_calls_are_S_or_R": true
+    },
+    {
+      "id": "Apple_015-050mm",
+      "target": "Apple_015",
+      "scene": "L2-A",
+      "seed": 6200008,
+      "shift_mm": 50,
+      "gripper": "cradle",
+      "center_m": [
+        0.23859116157946905,
+        0.031245607119592768,
+        0.9221438248432013
+      ],
+      "delta_m": [
+        0.04859116396365484,
+        -0.01175439434072103,
+        -0.0008561532222894011
+      ],
+      "nearest_training_mm": 50.0,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {},
+      "reference_dynamic_id": null,
+      "instruction": "请只摘Apple_015这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous target undetected; unknown reference must be rejected",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10,
+        "arch": "PhysTTT-Rel-pi0.5",
+        "use_physttt": true,
+        "use_rel_prefix": true,
+        "use_ph_fm": true,
+        "use_self_check": true,
+        "partial_self_check": true,
+        "cf_eta_zero": false,
+        "cf_force_write": false,
+        "cf_shuffle_w": false
+      },
+      "elapsed_s": 2.18,
+      "depth_noise_mm": 0.0,
+      "pure_vla": true,
+      "neural_close_guard": false,
+      "neural_vetoes": 0,
+      "self_check": {
+        "count": 0,
+        "mean": {},
+        "last": {}
+      },
+      "initial_anchors": {
+        "1": [
+          [
+            -0.1643601287925271,
+            -0.1288756886274442,
+            0.5609047025327705
+          ],
+          0.0281120755326816
+        ],
+        "2": [
+          [
+            0.006312782303974886,
+            -0.14741355083989888,
+            0.9510904624961418
+          ],
+          0.0452550699127852
+        ],
+        "3": [
+          [
+            0.06634217908242618,
+            -0.17721449264783112,
+            0.6842153006713207
+          ],
+          0.02543729503912377
+        ]
+      },
+      "initial_target_matched": false,
+      "initial_anchor_error_mm": null,
+      "noisy_initial_anchor_error_mm": null,
+      "selection_correct": false,
+      "report": {
+        "version": 1,
+        "state": "rejected",
+        "constraints": [],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 0,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_001",
+          "Apple_002",
+          "Apple_008",
+          "Apple_010",
+          "Apple_015"
+        ],
+        "detached": [],
+        "basket": [],
+        "dropped_or_lost": [],
+        "rest_error_rad": 0.0
+      },
+      "traces": [],
+      "cycle_scores": [],
+      "vlm_calls": [
+        {
+          "kind": "rejected_reference",
+          "instruction": "请只摘Apple_015这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "error": "果位 Apple_015 不在当前可采果位表中"
+        }
+      ],
+      "dispatch_inputs": [],
+      "first_attempt_success": false,
+      "physical_success": false,
+      "strict_success": false,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": false,
+      "target_in_basket": false,
+      "returned_open": true,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 0,
+      "recovery_config": {
+        "progress": false,
+        "drift_back": false,
+        "refresh": false,
+        "detach": false,
+        "adaptive_chunks": false,
+        "diagnosis": false,
+        "telemetry_diagnosis": false,
+        "cautious_memory": false,
+        "preclose_guard": false,
+        "retry_diversification": false,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "depth_aware"
+      },
+      "recovery_log": [],
+      "peak_pad_force_n": 0.0,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 0.0,
+      "policy_calls": 0,
+      "policy_calls_are_S_or_R": true
+    },
+    {
+      "id": "Apple_015-100mm",
+      "target": "Apple_015",
+      "scene": "L2-A",
+      "seed": 6200008,
+      "shift_mm": 100,
+      "gripper": "cradle",
+      "center_m": [
+        0.2871823255431239,
+        0.019491212778871735,
+        0.921287671620912
+      ],
+      "delta_m": [
+        0.09718232792730969,
+        -0.02350878868144206,
+        -0.0017123064445788022
+      ],
+      "nearest_training_mm": 100.0,
+      "ik_approach_waypoints": 5,
+      "baseline_contacts": [],
+      "rejected_candidates": {},
+      "reference_dynamic_id": "2",
+      "instruction": "请只摘画面中的 2 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+      "reference_source": "previous observed number",
+      "checkpoint": 20000,
+      "policy": {
+        "status": "ok",
+        "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/checkpoints/20000",
+        "assets": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_physttt_rel_pi05_20261127/train/assets",
+        "action_horizon": 20,
+        "num_steps": 10,
+        "arch": "PhysTTT-Rel-pi0.5",
+        "use_physttt": true,
+        "use_rel_prefix": true,
+        "use_ph_fm": true,
+        "use_self_check": true,
+        "partial_self_check": true,
+        "cf_eta_zero": false,
+        "cf_force_write": false,
+        "cf_shuffle_w": false
+      },
+      "elapsed_s": 70.68,
+      "depth_noise_mm": 0.0,
+      "pure_vla": true,
+      "neural_close_guard": false,
+      "neural_vetoes": 0,
+      "self_check": {
+        "count": 150,
+        "mean": {
+          "gamma_vis": 0.05000000074505806,
+          "p_safe_close": null,
+          "p_phase": 0.0,
+          "d_pred": null,
+          "delta_w_norm": 0.0006963841516214113
+        },
+        "last": {
+          "gamma_vis": 0.05000000074505806,
+          "p_safe_close": null,
+          "p_phase": 0.0,
+          "d_pred": null,
+          "delta_w_norm": 0.000533869257196784
+        }
+      },
+      "initial_anchors": {
+        "1": [
+          [
+            -0.1643601287925271,
+            -0.1288756886274442,
+            0.5609047025327705
+          ],
+          0.0281120755326816
+        ],
+        "2": [
+          [
+            0.28647368115069877,
+            0.016091398467307106,
+            0.9227538106905311
+          ],
+          0.02659638456760089
+        ],
+        "3": [
+          [
+            0.006312782303974886,
+            -0.14741355083989888,
+            0.9510904624961418
+          ],
+          0.0452550699127852
+        ],
+        "4": [
+          [
+            0.06634217908242618,
+            -0.17721449264783112,
+            0.6842153006713207
+          ],
+          0.02543729503912377
+        ]
+      },
+      "initial_target_matched": true,
+      "initial_anchor_error_mm": 3.769678766088548,
+      "noisy_initial_anchor_error_mm": 3.769678766088548,
+      "selection_correct": true,
+      "report": {
+        "version": 1,
+        "state": "finished",
+        "constraints": [
+          {
+            "group": 0,
+            "required": 1,
+            "delivered": [],
+            "deficit": 1,
+            "status": "violated"
+          }
+        ],
+        "unverified": [],
+        "wrong_fruit": [],
+        "success": false,
+        "delivered": [],
+        "attempts": 1,
+        "retries": 0,
+        "previous_instructions": []
+      },
+      "truth": {
+        "attached": [
+          "Apple_001",
+          "Apple_002",
+          "Apple_008",
+          "Apple_010",
+          "Apple_015"
+        ],
+        "detached": [],
+        "basket": [],
+        "dropped_or_lost": [],
+        "rest_error_rad": 4.2084006239230884
+      },
+      "traces": [
+        {
+          "target": "2",
+          "cycle": 1,
+          "steps": 600,
+          "home_steps": 0,
+          "vetoed": false,
+          "timed_out": true,
+          "hold_confirmed": false,
+          "hold_lost": false,
+          "released": false,
+          "released_in_basket": false,
+          "events": [
+            {
+              "type": "SKILL_TIMEOUT",
+              "cycle": 1,
+              "event_id": "1/1"
+            }
+          ],
+          "self_check": {
+            "count": 150,
+            "mean": {
+              "gamma_vis": 0.05000000074505806,
+              "p_safe_close": null,
+              "p_phase": 0.0,
+              "d_pred": null,
+              "delta_w_norm": 0.0006963841516214113
+            },
+            "last": {
+              "gamma_vis": 0.05000000074505806,
+              "p_safe_close": null,
+              "p_phase": 0.0,
+              "d_pred": null,
+              "delta_w_norm": 0.000533869257196784
+            }
+          },
+          "neural_vetoes": 0,
+          "neural_close_guard": false
+        }
+      ],
+      "cycle_scores": [
+        {
+          "cycle": 1,
+          "start_time": 0.0,
+          "end_time": 60.00000000002736,
+          "trace": {
+            "target": "2",
+            "cycle": 1,
+            "steps": 600,
+            "home_steps": 0,
+            "vetoed": false,
+            "timed_out": true,
+            "hold_confirmed": false,
+            "hold_lost": false,
+            "released": false,
+            "released_in_basket": false,
+            "events": [
+              {
+                "type": "SKILL_TIMEOUT",
+                "cycle": 1,
+                "event_id": "1/1"
+              }
+            ],
+            "self_check": {
+              "count": 150,
+              "mean": {
+                "gamma_vis": 0.05000000074505806,
+                "p_safe_close": null,
+                "p_phase": 0.0,
+                "d_pred": null,
+                "delta_w_norm": 0.0006963841516214113
+              },
+              "last": {
+                "gamma_vis": 0.05000000074505806,
+                "p_safe_close": null,
+                "p_phase": 0.0,
+                "d_pred": null,
+                "delta_w_norm": 0.000533869257196784
+              }
+            },
+            "neural_vetoes": 0,
+            "neural_close_guard": false
+          },
+          "truth": {
+            "attached": [
+              "Apple_001",
+              "Apple_002",
+              "Apple_008",
+              "Apple_010",
+              "Apple_015"
+            ],
+            "detached": [],
+            "basket": [],
+            "dropped_or_lost": [],
+            "rest_error_rad": 4.2084006239230884
+          },
+          "returned_open": false,
+          "still_held": false,
+          "strict_success": false
+        }
+      ],
+      "vlm_calls": [
+        {
+          "kind": "compile",
+          "instruction": "请只摘画面中的 2 号这一颗果子，放入篮子后回到起始位置。其余果子都不要摘。",
+          "raw": "{\n  \"groups\": [\n    {\n      \"count\": 1,\n      \"mode\": \"exact\",\n      \"where\": [],\n      \"rank\": [],\n      \"ids\": [\"2\"],\n      \"relax_where\": []\n    }\n  ],\n  \"exclude_ids\": []\n}",
+          "attempt": 0,
+          "seconds": 0.843,
+          "valid": true
+        }
+      ],
+      "dispatch_inputs": [
+        {
+          "cycle": 1,
+          "target": "2",
+          "isolated_sha256": "7601728ceac53bdcb65ea511de4c41a200edb03eb74267703835a2e0f10cd466",
+          "wrist_sha256": "556f07882b9f080c8e08ce8f932e92571aee6fe24b8cce07ac6e8ff1f710332c"
+        }
+      ],
+      "first_attempt_success": false,
+      "physical_success": false,
+      "strict_success": false,
+      "wrong_pick": false,
+      "collateral_detachment": false,
+      "target_detached": false,
+      "target_in_basket": false,
+      "returned_open": false,
+      "still_held": false,
+      "close_vetoes": 0,
+      "arbitrations": 0,
+      "scans": 0,
+      "recovery_config": {
+        "progress": false,
+        "drift_back": false,
+        "refresh": false,
+        "detach": false,
+        "adaptive_chunks": false,
+        "diagnosis": false,
+        "telemetry_diagnosis": false,
+        "cautious_memory": false,
+        "preclose_guard": false,
+        "retry_diversification": false,
+        "stall_steps": 120,
+        "progress_m": 0.004,
+        "drift_margin_m": 0.08,
+        "drift_steps": 60,
+        "drift_min_approach_m": 0.25,
+        "near_target_m": 0.1,
+        "near_execute_steps": 2,
+        "max_diagnoses_per_attempt": 2,
+        "anchor_update_m": 0.01,
+        "retry_anchor_update_m": 0.005,
+        "radius_update_m": 0.003,
+        "recovery_rest_streak": 10,
+        "retry_smooth_alpha": 0.5,
+        "isolation_mode": "depth_aware"
+      },
+      "recovery_log": [],
+      "peak_pad_force_n": 2.227,
+      "approach_nontarget_contacts": 0,
+      "simulation_s": 60.00000000002736,
+      "policy_calls": 150,
+      "policy_calls_are_S_or_R": true
+    }
+  ],
+  "source_sha256": {
+    "bench_latency.py": "90a17470b4fd3815673dd1f76f5cbe3f3f58b0839fc230d4df7c1065d4bce303",
+    "build_expanded_plans.py": "004c5453320511d925a6b6f5b9b97eafb7d26b364ef1a15f1b10b9960e5dc53e",
+    "eval_ik_baseline.py": "ca53858b27bcf2c254e26319e213a9f2e3260bd9f87923dccf81a0e019ba77c2",
+    "evaluate.py": "133fbd75264a76f2ef4f1ff0ca409f31bf3067c238e37d02df1d367868a28364",
+    "generalize.py": "cd76db4545e1afa8f4f952488dd82832684fb46d4067b57d3f3e34c3c0d5a1ab",
+    "run.py": "1706b33c291bbadd7297bccd634eeb4efea5112602abdbd315f37cfc489331e8",
+    "run_comparison.py": "5f745f6c881c1605c634ccb47d5392652b682d5ca4d9e356a9da186a72399811",
+    "runtime/gripper_geometry.py": "10f750d15302a5e122de14068b0daec8d8c230d458bbbae7c29dcc7caaf21cec",
+    "runtime/harness/compiler.py": "cd71e6a4cd47ec3b07ca8e14a95cb10adb17431f08e8b258bc2fd37f1a7aada1",
+    "runtime/harness/isolate.py": "acfd4d2e94b77f520767b1d2b2dcf6cfda4d144ad911802a7da9b9fe266cb30b",
+    "runtime/harness/memory.py": "92213a4f509f6a6d7555a1617b832e3dff92ea005953191b1539c58924fcf075",
+    "runtime/harness/runtime.py": "a0f4d8f02cb217d40335799c7d18b40df1233516a5a947d7407d791e7b09d883",
+    "runtime/harness/specification.py": "e7ef47e3c07bcaad28a093b20caa5f1cee41438a8802745dbb77e14c7750c9ce",
+    "runtime/harness/verify.py": "05d53e305cc596641f323c227bab3b4ab15513c1cdb72b67b086e3ea2ae722dc",
+    "runtime/mechanistic.py": "ff6d6bda6e6ba69de629e12a6b8147f10683a2b725bb568f1548b0e03cd806db",
+    "runtime/online_perception.py": "a19ab54eb18264891179d3371fefa13681cd9912a6bb8f0fb2d461d9cf095305",
+    "runtime/pi05_policy.py": "9d6cd5d6e9e7405375e16604a138cce630c939674e050e7f801c3b83a58144b5",
+    "runtime/protected_grasp.py": "b32316212be041a3e9122989f21a0bba565041a984dce93a2c88fcfaa473b0dc",
+    "runtime/protected_placement.py": "81737de99ca0b8306eb792269463c0c335f6b78d1b5361cb85a74a0b3c170055",
+    "runtime/receipts.py": "655e738c891d8624f306ef651aadfc149088e14ad1e533c64065e1ffe8a02211",
+    "runtime/recovery.py": "cf99c65e1953f01071e98846d2faefb2a38e26bd49c4ecf4b8c7c1680d74fc78",
+    "runtime/robust_perception.py": "dad6fb9b92e325d8bc272bc34c47b74d1d88236149578526d634f5a8faa65294",
+    "runtime/vla_executor.py": "ce74fe4341a2c27b8f50469c7e3fd3a57cd8c4e1764747c950da6c561933867c",
+    "stats_audit.py": "e92934ae7a4ec30d13819a2920123aafd3fc0bc77f142367177b1d8fcd9df41e",
+    "summarize.py": "092a733c459f3ab70584fe8f98dfe5fb7e737c18bb9c49536e7ce61c67a074d5",
+    "tests/check_m1_models.py": "330bcecd621897fc3ed62b0ea9e43287d059d305b55c902d29b6d1db272ea276",
+    "tests/smoke_seq_physttt.py": "fc719c9d77fa80edf6c6f757f8f9b9745f18d361bb018d78608afc27cd95ba6b",
+    "tests/test_depth_noise.py": "403f6bd4afe78b6673dc7949247135999f00d554c2a82da54950fa10560ba759",
+    "tests/test_m1_runtime.py": "72273a0e016dc9dc9024e06909f7ed9c19751fd5b3ca8a2321523bf49b40f592",
+    "tests/test_physttt.py": "dcfa3eeb85c3d6954c136effe99e740a5f79cbcbd89535792c620cb7d4f704ee",
+    "tests/test_seq_physttt_runtime.py": "e32ff36cffb6e079c6dffbd86d3cbbf60448fcf5997ea988631904936b64200a",
+    "vlm_service.py": "040fa50a921183b4b763ef3c45d621405d9bfad11edf9651c2653e5ff573910e"
+  }
+}

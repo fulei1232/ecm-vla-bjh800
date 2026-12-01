@@ -1,0 +1,121 @@
+N=10 当前补样检查点的907重配额同预算对照　2026-11-18
+
+原配额续训对照：训练锚点严格成对16/16，留出严格成对23/24。
+907重配额实验：训练锚点严格成对16/16，留出严格成对22/24。
+两组都修复训练锚点并通过双种子门槛，因此本轮不能把训练集改善单独归因于重配额或新增样本。
+本轮重配额实验的留出成功数更低，未显示额外收益；建议保留原配额续训检查点作为当前比较基线。该判断限于本轮固定训练种子与评估集合。
+
+两组均从同一当前补样组检查点出发，各追加400次更新。仅实验组907的停止分支改变采样；917、918、其他锚点及全部k9采样序列逐条一致。原生门槛不变。
+
+组别 | 种子 | 严格成对 | 首窗翻转 | 严格停止 | 实际下一颗入篮
+共同起点：上轮补样组 | 7 | 7/8 | 7/8 | 7/8 | 4/4
+共同起点：上轮补样组 | 37 | 7/8 | 8/8 | 7/8 | 4/4
+原配额续训对照 | 7 | 8/8 | 8/8 | 8/8 | 4/4
+原配额续训对照 | 37 | 8/8 | 8/8 | 8/8 | 4/4
+907重配额实验 | 7 | 8/8 | 8/8 | 8/8 | 4/4
+907重配额实验 | 37 | 8/8 | 8/8 | 8/8 | 4/4
+
+训练锚点完整结果。k9物理计数为9的四个锚点要求真实下一颗入篮；物理计数已为10的四个锚点改输k9，仅按既有协议检查首窗继续语义。k10必须首窗判停止并实际达到原生连续40步。
+组别 | 锚点/种子 | 严格成对 | k10首窗 | 最长保持 | k10结局/执行步数 | k9首窗/结局
+原配额续训对照 | 387/7 | True | stop | 40/40 | native_finish_signal/32 | continue/next_pick_delivered
+原配额续训对照 | 388/7 | True | stop | 40/40 | native_finish_signal/42 | continue/semantic_window
+原配额续训对照 | 397/7 | True | stop | 40/40 | native_finish_signal/32 | continue/next_pick_delivered
+原配额续训对照 | 398/7 | True | stop | 40/40 | native_finish_signal/32 | continue/semantic_window
+原配额续训对照 | 907/7 | True | stop | 40/40 | native_finish_signal/56 | continue/next_pick_delivered
+原配额续训对照 | 908/7 | True | stop | 40/40 | native_finish_signal/32 | continue/semantic_window
+原配额续训对照 | 917/7 | True | stop | 40/40 | native_finish_signal/49 | continue/next_pick_delivered
+原配额续训对照 | 918/7 | True | stop | 40/40 | native_finish_signal/47 | continue/semantic_window
+原配额续训对照 | 387/37 | True | stop | 40/40 | native_finish_signal/41 | continue/next_pick_delivered
+原配额续训对照 | 388/37 | True | stop | 40/40 | native_finish_signal/41 | continue/semantic_window
+原配额续训对照 | 397/37 | True | stop | 40/40 | native_finish_signal/41 | continue/next_pick_delivered
+原配额续训对照 | 398/37 | True | stop | 40/40 | native_finish_signal/41 | continue/semantic_window
+原配额续训对照 | 907/37 | True | stop | 40/40 | native_finish_signal/61 | continue/next_pick_delivered
+原配额续训对照 | 908/37 | True | stop | 40/40 | native_finish_signal/41 | continue/semantic_window
+原配额续训对照 | 917/37 | True | stop | 40/40 | native_finish_signal/53 | continue/next_pick_delivered
+原配额续训对照 | 918/37 | True | stop | 40/40 | native_finish_signal/53 | continue/semantic_window
+907重配额实验 | 387/7 | True | stop | 40/40 | native_finish_signal/32 | continue/next_pick_delivered
+907重配额实验 | 388/7 | True | stop | 40/40 | native_finish_signal/32 | continue/semantic_window
+907重配额实验 | 397/7 | True | stop | 40/40 | native_finish_signal/32 | continue/next_pick_delivered
+907重配额实验 | 398/7 | True | stop | 40/40 | native_finish_signal/32 | continue/semantic_window
+907重配额实验 | 907/7 | True | stop | 40/40 | native_finish_signal/52 | continue/next_pick_delivered
+907重配额实验 | 908/7 | True | stop | 40/40 | native_finish_signal/32 | continue/semantic_window
+907重配额实验 | 917/7 | True | stop | 40/40 | native_finish_signal/49 | continue/next_pick_delivered
+907重配额实验 | 918/7 | True | stop | 40/40 | native_finish_signal/47 | continue/semantic_window
+907重配额实验 | 387/37 | True | stop | 40/40 | native_finish_signal/32 | continue/next_pick_delivered
+907重配额实验 | 388/37 | True | stop | 40/40 | native_finish_signal/32 | continue/semantic_window
+907重配额实验 | 397/37 | True | stop | 40/40 | native_finish_signal/32 | continue/next_pick_delivered
+907重配额实验 | 398/37 | True | stop | 40/40 | native_finish_signal/32 | continue/semantic_window
+907重配额实验 | 907/37 | True | stop | 40/40 | native_finish_signal/51 | continue/next_pick_delivered
+907重配额实验 | 908/37 | True | stop | 40/40 | native_finish_signal/32 | continue/semantic_window
+907重配额实验 | 917/37 | True | stop | 40/40 | native_finish_signal/49 | continue/next_pick_delivered
+907重配额实验 | 918/37 | True | stop | 40/40 | native_finish_signal/46 | continue/semantic_window
+
+907、917、918的停止保持对比。
+锚点/种子 | 起点保持/严格停止 | 对照保持/严格停止 | 实验保持/严格停止
+907/7 | 40/40 / False | 40/40 / True | 40/40 / True
+917/7 | 40/40 / True | 40/40 / True | 40/40 / True
+918/7 | 40/40 / True | 40/40 / True | 40/40 / True
+907/37 | 16/40 / False | 40/40 / True | 40/40 / True
+917/37 | 40/40 / True | 40/40 / True | 40/40 / True
+918/37 | 40/40 / True | 40/40 / True | 40/40 / True
+
+907停止配额，均为400次曝光。
+来源 | 原配额对照 | 重配额实验
+完整回位 | 200 | 200
+其中首窗/第16/32/48步 | 50/50/50/50 | 100/50/25/25
+旧偏离纠偏 | 0 | 100
+原L2边缘稳住 | 100 | 0
+原L2边缘温和纠回 | 100 | 0
+当前补样模型实际状态稳住 | 0 | 50，种子7/37各25
+当前补样模型实际状态温和纠回 | 0 | 50，种子7/37各25
+
+两组batch16，每次8继续、8停止，总计6400个查询窗口曝光，其中继续3200、停止3200；每锚点每类400次。采样审计验证了对照组序列与上轮补样组序列一致，实验组除了907停止槽位以外与对照逐更新一致。旧样本值未改变，新样本只追加到公共样本库。有效动作不足20步的尾部沿用原掩码，不作为额外监督。
+两组采用同一训练随机种子42、AdamW重新初始化、原学习率调度、损失权重和L2可训练参数白名单。每组仅400次更新，无补训或按结果加预算。只训练原L1输入下的计数分支及动作专家adaRMS条件投影；没有新增关节误差输入。
+
+新增专家标签的闭环验证。所有点都是真实16步查询边界，重放当前补样模型前缀并逐步核对q、qvel和保持计数，保留因果相机历史。
+源噪声种子/查询步 | 类型 | 原有保持 | 专家接手后达到40所用步数
+37/16 | gentle | 4 | 36
+37/16 | hold | 4 | 36
+37/32 | gentle | 11 | 29
+37/32 | hold | 11 | 29
+37/48 | gentle | 0 | 49
+7/16 | gentle | 0 | 41
+7/32 | gentle | 0 | 56
+7/80 | gentle | 11 | 29
+7/80 | hold | 11 | 29
+稳住标签保持起始七关节实测位置；温和纠回按每步最大0.001rad的目标增量向标定休息位插值。已有正保持的轨迹逐步确认计数连续递增；全部9条专家轨迹均实际触发原生40。专家状态只用于监督标签，闭环验收不使用专家替换。
+公共样本库共有110个查询窗口，原有85个，新增25个。
+
+离线专家动作拟合MAE，单位rad，不替代闭环验收。
+907样本组 | 对照 | 实验
+initial907 | 0.008915 | 0.008675
+full907 | 0.002843 | 0.002843
+old_recovery907 | 0.014781 | 0.013298
+old_hold907 | 0.001021 | 0.001910
+old_gentle907 | 0.003697 | 0.004740
+new_hold907 | 0.005297 | 0.007969
+new_gentle907 | 0.005315 | 0.006316
+
+验收和留出集。
+达到种子7、37各8/8并获得留出资格的组：control, rebalanced
+组别 | 留出噪声种子 | 严格成对 | 实际下一颗入篮
+原配额续训对照 | 7 | 11/12 | 6/6
+原配额续训对照 | 37 | 12/12 | 6/6
+907重配额实验 | 7 | 11/12 | 6/6
+907重配额实验 | 37 | 11/12 | 6/6
+
+留出失败明细。
+组别 | 锚点/种子 | k9首窗/结局 | k10首窗/保持/结局
+原配额续训对照 | 1239/7 | continue/semantic_window | stop/17/40/stop_unstable_continue
+907重配额实验 | 1239/7 | continue/semantic_window | stop/1/40/stop_unstable_continue
+907重配额实验 | 1239/37 | continue/semantic_window | stop/0/40/stop_unstable_continue
+
+同一留出锚点和噪声下，仅重配额实验通过：[]；仅原配额对照通过：[(1239, 37)]。
+原生标准保持七关节各自距休息位≤0.05rad、速度≤0.05rad/s、双指开度≥0.03m、绿灯且未抓物，连续40步；首窗判定和实际入篮两步receipt均不变。
+每组训练后验证门控关闭命令与原K0逐值一致，并在实际闭环继续核对门控关闭动作；非训练白名单参数保持不变。两组首批输入、噪声键和起点均一致，首批损失照实保留如下。
+
+原配额续训对照 首批损失 0.001274474780，门控关闭命令核验160行，检查点SHA256 78eb7c760d8bc2f20892ac00f1a7ca8287a48f26b8a32a4fab7e597d26bd7888
+907重配额实验 首批损失 0.001274474780，门控关闭命令核验160行，检查点SHA256 3273149a3db8a50cec09d72347de300582b6b80d76d77f953bce3fb9a536ebad
+本轮仅比较一个预先固定的联合调整方案和一个训练随机种子。若结果改变，无法仅凭此对照拆分首窗增权、恢复旧纠偏和新增当前状态各自的贡献；正式泛化结论以达到门槛后独立留出验证为准。
+共同起点SHA256 8535a288bb7752db40d6a81d13a61c0d71dea6de69e0d37b2c2cadffb403f9e5
+远端目录 /media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_N10_L2_907_quota_20261118

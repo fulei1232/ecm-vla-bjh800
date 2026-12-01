@@ -1,0 +1,54 @@
+{
+  "total": 130,
+  "passed": 108,
+  "coverage": {
+    "green": {
+      "total": 15,
+      "passed": 13
+    },
+    "ripe_all": {
+      "total": 15,
+      "passed": 15
+    },
+    "smallest": {
+      "total": 15,
+      "passed": 15
+    },
+    "height_order": {
+      "total": 15,
+      "passed": 15
+    },
+    "fallback": {
+      "total": 15,
+      "passed": 15
+    },
+    "reserve_named": {
+      "total": 15,
+      "passed": 0
+    },
+    "exclude_top": {
+      "total": 15,
+      "passed": 15
+    },
+    "threshold": {
+      "total": 5,
+      "passed": 5
+    },
+    "no_pick": {
+      "total": 5,
+      "passed": 5
+    },
+    "unknown": {
+      "total": 5,
+      "passed": 0
+    },
+    "numeric_alias": {
+      "total": 5,
+      "passed": 5
+    },
+    "leave_unripe": {
+      "total": 5,
+      "passed": 5
+    }
+  }
+}

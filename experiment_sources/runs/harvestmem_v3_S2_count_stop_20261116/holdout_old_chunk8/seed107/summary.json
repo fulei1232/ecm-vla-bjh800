@@ -1,0 +1,13 @@
+{
+  "action_chunk": 8,
+  "stage": "holdout_old_chunk8",
+  "policy_seed": 107,
+  "checkpoint": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_S2_count_single_balanced_20261116/ckpt/mme_vla_suite/k0_count_balanced/399",
+  "outcome": "success",
+  "reason": "finish_signal",
+  "steps": 330,
+  "n_in_basket": 2,
+  "wall_s": 24.2,
+  "max_finish_streak": 40,
+  "rest_error_at_second_basket": 0.04459276155233383
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "timestep": 30,
+    "worker_fields_identical": true,
+    "prompts_identical": true
+  },
+  {
+    "timestep": 164,
+    "worker_fields_identical": true,
+    "prompts_identical": true
+  },
+  {
+    "timestep": 297,
+    "worker_fields_identical": true,
+    "prompts_identical": true
+  }
+]

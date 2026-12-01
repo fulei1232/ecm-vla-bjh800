@@ -1,0 +1,29 @@
+{
+  "allowed_episodes": [
+    "expert_0",
+    "expert_11",
+    "expert_20",
+    "expert_100",
+    "expert_111",
+    "expert_120",
+    "train_failed87",
+    "train_early37",
+    "train_policy7",
+    "train_hold7",
+    "train_hold37",
+    "expert_214",
+    "val_failed207",
+    "val_hold207",
+    "test_reference87"
+  ],
+  "test232_and1197_opened": false,
+  "optimizer_updates": 0,
+  "actor_loaded": false,
+  "device": "cpu",
+  "model_steps": [
+    200,
+    800
+  ],
+  "reference87": "diagnosis only; not used to select thresholds or checkpoints",
+  "purpose": "separate physical labels, recognition, and write eligibility; no candidate repair is deployed or tuned"
+}

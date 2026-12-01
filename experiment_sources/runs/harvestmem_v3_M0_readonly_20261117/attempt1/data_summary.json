@@ -1,0 +1,183 @@
+{
+  "episodes": 200,
+  "frames": 203686,
+  "layout_groups": 100,
+  "split_episodes": {
+    "train": 160,
+    "holdout": 40
+  },
+  "alignment_failures": [
+    {
+      "global_episode": 106,
+      "frames": 1019,
+      "N": 6,
+      "physical_events": 6,
+      "release_candidates_in_basket_region": 5,
+      "release_candidates_elsewhere": 0,
+      "expert_boundaries": 6,
+      "one_to_one_order_alignment": false,
+      "geometry_and_same_frame_count_mismatches": 0
+    },
+    {
+      "global_episode": 155,
+      "frames": 1218,
+      "N": 8,
+      "physical_events": 8,
+      "release_candidates_in_basket_region": 7,
+      "release_candidates_elsewhere": 0,
+      "expert_boundaries": 8,
+      "one_to_one_order_alignment": false,
+      "geometry_and_same_frame_count_mismatches": 0
+    },
+    {
+      "global_episode": 185,
+      "frames": 472,
+      "N": 3,
+      "physical_events": 3,
+      "release_candidates_in_basket_region": 2,
+      "release_candidates_elsewhere": 0,
+      "expert_boundaries": 3,
+      "one_to_one_order_alignment": false,
+      "geometry_and_same_frame_count_mismatches": 0
+    },
+    {
+      "global_episode": 191,
+      "frames": 922,
+      "N": 6,
+      "physical_events": 6,
+      "release_candidates_in_basket_region": 5,
+      "release_candidates_elsewhere": 0,
+      "expert_boundaries": 6,
+      "one_to_one_order_alignment": false,
+      "geometry_and_same_frame_count_mismatches": 0
+    }
+  ],
+  "decision_points": 1271,
+  "labels": {
+    "continue": 1075,
+    "stop": 196
+  },
+  "points_by_split_and_label": {
+    "train_continue": 861,
+    "train_stop": 156,
+    "holdout_continue": 214,
+    "holdout_stop": 40
+  },
+  "first_open_has_previous_count": 1271,
+  "release_complete_count_mismatch": 0,
+  "boundary_count_mismatch": 0,
+  "always_continue_accuracy": 0.8457907159716759,
+  "release_attempt_count_stop_accuracy": 1.0,
+  "release_attempt_baseline_caveat": "ordinal of matched release candidates in successful expert demonstrations; not validated on failed attempts",
+  "no_model_or_classifier_fitted": true,
+  "timing": {
+    "entry_minus_open035_first": {
+      "n": 1271,
+      "min": 2.0,
+      "median": 3.0,
+      "max": 60.0
+    },
+    "entry_minus_open035_both": {
+      "n": 1271,
+      "min": 1.0,
+      "median": 2.0,
+      "max": 2.0
+    },
+    "release_complete_minus_entry": {
+      "n": 1271,
+      "min": 3.0,
+      "median": 4.0,
+      "max": 5.0
+    },
+    "boundary_minus_entry": {
+      "n": 1271,
+      "min": 5.0,
+      "median": 5.0,
+      "max": 6.0
+    },
+    "terminal_minus_candidate": {
+      "n": 1271,
+      "min": 43.0,
+      "median": 463.0,
+      "max": 1699.0
+    }
+  },
+  "expert_motion": {
+    "continue": {
+      "tcp_distance_to_rest_at_candidate_m": {
+        "n": 1075,
+        "min": 0.0031262185449749407,
+        "median": 0.003401277838892111,
+        "max": 0.07036918921022098
+      },
+      "tcp_motion_4_m": {
+        "n": 1075,
+        "min": 0.0003397906676864763,
+        "median": 0.0016739320154894764,
+        "max": 0.03862607234001316
+      },
+      "tcp_motion_8_m": {
+        "n": 1075,
+        "min": 0.0023492180184509653,
+        "median": 0.021814512347604717,
+        "max": 0.061444584565548827
+      },
+      "tcp_motion_16_m": {
+        "n": 1075,
+        "min": 0.08890396249615369,
+        "median": 0.14666639962818373,
+        "max": 0.1967697820779605
+      },
+      "tcp_motion_32_m": {
+        "n": 1075,
+        "min": 0.42015472643459306,
+        "median": 0.5296559348621902,
+        "max": 0.6278437753397726
+      },
+      "rest_distance_change_16_m": {
+        "n": 1075,
+        "min": 0.05602436929963916,
+        "median": 0.14485158555637767,
+        "max": 0.19557458414177678
+      }
+    },
+    "stop": {
+      "tcp_distance_to_rest_at_candidate_m": {
+        "n": 196,
+        "min": 0.003128363320010304,
+        "median": 0.003591206239873294,
+        "max": 0.0647203916651817
+      },
+      "tcp_motion_4_m": {
+        "n": 196,
+        "min": 0.0005140238549661884,
+        "median": 0.0013457536004828929,
+        "max": 0.007053500264919053
+      },
+      "tcp_motion_8_m": {
+        "n": 196,
+        "min": 0.001211588026663578,
+        "median": 0.0013902337776102397,
+        "max": 0.04957541392022764
+      },
+      "tcp_motion_16_m": {
+        "n": 196,
+        "min": 0.0012093286784082534,
+        "median": 0.0013877165055568835,
+        "max": 0.05913300771501709
+      },
+      "tcp_motion_32_m": {
+        "n": 196,
+        "min": 0.0012092809408441978,
+        "median": 0.001387698334486946,
+        "max": 0.059127395995386564
+      },
+      "rest_distance_change_16_m": {
+        "n": 196,
+        "min": -0.05911136584170591,
+        "median": -0.00138771053307191,
+        "max": -0.001209316671412915
+      }
+    }
+  }
+}

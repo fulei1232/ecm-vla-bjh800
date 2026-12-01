@@ -1,0 +1,570 @@
+{
+  "adapter": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_native_stop_20261119/arms/control/checkpoints/scale_2000.npz",
+  "adapter_sha256": "a83e289f0bcdd71655dc541f12892d1cb9731a5e95d40cd74edadb27e7347835",
+  "base_hash": "4ce4e8a80df1897d8257e510a03d3d4b9dad9237e3b5091c46728695d4ccf20c",
+  "pairs": [
+    {
+      "pair_id": 0,
+      "row": {
+        "index": 0,
+        "episode": 8000,
+        "id": 50000,
+        "seed": 6300000,
+        "N": 3,
+        "layout_sha256": "8b72b0cff958a1510ddaf014d83fc0e873df03d9f19672661463084002a6bd4f",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "pair_id": 1,
+      "row": {
+        "index": 1,
+        "episode": 8001,
+        "id": 50001,
+        "seed": 6300001,
+        "N": 9,
+        "layout_sha256": "00d9fd2567c3d8820c8e0c9f06d7674b8ab38ede96a694a8bda45e617eb83bb1",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "pair_id": 2,
+      "row": {
+        "index": 2,
+        "episode": 8002,
+        "id": 50002,
+        "seed": 6300002,
+        "N": 6,
+        "layout_sha256": "567c70d6fcb0bf7f266e2fbabfda4aae56e7537b69d449e17fb010e07bebdb8d",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "pair_id": 3,
+      "row": {
+        "index": 3,
+        "episode": 8003,
+        "id": 50003,
+        "seed": 6300003,
+        "N": 8,
+        "layout_sha256": "6fb64db9e95b4c184f860f733569ff505b2779ecf009c3199e97de7982aa9600",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "pair_id": 4,
+      "row": {
+        "index": 4,
+        "episode": 8004,
+        "id": 50004,
+        "seed": 6300004,
+        "N": 5,
+        "layout_sha256": "db895c905d2815511221c951bc9eede670456e019f5e7b87aec788b937fca72f",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "pair_id": 5,
+      "row": {
+        "index": 5,
+        "episode": 8005,
+        "id": 50005,
+        "seed": 6300005,
+        "N": 10,
+        "layout_sha256": "68c5b994f41de30b1cdbf4db56617629e718898a97826bfd9ef795c509385777",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "pair_id": 6,
+      "row": {
+        "index": 6,
+        "episode": 8006,
+        "id": 50006,
+        "seed": 6300006,
+        "N": 4,
+        "layout_sha256": "129f9d8f473088110278261674d2896268e9d83998d1b3bd868d63dacbe3ec8e",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "pair_id": 7,
+      "row": {
+        "index": 7,
+        "episode": 8007,
+        "id": 50007,
+        "seed": 6300010,
+        "N": 2,
+        "layout_sha256": "575ba0b51ecf7391ac47c1591717d1cefa73cf3c24e338b9cfd0496e5c61961e",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "pair_id": 8,
+      "row": {
+        "index": 8,
+        "episode": 8008,
+        "id": 50008,
+        "seed": 6300013,
+        "N": 7,
+        "layout_sha256": "3168feea7f421368b1490bd4fc907de5a7250a2458413efe82848723a1880f35",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 7,
+      "count_source": "oracle"
+    },
+    {
+      "pair_id": 9,
+      "row": {
+        "index": 0,
+        "episode": 8000,
+        "id": 50000,
+        "seed": 6300000,
+        "N": 3,
+        "layout_sha256": "8b72b0cff958a1510ddaf014d83fc0e873df03d9f19672661463084002a6bd4f",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "pair_id": 10,
+      "row": {
+        "index": 1,
+        "episode": 8001,
+        "id": 50001,
+        "seed": 6300001,
+        "N": 9,
+        "layout_sha256": "00d9fd2567c3d8820c8e0c9f06d7674b8ab38ede96a694a8bda45e617eb83bb1",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "pair_id": 11,
+      "row": {
+        "index": 2,
+        "episode": 8002,
+        "id": 50002,
+        "seed": 6300002,
+        "N": 6,
+        "layout_sha256": "567c70d6fcb0bf7f266e2fbabfda4aae56e7537b69d449e17fb010e07bebdb8d",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "pair_id": 12,
+      "row": {
+        "index": 3,
+        "episode": 8003,
+        "id": 50003,
+        "seed": 6300003,
+        "N": 8,
+        "layout_sha256": "6fb64db9e95b4c184f860f733569ff505b2779ecf009c3199e97de7982aa9600",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "pair_id": 13,
+      "row": {
+        "index": 4,
+        "episode": 8004,
+        "id": 50004,
+        "seed": 6300004,
+        "N": 5,
+        "layout_sha256": "db895c905d2815511221c951bc9eede670456e019f5e7b87aec788b937fca72f",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "pair_id": 14,
+      "row": {
+        "index": 5,
+        "episode": 8005,
+        "id": 50005,
+        "seed": 6300005,
+        "N": 10,
+        "layout_sha256": "68c5b994f41de30b1cdbf4db56617629e718898a97826bfd9ef795c509385777",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "pair_id": 15,
+      "row": {
+        "index": 6,
+        "episode": 8006,
+        "id": 50006,
+        "seed": 6300006,
+        "N": 4,
+        "layout_sha256": "129f9d8f473088110278261674d2896268e9d83998d1b3bd868d63dacbe3ec8e",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "pair_id": 16,
+      "row": {
+        "index": 7,
+        "episode": 8007,
+        "id": 50007,
+        "seed": 6300010,
+        "N": 2,
+        "layout_sha256": "575ba0b51ecf7391ac47c1591717d1cefa73cf3c24e338b9cfd0496e5c61961e",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "pair_id": 17,
+      "row": {
+        "index": 8,
+        "episode": 8008,
+        "id": 50008,
+        "seed": 6300013,
+        "N": 7,
+        "layout_sha256": "3168feea7f421368b1490bd4fc907de5a7250a2458413efe82848723a1880f35",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 37,
+      "count_source": "oracle"
+    },
+    {
+      "pair_id": 18,
+      "row": {
+        "index": 0,
+        "episode": 8000,
+        "id": 50000,
+        "seed": 6300000,
+        "N": 3,
+        "layout_sha256": "8b72b0cff958a1510ddaf014d83fc0e873df03d9f19672661463084002a6bd4f",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 7,
+      "count_source": "memory"
+    },
+    {
+      "pair_id": 19,
+      "row": {
+        "index": 1,
+        "episode": 8001,
+        "id": 50001,
+        "seed": 6300001,
+        "N": 9,
+        "layout_sha256": "00d9fd2567c3d8820c8e0c9f06d7674b8ab38ede96a694a8bda45e617eb83bb1",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 7,
+      "count_source": "memory"
+    },
+    {
+      "pair_id": 20,
+      "row": {
+        "index": 2,
+        "episode": 8002,
+        "id": 50002,
+        "seed": 6300002,
+        "N": 6,
+        "layout_sha256": "567c70d6fcb0bf7f266e2fbabfda4aae56e7537b69d449e17fb010e07bebdb8d",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 7,
+      "count_source": "memory"
+    },
+    {
+      "pair_id": 21,
+      "row": {
+        "index": 3,
+        "episode": 8003,
+        "id": 50003,
+        "seed": 6300003,
+        "N": 8,
+        "layout_sha256": "6fb64db9e95b4c184f860f733569ff505b2779ecf009c3199e97de7982aa9600",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 7,
+      "count_source": "memory"
+    },
+    {
+      "pair_id": 22,
+      "row": {
+        "index": 4,
+        "episode": 8004,
+        "id": 50004,
+        "seed": 6300004,
+        "N": 5,
+        "layout_sha256": "db895c905d2815511221c951bc9eede670456e019f5e7b87aec788b937fca72f",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 7,
+      "count_source": "memory"
+    },
+    {
+      "pair_id": 23,
+      "row": {
+        "index": 5,
+        "episode": 8005,
+        "id": 50005,
+        "seed": 6300005,
+        "N": 10,
+        "layout_sha256": "68c5b994f41de30b1cdbf4db56617629e718898a97826bfd9ef795c509385777",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 7,
+      "count_source": "memory"
+    },
+    {
+      "pair_id": 24,
+      "row": {
+        "index": 6,
+        "episode": 8006,
+        "id": 50006,
+        "seed": 6300006,
+        "N": 4,
+        "layout_sha256": "129f9d8f473088110278261674d2896268e9d83998d1b3bd868d63dacbe3ec8e",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 7,
+      "count_source": "memory"
+    },
+    {
+      "pair_id": 25,
+      "row": {
+        "index": 7,
+        "episode": 8007,
+        "id": 50007,
+        "seed": 6300010,
+        "N": 2,
+        "layout_sha256": "575ba0b51ecf7391ac47c1591717d1cefa73cf3c24e338b9cfd0496e5c61961e",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 7,
+      "count_source": "memory"
+    },
+    {
+      "pair_id": 26,
+      "row": {
+        "index": 8,
+        "episode": 8008,
+        "id": 50008,
+        "seed": 6300013,
+        "N": 7,
+        "layout_sha256": "3168feea7f421368b1490bd4fc907de5a7250a2458413efe82848723a1880f35",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 7,
+      "count_source": "memory"
+    },
+    {
+      "pair_id": 27,
+      "row": {
+        "index": 0,
+        "episode": 8000,
+        "id": 50000,
+        "seed": 6300000,
+        "N": 3,
+        "layout_sha256": "8b72b0cff958a1510ddaf014d83fc0e873df03d9f19672661463084002a6bd4f",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 37,
+      "count_source": "memory"
+    },
+    {
+      "pair_id": 28,
+      "row": {
+        "index": 1,
+        "episode": 8001,
+        "id": 50001,
+        "seed": 6300001,
+        "N": 9,
+        "layout_sha256": "00d9fd2567c3d8820c8e0c9f06d7674b8ab38ede96a694a8bda45e617eb83bb1",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 37,
+      "count_source": "memory"
+    },
+    {
+      "pair_id": 29,
+      "row": {
+        "index": 2,
+        "episode": 8002,
+        "id": 50002,
+        "seed": 6300002,
+        "N": 6,
+        "layout_sha256": "567c70d6fcb0bf7f266e2fbabfda4aae56e7537b69d449e17fb010e07bebdb8d",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 37,
+      "count_source": "memory"
+    },
+    {
+      "pair_id": 30,
+      "row": {
+        "index": 3,
+        "episode": 8003,
+        "id": 50003,
+        "seed": 6300003,
+        "N": 8,
+        "layout_sha256": "6fb64db9e95b4c184f860f733569ff505b2779ecf009c3199e97de7982aa9600",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 37,
+      "count_source": "memory"
+    },
+    {
+      "pair_id": 31,
+      "row": {
+        "index": 4,
+        "episode": 8004,
+        "id": 50004,
+        "seed": 6300004,
+        "N": 5,
+        "layout_sha256": "db895c905d2815511221c951bc9eede670456e019f5e7b87aec788b937fca72f",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 37,
+      "count_source": "memory"
+    },
+    {
+      "pair_id": 32,
+      "row": {
+        "index": 5,
+        "episode": 8005,
+        "id": 50005,
+        "seed": 6300005,
+        "N": 10,
+        "layout_sha256": "68c5b994f41de30b1cdbf4db56617629e718898a97826bfd9ef795c509385777",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 37,
+      "count_source": "memory"
+    },
+    {
+      "pair_id": 33,
+      "row": {
+        "index": 6,
+        "episode": 8006,
+        "id": 50006,
+        "seed": 6300006,
+        "N": 4,
+        "layout_sha256": "129f9d8f473088110278261674d2896268e9d83998d1b3bd868d63dacbe3ec8e",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 37,
+      "count_source": "memory"
+    },
+    {
+      "pair_id": 34,
+      "row": {
+        "index": 7,
+        "episode": 8007,
+        "id": 50007,
+        "seed": 6300010,
+        "N": 2,
+        "layout_sha256": "575ba0b51ecf7391ac47c1591717d1cefa73cf3c24e338b9cfd0496e5c61961e",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 37,
+      "count_source": "memory"
+    },
+    {
+      "pair_id": 35,
+      "row": {
+        "index": 8,
+        "episode": 8008,
+        "id": 50008,
+        "seed": 6300013,
+        "N": 7,
+        "layout_sha256": "3168feea7f421368b1490bd4fc907de5a7250a2458413efe82848723a1880f35",
+        "split": "fresh_holdout",
+        "branch_split": "native_independent_holdout"
+      },
+      "noise_seed": 37,
+      "count_source": "memory"
+    }
+  ],
+  "seeds": [
+    7,
+    37
+  ],
+  "rest": [
+    -1.7306,
+    -0.5484,
+    -0.0061,
+    2.0666,
+    -0.181,
+    0.0534,
+    -1.3933
+  ],
+  "decision_spec": {
+    "window": 16,
+    "continue_away_m": 0.02,
+    "stop_toward_m": -0.0005,
+    "rest_joint_tolerance_rad": 0.05
+  },
+  "receipt_steps": 2,
+  "workers": 4,
+  "whole_episode": true,
+  "memory_calibration": "/media/fulei/fuleivla/ecm_vla/runs/harvestmem_v3_M2_native_stop_20261119/memory/calibration.json"
+}

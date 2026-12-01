@@ -1,0 +1,207 @@
+{
+  "status": "ACCEPTED",
+  "pid": 36487,
+  "ppid": 1,
+  "sid": 36487,
+  "tests_passed": 17,
+  "source_hashes_verified": true,
+  "reference_hashes_unchanged": true,
+  "finite_all_metrics": true,
+  "grad_minima": {
+    "grad_pk": 5.762807631981559e-05,
+    "grad_pv": 0.00019190723833162338,
+    "grad_gate": 0.0014101844280958176
+  },
+  "loss_trends": {
+    "30": {
+      "loss": {
+        "first_mean": 0.2977810303370158,
+        "last_mean": 0.05688448871175448,
+        "decreased": true
+      },
+      "loss_dist": {
+        "first_mean": 0.021558200133343537,
+        "last_mean": 0.020259057730436326,
+        "decreased": true
+      },
+      "loss_ph_fm": {
+        "first_mean": 0.26371429562568666,
+        "last_mean": 0.025996735009054344,
+        "decreased": true
+      },
+      "loss_phase": {
+        "first_mean": 0.5828543742497762,
+        "last_mean": 0.5585241317749023,
+        "decreased": true
+      },
+      "loss_safe": {
+        "first_mean": 0.5856535216172536,
+        "last_mean": 0.4739201347033183,
+        "decreased": true
+      },
+      "loss_vis": {
+        "first_mean": 0.6589844167232514,
+        "last_mean": 0.6313154180844625,
+        "decreased": true
+      }
+    },
+    "100": {
+      "loss": {
+        "first_mean": 0.17329251721501351,
+        "last_mean": 0.06024038519710302,
+        "decreased": true
+      },
+      "loss_dist": {
+        "first_mean": 0.022137145809829235,
+        "last_mean": 0.021009656451642513,
+        "decreased": true
+      },
+      "loss_ph_fm": {
+        "first_mean": 0.13931110501289368,
+        "last_mean": 0.028686446566134692,
+        "decreased": true
+      },
+      "loss_phase": {
+        "first_mean": 0.5819870793819427,
+        "last_mean": 0.5650556117296219,
+        "decreased": true
+      },
+      "loss_safe": {
+        "first_mean": 0.581927000284195,
+        "last_mean": 0.4945032578706741,
+        "decreased": true
+      },
+      "loss_vis": {
+        "first_mean": 0.658516240119934,
+        "last_mean": 0.6383923351764679,
+        "decreased": true
+      }
+    }
+  },
+  "latest": {
+    "d_pred": 0.5608376860618591,
+    "gamma_vis": 0.5738312602043152,
+    "gamma_vis_last": 0.5763676166534424,
+    "gamma_vis_max": 0.5833780169487,
+    "gamma_vis_min": 0.5627748966217041,
+    "gamma_vis_std": 0.008113221265375614,
+    "grad_gate": 0.003998664673417807,
+    "grad_norm": 0.29583701491355896,
+    "grad_pk": 0.00027646435773931444,
+    "grad_pv": 0.00039358274079859257,
+    "loss": 0.055373795330524445,
+    "loss_dist": 0.01695246994495392,
+    "loss_ph_fm": 0.0254469346255064,
+    "loss_phase": 0.5786182880401611,
+    "loss_safe": 0.4370846152305603,
+    "loss_vis": 0.6083422899246216,
+    "p_phase": 0.46126946806907654,
+    "p_safe_close": 0.38051629066467285,
+    "y_safe_close": 0.140625,
+    "y_vis": 0.5985157489776611,
+    "y_vis_last": 0.4368022680282593,
+    "step": 365,
+    "elapsed_s": 537.5,
+    "s_per_step": 1.1922
+  },
+  "gpu_samples": {
+    "0": [
+      {
+        "utilization": 88,
+        "memory_mib": 73335
+      },
+      {
+        "utilization": 100,
+        "memory_mib": 73335
+      },
+      {
+        "utilization": 100,
+        "memory_mib": 73335
+      },
+      {
+        "utilization": 99,
+        "memory_mib": 73335
+      },
+      {
+        "utilization": 100,
+        "memory_mib": 73335
+      },
+      {
+        "utilization": 99,
+        "memory_mib": 73335
+      },
+      {
+        "utilization": 0,
+        "memory_mib": 73335
+      },
+      {
+        "utilization": 86,
+        "memory_mib": 73335
+      },
+      {
+        "utilization": 48,
+        "memory_mib": 73335
+      },
+      {
+        "utilization": 100,
+        "memory_mib": 73335
+      }
+    ],
+    "1": [
+      {
+        "utilization": 0,
+        "memory_mib": 73319
+      },
+      {
+        "utilization": 99,
+        "memory_mib": 73319
+      },
+      {
+        "utilization": 99,
+        "memory_mib": 73319
+      },
+      {
+        "utilization": 99,
+        "memory_mib": 73319
+      },
+      {
+        "utilization": 99,
+        "memory_mib": 73319
+      },
+      {
+        "utilization": 85,
+        "memory_mib": 73319
+      },
+      {
+        "utilization": 74,
+        "memory_mib": 73319
+      },
+      {
+        "utilization": 0,
+        "memory_mib": 73319
+      },
+      {
+        "utilization": 99,
+        "memory_mib": 73319
+      },
+      {
+        "utilization": 99,
+        "memory_mib": 73319
+      }
+    ]
+  },
+  "gpu_summary": {
+    "0": {
+      "mean_utilization_percent": 82,
+      "min_utilization_percent": 0,
+      "max_utilization_percent": 100,
+      "memory_mib": 73335
+    },
+    "1": {
+      "mean_utilization_percent": 75.3,
+      "min_utilization_percent": 0,
+      "max_utilization_percent": 99,
+      "memory_mib": 73319
+    }
+  }
+}

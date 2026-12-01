@@ -1,0 +1,144 @@
+{
+  "executor": "ideal synthetic perception and receipts",
+  "model": "/media/fulei/fuleivla/ecm_vla/cache/memharvest_v33/weights/Qwen3-VL-4B-Instruct",
+  "total": 15,
+  "passed": 12,
+  "model_calls": 19,
+  "cases": [
+    {
+      "case": 0,
+      "scene": "L1-A",
+      "kind": "defects",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 3
+    },
+    {
+      "case": 1,
+      "scene": "L1-B",
+      "kind": "defects",
+      "fault": null,
+      "passed": false,
+      "claimed_success": false,
+      "delivered": 0
+    },
+    {
+      "case": 2,
+      "scene": "L1-C",
+      "kind": "defects",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 3
+    },
+    {
+      "case": 3,
+      "scene": "L2-A",
+      "kind": "defects",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 3
+    },
+    {
+      "case": 4,
+      "scene": "L2-B",
+      "kind": "defects",
+      "fault": null,
+      "passed": true,
+      "claimed_success": false,
+      "delivered": 1
+    },
+    {
+      "case": 5,
+      "scene": "L2-C",
+      "kind": "defects",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 3
+    },
+    {
+      "case": 6,
+      "scene": "L3-A",
+      "kind": "defects",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 3
+    },
+    {
+      "case": 7,
+      "scene": "L3-B",
+      "kind": "defects",
+      "fault": null,
+      "passed": false,
+      "claimed_success": false,
+      "delivered": 0
+    },
+    {
+      "case": 8,
+      "scene": "L3-C",
+      "kind": "defects",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 3
+    },
+    {
+      "case": 9,
+      "scene": "L4-A",
+      "kind": "defects",
+      "fault": null,
+      "passed": true,
+      "claimed_success": false,
+      "delivered": 1
+    },
+    {
+      "case": 10,
+      "scene": "L4-B",
+      "kind": "defects",
+      "fault": null,
+      "passed": true,
+      "claimed_success": true,
+      "delivered": 3
+    },
+    {
+      "case": 11,
+      "scene": "L4-C",
+      "kind": "defects",
+      "fault": null,
+      "passed": true,
+      "claimed_success": false,
+      "delivered": 2
+    },
+    {
+      "case": 12,
+      "scene": "L5-A",
+      "kind": "defects",
+      "fault": null,
+      "passed": true,
+      "claimed_success": false,
+      "delivered": 2
+    },
+    {
+      "case": 13,
+      "scene": "L5-B",
+      "kind": "defects",
+      "fault": null,
+      "passed": false,
+      "claimed_success": false,
+      "delivered": 0
+    },
+    {
+      "case": 14,
+      "scene": "L5-C",
+      "kind": "defects",
+      "fault": null,
+      "passed": true,
+      "claimed_success": false,
+      "delivered": 2
+    }
+  ]
+}

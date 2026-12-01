@@ -1,0 +1,7 @@
+{
+  "status": "COMPLETED",
+  "time": "2026-11-29T11:24:18.967460+00:00",
+  "vlm_gpu": 3,
+  "policy_gpu": 6,
+  "report": "/media/fulei/fuleivla/ecm_vla/runs/memharvest_v33_harness_recovery_20261126/source-v3/m1-a6v2-20k/a6v2-20k-ood18-purevla-cf-shuffle-w/comparison.json"
+}
